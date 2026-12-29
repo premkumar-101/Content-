@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "updated": "2026-12-29",
+  "classes": {
+    "9": {
+      "title": {
+        "en": "Class 9",
+        "hi": "कक्षा 9"
+      },
+      "subjects": [
+        {
+          "id": "hindi",
+          "live": true,
+          "v": 1,
+          "path": "c9/hindi/subject.json"
+        },
+        {
+          "id": "english",
+          "live": false,
+          "v": 1,
+          "path": "c9/english/subject.json"
+        },
+        {
+          "id": "maths",
+          "live": false,
+          "v": 1,
+          "path": "c9/maths/subject.json"
+        },
+        {
+          "id": "science",
+          "live": false,
+          "v": 1,
+          "path": "c9/science/subject.json"
+        },
+        {
+          "id": "sst",
+          "live": false,
+          "v": 1,
+          "path": "c9/sst/subject.json"
+        },
+        {
+          "id": "sanskrit",
+          "live": false,
+          "v": 1,
+          "path": "c9/sanskrit/subject.json"
+        }
+      ]
+    },
+    "10": {
+      "title": {
+        "en": "Class 10",
+        "hi": "कक्षा 10"
+      },
+      "subjects": [
+        {
+          "id": "hindi",
+          "live": false,
+          "v": 1,
+          "path": "c10/hindi/subject.json"
+        },
+        {
+          "id": "english",
+          "live": false,
+          "v": 1,
+          "path": "c10/english/subject.json"
+        },
+        {
+          "id": "maths",
+          "live": false,
+          "v": 1,
+          "path": "c10/maths/subject.json"
+        },
+        {
+          "id": "science",
+          "live": false,
+          "v": 1,
+          "path": "c10/science/subject.json"
+        },
+        {
+          "id": "sst",
+          "live": false,
+          "v": 1,
+          "path": "c10/sst/subject.json"
+        },
+        {
+          "id": "sanskrit",
+          "live": false,
+          "v": 1,
+          "path": "c10/sanskrit/subject.json"
+        }
+      ]
+    }
+  }
+}
