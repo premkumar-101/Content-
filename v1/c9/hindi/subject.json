@@ -3,36 +3,36 @@
   "cls": "9",
   "id": "hindi",
   "code": "HIN",
-  "v": 1,
+  "v": 10,
   "lang": "hi",
   "title": {
     "en": "Hindi",
     "hi": "हिन्दी"
   },
   "line": {
-    "en": "Prose, poetry & grammar (BSEB Class 9)",
-    "hi": "गद्य, पद्य और व्याकरण (BSEB कक्षा 9)"
+    "en": "Godhuli & Varnika Part 1 (BSEB Class 9)",
+    "hi": "गोधूलि व वर्णिका भाग-1 (BSEB कक्षा 9)"
   },
   "parts": [
     {
       "id": "gadya",
       "title": {
-        "en": "Prose",
-        "hi": "गद्य खंड"
+        "en": "Prose (Godhuli)",
+        "hi": "गद्यखंड (गोधूलि)"
       }
     },
     {
-      "id": "padya",
+      "id": "kavya",
       "title": {
-        "en": "Poetry",
-        "hi": "काव्य खंड"
+        "en": "Poetry (Godhuli)",
+        "hi": "काव्यखंड (गोधूलि)"
       }
     },
     {
-      "id": "vyakaran",
+      "id": "varnika",
       "title": {
-        "en": "Grammar",
-        "hi": "व्याकरण"
+        "en": "Varnika (Suppl.)",
+        "hi": "वर्णिका भाग-1"
       }
     }
   ],
@@ -56,19 +56,61 @@
     },
     "counts": {
       "vsa": 0,
-      "short": 5,
-      "long": 3
+      "short": 15,
+      "long": 4
     },
     "negative": 0
   },
   "chapters": [
     {
       "id": "01",
-      "part": "vyakaran",
+      "part": "gadya",
       "title": {
-        "hi": "वर्ण-विचार एवं संधि (नमूना अध्याय)"
+        "hi": "कहानी का प्लॉट — शिवपूजन सहाय"
       },
       "icon": "📖",
+      "v": 2,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "02",
+      "part": "gadya",
+      "title": {
+        "hi": "भारत का पुरातन विद्यापीठ : नालंदा — राजेन्द्र प्रसाद"
+      },
+      "icon": "🏛️",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "03",
+      "part": "gadya",
+      "title": {
+        "hi": "ग्राम-गीत का मर्म — लक्ष्मीनारायण सुधांशु"
+      },
+      "icon": "🎵",
       "v": 1,
       "mins": 20,
       "has": {
@@ -77,8 +119,596 @@
         "detailed": 1,
         "formulas": 0,
         "words": 1,
-        "cards": 15,
-        "mcq": 25,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "04",
+      "part": "gadya",
+      "title": {
+        "hi": "लाल पान की बेगम — फणीश्वरनाथ रेणु"
+      },
+      "icon": "🏮",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "05",
+      "part": "gadya",
+      "title": {
+        "hi": "भारतीय चित्रपट : मूक से सवाक् फिल्मों तक — अमृतलाल नागर"
+      },
+      "icon": "🎬",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "06",
+      "part": "gadya",
+      "title": {
+        "hi": "अष्टावक्र — विष्णु प्रभाकर"
+      },
+      "icon": "🕯️",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "07",
+      "part": "gadya",
+      "title": {
+        "hi": "टॉल्सटाय के घर में — रामकुमार"
+      },
+      "icon": "🏡",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "08",
+      "part": "gadya",
+      "title": {
+        "hi": "पधारो म्हारे देश — अनुपम मिश्र"
+      },
+      "icon": "💧",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "09",
+      "part": "gadya",
+      "title": {
+        "hi": "रेल-यात्रा — शरद जोशी"
+      },
+      "icon": "🚆",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "10",
+      "part": "gadya",
+      "title": {
+        "hi": "निबंध — जगदीश नारायण चौबे"
+      },
+      "icon": "✍️",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "11",
+      "part": "gadya",
+      "title": {
+        "hi": "सूखी नदी का पुल — रामधारी सिंह दिवाकर"
+      },
+      "icon": "🌉",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "12",
+      "part": "gadya",
+      "title": {
+        "hi": "शिक्षा में हेर-फेर — रवीन्द्रनाथ ठाकुर"
+      },
+      "icon": "🎓",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "13",
+      "part": "kavya",
+      "title": {
+        "hi": "पद — रैदास"
+      },
+      "icon": "🪔",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "14",
+      "part": "kavya",
+      "title": {
+        "hi": "कड़बक — मंझन"
+      },
+      "icon": "📜",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "15",
+      "part": "kavya",
+      "title": {
+        "hi": "पद — गुरुगोबिंद सिंह"
+      },
+      "icon": "⚔️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "16",
+      "part": "kavya",
+      "title": {
+        "hi": "पलक पाँवड़े — हरिऔध"
+      },
+      "icon": "🌅",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "17",
+      "part": "kavya",
+      "title": {
+        "hi": "मैं नीर भरी दुख की बदली — महादेवी वर्मा"
+      },
+      "icon": "🌧️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "18",
+      "part": "kavya",
+      "title": {
+        "hi": "आ रही रवि की सवारी — हरिवंश राय बच्चन"
+      },
+      "icon": "☀️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "19",
+      "part": "kavya",
+      "title": {
+        "hi": "पूरा हिंदुस्तान मिलेगा — केदारनाथ अग्रवाल"
+      },
+      "icon": "🌅",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "20",
+      "part": "kavya",
+      "title": {
+        "hi": "मेरा ईश्वर — लीलाधर जगूड़ी"
+      },
+      "icon": "⚡",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "21",
+      "part": "kavya",
+      "title": {
+        "hi": "रुको बच्चों — राजेश जोशी"
+      },
+      "icon": "🚦",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "22",
+      "part": "kavya",
+      "title": {
+        "hi": "निम्मो की मौत पर — विजय कुमार"
+      },
+      "icon": "🕊️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "23",
+      "part": "kavya",
+      "title": {
+        "hi": "समुद्र — सीताकांत महापात्र"
+      },
+      "icon": "🌊",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "24",
+      "part": "kavya",
+      "title": {
+        "hi": "कुछ सवाल — पाब्लो नेरुदा"
+      },
+      "icon": "🌱",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "25",
+      "part": "varnika",
+      "title": {
+        "hi": "बिहार का लोकगायन"
+      },
+      "icon": "🥁",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "26",
+      "part": "varnika",
+      "title": {
+        "hi": "बिहार की संगीत साधना"
+      },
+      "icon": "🎶",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "27",
+      "part": "varnika",
+      "title": {
+        "hi": "बिहार में नृत्यकला"
+      },
+      "icon": "💃",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "28",
+      "part": "varnika",
+      "title": {
+        "hi": "बिहार की चित्रकला"
+      },
+      "icon": "🎨",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "29",
+      "part": "varnika",
+      "title": {
+        "hi": "मधुबनी चित्रकला"
+      },
+      "icon": "🖌️",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "30",
+      "part": "varnika",
+      "title": {
+        "hi": "बिहार में नाट्यकला"
+      },
+      "icon": "🎭",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
+        "sub": 9
+      },
+      "live": true
+    },
+    {
+      "id": "31",
+      "part": "varnika",
+      "title": {
+        "hi": "बिहार का सिनेमा संसार"
+      },
+      "icon": "🎬",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 30,
         "sub": 9
       },
       "live": true
@@ -89,33 +719,93 @@
       "id": "ST-01",
       "kind": "subject",
       "title": {
-        "en": "Grammar Practice Test 1",
-        "hi": "व्याकरण अभ्यास टेस्ट 1"
+        "en": "Godhuli Gadya Complete Practice Test (Ch. 01–12)",
+        "hi": "गोधूलि गद्य संपूर्ण अभ्यास टेस्ट (पाठ 01–12)"
       },
       "chapters": [
-        "01"
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12"
       ],
       "mix": {
-        "mcq": 20
+        "mcq": 50
       },
-      "mins": 20,
+      "mins": 45,
+      "neg": 0
+    },
+    {
+      "id": "ST-02",
+      "kind": "subject",
+      "title": {
+        "en": "Godhuli Kavya Complete Practice Test (Ch. 13–24)",
+        "hi": "गोधूलि काव्य संपूर्ण अभ्यास टेस्ट (पाठ 13–24)"
+      },
+      "chapters": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "mix": {
+        "mcq": 50
+      },
+      "mins": 45,
+      "neg": 0
+    },
+    {
+      "id": "ST-03",
+      "kind": "subject",
+      "title": {
+        "en": "Varnika Part-1 Complete Practice Test (Ch. 25–31)",
+        "hi": "वर्णिका भाग-1 संपूर्ण अभ्यास टेस्ट (पाठ 25–31)"
+      },
+      "chapters": [
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "mix": {
+        "mcq": 50
+      },
+      "mins": 45,
       "neg": 0
     },
     {
       "id": "FP-01",
       "kind": "full",
       "title": {
-        "en": "Sample Board Pattern Paper 1",
-        "hi": "नमूना बोर्ड पैटर्न पेपर 1"
+        "en": "BSEB Full Pattern Paper 1 (100 Marks)",
+        "hi": "BSEB पूर्ण पैटर्न पेपर 1 (100 अंक)"
       },
       "chapters": "all",
       "mix": {
-        "mcq": 25,
+        "mcq": 50,
         "vsa": 0,
-        "short": 5,
-        "long": 3
+        "short": 15,
+        "long": 4
       },
-      "mins": 60,
+      "mins": 180,
       "neg": 0
     }
   ]
