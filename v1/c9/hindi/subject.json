@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "cls": "9",
+  "id": "hindi",
+  "code": "HIN",
+  "v": 1,
+  "lang": "hi",
+  "title": {
+    "en": "Hindi",
+    "hi": "हिन्दी"
+  },
+  "line": {
+    "en": "Prose, poetry & grammar (BSEB Class 9)",
+    "hi": "गद्य, पद्य और व्याकरण (BSEB कक्षा 9)"
+  },
+  "parts": [
+    {
+      "id": "gadya",
+      "title": {
+        "en": "Prose",
+        "hi": "गद्य खंड"
+      }
+    },
+    {
+      "id": "padya",
+      "title": {
+        "en": "Poetry",
+        "hi": "काव्य खंड"
+      }
+    },
+    {
+      "id": "vyakaran",
+      "title": {
+        "en": "Grammar",
+        "hi": "व्याकरण"
+      }
+    }
+  ],
+  "pattern": {
+    "split": {
+      "objective": 50,
+      "subjective": 50
+    },
+    "objective": {
+      "marks": 1,
+      "mins": 60
+    },
+    "vsa": {
+      "marks": 2
+    },
+    "short": {
+      "marks": 2
+    },
+    "long": {
+      "marks": 5
+    },
+    "counts": {
+      "vsa": 0,
+      "short": 5,
+      "long": 3
+    },
+    "negative": 0
+  },
+  "chapters": [
+    {
+      "id": "01",
+      "part": "vyakaran",
+      "title": {
+        "hi": "वर्ण-विचार एवं संधि (नमूना अध्याय)"
+      },
+      "icon": "📖",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 15,
+        "mcq": 25,
+        "sub": 9
+      },
+      "live": true
+    }
+  ],
+  "tests": [
+    {
+      "id": "ST-01",
+      "kind": "subject",
+      "title": {
+        "en": "Grammar Practice Test 1",
+        "hi": "व्याकरण अभ्यास टेस्ट 1"
+      },
+      "chapters": [
+        "01"
+      ],
+      "mix": {
+        "mcq": 20
+      },
+      "mins": 20,
+      "neg": 0
+    },
+    {
+      "id": "FP-01",
+      "kind": "full",
+      "title": {
+        "en": "Sample Board Pattern Paper 1",
+        "hi": "नमूना बोर्ड पैटर्न पेपर 1"
+      },
+      "chapters": "all",
+      "mix": {
+        "mcq": 25,
+        "vsa": 0,
+        "short": 5,
+        "long": 3
+      },
+      "mins": 60,
+      "neg": 0
+    }
+  ]
+}
