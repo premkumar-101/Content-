@@ -1,0 +1,6 @@
+/v1/*
+  Access-Control-Allow-Origin: *
+  X-Robots-Tag: noindex
+
+/v1/index.json
+  Cache-Control: no-cache
