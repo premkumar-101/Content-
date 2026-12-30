@@ -1,0 +1,751 @@
+{
+  "schema": 1,
+  "id": "9-SST-31",
+  "cls": "9",
+  "sub": "sst",
+  "part": "economics",
+  "ch": "31",
+  "v": 1,
+  "lang": "both",
+  "icon": "💼",
+  "title": {
+    "hi": "बेकारी",
+    "en": "Unemployment"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "बेकारी की परिभाषा, श्रम-बल (15–59 वर्ष) एवं 1999–2000 श्रम-शक्ति आँकड़े",
+        "en": "Definition of Unemployment, Labour Force (15–59 yrs) & 1999–2000 Data"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "ग्रामीण (मौसमी, अदृश्य/प्रच्छन्न) एवं शहरी (शिक्षित, औद्योगिक, तकनीकी) बेकारी व रामधनी की कहानी",
+        "en": "Rural & Urban Types of Unemployment & Ramdhani's Story"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "बिहार एवं भारत में बेकारी के सात प्रमुख कारण (जनसंख्या, 53% अशिक्षा, झारखंड विभाजन)",
+        "en": "Seven Main Causes of Unemployment in Bihar & India"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "बेकारी निवारण के सरकारी (NAREGA 2006, TRYSEM, DWCRA, JGSY) एवं गैर-सरकारी प्रयास",
+        "en": "Government (NAREGA 2006, TRYSEM, DWCRA, JGSY) & Non-Government Efforts"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार — बेकारी (Unemployment)",
+          "en": "Chapter Summary — Unemployment"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "जब ==15 से 59 वर्ष== की आयु का कोई स्वस्थ व्यक्ति प्रचलित मजदूरी पर काम करने की इच्छा और योग्यता रखते हुए भी काम नहीं पाता, तो इस स्थिति को ==बेकारी या बेरोजगारी== कहते हैं। बच्चे, वृद्ध और गृहिणियाँ (जो पारिश्रमिक हेतु काम नहीं खोजतीं) श्रम-बल में शामिल नहीं होतीं।",
+          "en": "When a healthy person aged ==15 to 59 years== is willing and able to work at the prevailing wage rate yet fails to find work, this condition is called ==unemployment==. Children, the elderly, and homemakers not seeking paid work are excluded from the labour force."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "बिहार और भारत की दो प्रमुख आर्थिक समस्याएँ ==गरीबी तथा बेकारी== हैं। बिहार के ग्रामीण क्षेत्रों में मुख्यतः ==अदृश्य (प्रच्छन्न) एवं मौसमी बेकारी== पाई जाती है, जबकि शहरी क्षेत्रों में शिक्षित, औद्योगिक और तकनीकी बेकारी प्रमुख है।",
+          "en": "The two major economic problems of Bihar and India are ==poverty and unemployment==. In rural Bihar, ==disguised and seasonal unemployment== predominate, whereas in urban areas educated, industrial, and technological unemployment are prominent."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "बेरोजगारी दूर करने के लिए सरकार ने TRYSEM, DWCRA (1982), JGSY (1989) तथा ==नरेगा (NAREGA)== (2 फरवरी 2006) जैसी योजनाएँ चलाईं, जिसमें ग्रामीण परिवारों को वर्ष में 100 दिन के रोजगार की गारंटी दी जाती है।",
+          "en": "To curb unemployment, the government launched schemes like TRYSEM, DWCRA (1982), JGSY (1989), and ==NAREGA== (2 February 2006), guaranteeing 100 days of wage employment per year to rural households."
+        }
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: श्रम-बल की आयु (15-59 वर्ष), बिहार में अशिक्षितों का प्रतिशत (53%), झारखंड विभाजन की तिथि (15 नवम्बर 2000) और नरेगा की शुरुआत (2 फरवरी 2006) सीधे MCQ में पूछे जाते हैं।",
+          "en": "Exam Tip: Labour-force age group (15-59 years), Bihar's illiteracy rate (53%), Jharkhand separation date (15 November 2000), and NAREGA launch date (2 February 2006) are frequently asked in MCQs."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. बेकारी का अर्थ एवं श्रम-बल",
+          "en": "1. Meaning of Unemployment & Labour Force"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "बेकारी: इच्छा और योग्यता होने पर भी प्रचलित मजदूरी दर पर काम न मिलना।",
+            "en": "Unemployment: Failure to find work at prevailing wages despite willingness and ability."
+          },
+          {
+            "hi": "श्रम-बल (Labour Force): 15 से 59 वर्ष आयु वर्ग के कार्यशील एवं काम खोजने वाले लोग।",
+            "en": "Labour Force: People aged 15 to 59 years who are working or actively seeking work."
+          },
+          {
+            "hi": "बाहर रखे गए लोग: बच्चे (जीतू-सीतू), वृद्ध (दादा-दादी) तथा गृहिणी (आकाश की माँ सीता देवी)।",
+            "en": "Excluded people: Children (Jeetu-Seetu), elderly (grandparents), and homemakers (Akash's mother Sita Devi)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. बेकारी के प्रमुख प्रकार",
+          "en": "2. Major Types of Unemployment"
+        }
+      },
+      {
+        "t": "table",
+        "rows": [
+          [
+            {
+              "hi": "ग्रामीण",
+              "en": "Rural"
+            },
+            {
+              "hi": "मौसमी बेकारी",
+              "en": "Seasonal"
+            },
+            {
+              "hi": "बुआई-कटाई के बाद कई महीने काम नहीं मिलता।",
+              "en": "No work for several months after sowing/harvesting."
+            }
+          ],
+          [
+            {
+              "hi": "ग्रामीण",
+              "en": "Rural"
+            },
+            {
+              "hi": "छिपी / अदृश्य / प्रच्छन्न",
+              "en": "Disguised / Hidden"
+            },
+            {
+              "hi": "आवश्यकता से अधिक लोग काम पर (5 की जगह 8); सीमांत उत्पादकता शून्य।",
+              "en": "More workers than needed (8 instead of 5); zero marginal productivity."
+            }
+          ],
+          [
+            {
+              "hi": "शहरी",
+              "en": "Urban"
+            },
+            {
+              "hi": "शिक्षित बेकारी",
+              "en": "Educated"
+            },
+            {
+              "hi": "मैट्रिक, स्नातक व स्नातकोत्तर युवाओं को योग्यतानुसार काम न मिलना।",
+              "en": "Matric, graduate, and postgraduate youth lacking suitable jobs."
+            }
+          ],
+          [
+            {
+              "hi": "शहरी",
+              "en": "Urban"
+            },
+            {
+              "hi": "औद्योगिक व तकनीकी",
+              "en": "Industrial & Technological"
+            },
+            {
+              "hi": "नई मशीनों के आने से पुराने कारीगर बेकार (जैसे भागलपुर-गया बुनकर)।",
+              "en": "New machines displacing traditional workers (e.g., Bhagalpur-Gaya weavers)."
+            }
+          ]
+        ],
+        "head": [
+          {
+            "hi": "क्षेत्र",
+            "en": "Sector"
+          },
+          {
+            "hi": "प्रकार",
+            "en": "Type"
+          },
+          {
+            "hi": "मुख्य विशेषता",
+            "en": "Key Feature"
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. बिहार व भारत में बेकारी के 7 मुख्य कारण",
+          "en": "3. Seven Main Causes of Unemployment in Bihar & India"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "अत्यधिक जनसंख्या वृद्धि (2001 में भारत की आबादी 1.02 अरब)।",
+            "en": "Rapid population growth (India's population reached 1.02 billion in 2001)."
+          },
+          {
+            "hi": "अशिक्षा: भारत में 34.62% और बिहार में 53.0% आबादी अशिक्षित।",
+            "en": "Illiteracy: 34.62% in India and 53.0% in Bihar are illiterate."
+          },
+          {
+            "hi": "कृषि का पिछड़ापन: उत्तरी बिहार में बाढ़ (कोसी, बागमती, अधवारा) और दक्षिणी बिहार में सूखा।",
+            "en": "Agricultural backwardness: Floods in North Bihar (Kosi, Bagmati, Adhwara) and drought in South Bihar."
+          },
+          {
+            "hi": "औद्योगीकरण का अभाव: 15 नवम्बर 2000 को झारखंड अलग होने से जमशेदपुर, बोकारो, राँची, धनबाद चले गए।",
+            "en": "Lack of industrialisation: Separation of Jharkhand on 15 Nov 2000 took away Jamshedpur, Bokaro, Ranchi, Dhanbad."
+          },
+          {
+            "hi": "पूंजी का अभाव, कृषि पर बढ़ता बोझ तथा प्रशिक्षित श्रम-शक्ति की कमी।",
+            "en": "Shortage of capital, excessive burden on agriculture, and lack of skilled manpower."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. नरेगा (NAREGA) के 5 मुख्य प्रावधान",
+          "en": "4. Five Key Provisions of NAREGA"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "प्रत्येक ग्रामीण परिवार को वर्ष में कम-से-कम 100 दिनों का रोजगार।",
+            "en": "At least 100 days of guaranteed wage employment per year per rural household."
+          },
+          {
+            "hi": "न्यूनतम मजदूरी ₹60 प्रतिदिन तथा 15 दिन में काम न मिलने पर बेरोजगारी भत्ता।",
+            "en": "Minimum wage of Rs 60/day and unemployment allowance if work is not given within 15 days."
+          },
+          {
+            "hi": "महिलाओं की न्यूनतम 33% भागीदारी और आकस्मिक मृत्यु पर ₹25,000 क्षतिपूर्ति।",
+            "en": "Minimum 33% participation of women and Rs 25,000 compensation on accidental death."
+          }
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. बेकारी की अवधारणा और श्रम-शक्ति (1999–2000 आँकड़े)",
+          "en": "1. Concept of Unemployment & Labour Force (1999–2000 Data)"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "बेकारी वह आर्थिक अवस्था है जिसमें ==15–59 वर्ष== आयु वर्ग का स्वस्थ व्यक्ति प्रचलित मजदूरी दर पर काम करने को तैयार हो, पर उसे रोजगार न मिले। पाठ्यपुस्तक में आकाश के परिवार का उदाहरण देकर समझाया गया है कि उसकी माँ सीता देवी (गृहिणी), छोटे भाई-बहन जीतू-सीतू तथा दादा-दादी श्रम-बल में नहीं आते।",
+          "en": "Unemployment is the economic condition in which a healthy person in the ==15–59 years== age group is willing to work at the prevailing wage rate but cannot get employment. Using Akash's family, the textbook clarifies that his mother Sita Devi (homemaker), young siblings Jeetu-Seetu, and grandparents are outside the labour force."
+        }
+      },
+      {
+        "t": "table",
+        "rows": [
+          [
+            {
+              "hi": "श्रम-शक्ति % (कुल)",
+              "en": "Labour Force % (Total)"
+            },
+            {
+              "hi": "66.2%",
+              "en": "66.2%"
+            },
+            {
+              "hi": "51.1%",
+              "en": "51.1%"
+            },
+            {
+              "hi": "59.2%",
+              "en": "59.2%"
+            },
+            {
+              "hi": "48.4%",
+              "en": "48.4%"
+            }
+          ],
+          [
+            {
+              "hi": "पुरुष श्रम-शक्ति %",
+              "en": "Male Labour Force %"
+            },
+            {
+              "hi": "85.4%",
+              "en": "85.4%"
+            },
+            {
+              "hi": "78.6%",
+              "en": "78.6%"
+            },
+            {
+              "hi": "86.9%",
+              "en": "86.9%"
+            },
+            {
+              "hi": "75.7%",
+              "en": "75.7%"
+            }
+          ],
+          [
+            {
+              "hi": "महिला श्रम-शक्ति %",
+              "en": "Female Labour Force %"
+            },
+            {
+              "hi": "45.6%",
+              "en": "45.6%"
+            },
+            {
+              "hi": "20.9%",
+              "en": "20.9%"
+            },
+            {
+              "hi": "28.9%",
+              "en": "28.9%"
+            },
+            {
+              "hi": "12.5%",
+              "en": "12.5%"
+            }
+          ],
+          [
+            {
+              "hi": "बेरोजगारी दर %",
+              "en": "Unemployment Rate %"
+            },
+            {
+              "hi": "7.20%",
+              "en": "7.20%"
+            },
+            {
+              "hi": "7.70%",
+              "en": "7.70%"
+            },
+            {
+              "hi": "7.00%",
+              "en": "7.00%"
+            },
+            {
+              "hi": "9.30%",
+              "en": "9.30%"
+            }
+          ]
+        ],
+        "head": [
+          {
+            "hi": "सूचक (1999–2000)",
+            "en": "Indicator (1999–2000)"
+          },
+          {
+            "hi": "भारत ग्रामीण",
+            "en": "India Rural"
+          },
+          {
+            "hi": "भारत शहरी",
+            "en": "India Urban"
+          },
+          {
+            "hi": "बिहार ग्रामीण",
+            "en": "Bihar Rural"
+          },
+          {
+            "hi": "बिहार शहरी",
+            "en": "Bihar Urban"
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. रामधनी, विजय और अजय की कहानी (नवादा जिला)",
+          "en": "2. Story of Ramdhani, Vijay & Ajay (Nawada District)"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "नवादा जिले के ==गोबिन्दपुर प्रखंड== (सकरी नदी किनारे) के किसान रामधनी के पास मात्र ==7 कट्ठा== जमीन थी। उनकी पत्नी मालती देवी तथा दोनों पुत्र विजय व अजय थे। विजय व अजय कलकत्ता के चमड़ा उद्योग में काम करते थे, लेकिन आधुनिक मशीनें आने से वे ==तकनीकी बेरोजगारी== के शिकार हो गए। गाँव लौटकर उन्होंने प्रखंड से प्रशिक्षण लिया और बैंक से ₹10,000 कर्ज लेकर 'अजय-विजय साइकिल मरम्मत दुकान' खोली और स्वरोजगार से सफल बने।",
+          "en": "Ramdhani, a farmer in ==Gobindpur block== of Nawada district (along the Sakri river), owned only ==7 katthas== of land. His wife was Malti Devi and his sons were Vijay and Ajay. Both sons worked in Kolkata's leather industry but suffered ==technological unemployment== when new machines arrived. Returning home, they took block-level training, borrowed Rs 10,000 from a bank, and opened the 'Ajay-Vijay Cycle Repair Shop', achieving self-employment."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. ग्रामीण एवं शहरी बेकारी का विश्लेषण",
+          "en": "3. Analysis of Rural & Urban Unemployment"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "ग्रामीण क्षेत्रों में मुख्यतः दो प्रकार की बेकारी दिखती है: (क) **मौसमी बेकारी** — जब फसल बुआई और कटाई के बीच के महीनों में मजदूर खाली रहते हैं; और (ख) **छिपी या अदृश्य (प्रच्छन्न) बेकारी** — जहाँ 5 लोगों के काम में 8 लोग लगे रहते हैं। अतिरिक्त 3 लोगों की सीमांत उत्पादकता शून्य होती है। शहरी क्षेत्रों में **शिक्षित बेकारी**, **औद्योगिक बेकारी** तथा **तकनीकी बेकारी** (जैसे भागलपुर व गया के हैंडलूम बुनकरों का पावरलूम से प्रभावित होना) प्रमुख हैं।",
+          "en": "Rural areas show two main types: (a) **Seasonal unemployment** — when workers remain idle between sowing and harvesting months; and (b) **Disguised (hidden) unemployment** — where 8 people do work requiring only 5, leaving the extra 3 with zero marginal productivity. Urban areas experience **educated unemployment**, **industrial unemployment**, and **technological unemployment** (such as handloom weavers of Bhagalpur and Gaya displaced by powerlooms)."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. बेकारी दूर करने के सरकारी व गैर-सरकारी प्रयास",
+          "en": "4. Government & Non-Government Efforts"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "सरकार ने ग्रामीण व शहरी रोजगार हेतु TRYSEM, DWCRA (1982), JGSY (1989), IRDP, NREP, RLEGP और JRS जैसी योजनाएँ चलाईं। सबसे महत्वपूर्ण कदम ==नरेगा (NAREGA)== था, जिसे ==2 फरवरी 2006== को देश के 27 राज्यों के 200 जिलों (बिहार के 38 में से 23 जिलों) में शुरू किया गया तथा 15 अगस्त 2006 से पूरे देश में लागू किया गया। गैर-सरकारी स्तर पर कुटीर उद्योगों को बढ़ावा और स्वरोजगार (जैसे अजय-विजय की दुकान) सबसे कारगर उपाय हैं।",
+          "en": "The government introduced TRYSEM, DWCRA (1982), JGSY (1989), IRDP, NREP, RLEGP, and JRS for employment generation. The landmark initiative was ==NAREGA==, launched on ==2 February 2006== in 200 districts across 27 states (including 23 of Bihar's 38 districts) and expanded nationwide on 15 August 2006. At the non-government level, promoting cottage industries and self-employment (like Ajay-Vijay's shop) are most effective."
+        }
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र अक्सर 'गृहिणी' या '12 वर्ष के बच्चे' को बेरोजगार मान लेते हैं। याद रखें कि !!15–59 वर्ष से बाहर के लोग!! और काम न खोजने वाले व्यक्ति श्रम-बल में नहीं गिने जाते, इसलिए वे बेरोजगार नहीं कहलाते।",
+          "en": "Common Mistake: Students often treat a homemaker or a 12-year-old child as unemployed. Remember that !!people outside 15–59 years!! and those not seeking paid work are not in the labour force, so they are not counted as unemployed."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली (Key Terms)",
+          "en": "Key Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==बेकारी (Unemployment)==: इच्छा व योग्यता होने पर भी प्रचलित मजदूरी दर पर काम न मिलना।",
+            "en": "==Unemployment==: Inability to find work at prevailing wages despite willingness and capability."
+          },
+          {
+            "hi": "==श्रम-बल (Labour Force)==: 15 से 59 वर्ष आयु वर्ग के वे लोग जो काम कर रहे हैं या काम की तलाश में हैं।",
+            "en": "==Labour Force==: People aged 15 to 59 years who are employed or actively seeking work."
+          },
+          {
+            "hi": "==अदृश्य / प्रच्छन्न बेकारी==: आवश्यकता से अधिक श्रमिकों का काम पर लगना, जहाँ अतिरिक्त श्रमिकों की उत्पादकता शून्य हो।",
+            "en": "==Disguised Unemployment==: More workers engaged than needed, where extra workers add zero marginal output."
+          },
+          {
+            "hi": "==मौसमी बेकारी==: वर्ष के कुछ खास मौसमों में काम मिलना और शेष महीनों में खाली रहना।",
+            "en": "==Seasonal Unemployment==: Getting work only during certain seasons and remaining idle in other months."
+          },
+          {
+            "hi": "==तकनीकी बेकारी==: आधुनिक मशीनों व तकनीक के प्रयोग से पुराने श्रमिकों का काम छिन जाना।",
+            "en": "==Technological Unemployment==: Loss of jobs among traditional workers due to adoption of modern machinery."
+          },
+          {
+            "hi": "==नरेगा (NAREGA)==: राष्ट्रीय ग्रामीण रोजगार गारंटी योजना (2 फरवरी 2006) — 100 दिन रोजगार की गारंटी।",
+            "en": "==NAREGA==: National Rural Employment Guarantee Act (2 Feb 2006) — guarantees 100 days of work."
+          },
+          {
+            "hi": "==DWCRA==: ग्रामीण क्षेत्रों में महिला एवं बाल विकास कार्यक्रम (1982)।",
+            "en": "==DWCRA==: Development of Women and Children in Rural Areas programme (1982)."
+          },
+          {
+            "hi": "==TRYSEM==: स्वरोजगार हेतु ग्रामीण युवाओं का प्रशिक्षण कार्यक्रम।",
+            "en": "==TRYSEM==: Training of Rural Youth for Self-Employment programme."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-31-FC-001",
+      "f": {
+        "hi": "श्रम-बल (Labour Force) का आयु वर्ग क्या है?",
+        "en": "What is the age group of the labour force?"
+      },
+      "b": {
+        "hi": "15 से 59 वर्ष।",
+        "en": "15 to 59 years."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-002",
+      "f": {
+        "hi": "बिहार एवं भारत की दो प्रमुख आर्थिक समस्याएँ कौन-सी हैं?",
+        "en": "What are the two major economic problems of Bihar and India?"
+      },
+      "b": {
+        "hi": "गरीबी तथा बेकारी।",
+        "en": "Poverty and unemployment."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-003",
+      "f": {
+        "hi": "बेकारी की सही परिभाषा क्या है?",
+        "en": "What is the exact definition of unemployment?"
+      },
+      "b": {
+        "hi": "इच्छा एवं योग्यता होते हुए भी प्रचलित मजदूरी दर पर काम न मिलना।",
+        "en": "Not getting work at prevailing wages despite willingness and ability."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-004",
+      "f": {
+        "hi": "बिहार के ग्रामीण क्षेत्रों में कौन-सी बेकारी प्रमुख है?",
+        "en": "Which types of unemployment predominate in rural Bihar?"
+      },
+      "b": {
+        "hi": "अदृश्य (प्रच्छन्न) एवं मौसमी बेकारी।",
+        "en": "Disguised (hidden) and seasonal unemployment."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-005",
+      "f": {
+        "hi": "अदृश्य (छिपी) बेकारी में अतिरिक्त श्रमिक की सीमांत उत्पादकता क्या होती है?",
+        "en": "What is the marginal productivity of extra workers in disguised unemployment?"
+      },
+      "b": {
+        "hi": "शून्य (Zero)।",
+        "en": "Zero."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-006",
+      "f": {
+        "hi": "2001 के अनुसार बिहार में कितने प्रतिशत लोग अशिक्षित हैं?",
+        "en": "What percentage of people in Bihar are illiterate as per the textbook?"
+      },
+      "b": {
+        "hi": "53 प्रतिशत (भारत में 34.62%)।",
+        "en": "53 percent (India: 34.62%)."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-007",
+      "f": {
+        "hi": "बिहार से झारखंड कब अलग हुआ?",
+        "en": "When was Jharkhand separated from Bihar?"
+      },
+      "b": {
+        "hi": "15 नवम्बर 2000 को।",
+        "en": "On 15 November 2000."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-008",
+      "f": {
+        "hi": "झारखंड अलग होने से कौन-से प्रमुख औद्योगिक क्षेत्र बिहार से चले गए?",
+        "en": "Which major industrial centres left Bihar after Jharkhand's separation?"
+      },
+      "b": {
+        "hi": "जमशेदपुर, बोकारो, राँची और धनबाद।",
+        "en": "Jamshedpur, Bokaro, Ranchi, and Dhanbad."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-009",
+      "f": {
+        "hi": "1999–2000 में बिहार की ग्रामीण श्रम-शक्ति कितनी प्रतिशत थी?",
+        "en": "What was Bihar's rural labour force percentage in 1999–2000?"
+      },
+      "b": {
+        "hi": "59.2% (शहरी 48.4%)।",
+        "en": "59.2% (Urban: 48.4%)."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-010",
+      "f": {
+        "hi": "1999–2000 में भारत की ग्रामीण व शहरी श्रम-शक्ति कितनी थी?",
+        "en": "What was India's rural and urban labour force % in 1999–2000?"
+      },
+      "b": {
+        "hi": "ग्रामीण 66.2% और शहरी 51.1%।",
+        "en": "Rural 66.2% and Urban 51.1%."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-011",
+      "f": {
+        "hi": "1999–2000 में बिहार की शहरी बेरोजगारी दर कितनी थी?",
+        "en": "What was Bihar's urban unemployment rate in 1999–2000?"
+      },
+      "b": {
+        "hi": "9.30% (महिला शहरी 13.50%, ग्रामीण 7.00%)।",
+        "en": "9.30% (Urban female 13.50%, rural 7.00%)."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-012",
+      "f": {
+        "hi": "1999–2000 में भारत की ग्रामीण व शहरी बेरोजगारी दर क्या थी?",
+        "en": "What was India's rural and urban unemployment rate in 1999–2000?"
+      },
+      "b": {
+        "hi": "ग्रामीण 7.20% और शहरी 7.70%।",
+        "en": "Rural 7.20% and Urban 7.70%."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-013",
+      "f": {
+        "hi": "रामधनी किस जिले व प्रखंड के रहने वाले थे?",
+        "en": "Which district and block did Ramdhani belong to?"
+      },
+      "b": {
+        "hi": "नवादा जिले के गोबिन्दपुर प्रखंड (सकरी नदी किनारे)।",
+        "en": "Gobindpur block of Nawada district (along Sakri river)."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-014",
+      "f": {
+        "hi": "रामधनी के पास कितनी जमीन थी और उनके बेटों के नाम क्या थे?",
+        "en": "How much land did Ramdhani own and what were his sons' names?"
+      },
+      "b": {
+        "hi": "7 कट्ठा जमीन; बेटे विजय और अजय (पत्नी मालती देवी)।",
+        "en": "7 katthas of land; sons Vijay and Ajay (wife Malti Devi)."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-015",
+      "f": {
+        "hi": "विजय और अजय कलकत्ता के चमड़ा उद्योग में किस बेरोजगारी के शिकार हुए?",
+        "en": "Which type of unemployment hit Vijay and Ajay in Kolkata's leather industry?"
+      },
+      "b": {
+        "hi": "तकनीकी बेरोजगारी (नई मशीनें आने से)।",
+        "en": "Technological unemployment (due to new machines)."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-016",
+      "f": {
+        "hi": "अजय और विजय ने बैंक से कितना कर्ज लेकर कौन-सी दुकान खोली?",
+        "en": "How much loan did Ajay and Vijay take and what shop did they open?"
+      },
+      "b": {
+        "hi": "₹10,000 का बैंक कर्ज लेकर 'अजय-विजय साइकिल मरम्मत दुकान' खोली।",
+        "en": "Borrowed Rs 10,000 from a bank and opened 'Ajay-Vijay Cycle Repair Shop'."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-017",
+      "f": {
+        "hi": "बिहार के किन दो जिलों के हैंडलूम बुनकर तकनीकी बेरोजगारी से प्रभावित हुए?",
+        "en": "Handloom weavers of which two Bihar districts faced technological unemployment?"
+      },
+      "b": {
+        "hi": "भागलपुर और गया।",
+        "en": "Bhagalpur and Gaya."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-018",
+      "f": {
+        "hi": "उत्तरी बिहार में किन नदियों की बाढ़ से कृषि पिछड़ी रहती है?",
+        "en": "Floods from which rivers hamper agriculture in North Bihar?"
+      },
+      "b": {
+        "hi": "कोसी, बागमती और अधवारा समूह की नदियाँ।",
+        "en": "Kosi, Bagmati, and Adhwara group of rivers."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-019",
+      "f": {
+        "hi": "नरेगा (NAREGA) की शुरुआत कब हुई थी?",
+        "en": "When was NAREGA launched?"
+      },
+      "b": {
+        "hi": "2 फरवरी 2006 को (27 राज्यों के 200 जिलों में)।",
+        "en": "On 2 February 2006 (in 200 districts of 27 states)."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-020",
+      "f": {
+        "hi": "प्रारंभ में बिहार के कितने जिलों में नरेगा लागू हुआ था?",
+        "en": "In how many districts of Bihar was NAREGA initially launched?"
+      },
+      "b": {
+        "hi": "38 में से 23 जिलों में।",
+        "en": "In 23 out of 38 districts."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-021",
+      "f": {
+        "hi": "पूरे देश में नरेगा (प्रधानमंत्री राष्ट्रीय ग्रामीण रोजगार योजना) कब लागू हुई?",
+        "en": "When was NAREGA expanded across the entire country?"
+      },
+      "b": {
+        "hi": "15 अगस्त 2006 से।",
+        "en": "From 15 August 2006."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-022",
+      "f": {
+        "hi": "नरेगा के तहत वर्ष में कितने दिन रोजगार और कितनी न्यूनतम मजदूरी तय थी?",
+        "en": "How many days of work and minimum wage were stipulated under NAREGA?"
+      },
+      "b": {
+        "hi": "100 दिन रोजगार और ₹60 प्रतिदिन न्यूनतम मजदूरी।",
+        "en": "100 days of work and Rs 60/day minimum wage."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-023",
+      "f": {
+        "hi": "नरेगा में महिलाओं की भागीदारी और आकस्मिक मृत्यु क्षतिपूर्ति कितनी है?",
+        "en": "What are women's participation and accidental death compensation under NAREGA?"
+      },
+      "b": {
+        "hi": "33% महिला भागीदारी और ₹25,000 क्षतिपूर्ति।",
+        "en": "33% women's participation and Rs 25,000 compensation."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-024",
+      "f": {
+        "hi": "DWCRA और JGSY योजनाएँ क्रमशः कब शुरू हुईं?",
+        "en": "When were DWCRA and JGSY launched respectively?"
+      },
+      "b": {
+        "hi": "DWCRA 1982 में और JGSY 1989 में।",
+        "en": "DWCRA in 1982 and JGSY in 1989."
+      }
+    },
+    {
+      "id": "B9-SST-31-FC-025",
+      "f": {
+        "hi": "2001 की जनगणना में भारत की जनसंख्या कितनी हो गई थी?",
+        "en": "What was India's population in the 2001 Census?"
+      },
+      "b": {
+        "hi": "1.02 अरब।",
+        "en": "1.02 billion."
+      }
+    }
+  ]
+}

@@ -1,0 +1,853 @@
+{
+  "schema": 1,
+  "id": "9-SST-06",
+  "cls": "9",
+  "sub": "sst",
+  "part": "history",
+  "ch": "06",
+  "v": 1,
+  "lang": "both",
+  "icon": "🌲",
+  "title": {
+    "hi": "वन्य समाज और उपनिवेशवाद",
+    "en": "Forest Society and Colonialism"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "भारतीय वन्य समाज, प्रमुख जनजातियाँ व जीवन-शैली",
+        "en": "Indian Forest Society, Major Tribes & Lifestyle"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "औपनिवेशिक वन नीति, डायट्रिच ब्रैंडिस व शोषण",
+        "en": "Colonial Forest Policy, Dietrich Brandis & Exploitation"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "प्रारंभिक विद्रोह: तिलका मांझी, तमार, चेरो, चुआर, हो, कोल व भूमिज",
+        "en": "Early Rebellions: Tilka Manjhi, Tamar, Chero, Chuar, Ho, Kol & Bhumij"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "संथाल विद्रोह (1855) और बिरसा मुंडा विद्रोह (1899–1900)",
+        "en": "Santhal Rebellion (1855) & Birsa Munda Revolt (1899–1900)"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "कंध व अन्य विद्रोह, संवैधानिक संरक्षण व नए राज्य",
+        "en": "Kondh & Other Revolts, Constitutional Rights & New States"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार (Quick Summary)",
+          "en": "Chapter Summary"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "भारत की लगभग ==22 से 25 प्रतिशत== भूमि वनों से ढँकी है और जनजातीय आबादी की दृष्टि से भारत ==अफ्रीका के बाद दूसरे== स्थान पर है। भारत की तीन सबसे बड़ी जनजातियाँ **भील**, **गोंड** और **संथाल** हैं। 18वीं शताब्दी में वन्य समाज कबीलों में बँटा था (मानिकी-मुंडा, मांझी-परगनैत प्रणालियाँ), उनका प्रमुख पर्व =='सरहुल'== (चैत्र शुक्ल तृतीया) था और वे =='झुम' या 'पोडू'== खेती करते थे।",
+          "en": "Roughly ==22 to 25 percent== of India's land is forested, and India has the ==second-largest tribal population after Africa==. India's three largest tribes are **Bhil**, **Gond**, and **Santhal**. In the 18th century, forest society was organized into clans (Manki-Munda, Manjhi-Parganaite systems), celebrated =='Sarhul'== (Chaitra Shukla Tritiya), and practiced =='Jhum' or 'Podu'== shifting cultivation."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "अंग्रेजी उपनिवेशवाद ने रेलवे स्लीपर के लिए जंगल काटे, जर्मन विशेषज्ञ डायट्रिच ब्रैंडिस ने 1864 में वन सेवा स्थापित की और ==1865 में भारतीय वन अधिनियम== पारित कर आदिवासियों के अधिकार छीने। जमींदारों, दिकुओं (गैर-आदिवासियों) और ईसाई मिशनरियों के हस्तक्षेप के खिलाफ अनेक जनजातीय विद्रोह हुए — तिलका मांझी (1779–85), तमार (1789), चुआर (1798), चेरो (1800), हो (1820–21), कोल (1831), भूमिज (1832), ==संथाल विद्रोह (1855)== (सिद्धू-कान्हू) और ==मुंडा विद्रोह (1899–1900)== (बिरसा मुंडा)। आजादी के बाद भारतीय संविधान की ==धारा 342== से संरक्षण, 1952 में नई वन नीति तथा 1 नवम्बर 2000 को छत्तीसगढ़ और 15 नवम्बर 2000 को झारखंड राज्यों का गठन हुआ।",
+          "en": "British colonialism felled forests for railway sleepers; German expert Dietrich Brandis founded the Indian Forest Service (1864) and passed the ==Indian Forest Act (1865)== restricting tribal rights. Exploitation by landlords, Dikus (outsiders), and missionaries sparked major tribal revolts: Tilka Manjhi (1779–85), Tamar (1789), Chuar (1798), Chero (1800), Ho (1820–21), Kol (1831), Bhumij (1832), ==Santhal Rebellion (1855)== (Sidhu-Kanhu), and ==Munda Revolt (1899–1900)== (Birsa Munda). Post-independence, ==Article 342== provided constitutional protection, followed by the 1952 New Forest Policy and creation of Chhattisgarh (1 Nov 2000) and Jharkhand (15 Nov 2000)."
+        }
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: सभी जनजातीय विद्रोहों के वर्ष, क्षेत्र और नेता की तालिका (Short Notes में) जरूर याद कर लें — इससे हर साल 3–4 वस्तुनिष्ठ प्रश्न सीधे पूछे जाते हैं।",
+          "en": "Exam Tip: Memorize the table of tribal rebellions (Year, Region, Leader) in Short Notes — 3 to 4 objective exam questions come directly from it every year."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. प्रमुख जनजातीय विद्रोहों की तालिका (Master Table)",
+          "en": "1. Master Table of Major Tribal Rebellions"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "विद्रोह",
+            "en": "Rebellion"
+          },
+          {
+            "hi": "वर्ष",
+            "en": "Year"
+          },
+          {
+            "hi": "क्षेत्र / जनजाति",
+            "en": "Region / Tribe"
+          },
+          {
+            "hi": "प्रमुख नेता / विशेष तथ्य",
+            "en": "Key Leader / Special Fact"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "पहाड़िया / तिलका विद्रोह",
+              "en": "Pahariya / Tilka Revolt"
+            },
+            {
+              "hi": "1779–1785",
+              "en": "1779–1785"
+            },
+            {
+              "hi": "भागलपुर / राजमहल (संथाल-पहाड़िया)",
+              "en": "Bhagalpur / Rajmahal"
+            },
+            {
+              "hi": "तिलका मांझी (1784 में कलेक्टर क्लेवलैंड को तीर से जख्मी किया; 1785 में फाँसी)",
+              "en": "Tilka Manjhi (wounded Collector Cleveland in 1784; hanged in 1785)"
+            }
+          ],
+          [
+            {
+              "hi": "तमार विद्रोह",
+              "en": "Tamar Revolt"
+            },
+            {
+              "hi": "1789–1794",
+              "en": "1789–1794"
+            },
+            {
+              "hi": "छोटानागपुर (उराँव जनजाति)",
+              "en": "Chotanagpur (Oraon)"
+            },
+            {
+              "hi": "जमींदारों के शोषण के खिलाफ उराँव जनजाति का विद्रोह",
+              "en": "Oraon tribal uprising against zamindar exploitation"
+            }
+          ],
+          [
+            {
+              "hi": "चुआर विद्रोह",
+              "en": "Chuar Revolt"
+            },
+            {
+              "hi": "1798 (चरम)",
+              "en": "1798 (peak)"
+            },
+            {
+              "hi": "मिदनापुर, बाँकुड़ा, मानभूम (बंगाल)",
+              "en": "Midnapore, Bankura, Manbhum"
+            },
+            {
+              "hi": "करणगढ़ की रानी सिरोमणी (6 अप्रैल 1799 को गिरफ्तार)",
+              "en": "Rani Shiromani of Karnagarh (arrested 6 April 1799)"
+            }
+          ],
+          [
+            {
+              "hi": "चेरो विद्रोह",
+              "en": "Chero Revolt"
+            },
+            {
+              "hi": "1800–1802",
+              "en": "1800–1802"
+            },
+            {
+              "hi": "पलामू (बिहार/झारखंड)",
+              "en": "Palamu"
+            },
+            {
+              "hi": "भूषण सिंह (चूड़ामन राय के विरुद्ध; कर्नल जोन्स ने दबाया, 1802 में फाँसी)",
+              "en": "Bhushan Singh (against Chudaman Rai; crushed by Col. Jones, hanged 1802)"
+            }
+          ],
+          [
+            {
+              "hi": "हो विद्रोह",
+              "en": "Ho Revolt"
+            },
+            {
+              "hi": "1820–1821",
+              "en": "1820–1821"
+            },
+            {
+              "hi": "सिंहभूम (छोटानागपुर)",
+              "en": "Singhbhum (Chotanagpur)"
+            },
+            {
+              "hi": "राजा जगन्नाथ सिंह व अंग्रेजों के शोषण के विरुद्ध",
+              "en": "Against Raja Jagannath Singh and British exploitation"
+            }
+          ],
+          [
+            {
+              "hi": "कोल विद्रोह",
+              "en": "Kol Revolt"
+            },
+            {
+              "hi": "1831 ई०",
+              "en": "1831 CE"
+            },
+            {
+              "hi": "छोटानागपुर व पलामू",
+              "en": "Chotanagpur & Palamu"
+            },
+            {
+              "hi": "दिकुओं व जमींदारों के खिलाफ → 'साउथ वेस्ट फ्रंटियर एजेंसी' बनी",
+              "en": "Against Dikus & zamindars → 'South West Frontier Agency' formed"
+            }
+          ],
+          [
+            {
+              "hi": "भूमिज विद्रोह",
+              "en": "Bhumij Revolt"
+            },
+            {
+              "hi": "1832 ई०",
+              "en": "1832 CE"
+            },
+            {
+              "hi": "वीरभूम व छोटानागपुर",
+              "en": "Birbhum & Chotanagpur"
+            },
+            {
+              "hi": "गंगा नारायण ('गंगा नारायण हंगामा' के नाम से प्रसिद्ध)",
+              "en": "Ganga Narayan (famous as 'Ganga Narayan Hangama')"
+            }
+          ],
+          [
+            {
+              "hi": "कंध विद्रोह",
+              "en": "Kondh Revolt"
+            },
+            {
+              "hi": "1837 ई०",
+              "en": "1837 CE"
+            },
+            {
+              "hi": "उड़ीसा (घुमसार)",
+              "en": "Odisha (Ghumsar)"
+            },
+            {
+              "hi": "चक्र बिसोई ('मरियाह प्रथा' / मानव बलि पर रोक के विरोध में)",
+              "en": "Chakra Bisoi (against British ban on 'Meriah' human sacrifice)"
+            }
+          ],
+          [
+            {
+              "hi": "संथाल विद्रोह",
+              "en": "Santhal Rebellion"
+            },
+            {
+              "hi": "1855 ई०",
+              "en": "1855 CE"
+            },
+            {
+              "hi": "दामन-ए-कोह (भागलपुर–राजमहल)",
+              "en": "Damin-i-Koh (Bhagalpur–Rajmahal)"
+            },
+            {
+              "hi": "सिद्धू, कान्हू, चाँद व भैरव (30 जून 1855 भगनाडीह सभा; दरोगा महेश लाल की हत्या)",
+              "en": "Sidhu, Kanhu, Chand & Bhairav (30 June 1855 Bhognadih assembly)"
+            }
+          ],
+          [
+            {
+              "hi": "मुंडा विद्रोह",
+              "en": "Munda Revolt"
+            },
+            {
+              "hi": "1899–1900",
+              "en": "1899–1900"
+            },
+            {
+              "hi": "छोटानागपुर (उलिहातू, राँची)",
+              "en": "Chotanagpur (Ulihatu, Ranchi)"
+            },
+            {
+              "hi": "बिरसा मुंडा (25 दिसम्बर 1899 मिशनरियों पर हमला; 3 मार्च 1900 गिरफ्तारी)",
+              "en": "Birsa Munda (25 Dec 1899 attack on missionaries; arrested 3 Mar 1900)"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. प्रमुख अधिनियम, तिथियाँ व संवैधानिक प्रावधान",
+          "en": "2. Key Acts, Dates & Constitutional Provisions"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "वर्ष / तिथि",
+            "en": "Year / Date"
+          },
+          {
+            "hi": "प्रमुख घटना / प्रावधान",
+            "en": "Key Event / Provision"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "1864 / 1865 ई०",
+              "en": "1864 / 1865 CE"
+            },
+            {
+              "hi": "जर्मन विशेषज्ञ डायट्रिच ब्रैंडिस द्वारा 'वन सेवा' (1864) व 'भारतीय वन अधिनियम' (1865)",
+              "en": "Dietrich Brandis founded 'Forest Service' (1864) & 'Indian Forest Act' (1865)"
+            }
+          ],
+          [
+            {
+              "hi": "1870 ई०",
+              "en": "1870 CE"
+            },
+            {
+              "hi": "पलास, बैर व कुसुम के पेड़ों से लाह कारोबार की उन्नति",
+              "en": "Expansion of lac industry from palas, ber, and kusum trees"
+            }
+          ],
+          [
+            {
+              "hi": "1914 ई०",
+              "en": "1914 CE"
+            },
+            {
+              "hi": "बिरसा मुंडा आंदोलन से प्रेरित 'ताना भगत आंदोलन'",
+              "en": "'Tana Bhagat Movement' inspired by Birsa Munda"
+            }
+          ],
+          [
+            {
+              "hi": "1952 ई०",
+              "en": "1952 CE"
+            },
+            {
+              "hi": "भारत सरकार द्वारा 'नई वन नीति' (New Forest Policy) लागू",
+              "en": "Government of India introduced 'New Forest Policy'"
+            }
+          ],
+          [
+            {
+              "hi": "धारा 342",
+              "en": "Article 342"
+            },
+            {
+              "hi": "भारतीय संविधान में जनजातियों को कमजोर वर्ग/अनुसूचित जनजाति का दर्जा व आरक्षण",
+              "en": "Constitutional recognition & reservation for tribes under Article 342"
+            }
+          ],
+          [
+            {
+              "hi": "1 नवम्बर / 15 नवम्बर 2000",
+              "en": "1 Nov / 15 Nov 2000"
+            },
+            {
+              "hi": "छत्तीसगढ़ (1 नवम्बर 2000, MP से) व झारखंड (15 नवम्बर 2000, बिहार से) राज्य बने",
+              "en": "Chhattisgarh (1 Nov 2000) and Jharkhand (15 Nov 2000) became separate states"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. वन्य समाज का जीवन और औपनिवेशिक हस्तक्षेप",
+          "en": "1. Tribal Life & Colonial Interference"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**प्रमुख जनजातियाँ व सामाजिक जीवन**: भारत की 22–25% भूमि वनों से ढँकी है। सबसे बड़ी जनजातियाँ — 1. भील, 2. गोंड, 3. संथाल। 18वीं सदी में समाज कबीलों में बँटा था (सिंहभूम में मानिकी-मुंडा, संथाल परगना में मांझी-परगनैत प्रणाली)। नृत्य-गान व =='सरहुल'== (चैत्र शुक्ल तृतीया) प्रमुख पर्व थे; महिलाएँ स्वतंत्र थीं।",
+            "en": "**Major Tribes & Social Life**: 22–25% of India is forested; largest tribes are Bhil, Gond, and Santhal. 18th-century society had decentralized clans (Manki-Munda in Singhbhum, Manjhi-Parganaite in Santhal Pargana), celebrated =='Sarhul'== (Chaitra Shukla Tritiya), and granted women full social freedom."
+          },
+          {
+            "hi": "**आर्थिक जीवन व ब्रिटिश वन कानून**: आदिवासी =='झुम' या 'पोडू'== खेती (स्थानांतरित कृषि), लाह (1870 से उन्नति) व तसर उद्योग करते थे। अंग्रेजों ने झुम खेती पर रोक लगाई, रेलवे स्लीपर के लिए जंगल काटे, ==डायट्रिच ब्रैंडिस== ने 1864 में 'वन सेवा' और 1865 में 'भारतीय वन अधिनियम' लागू किया, और जमींदारी व महाजनी प्रथा से आदिवासी किसान से मजदूर बन गए।",
+            "en": "**Economic Life & British Forest Laws**: Tribes practiced =='Jhum' or 'Podu'== shifting farming, lac (booming from 1870), and tussar silk. Britain banned Jhum farming, cleared forests for railway sleepers, had ==Dietrich Brandis== launch the Forest Service (1864) and Forest Act (1865), and reduced tribes to debt-ridden laborers under zamindars."
+          },
+          {
+            "hi": "**धार्मिक हस्तक्षेप**: जनजातीय क्षेत्रों में शिक्षा के नाम पर **ईसाई मिशनरियों** की घुसपैठ और धर्म परिवर्तन से गहरा धार्मिक असंतोष फैला।",
+            "en": "**Religious Interference**: Entry of **Christian missionaries** under the guise of education and religious conversions provoked deep resentment."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. प्रमुख जनजातीय विद्रोह (तिलका मांझी से बिरसा मुंडा तक)",
+          "en": "2. Major Tribal Rebellions (Tilka Manjhi to Birsa Munda)"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**तिलका मांझी (पहाड़िया विद्रोह, 1779–85)**: 1750 में तिलकपुर (सुल्तानगंज, भागलपुर) में जन्मे तिलका मांझी अंग्रेजों पर हथियार उठाने वाले ==पहले संथाली== थे। तिलापुर जंगल से विद्रोह चलाकर 1784 में भागलपुर के प्रथम कलेक्टर अगस्टस क्लेवलैंड को तीर-धनुष से जख्मी किया (बाद में मृत्यु)। 1785 में भागलपुर में बरगद के पेड़ से लटकाकर फाँसी दी गई।",
+            "en": "**Tilka Manjhi (1779–85)**: Born in 1750 at Tilakpur (Sultanganj, Bhagalpur), Tilka Manjhi was the ==first Santhal== to take up arms against the British. Operating from Tilapur forest, he wounded Bhagalpur Collector Augustus Cleveland with bow and arrow in 1784 and was hanged on a banyan tree in Bhagalpur in 1785."
+          },
+          {
+            "hi": "**तमार, चुआर, चेरो, हो, कोल व भूमिज विद्रोह**: तमार विद्रोह (1789, उराँव जनजाति); चुआर विद्रोह (1798, करणगढ़ की रानी सिरोमणी); चेरो विद्रोह (1800, पलामू, भूषण सिंह को 1802 में फाँसी); हो विद्रोह (1820–21, सिंहभूम); कोल विद्रोह (1831, दिकुओं के खिलाफ → **साउथ वेस्ट फ्रंटियर एजेंसी** बनी); भूमिज विद्रोह (1832, वीरभूम के गंगा नारायण — 'गंगा नारायण हंगामा')।",
+            "en": "**Tamar, Chuar, Chero, Ho, Kol & Bhumij Revolts**: Tamar (1789, Oraons); Chuar (1798, Rani Shiromani); Chero (1800, Palamu, Bhushan Singh hanged 1802); Ho (1820–21, Singhbhum); Kol (1831, against Dikus → **South West Frontier Agency** created); Bhumij (1832, Ganga Narayan — 'Ganga Narayan Hangama')."
+          },
+          {
+            "hi": "**संथाल विद्रोह (1855)**: भागलपुर से राजमहल तक के **'दामन-ए-कोह'** क्षेत्र में भगनाडीह के चुलू संथाल के चार पुत्रों — ==सिद्धू, कान्हू, चाँद और भैरव== — ने नेतृत्व किया। 30 जून 1855 को 10,000 संथालों ने स्वतंत्रता घोषित की। जुलाई 1855 में दरोगा महेश लाल की हत्या से सशस्त्र विद्रोह भड़का और भागलपुर-वर्द्धमान रेल बेगारी के विरोध में रेल सेवा ठप कर दी गई। बाद में अधिनियम 37 से संथाल परगना को 'बहिर्गत क्षेत्र' (Excluded Area) बनाया गया।",
+            "en": "**Santhal Rebellion (1855)**: In **'Damin-i-Koh'** (Bhagalpur to Rajmahal), ==Sidhu, Kanhu, Chand, and Bhairav== of Bhognadih rallied 10,000 Santhals on 30 June 1855. Armed revolt erupted in July 1855 with the killing of Daroga Mahesh Lal and disruption of the Bhagalpur–Burdwan railway. Later, Act 37 created Santhal Pargana as an 'Excluded Area'."
+          },
+          {
+            "hi": "**मुंडा विद्रोह (1899–1900) व अन्य विद्रोह**: 15 नवम्बर 1874 को उलिहातू (तमाड़) में जन्मे ==बिरसा मुंडा== ने 1895 में स्वयं को ईश्वर का दूत घोषित किया और 25 दिसम्बर 1899 को ईसाई मिशनरियों पर हमला किया। 500 रुपये के इनाम के बाद 3 मार्च 1900 को गिरफ्तार हुए और जून 1900 में राँची जेल में हैजा से मृत्यु हुई। इसने 1914 के **ताना भगत आंदोलन** को प्रेरित किया। उड़ीसा में कंध विद्रोह (1837, चक्र बिसोई — मरियाह प्रथा), भुइयां-जुआंग (1867–68, धरनीधर नायक) और आंध्र में 1879–80 का वेट्टी प्रथा विरोधी विद्रोह हुआ।",
+            "en": "**Munda Revolt (1899–1900) & Others**: Born 15 Nov 1874 in Ulihatu, ==Birsa Munda== declared himself God's messenger in 1895 and attacked Christian missionaries on 25 Dec 1899. Arrested on 3 March 1900 (after a Rs. 500 bounty), he died of cholera in Ranchi jail in June 1900, later inspiring the 1914 **Tana Bhagat Movement**. Other revolts included Kondh (1837, Chakra Bisoi over Meriah custom), Bhuiya-Juang (1867–68, Dharanidhar Nayak), and Andhra's 1879–80 revolt against Vetti forced labor."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. संवैधानिक संरक्षण और नए राज्यों का निर्माण",
+          "en": "3. Constitutional Protection & Creation of New States"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "स्वतंत्र भारत के संविधान की **धारा 342** के तहत जनजातियों को कमजोर वर्ग का दर्जा व आरक्षण दिया गया तथा **1952** में भारत सरकार ने **'नई वन नीति'** बनाई।",
+            "en": "Under **Article 342** of the Indian Constitution, tribes received special protection and reservation, and in **1952** India adopted the **New Forest Policy**."
+          },
+          {
+            "hi": "आदिवासी बहुल क्षेत्रों की माँग पर **1 नवम्बर 2000** को मध्य प्रदेश से **छत्तीसगढ़** और **15 नवम्बर 2000** को बिहार से **झारखंड** राज्य का गठन किया गया।",
+            "en": "Recognizing regional tribal demands, **Chhattisgarh** was carved out of Madhya Pradesh on **1 November 2000**, and **Jharkhand** out of Bihar on **15 November 2000**."
+          }
+        ]
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: अंग्रेजों के विरुद्ध हथियार उठाने वाला पहला संथाली !!तिलका मांझी!! था (सिद्धू नहीं — सिद्धू 1855 के संथाल विद्रोह के नेता थे)। इसी तरह विश्व में जनजातियों की सर्वाधिक आबादी !!अफ्रीका!! में है (भारत दूसरे स्थान पर है)।",
+          "en": "Common Mistake: The first Santhal to take up arms against the British was !!Tilka Manjhi!! (NOT Sidhu — Sidhu led the 1855 Santhal Rebellion). Also, the world's largest tribal population is in !!Africa!! (India ranks second)."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "प्रमुख शब्द / प्रथा",
+            "en": "Key Term / Custom"
+          },
+          {
+            "hi": "अर्थ एवं महत्व",
+            "en": "Meaning & Significance"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "सरहुल (Sarhul)",
+              "en": "Sarhul"
+            },
+            {
+              "hi": "आदिवासियों का सबसे महत्वपूर्ण त्योहार जो चैत्र शुक्ल तृतीया को मनाया जाता है।",
+              "en": "The most important tribal festival, celebrated on Chaitra Shukla Tritiya."
+            }
+          ],
+          [
+            {
+              "hi": "झुम / पोडू खेती",
+              "en": "Jhum / Podu Cultivation"
+            },
+            {
+              "hi": "जंगल साफ कर जगह बदल-बदल कर की जाने वाली पारंपरिक स्थानांतरित कृषि।",
+              "en": "Traditional shifting cultivation by clearing new forest patches."
+            }
+          ],
+          [
+            {
+              "hi": "दिकू (Diku)",
+              "en": "Diku"
+            },
+            {
+              "hi": "आदिवासियों द्वारा बाहर से आए गैर-आदिवासी सूदखोर, महाजन व व्यापारियों के लिए प्रयुक्त शब्द।",
+              "en": "Term used by tribes for non-tribal outsiders such as moneylenders and traders."
+            }
+          ],
+          [
+            {
+              "hi": "पाहन, मानकी व महतो",
+              "en": "Pahan, Manki & Mahto"
+            },
+            {
+              "hi": "कोल व मुंडा कबीलों के धर्मनिरपेक्ष व प्रशासनिक पद (जो बाद में जमींदार बन गए)।",
+              "en": "Traditional secular and administrative posts in Kol/Munda tribal society."
+            }
+          ],
+          [
+            {
+              "hi": "दामन-ए-कोह (Damin-i-Koh)",
+              "en": "Damin-i-Koh"
+            },
+            {
+              "hi": "भागलपुर से राजमहल के बीच का संथाल बहुल पहाड़ी क्षेत्र।",
+              "en": "The Santhal-dominated region between Bhagalpur and Rajmahal."
+            }
+          ],
+          [
+            {
+              "hi": "साउथ वेस्ट फ्रंटियर एजेंसी",
+              "en": "South West Frontier Agency"
+            },
+            {
+              "hi": "1831 के कोल विद्रोह के बाद कोलों के लिए शोषण-विहीन शासन हेतु गठित एजेंसी।",
+              "en": "Administrative agency formed after the 1831 Kol Revolt for fairer governance."
+            }
+          ],
+          [
+            {
+              "hi": "गंगा नारायण हंगामा (1832)",
+              "en": "Ganga Narayan Hangama (1832)"
+            },
+            {
+              "hi": "वीरभूम में गंगा नारायण के नेतृत्व में हुए भूमिज विद्रोह का ऐतिहासिक नाम।",
+              "en": "Historical name for the 1832 Bhumij Rebellion led by Ganga Narayan."
+            }
+          ],
+          [
+            {
+              "hi": "मरियाह प्रथा (Meriah)",
+              "en": "Meriah Custom"
+            },
+            {
+              "hi": "उड़ीसा की कंध जनजाति में प्रचलित मानव बलि प्रथा, जिस पर रोक से 1837 में विद्रोह हुआ।",
+              "en": "Human sacrifice custom of the Kondh tribe in Odisha; its 1837 ban sparked revolt."
+            }
+          ],
+          [
+            {
+              "hi": "वेट्टी प्रथा (Vetti)",
+              "en": "Vetti System"
+            },
+            {
+              "hi": "आंध्र प्रदेश में प्रचलित बलात् मजदूर (बेगारी) प्रथा जिसके खिलाफ 1879–80 में विद्रोह हुआ।",
+              "en": "Forced labor system in Andhra Pradesh that sparked the 1879–80 tribal revolt."
+            }
+          ],
+          [
+            {
+              "hi": "धारा 342 (Article 342)",
+              "en": "Article 342"
+            },
+            {
+              "hi": "भारतीय संविधान की धारा जिसके तहत आदिवासियों को कमजोर वर्ग/अनुसूचित जनजाति का दर्जा मिला।",
+              "en": "Indian Constitutional Article granting Scheduled Tribe status and safeguards."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-06-FC-001",
+      "f": {
+        "hi": "भारत की लगभग कितनी प्रतिशत भूमि वनों से आच्छादित है?",
+        "en": "Roughly what percentage of India's land is covered by forests?"
+      },
+      "b": {
+        "hi": "22 से 25 प्रतिशत",
+        "en": "22 to 25 percent"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-002",
+      "f": {
+        "hi": "विश्व में जनजातियों की सर्वाधिक आबादी कहाँ है और भारत का कौन-सा स्थान है?",
+        "en": "Where is the world's largest tribal population, and where does India rank?"
+      },
+      "b": {
+        "hi": "अफ्रीका में सर्वाधिक; भारत अफ्रीका के बाद दूसरे स्थान पर है",
+        "en": "Largest in Africa; India ranks second after Africa"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-003",
+      "f": {
+        "hi": "भारत की तीन सबसे बड़ी जनजातियाँ क्रमशः कौन-सी हैं?",
+        "en": "Which are the three largest tribes of India in order?"
+      },
+      "b": {
+        "hi": "1. भील, 2. गोंड, 3. संथाल",
+        "en": "1. Bhil, 2. Gond, 3. Santhal"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-004",
+      "f": {
+        "hi": "आदिवासियों का सबसे प्रमुख पर्व कौन-सा है और कब मनाया जाता है?",
+        "en": "Which is the most important tribal festival and when is it celebrated?"
+      },
+      "b": {
+        "hi": "'सरहुल' — चैत्र शुक्ल तृतीया को",
+        "en": "'Sarhul' — on Chaitra Shukla Tritiya"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-005",
+      "f": {
+        "hi": "वन्य समाज द्वारा जगह बदल-बदल कर की जाने वाली खेती को क्या कहते थे?",
+        "en": "What was the shifting cultivation practiced by forest tribes called?"
+      },
+      "b": {
+        "hi": "'झुम' या 'पोडू' विधि",
+        "en": "'Jhum' or 'Podu' cultivation"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-006",
+      "f": {
+        "hi": "1864 में 'वन सेवा' और 1865 में 'भारतीय वन अधिनियम' किसने लागू किया?",
+        "en": "Who established the 'Forest Service' (1864) and 'Indian Forest Act' (1865)?"
+      },
+      "b": {
+        "hi": "जर्मन वन विशेषज्ञ डायट्रिच ब्रैंडिस (Dietrich Brandis)",
+        "en": "German forest expert Dietrich Brandis"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-007",
+      "f": {
+        "hi": "अंग्रेजों पर हथियार उठाने वाला भारत का पहला संथाली कौन था?",
+        "en": "Who was the first Santhal in India to take up arms against the British?"
+      },
+      "b": {
+        "hi": "तिलका मांझी (जन्म: 1750 ई०, तिलकपुर, भागलपुर)",
+        "en": "Tilka Manjhi (born 1750 CE in Tilakpur, Bhagalpur)"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-008",
+      "f": {
+        "hi": "तिलका मांझी ने 1784 ई० में किस अंग्रेज कलेक्टर को तीर से जख्मी किया था?",
+        "en": "Which British Collector did Tilka Manjhi wound with an arrow in 1784?"
+      },
+      "b": {
+        "hi": "भागलपुर के प्रथम कलेक्टर अगस्टस क्लेवलैंड (1785 में तिलका को फाँसी हुई)",
+        "en": "Augustus Cleveland, Collector of Bhagalpur (Tilka hanged in 1785)"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-009",
+      "f": {
+        "hi": "तमार विद्रोह कब और किस जनजाति द्वारा किया गया?",
+        "en": "When and by which tribe was the Tamar Revolt carried out?"
+      },
+      "b": {
+        "hi": "1789 ई० में छोटानागपुर की उराँव जनजाति द्वारा",
+        "en": "1789 CE by the Oraon tribe of Chotanagpur"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-010",
+      "f": {
+        "hi": "चेरो जनजाति कहाँ रहती थी और 1800 के चेरो विद्रोह का नेता कौन था?",
+        "en": "Where did the Chero tribe live and who led the 1800 Chero Revolt?"
+      },
+      "b": {
+        "hi": "पलामू क्षेत्र; नेता भूषण सिंह (1802 में फाँसी)",
+        "en": "Palamu region; leader Bhushan Singh (hanged in 1802)"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-011",
+      "f": {
+        "hi": "1798 के चुआर विद्रोह का नेतृत्व किसने किया था?",
+        "en": "Who led the Chuar Revolt of 1798?"
+      },
+      "b": {
+        "hi": "मिदनापुर स्थित करणगढ़ की रानी सिरोमणी (6 अप्रैल 1799 को गिरफ्तार)",
+        "en": "Rani Shiromani of Karnagarh, Midnapore (arrested 6 April 1799)"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-012",
+      "f": {
+        "hi": "'हो' जनजाति कहाँ रहती थी और हो विद्रोह कब हुआ?",
+        "en": "Where did the 'Ho' tribe live and when did the Ho Revolt occur?"
+      },
+      "b": {
+        "hi": "छोटानागपुर का सिंहभूम जिला; 1820–21 ई०",
+        "en": "Singhbhum district of Chotanagpur; 1820–21 CE"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-013",
+      "f": {
+        "hi": "कोल विद्रोह कब हुआ और इसके बाद अंग्रेजों ने कौन-सी एजेंसी बनाई?",
+        "en": "When did the Kol Revolt happen and which agency did the British create afterward?"
+      },
+      "b": {
+        "hi": "1831 ई०; 'साउथ वेस्ट फ्रंटियर एजेंसी'",
+        "en": "1831 CE; 'South West Frontier Agency'"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-014",
+      "f": {
+        "hi": "'दिकू' (Diku) किसे कहा जाता था?",
+        "en": "Who were referred to as 'Dikus'?"
+      },
+      "b": {
+        "hi": "बाहर से आए गैर-आदिवासी (सूदखोर महाजन, व्यापारी व जमींदार)",
+        "en": "Non-tribal outsiders (moneylenders, traders, and landlords)"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-015",
+      "f": {
+        "hi": "भूमिज विद्रोह कब हुआ और इसे किस अन्य नाम से जाना जाता है?",
+        "en": "When did the Bhumij Revolt occur and what else is it called?"
+      },
+      "b": {
+        "hi": "1832 ई०; नेता गंगा नारायण — 'गंगा नारायण हंगामा'",
+        "en": "1832 CE; led by Ganga Narayan — 'Ganga Narayan Hangama'"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-016",
+      "f": {
+        "hi": "भागलपुर से राजमहल के बीच का संथाल बहुल क्षेत्र क्या कहलाता था?",
+        "en": "What was the Santhal-dominated area between Bhagalpur and Rajmahal called?"
+      },
+      "b": {
+        "hi": "दामन-ए-कोह (Damin-i-Koh)",
+        "en": "Damin-i-Koh"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-017",
+      "f": {
+        "hi": "1855 के संथाल विद्रोह के चार प्रमुख नेता कौन थे?",
+        "en": "Who were the four main leaders of the 1855 Santhal Rebellion?"
+      },
+      "b": {
+        "hi": "भगनाडीह के सिद्धू, कान्हू, चाँद और भैरव (30 जून 1855 को सभा)",
+        "en": "Sidhu, Kanhu, Chand, and Bhairav of Bhognadih (30 June 1855 assembly)"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-018",
+      "f": {
+        "hi": "संथाल विद्रोह में किस अत्याचारी दरोगा की हत्या हुई थी?",
+        "en": "Which oppressive police inspector (Daroga) was killed at the start of the Santhal Revolt?"
+      },
+      "b": {
+        "hi": "दरोगा महेश लाल (जुलाई 1855)",
+        "en": "Daroga Mahesh Lal (July 1855)"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-019",
+      "f": {
+        "hi": "बिरसा मुंडा का जन्म कब और कहाँ हुआ था?",
+        "en": "When and where was Birsa Munda born?"
+      },
+      "b": {
+        "hi": "15 नवम्बर 1874 ई० को तमाड़ के निकट उलिहातू गाँव में",
+        "en": "15 November 1874 CE at Ulihatu village near Tamar"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-020",
+      "f": {
+        "hi": "बिरसा मुंडा ने ईसाई मिशनरियों पर कब हमला किया?",
+        "en": "When did Birsa Munda attack Christian missionaries?"
+      },
+      "b": {
+        "hi": "25 दिसम्बर 1899 ई० (3 मार्च 1900 को गिरफ्तार; जून 1900 में हैजा से मृत्यु)",
+        "en": "25 December 1899 CE (arrested 3 March 1900; died of cholera in June 1900)"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-021",
+      "f": {
+        "hi": "1914 का 'ताना भगत आंदोलन' किस विद्रोह से प्रेरित था?",
+        "en": "Which earlier movement inspired the 1914 'Tana Bhagat Movement'?"
+      },
+      "b": {
+        "hi": "बिरसा मुंडा आंदोलन (1899–1900)",
+        "en": "Birsa Munda Movement (1899–1900)"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-022",
+      "f": {
+        "hi": "उड़ीसा का कंध विद्रोह (1837) किस प्रथा और किस नेता से जुड़ा था?",
+        "en": "Which custom and leader were linked to the Kondh Revolt (1837) in Odisha?"
+      },
+      "b": {
+        "hi": "'मरियाह प्रथा' (मानव बलि प्रथा); नेता चक्र बिसोई",
+        "en": "'Meriah' (human sacrifice) custom; leader Chakra Bisoi"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-023",
+      "f": {
+        "hi": "भारतीय संविधान की किस धारा में आदिवासियों को कमजोर वर्ग का दर्जा दिया गया है?",
+        "en": "Under which Article of the Indian Constitution are tribes given special status?"
+      },
+      "b": {
+        "hi": "धारा 342 (Article 342)",
+        "en": "Article 342"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-024",
+      "f": {
+        "hi": "भारत सरकार ने 'नई वन नीति' कब बनाई?",
+        "en": "When did the Government of India formulate the 'New Forest Policy'?"
+      },
+      "b": {
+        "hi": "सन् 1952 ई० में",
+        "en": "1952 CE"
+      }
+    },
+    {
+      "id": "B9-SST-06-FC-025",
+      "f": {
+        "hi": "छत्तीसगढ़ और झारखंड को अलग राज्य का दर्जा कब मिला?",
+        "en": "When were Chhattisgarh and Jharkhand granted separate statehood?"
+      },
+      "b": {
+        "hi": "छत्तीसगढ़: 1 नवम्बर 2000; झारखंड: 15 नवम्बर 2000",
+        "en": "Chhattisgarh: 1 November 2000; Jharkhand: 15 November 2000"
+      }
+    }
+  ]
+}

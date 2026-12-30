@@ -1,0 +1,767 @@
+{
+  "schema": 1,
+  "id": "9-SST-07",
+  "cls": "9",
+  "sub": "sst",
+  "part": "history",
+  "ch": "07",
+  "v": 1,
+  "lang": "both",
+  "icon": "🕊️",
+  "title": {
+    "hi": "शान्ति के प्रयास",
+    "en": "Efforts for Peace"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "राष्ट्रसंघ (League of Nations): स्थापना, अंग व कार्य",
+        "en": "League of Nations: Origin, Organs & Role"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "राष्ट्रसंघ की सफलताएँ व असफलता के कारण",
+        "en": "Successes & Causes of Failure of the League"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "संयुक्त राष्ट्रसंघ (UNO): पृष्ठभूमि, चार्टर व सिद्धांत",
+        "en": "United Nations (UNO): Origin, Charter & Principles"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "संयुक्त राष्ट्रसंघ के 6 प्रमुख अंग और भाषाएँ",
+        "en": "Six Principal Organs & Official Languages of UNO"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "संयुक्त राष्ट्रसंघ की उपलब्धियाँ व चुनौतियाँ",
+        "en": "Achievements & Challenges of the UNO"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार (Quick Summary)",
+          "en": "Chapter Summary"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "प्रथम विश्वयुद्ध (1914–18) की विभीषिका के बाद विश्व शांति के लिए अमेरिकी राष्ट्रपति ==वुडरो विल्सन== के '14 सूत्री' प्रस्तावों से ==1920 ई०== में ==राष्ट्रसंघ (League of Nations)== की स्थापना हुई। इसका मुख्यालय **जेनेवा** में था। यद्यपि इसने ऑलैंड द्वीप, साइलेशिया, विलना और यूनान-बुल्गारिया जैसे छोटे विवाद सुलझाए, पर अमेरिका के सदस्य न बनने, स्थायी सेना न होने और जापान (मंचूरिया), इटली (अबीसीनिया) व जर्मनी (हिटलर) की आक्रामकता को न रोक पाने से यह असफल हो गया।",
+          "en": "After the devastation of WWI (1914–18), the ==League of Nations== was founded in ==1920 CE== based on US President ==Woodrow Wilson's== 14 Points, with headquarters in **Geneva**. Although it resolved smaller disputes like the Aland Islands, Silesia, Vilna, and Greece–Bulgaria, it failed because the USA never joined, it lacked a standing army, and it could not stop aggression by Japan (Manchuria), Italy (Abyssinia), and Hitler's Germany."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "द्वितीय विश्वयुद्ध के बाद अधिक शक्तिशाली संस्था के रूप में सैन फ्रांसिस्को सम्मेलन (26 जून 1945 को भारत सहित 50 राष्ट्रों के हस्ताक्षर) के परिणामस्वरूप ==24 अक्टूबर 1945== को ==संयुक्त राष्ट्रसंघ (UNO)== अस्तित्व में आया, जिसका नामकरण अमेरिकी राष्ट्रपति **फ्रैंकलिन डी० रूजवेल्ट** ने किया। इसका मुख्यालय ==न्यूयॉर्क== में है, चार्टर में **111 धाराएँ** हैं, **6 प्रमुख अंग** हैं (आमसभा, सुरक्षा परिषद्, आर्थिक-सामाजिक परिषद्, न्यास परिषद्, अंतर्राष्ट्रीय न्यायालय, सचिवालय) और **6 आधिकारिक भाषाएँ** हैं। सुरक्षा परिषद् के 5 स्थायी सदस्यों (अमेरिका, ब्रिटेन, फ्रांस, रूस, चीन) को **निषेधाधिकार (Veto)** प्राप्त है।",
+          "en": "After WWII, the ==United Nations Organization (UNO)== emerged from the San Francisco Conference (signed by 50 nations including India on 26 June 1945) on ==24 October 1945==, named by US President **Franklin D. Roosevelt**. Headquartered in ==New York==, its Charter has **111 Articles**, **6 principal organs** (General Assembly, Security Council, ECOSOC, Trusteeship Council, ICJ, Secretariat), and **6 official languages**. The Security Council's 5 permanent members (USA, Britain, France, Russia, China) hold **Veto power**."
+        }
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: तीन मुख्यालय पक्के याद रखें — राष्ट्रसंघ व ILO का मुख्यालय: जेनेवा (स्विट्जरलैंड); संयुक्त राष्ट्रसंघ (UNO) का मुख्यालय: न्यूयॉर्क (अमेरिका); अंतर्राष्ट्रीय न्यायालय (ICJ) का मुख्यालय: हेग (नीदरलैंड)।",
+          "en": "Exam Tip: Memorize the three headquarters clearly — League of Nations & ILO: Geneva (Switzerland); United Nations (UNO): New York (USA); International Court of Justice (ICJ): The Hague (Netherlands)."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. राष्ट्रसंघ बनाम संयुक्त राष्ट्रसंघ (Comparison)",
+          "en": "1. League of Nations vs. United Nations (UNO)"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "आधार",
+            "en": "Basis"
+          },
+          {
+            "hi": "राष्ट्रसंघ (League of Nations)",
+            "en": "League of Nations"
+          },
+          {
+            "hi": "संयुक्त राष्ट्रसंघ (UNO)",
+            "en": "United Nations (UNO)"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "स्थापना वर्ष / तिथि",
+              "en": "Founded"
+            },
+            {
+              "hi": "1920 ई० (पेरिस शांति सम्मेलन, 1919)",
+              "en": "1920 CE (Paris Peace Conference, 1919)"
+            },
+            {
+              "hi": "24 अक्टूबर 1945 (सैन फ्रांसिस्को सम्मेलन)",
+              "en": "24 October 1945 (San Francisco Conference)"
+            }
+          ],
+          [
+            {
+              "hi": "प्रमुख प्रेरणा / नामकरण",
+              "en": "Key Figure"
+            },
+            {
+              "hi": "वुडरो विल्सन (14 सूत्री प्रस्ताव)",
+              "en": "Woodrow Wilson (14 Points)"
+            },
+            {
+              "hi": "फ्रैंकलिन डी० रूजवेल्ट (नामकरण)",
+              "en": "Franklin D. Roosevelt (named UNO)"
+            }
+          ],
+          [
+            {
+              "hi": "मुख्यालय",
+              "en": "Headquarters"
+            },
+            {
+              "hi": "जेनेवा (स्विट्जरलैंड)",
+              "en": "Geneva (Switzerland)"
+            },
+            {
+              "hi": "न्यूयॉर्क (अमेरिका)",
+              "en": "New York (USA)"
+            }
+          ],
+          [
+            {
+              "hi": "प्रमुख अंग",
+              "en": "Main Organs"
+            },
+            {
+              "hi": "3 प्रमुख अंग (असेम्बली, काउंसिल, सचिवालय) + ICJ व ILO",
+              "en": "3 main organs (Assembly, Council, Secretariat) + ICJ & ILO"
+            },
+            {
+              "hi": "6 प्रमुख अंग (आमसभा, सुरक्षा परिषद्, ECOSOC, न्यास, ICJ, सचिवालय)",
+              "en": "6 principal organs (GA, SC, ECOSOC, Trusteeship, ICJ, Secretariat)"
+            }
+          ],
+          [
+            {
+              "hi": "स्थायी सदस्य",
+              "en": "Permanent Members"
+            },
+            {
+              "hi": "प्रारंभ में 4 (इंग्लैंड, फ्रांस, जापान, इटली); अमेरिका सदस्य नहीं बना",
+              "en": "Initially 4 (Britain, France, Japan, Italy); USA never joined"
+            },
+            {
+              "hi": "5 स्थायी सदस्य (अमेरिका, ब्रिटेन, फ्रांस, रूस, चीन) — वीटो शक्ति सहित",
+              "en": "5 permanent members (USA, Britain, France, Russia, China) with Veto"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. संयुक्त राष्ट्रसंघ की स्थापना के प्रमुख चरण (1941–1945)",
+          "en": "2. Key Milestones Leading to the UNO (1941–1945)"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "सम्मेलन / घोषणा",
+            "en": "Conference / Declaration"
+          },
+          {
+            "hi": "तिथि / वर्ष",
+            "en": "Date / Year"
+          },
+          {
+            "hi": "मुख्य परिणाम",
+            "en": "Key Outcome"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "सेंट जेम्स पैलेस घोषणा",
+              "en": "St. James Palace Declaration"
+            },
+            {
+              "hi": "12 जून 1941",
+              "en": "12 June 1941"
+            },
+            {
+              "hi": "युद्धोत्तर शांति व सहयोग का प्रारंभिक संकल्प",
+              "en": "Early pledge for post-war peace and cooperation"
+            }
+          ],
+          [
+            {
+              "hi": "एटलांटिक चार्टर",
+              "en": "Atlantic Charter"
+            },
+            {
+              "hi": "14 अगस्त 1941",
+              "en": "14 August 1941"
+            },
+            {
+              "hi": "विश्व शांति व सुरक्षा के साझा आदर्श",
+              "en": "Shared ideals for global peace and security"
+            }
+          ],
+          [
+            {
+              "hi": "संयुक्त राष्ट्र घोषणा",
+              "en": "UN Declaration"
+            },
+            {
+              "hi": "1 जनवरी 1942",
+              "en": "1 January 1942"
+            },
+            {
+              "hi": "मित्र राष्ट्रों द्वारा संयुक्त राष्ट्र नाम का उपयोग",
+              "en": "Allies formally used the name 'United Nations'"
+            }
+          ],
+          [
+            {
+              "hi": "मास्को व तेहरान घोषणा",
+              "en": "Moscow & Tehran Declarations"
+            },
+            {
+              "hi": "अक्टूबर–दिसम्बर 1943",
+              "en": "Oct–Dec 1943"
+            },
+            {
+              "hi": "नए अंतर्राष्ट्रीय शांति संगठन पर सहमति",
+              "en": "Agreement to establish a new global peace body"
+            }
+          ],
+          [
+            {
+              "hi": "डाम्बस्टन ओक्स सम्मेलन",
+              "en": "Dumbarton Oaks Conference"
+            },
+            {
+              "hi": "1944 (वाशिंगटन डी.सी.)",
+              "en": "1944 (Washington, D.C.)"
+            },
+            {
+              "hi": "अमेरिका, ब्रिटेन, रूस द्वारा UNO की रूपरेखा तैयार",
+              "en": "USA, Britain, USSR drafted the UNO framework"
+            }
+          ],
+          [
+            {
+              "hi": "याल्टा सम्मेलन",
+              "en": "Yalta Conference"
+            },
+            {
+              "hi": "फरवरी 1945 (USSR)",
+              "en": "Feb 1945 (USSR)"
+            },
+            {
+              "hi": "चर्चिल, रूजवेल्ट व स्टालिन की बैठक",
+              "en": "Meeting of Churchill, Roosevelt, and Stalin"
+            }
+          ],
+          [
+            {
+              "hi": "सैन फ्रांसिस्को सम्मेलन",
+              "en": "San Francisco Conference"
+            },
+            {
+              "hi": "25 अप्रैल – 26 जून 1945",
+              "en": "25 Apr – 26 June 1945"
+            },
+            {
+              "hi": "भारत सहित 50 राष्ट्रों ने UNO चार्टर पर हस्ताक्षर किए",
+              "en": "50 nations including India signed the UN Charter"
+            }
+          ],
+          [
+            {
+              "hi": "UNO की स्थापना",
+              "en": "Establishment of UNO"
+            },
+            {
+              "hi": "24 अक्टूबर 1945",
+              "en": "24 October 1945"
+            },
+            {
+              "hi": "संयुक्त राष्ट्रसंघ आधिकारिक रूप से अस्तित्व में आया",
+              "en": "United Nations officially came into existence"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. राष्ट्रसंघ (League of Nations — 1920)",
+          "en": "1. League of Nations (1920)"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**स्थापना व सदस्यता**: प्रथम विश्वयुद्ध (1914–18) के बाद अमेरिकी राष्ट्रपति वुडरो विल्सन के '14 सूत्री' प्रस्तावों से 1920 ई० में राष्ट्रसंघ बना। प्रारंभ में ~31 सदस्य थे जो बढ़कर 60 हुए (सदस्यता हेतु 2/3 बहुमत)। अमेरिका संस्थापक होते हुए भी इसका सदस्य नहीं बना।",
+            "en": "**Origin & Membership**: Founded in 1920 from US President Woodrow Wilson's 14 Points after WWI. Membership grew from ~31 to 60 (requiring a 2/3 majority), though the USA never joined."
+          },
+          {
+            "hi": "**प्रमुख अंग**: (1) **व्यवस्थापिका सभा (असेम्बली)** — प्रत्येक राष्ट्र को 1 वोट, कार्य भाषाएँ फ्रेंच व इंग्लिश; (2) **परिषद् (काउंसिल)** — कार्यकारिणी, प्रारंभ में 4 स्थायी (इंग्लैंड, फ्रांस, जापान, इटली) व 9 अस्थायी सदस्य; (3) **सचिवालय** — मुख्यालय ==जेनेवा== (12 विभाग)। इसके अलावा **अंतर्राष्ट्रीय न्यायालय** (हेग, नीदरलैंड — निर्णय बाध्यकारी नहीं) व **अंतर्राष्ट्रीय श्रम संगठन (ILO)** (जेनेवा) थे।",
+            "en": "**Principal Organs**: (1) **Assembly** — 1 vote per nation, French & English languages; (2) **Council** — executive body with 4 initial permanent members (Britain, France, Japan, Italy) and 9 non-permanent; (3) **Secretariat** — headquartered at ==Geneva== (12 departments). Also **ICJ** (The Hague — non-binding rulings) and **ILO** (Geneva)."
+          },
+          {
+            "hi": "**सफलताएँ व असफलताएँ**: इसने ~40 छोटे विवाद सुलझाए (1920 ऑलैंड द्वीप, साइलेशिया, विलना, 1925 यूनान-बुल्गारिया युद्ध, पेरू-कोलम्बिया) तथा शरणार्थी पुनर्वास, महामारी नियंत्रण व दासप्रथा विरोध में अच्छा कार्य किया। लेकिन 1931 मंचूरिया (जापान), अबीसीनिया (इटली), 1936 स्पेनिश गृहयुद्ध, 1932 निःशस्त्रीकरण सम्मेलन और हिटलर के 1939 पोलैंड आक्रमण को रोकने में विफल रहा (कारण: अमेरिका की अनुपस्थिति, अपनी सेना का अभाव, 1929–30 मंदी व बड़े राष्ट्रों का स्वार्थ)।",
+            "en": "**Successes & Failure**: Settled ~40 minor disputes (1920 Aland Islands, Silesia, Vilna, 1925 Greece–Bulgaria, Peru–Colombia) and aided refugees, health, and labor. Yet it failed against Japan (Manchuria, 1931), Italy (Abyssinia), Spanish Civil War (1936), 1932 disarmament talks, and Hitler (1939) due to US absence, no standing army, the 1929–30 Depression, and major-power selfishness."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. संयुक्त राष्ट्रसंघ (UNO — 24 अक्टूबर 1945) और इसके 6 प्रमुख अंग",
+          "en": "2. United Nations (24 Oct 1945) & Its Six Principal Organs"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**स्थापना, प्रतीक व चार्टर**: 1944 के डाम्बस्टन ओक्स और 1945 के सैन फ्रांसिस्को सम्मेलन (26 जून 1945 को भारत सहित 50 राष्ट्रों के हस्ताक्षर) से ==24 अक्टूबर 1945== को UNO बना। नामकरण **फ्रैंकलिन डी० रूजवेल्ट** ने किया। मुख्यालय ==न्यूयॉर्क==, प्रतीक चिह्न जैतून की डालियों के बीच विश्व मानचित्र, चार्टर में **111 धाराएँ** और 6 आधिकारिक भाषाएँ (अंग्रेजी, फ्रेंच, चीनी, रूसी, अरबी, स्पेनिश) हैं।",
+            "en": "**Origin, Emblem & Charter**: Born on ==24 October 1945== from Dumbarton Oaks (1944) and San Francisco (50 nations including India signed on 26 June 1945), named by **Franklin D. Roosevelt**. Headquartered in ==New York==, its emblem shows a world map between olive branches, its Charter has **111 Articles**, and it has 6 official languages (English, French, Chinese, Russian, Arabic, Spanish)."
+          },
+          {
+            "hi": "**6 प्रमुख अंग**: (1) **आमसभा (General Assembly)** — सभी सदस्य देश, वर्ष में 1 बैठक; (2) **सुरक्षा परिषद् (Security Council)** — कार्यपालक अंग, 5 स्थायी सदस्य (अमेरिका, इंग्लैंड, फ्रांस, रूस, चीन — **वीटो/निषेधाधिकार** प्राप्त) + 10 अस्थायी सदस्य; (3) **आर्थिक और सामाजिक परिषद् (ECOSOC)** — यूनिसेफ, यूनेस्को, ILO व मानवाधिकार आयोग; (4) **न्यास परिषद् (Trusteeship Council)** — पराधीन प्रदेशों की देखरेख; (5) **अंतर्राष्ट्रीय न्यायालय (ICJ)** — मुख्यालय **हेग (नीदरलैंड)**; (6) **सचिवालय (Secretariat)** — प्रमुख **महासचिव** (प्रथम महासचिव: **ट्रिग्वेली**)।",
+            "en": "**Six Principal Organs**: (1) **General Assembly** — all members, meets annually; (2) **Security Council** — executive arm with 5 permanent Veto-holding members (USA, Britain, France, Russia, China) + 10 non-permanent; (3) **ECOSOC** — oversees UNICEF, UNESCO, ILO, Human Rights; (4) **Trusteeship Council** — non-self-governing territories; (5) **ICJ** — headquartered at **The Hague (Netherlands)**; (6) **Secretariat** — headed by the **Secretary-General** (First SG: **Trygve Lie**)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. संयुक्त राष्ट्रसंघ की सफलताएँ एवं असफलता के कारण",
+          "en": "3. Achievements & Causes of Limitations of UNO"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**प्रमुख सफलताएँ**: तृतीय विश्वयुद्ध को रोके रखा; 1946 ईरान से रूसी सेना वापसी, 1953 कोरिया युद्ध विराम, 1956 स्वेज नहर संकट, 1959 लेबनान, 1965 भारत-पाक युद्ध, 1971 युद्धबंदी मुक्ति, 1988 में महासचिव ==पेरेज द कुइयार== द्वारा 8 वर्षीय ईरान-इराक युद्ध समाप्ति, 1991 में इराक से कुवैत की मुक्ति तथा अफ्रीका में शांति सेना (भारत ने सर्वाधिक बार शांति सैनिक भेजे)।",
+            "en": "**Major Achievements**: Prevented WWIII; resolved Iran (1946), Korean War (1953), Suez Crisis (1956), Lebanon (1959), India–Pakistan (1965/1971 POWs), 8-year Iran–Iraq War (1988 under SG ==Pérez de Cuéllar==), Kuwait liberation (1991), and African peacekeeping (with strong Indian troop contributions)."
+          },
+          {
+            "hi": "**असफलताएँ व कारण**: निःशस्त्रीकरण, अरब-इजरायल, कश्मीर व इराक समस्याओं में पूर्ण सफलता नहीं मिली। कारण: (1) **आर्थिक आत्मनिर्भरता का अभाव** (लगभग आधा खर्च अमेरिका का → अमेरिकी दबदबा), (2) **गुटबंदी** (G-8, नाटो, सीटो, वारसा), (3) **सुरक्षा परिषद् में क्षेत्रीय असंतुलन व वीटो (Veto) का दुरुपयोग**, (4) **स्थायी सेना का अभाव**, और (5) **औद्योगिक देशों की आर्थिक महत्वाकांक्षा**।",
+            "en": "**Limitations & Causes**: Struggled with disarmament, Arab–Israel, Kashmir, and Iraq crises due to: (1) **Financial dependence** (heavy US funding & influence), (2) **Power blocs** (G-8, NATO, SEATO, Warsaw Pact), (3) **Regional imbalance & Veto misuse** in Security Council, (4) **No standing army**, and (5) **Economic dominance of industrialized powers**."
+          }
+        ]
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: !!अंतर्राष्ट्रीय मजदूर संघ (ILO)!! संयुक्त राष्ट्र की एक **विशेष एजेंसी** है, न कि 6 प्रमुख अंगों में से एक। इसी तरह !!संयुक्त राष्ट्रसंघ का मुख्यालय न्यूयॉर्क!! में है, जबकि ==अंतर्राष्ट्रीय न्यायालय का मुख्यालय हेग (नीदरलैंड)== में है।",
+          "en": "Common Mistake: The !!International Labour Organization (ILO)!! is a **specialized agency** of the UN, not one of its 6 principal organs. Also, the !!UN headquarters is in New York!!, whereas the ==International Court of Justice is in The Hague (Netherlands)==."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "प्रमुख शब्द / संस्था",
+            "en": "Key Term / Institution"
+          },
+          {
+            "hi": "अर्थ एवं महत्व",
+            "en": "Meaning & Significance"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "राष्ट्रसंघ (League of Nations)",
+              "en": "League of Nations"
+            },
+            {
+              "hi": "प्रथम विश्वयुद्ध के बाद 1920 में जेनेवा मुख्यालय के साथ बनी पहली वैश्विक शांति संस्था।",
+              "en": "First global peace body formed in 1920 after WWI with HQ in Geneva."
+            }
+          ],
+          [
+            {
+              "hi": "संयुक्त राष्ट्रसंघ (UNO)",
+              "en": "United Nations (UNO)"
+            },
+            {
+              "hi": "द्वितीय विश्वयुद्ध के बाद 24 अक्टूबर 1945 को न्यूयॉर्क मुख्यालय के साथ स्थापित अंतर्राष्ट्रीय संगठन।",
+              "en": "Global peace organization founded on 24 Oct 1945 after WWII with HQ in New York."
+            }
+          ],
+          [
+            {
+              "hi": "चार्टर (UN Charter)",
+              "en": "UN Charter"
+            },
+            {
+              "hi": "संयुक्त राष्ट्रसंघ का संविधान जिसमें कुल 111 धाराएँ (Articles) हैं।",
+              "en": "The governing constitution of the United Nations containing 111 Articles."
+            }
+          ],
+          [
+            {
+              "hi": "निषेधाधिकार (Veto Power)",
+              "en": "Veto Power"
+            },
+            {
+              "hi": "सुरक्षा परिषद् के 5 स्थायी सदस्यों (अमेरिका, ब्रिटेन, फ्रांस, रूस, चीन) को प्राप्त विशेष रोक अधिकार।",
+              "en": "Special blocking power held by the 5 permanent Security Council members (USA, UK, France, Russia, China)."
+            }
+          ],
+          [
+            {
+              "hi": "सैन फ्रांसिस्को सम्मेलन (1945)",
+              "en": "San Francisco Conference (1945)"
+            },
+            {
+              "hi": "वह सम्मेलन जहाँ 26 जून 1945 को भारत सहित 50 देशों ने UNO चार्टर पर हस्ताक्षर किए।",
+              "en": "Conference where 50 nations including India signed the UN Charter on 26 June 1945."
+            }
+          ],
+          [
+            {
+              "hi": "अंतर्राष्ट्रीय न्यायालय (ICJ)",
+              "en": "International Court of Justice"
+            },
+            {
+              "hi": "संयुक्त राष्ट्र का प्रमुख कानूनी अंग जिसका मुख्यालय हेग (नीदरलैंड) में है।",
+              "en": "Principal judicial organ of the UN headquartered in The Hague (Netherlands)."
+            }
+          ],
+          [
+            {
+              "hi": "अंतर्राष्ट्रीय श्रम संगठन (ILO)",
+              "en": "International Labour Org. (ILO)"
+            },
+            {
+              "hi": "मजदूरों के हितों व दशा सुधारने हेतु जेनेवा में स्थापित विशेष अंतर्राष्ट्रीय एजेंसी।",
+              "en": "Specialized agency headquartered in Geneva dedicated to workers' rights and welfare."
+            }
+          ],
+          [
+            {
+              "hi": "न्यास परिषद् (Trusteeship Council)",
+              "en": "Trusteeship Council"
+            },
+            {
+              "hi": "उन प्रदेशों के निवासियों के हितों की रक्षा करने वाला UNO अंग जहाँ पूर्ण स्वायत्त शासन नहीं था।",
+              "en": "UN organ supervising non-self-governing territories until self-rule."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-07-FC-001",
+      "f": {
+        "hi": "राष्ट्रसंघ (League of Nations) की स्थापना किस वर्ष और किसके प्रयास से हुई?",
+        "en": "In which year and through whose efforts was the League of Nations founded?"
+      },
+      "b": {
+        "hi": "1920 ई० — अमेरिकी राष्ट्रपति वुडरो विल्सन (14 सूत्री प्रस्ताव)",
+        "en": "1920 CE — US President Woodrow Wilson (14 Points)"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-002",
+      "f": {
+        "hi": "राष्ट्रसंघ के सचिवालय का प्रधान कार्यालय कहाँ था?",
+        "en": "Where was the Secretariat headquarters of the League of Nations located?"
+      },
+      "b": {
+        "hi": "जेनेवा (स्विट्जरलैंड)",
+        "en": "Geneva (Switzerland)"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-003",
+      "f": {
+        "hi": "कौन-सा प्रमुख देश संस्थापक होते हुए भी राष्ट्रसंघ का सदस्य नहीं बना?",
+        "en": "Which major country never joined the League of Nations despite helping found it?"
+      },
+      "b": {
+        "hi": "संयुक्त राज्य अमेरिका (USA)",
+        "en": "United States of America (USA)"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-004",
+      "f": {
+        "hi": "राष्ट्रसंघ के प्रारंभिक चार स्थायी सदस्य कौन थे?",
+        "en": "Who were the four initial permanent members of the League of Nations Council?"
+      },
+      "b": {
+        "hi": "इंग्लैंड, फ्रांस, जापान और इटली",
+        "en": "England, France, Japan, and Italy"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-005",
+      "f": {
+        "hi": "राष्ट्रसंघ की व्यवस्थापिका सभा (असेम्बली) की कार्य भाषाएँ क्या थीं?",
+        "en": "What were the working languages of the League of Nations Assembly?"
+      },
+      "b": {
+        "hi": "फ्रेंच तथा इंग्लिश",
+        "en": "French and English"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-006",
+      "f": {
+        "hi": "अंतर्राष्ट्रीय श्रम संगठन (ILO) का मुख्यालय कहाँ स्थित है?",
+        "en": "Where is the headquarters of the International Labour Organization (ILO)?"
+      },
+      "b": {
+        "hi": "जेनेवा (स्विट्जरलैंड)",
+        "en": "Geneva (Switzerland)"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-007",
+      "f": {
+        "hi": "अंतर्राष्ट्रीय न्यायालय (ICJ) का मुख्यालय कहाँ स्थित है?",
+        "en": "Where is the headquarters of the International Court of Justice (ICJ)?"
+      },
+      "b": {
+        "hi": "हेग (नीदरलैंड / हॉलैंड)",
+        "en": "The Hague (Netherlands / Holland)"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-008",
+      "f": {
+        "hi": "राष्ट्रसंघ की सबसे बड़ी राजनीतिक उपलब्धि कौन-सा युद्ध रोकना था?",
+        "en": "Stopping which war was the League of Nations' greatest political success?"
+      },
+      "b": {
+        "hi": "1925 ई० का यूनान और बुल्गारिया के बीच का युद्ध",
+        "en": "The 1925 Greece–Bulgaria war"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-009",
+      "f": {
+        "hi": "एटलांटिक चार्टर (Atlantic Charter) कब हस्ताक्षरित हुआ था?",
+        "en": "When was the Atlantic Charter signed?"
+      },
+      "b": {
+        "hi": "14 अगस्त 1941 ई०",
+        "en": "14 August 1941 CE"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-010",
+      "f": {
+        "hi": "1944 में संयुक्त राष्ट्रसंघ की रूपरेखा किस स्थान पर बनी थी?",
+        "en": "Where was the initial blueprint of the UNO drafted in 1944?"
+      },
+      "b": {
+        "hi": "डाम्बस्टन ओक्स (वाशिंगटन डी.सी., अमेरिका)",
+        "en": "Dumbarton Oaks (Washington, D.C., USA)"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-011",
+      "f": {
+        "hi": "संयुक्त राष्ट्रसंघ किस सम्मेलन का सफल परिणाम था?",
+        "en": "Of which conference was the UNO the successful outcome?"
+      },
+      "b": {
+        "hi": "सैन फ्रांसिस्को सम्मेलन (26 जून 1945 को भारत सहित 50 राष्ट्रों के हस्ताक्षर)",
+        "en": "San Francisco Conference (50 nations including India signed on 26 June 1945)"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-012",
+      "f": {
+        "hi": "संयुक्त राष्ट्रसंघ (UNO) किस तिथि को अस्तित्व में आया?",
+        "en": "On which date did the United Nations (UNO) come into existence?"
+      },
+      "b": {
+        "hi": "24 अक्टूबर 1945 ई०",
+        "en": "24 October 1945 CE"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-013",
+      "f": {
+        "hi": "'संयुक्त राष्ट्रसंघ' नामकरण किसके द्वारा किया गया था?",
+        "en": "Who coined the name 'United Nations'?"
+      },
+      "b": {
+        "hi": "अमेरिकी राष्ट्रपति फ्रैंकलिन डी० रूजवेल्ट",
+        "en": "US President Franklin D. Roosevelt"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-014",
+      "f": {
+        "hi": "संयुक्त राष्ट्रसंघ के प्रतीक चिह्न में क्या दर्शाया गया है?",
+        "en": "What is depicted in the emblem of the United Nations?"
+      },
+      "b": {
+        "hi": "जैतून की डालियों के बीच विश्व का मानचित्र",
+        "en": "A world map surrounded by olive branches"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-015",
+      "f": {
+        "hi": "संयुक्त राष्ट्रसंघ के चार्टर में कुल कितनी धाराएँ (Articles) हैं?",
+        "en": "How many Articles are in the United Nations Charter?"
+      },
+      "b": {
+        "hi": "111 धाराएँ (Articles)",
+        "en": "111 Articles"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-016",
+      "f": {
+        "hi": "संयुक्त राष्ट्रसंघ का मुख्यालय कहाँ अवस्थित है?",
+        "en": "Where is the headquarters of the United Nations located?"
+      },
+      "b": {
+        "hi": "न्यूयॉर्क (संयुक्त राज्य अमेरिका)",
+        "en": "New York (USA)"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-017",
+      "f": {
+        "hi": "संयुक्त राष्ट्रसंघ के कुल कितने प्रमुख अंग हैं?",
+        "en": "How many principal organs does the United Nations have?"
+      },
+      "b": {
+        "hi": "6 प्रमुख अंग (आमसभा, सुरक्षा परिषद्, ECOSOC, न्यास परिषद्, ICJ, सचिवालय)",
+        "en": "6 principal organs (GA, SC, ECOSOC, Trusteeship, ICJ, Secretariat)"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-018",
+      "f": {
+        "hi": "सुरक्षा परिषद् (Security Council) में कुल कितने सदस्य होते हैं?",
+        "en": "How many total members are in the UN Security Council?"
+      },
+      "b": {
+        "hi": "15 सदस्य (5 स्थायी + 10 अस्थायी)",
+        "en": "15 members (5 permanent + 10 non-permanent)"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-019",
+      "f": {
+        "hi": "सुरक्षा परिषद् के 5 स्थायी सदस्य (वीटो धारक) कौन-से देश हैं?",
+        "en": "Which 5 countries are the permanent (Veto-holding) members of the Security Council?"
+      },
+      "b": {
+        "hi": "अमेरिका, इंग्लैंड (ब्रिटेन), फ्रांस, रूस एवं चीन",
+        "en": "USA, England (Britain), France, Russia, and China"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-020",
+      "f": {
+        "hi": "संयुक्त राष्ट्रसंघ के प्रथम महासचिव कौन थे?",
+        "en": "Who was the first Secretary-General of the United Nations?"
+      },
+      "b": {
+        "hi": "ट्रिग्वेली (Trygve Lie)",
+        "en": "Trygve Lie"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-021",
+      "f": {
+        "hi": "संयुक्त राष्ट्रसंघ में कितनी और कौन-सी भाषाएँ मान्यता प्राप्त हैं?",
+        "en": "How many official languages are recognized by the UN, and which are they?"
+      },
+      "b": {
+        "hi": "6 भाषाएँ: अंग्रेजी, फ्रेंच, चीनी, रूसी, अरबी एवं स्पेनिश",
+        "en": "6 languages: English, French, Chinese, Russian, Arabic, and Spanish"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-022",
+      "f": {
+        "hi": "पाठ्यपुस्तक के अनुसार UNO का 192वाँ सदस्य देश कौन-सा बना (2006)?",
+        "en": "According to the textbook, which country became the 192nd UN member in 2006?"
+      },
+      "b": {
+        "hi": "मॉन्टेनेग्रो (Montenegro) [वर्तमान में कुल 193 सदस्य हैं]",
+        "en": "Montenegro [currently 193 total members]"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-023",
+      "f": {
+        "hi": "1988 में किस UN महासचिव के प्रयास से 8 वर्षीय ईरान-इराक युद्ध समाप्त हुआ?",
+        "en": "Which UN Secretary-General helped end the 8-year Iran–Iraq War in 1988?"
+      },
+      "b": {
+        "hi": "पेरेज द कुइयार (Javier Pérez de Cuéllar)",
+        "en": "Pérez de Cuéllar"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-024",
+      "f": {
+        "hi": "1990 में इराक द्वारा कुवैत पर अधिकार के बाद UNO ने कुवैत को कब मुक्त कराया?",
+        "en": "When did the UN liberate Kuwait after Iraq's 1990 invasion?"
+      },
+      "b": {
+        "hi": "1991 ई० में",
+        "en": "1991 CE"
+      }
+    },
+    {
+      "id": "B9-SST-07-FC-025",
+      "f": {
+        "hi": "सुरक्षा परिषद् के स्थायी सदस्यों को प्राप्त विशेष रोक अधिकार क्या कहलाता है?",
+        "en": "What is the special blocking power of permanent Security Council members called?"
+      },
+      "b": {
+        "hi": "निषेधाधिकार (Veto Power)",
+        "en": "Veto Power"
+      }
+    }
+  ]
+}

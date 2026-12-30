@@ -1,0 +1,729 @@
+{
+  "schema": 1,
+  "id": "9-SST-23",
+  "cls": "9",
+  "sub": "sst",
+  "part": "civics",
+  "ch": "23",
+  "v": 1,
+  "lang": "both",
+  "icon": "⚖️",
+  "title": {
+    "hi": "लोकतंत्र क्या और क्यों?",
+    "en": "What is Democracy? Why Democracy?"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "लोकतंत्र क्या है? — परिभाषा एवं गैर-लोकतांत्रिक उदाहरण (पाकिस्तान, नेपाल, चीन)",
+        "en": "What is Democracy? — Definition & Non-Democratic Examples (Pakistan, Nepal, China)"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "लोकतंत्र की प्रमुख विशेषताएँ (प्रतिनिधि, निष्पक्ष चुनाव, मताधिकार, संविधान व बहुदलीय व्यवस्था)",
+        "en": "Key Features of Democracy (Representatives, Fair Elections, Suffrage, Constitution & Multi-Party)"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "लोकतंत्र ही क्यों? — विपक्ष और पक्ष में तर्क (चीन अकाल 1958–61 vs बिहार बाढ़ 2008)",
+        "en": "Why Democracy? — Arguments Against & For (China Famine 1958–61 vs Bihar Flood 2008)"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "लोकतंत्र का व्यापक अर्थ — परिवार, गाँव एवं समाज में लोकतांत्रिक मूल्य",
+        "en": "Broader Meaning of Democracy — Democratic Values in Family, Village & Society"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "एक नजर में: लोकतंत्र क्या और क्यों?",
+          "en": "At a Glance: What is Democracy? Why Democracy?"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==लोकतंत्र== शासन का ऐसा रूप है जिसमें ==शासकों का चुनाव लोग करते हैं==। अमेरिका के पूर्व राष्ट्रपति ==अब्राहम लिंकन== के अनुसार— 'लोकतंत्र ऐसा शासन है जिसमें ==लोगों का, लोगों के लिए और लोगों द्वारा== शासन किया जाता है।' यह गैर-लोकतांत्रिक (सैनिक, राजशाही, तानाशाही, एकदलीय) शासनों से बेहतर है।",
+          "en": "==Democracy== is a form of government in which ==rulers are elected by the people==. According to former US President ==Abraham Lincoln==, 'Democracy is government ==of the people, by the people, and for the people==.' It is superior to non-democratic (military, monarchy, dictatorship, one-party) systems."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==गैर-लोकतांत्रिक उदाहरण==: पाकिस्तान (अक्टूबर ==1999== में जनरल ==परवेज मुशर्रफ== का सैनिक तख्तापलट, ==2002== का फर्जी जनमत संग्रह), नेपाल (पूर्व राजशाही), चीन (केवल कम्युनिस्ट पार्टी की मंजूरी से चुनाव), म्यांमार (सैनिक शासन)।",
+            "en": "==Non-Democratic Examples==: Pakistan (Oct ==1999== military coup by Gen. ==Pervez Musharraf==, ==2002== flawed referendum), Nepal (former monarchy), China (candidates need Communist Party approval), Myanmar (military rule)."
+          },
+          {
+            "hi": "==प्रत्यक्ष बनाम अप्रत्यक्ष लोकतंत्र==: भारत व ब्रिटेन में ==प्रतिनिधि (अप्रत्यक्ष) लोकतंत्र== है (18 वर्ष+ वयस्क मताधिकार), जबकि ==स्विट्जरलैंड== में ==प्रत्यक्ष लोकतंत्र== है।",
+            "en": "==Direct vs Indirect Democracy==: India and Britain have ==representative (indirect) democracy== (18+ adult suffrage), while ==Switzerland== practices ==direct democracy==."
+          },
+          {
+            "hi": "==मताधिकार की असमानता के उदाहरण==: ==सऊदी अरब== में महिलाओं को वोट का अधिकार नहीं (पाठ्यपुस्तक अनुसार) तथा ==फिजी== में मूलवासियों के वोट का महत्व भारतीय मूल के नागरिकों से अधिक है।",
+            "en": "==Voting Inequality Examples==: In ==Saudi Arabia== women lacked voting rights (per textbook), and in ==Fiji== an indigenous Fijian's vote carries more weight than an Indian-Fijian's."
+          },
+          {
+            "hi": "==लोकतंत्र के पक्ष में प्रमाण==: ==1958–61 का चीन का भीषण अकाल== (करोड़ों मौतें) बनाम ==अगस्त–सितम्बर 2008 की उत्तरी बिहार की बाढ़== (लोकतांत्रिक भारत में त्वरित राहत) तथा ==1975 के आपातकाल== के बाद 1977 के चुनाव में सत्ता परिवर्तन।",
+            "en": "==Evidence for Democracy==: ==1958–61 China's severe famine== (crores died) vs ==Aug–Sep 2008 North Bihar floods== (swift relief in democratic India), and electoral change in ==1977== after the 1975 Emergency."
+          }
+        ]
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "बोर्ड परीक्षा टिप: ==अब्राहम लिंकन की परिभाषा==, ==लोकतंत्र की 4 विशेषताएँ==, ==चीन अकाल (1958–61) बनाम बिहार बाढ़ (2008)== और ==स्विट्जरलैंड का प्रत्यक्ष लोकतंत्र== बार-बार पूछे जाते हैं।",
+          "en": "Board Exam Tip: ==Abraham Lincoln's definition==, ==4 features of democracy==, ==China famine (1958–61) vs Bihar flood (2008)==, and ==Switzerland's direct democracy== are frequently asked."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. लोकतांत्रिक बनाम गैर-लोकतांत्रिक शासन",
+          "en": "1. Democratic vs Non-Democratic Rule"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "देश / उदाहरण",
+            "en": "Country / Example"
+          },
+          {
+            "hi": "शासन की प्रकृति",
+            "en": "Nature of Rule"
+          },
+          {
+            "hi": "लोकतांत्रिक न होने / होने का कारण",
+            "en": "Why Non-Democratic / Democratic"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "पाकिस्तान (1999–2008)",
+              "en": "Pakistan (1999–2008)"
+            },
+            {
+              "hi": "सैनिक तानाशाही",
+              "en": "Military Dictatorship"
+            },
+            {
+              "hi": "परवेज मुशर्रफ ने अक्टूबर 1999 में तख्तापलट किया; 2002 में संविधान बदला; अंतिम सत्ता सेना के पास",
+              "en": "Pervez Musharraf led Oct 1999 coup; amended constitution in 2002; real power with military"
+            }
+          ],
+          [
+            {
+              "hi": "नेपाल (पूर्व)",
+              "en": "Nepal (Former)"
+            },
+            {
+              "hi": "राजशाही",
+              "en": "Monarchy"
+            },
+            {
+              "hi": "शासक का चुनाव नहीं, राजपरिवार में जन्म से सत्ता",
+              "en": "Ruler born in royal family, not elected by people"
+            }
+          ],
+          [
+            {
+              "hi": "चीन",
+              "en": "China"
+            },
+            {
+              "hi": "कम्युनिस्ट एकदलीय शासन",
+              "en": "Communist One-Party"
+            },
+            {
+              "hi": "हर 5 वर्ष चुनाव पर हर उम्मीदवार को कम्युनिस्ट पार्टी की मंजूरी अनिवार्य; सरकार सदैव कम्युनिस्ट पार्टी की",
+              "en": "Elections every 5 yrs but Communist Party approval mandatory; government always Communist Party"
+            }
+          ],
+          [
+            {
+              "hi": "भारत एवं ब्रिटेन",
+              "en": "India & Britain"
+            },
+            {
+              "hi": "प्रतिनिधि लोकतंत्र",
+              "en": "Representative Democracy"
+            },
+            {
+              "hi": "हर 5 वर्ष स्वतंत्र चुनाव, 18+ मताधिकार, बहुदलीय व्यवस्था, संविधान व स्वतंत्र न्यायपालिका",
+              "en": "Free elections every 5 yrs, 18+ voting, multi-party system, constitution & independent judiciary"
+            }
+          ],
+          [
+            {
+              "hi": "स्विट्जरलैंड",
+              "en": "Switzerland"
+            },
+            {
+              "hi": "प्रत्यक्ष लोकतंत्र",
+              "en": "Direct Democracy"
+            },
+            {
+              "hi": "नागरिक स्वयं शासन में भाग लेते और कानून बनाते हैं",
+              "en": "Citizens directly participate in governance and lawmaking"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. लोकतंत्र की 4 मुख्य विशेषताएँ",
+          "en": "2. Four Key Features of Democracy"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==चुने हुए प्रतिनिधि==: अंतिम निर्णय लेने की शक्ति जनता द्वारा चुने गए प्रतिनिधियों के पास होती है।",
+            "en": "==Elected Representatives==: Final decision-making power rests with representatives elected by the people."
+          },
+          {
+            "hi": "==स्वतंत्र एवं निष्पक्ष चुनाव==: बिना डर, भय या प्रलोभन के मतदान तथा शासकों को बदलने का वास्तविक अवसर।",
+            "en": "==Free & Fair Elections==: Voting without fear or coercion, giving real opportunity to change rulers."
+          },
+          {
+            "hi": "==समान मताधिकार व संवैधानिक सीमा==: प्रत्येक वयस्क का एक समान वोट; सरकार संविधान के दायरे में और स्वतंत्र न्यायपालिका की निगरानी में काम करती है।",
+            "en": "==Equal Suffrage & Constitutional Limits==: Equal vote for every adult; government works within constitutional limits under an independent judiciary."
+          },
+          {
+            "hi": "==बहुदलीय व्यवस्था व बहुमत का शासन==: अनेक दल (कांग्रेस-पंजा, भाजपा-कमल, राजद-लालटेन, जदयू-तीर) विकल्प देते हैं और बहुमत प्राप्त दल शासन करता है।",
+            "en": "==Multi-Party System & Majority Rule==: Multiple parties (Congress-Hand, BJP-Lotus, RJD-Lantern, JDU-Arrow) offer choice; majority party rules."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. लोकतंत्र के पक्ष व विपक्ष में मुख्य बिंदु",
+          "en": "3. Arguments For & Against Democracy"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "लोकतंत्र के विपक्ष में तर्क (दोष)",
+            "en": "Arguments Against (Demerits)"
+          },
+          {
+            "hi": "लोकतंत्र के पक्ष में तर्क (गुण)",
+            "en": "Arguments For (Merits)"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "अनपढ़ व गैर-जिम्मेदार मतदाताओं से गुणवत्ता कम",
+              "en": "Illiterate/irresponsible voters lower quality"
+            },
+            {
+              "hi": "अधिक जवाबदेह शासन (चीन अकाल 1958–61 vs बिहार बाढ़ 2008)",
+              "en": "More accountable government (China famine 1958–61 vs Bihar flood 2008)"
+            }
+          ],
+          [
+            {
+              "hi": "सत्ता की लड़ाई व नैतिकता का अभाव",
+              "en": "Power struggle and lack of morality"
+            },
+            {
+              "hi": "लोककल्याण के लिए सर्वोत्तम व्यवस्था",
+              "en": "Best system for public welfare"
+            }
+          ],
+          [
+            {
+              "hi": "बहस के कारण फैसले में देरी",
+              "en": "Delays in decision-making due to debate"
+            },
+            {
+              "hi": "नागरिकों की गरिमा व मानवाधिकारों की रक्षा",
+              "en": "Enhances dignity and protects human rights"
+            }
+          ],
+          [
+            {
+              "hi": "चुनाव पर भारी खर्च (खर्चीला शासन)",
+              "en": "Expensive elections"
+            },
+            {
+              "hi": "गलती सुधारने का अवसर (1975 आपातकाल → 1977 चुनाव)",
+              "en": "Room to correct mistakes (1975 Emergency → 1977 election)"
+            }
+          ],
+          [
+            {
+              "hi": "भ्रष्ट नेताओं द्वारा भावनाएँ भड़काना",
+              "en": "Corrupt leaders exploiting emotions"
+            },
+            {
+              "hi": "नागरिकों को निरंतर राजनीतिक प्रशिक्षण",
+              "en": "Continuous political training for citizens"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. लोकतंत्र का अर्थ और गैर-लोकतांत्रिक सरकारों का विश्लेषण",
+          "en": "1. Meaning of Democracy & Analysis of Non-Democratic Regimes"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "शासन की वह व्यवस्था जो ==लोगों द्वारा चुनी जाती है== और लोगों के हित में कार्य करती है, ==लोकतंत्र== कहलाती है। इसके विपरीत तख्तापलट, सैनिक बल या वंशानुगत परंपरा से बनी सरकारें ==गैर-लोकतांत्रिक== होती हैं। ==अब्राहम लिंकन== ने सरलतम परिभाषा दी— 'लोकतंत्र लोगों का, लोगों के लिए और लोगों द्वारा शासन है।'",
+          "en": "A system of governance ==elected by the people== and working in their interest is ==democracy==. Conversely, regimes formed via coup, military force, or hereditary monarchy are ==non-democratic==. ==Abraham Lincoln== gave the clearest definition: 'Democracy is government of the people, by the people, and for the people.'"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==पाकिस्तान==: जनरल ==परवेज मुशर्रफ== ने ==अक्टूबर 1999== में सैनिक तख्तापलट कर चुनी हुई सरकार गिराई और स्वयं को '==मुख्य कार्यकारी==' फिर राष्ट्रपति घोषित किया। 2002 के जनमत संग्रह में धोखाधड़ी से कार्यकाल 5 वर्ष बढ़ाया और संविधान बदलकर मंत्रिपरिषद पर फौजी अधिकारियों वाली राष्ट्रीय सुरक्षा परिषद की निगरानी बैठाई। फरवरी 2008 में आम चुनाव के बाद आसिफ अली जरदारी राष्ट्रपति और यूसुफ रजा गिलानी प्रधानमंत्री बने।",
+            "en": "==Pakistan==: General ==Pervez Musharraf== led a military coup in ==October 1999==, declaring himself '==Chief Executive==' and later President. Through a fraudulent 2002 referendum he extended his term by 5 years and amended the constitution to put a military-dominated National Security Council over the cabinet. In February 2008 elections, Asif Ali Zardari became President and Yusuf Raza Gilani became Prime Minister."
+          },
+          {
+            "hi": "==चीन==: हर ==5 वर्ष== बाद संसद के चुनाव होते हैं और संसद राष्ट्रपति नियुक्त करती है, लेकिन कुछ सदस्य सेना चुनती है और चुनाव लड़ने से पहले हर उम्मीदवार को ==कम्युनिस्ट पार्टी== से मंजूरी लेनी पड़ती है। सरकार सदा कम्युनिस्ट पार्टी की ही बनती है।",
+            "en": "==China==: Parliament is elected every ==5 years== and appoints the President, but the army elects some members and every candidate needs prior approval from the ==Communist Party==. The government is always formed by the Communist Party."
+          },
+          {
+            "hi": "==नेपाल और म्यांमार==: नेपाल में पूर्व में ==राजशाही== थी जहाँ राजपरिवार में जन्म लेने वाला शासक बनता था; म्यांमार में सैनिक शासकों का चुनाव जनता नहीं करती थी।",
+            "en": "==Nepal & Myanmar==: Nepal formerly had ==monarchy== where rulers were born into the royal family; in Myanmar military rulers were not elected by the people."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. लोकतंत्र की प्रमुख विशेषताएँ और व्यवहारिक पक्ष",
+          "en": "2. Core Features & Practical Aspects of Democracy"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==अंतिम शक्ति जनता में==: प्रतिनिधि (अप्रत्यक्ष) लोकतंत्र में जनता द्वारा चुने हुए प्रतिनिधि ही कानून बनाते और फैसले लेते हैं। ==स्विट्जरलैंड== इसका अपवाद है जहाँ ==प्रत्यक्ष लोकतंत्र== है।",
+            "en": "==Final Power with People==: In representative (indirect) democracy, elected representatives make laws and decisions. ==Switzerland== is an exception with ==direct democracy==."
+          },
+          {
+            "hi": "==निष्पक्ष व स्वतंत्र चुनाव तथा समान मताधिकार==: बिना भय-प्रलोभन मतदान और 'एक व्यक्ति, एक वोट, एक समान मूल्य'। ==सऊदी अरब== में महिलाओं को वोट का अधिकार न होना और ==फिजी== में मूलवासियों के वोट का अधिक मूल्य लोकतंत्र के विरुद्ध है।",
+            "en": "==Free, Fair Elections & Equal Suffrage==: Voting without fear/coercion and 'one person, one vote, equal value'. Denial of female suffrage in ==Saudi Arabia== and unequal vote weight in ==Fiji== violate democracy."
+          },
+          {
+            "hi": "==संविधान का शासन व स्वतंत्र न्यायपालिका==: सरकार मनमानी नहीं कर सकती; नागरिकों को विचार, संगठन व विरोध के ==बुनियादी अधिकार== प्राप्त होते हैं और ==स्वतंत्र न्यायपालिका== संविधान-विरोधी कानूनों को रोक सकती है।",
+            "en": "==Rule of Constitution & Independent Judiciary==: Government cannot act arbitrarily; citizens enjoy ==basic rights== to think, organize, and protest, guarded by an ==independent judiciary==."
+          },
+          {
+            "hi": "==बहुमत का शासन व बहुदलीय विकल्प==: ==2005 के बिहार विधानसभा चुनाव== के बाद ==नीतीश कुमार== की सरकार बहुमत (आधे से अधिक विधायकों के समर्थन) से बनी। भारत में ==कांग्रेस (पंजा)==, भाजपा (कमल), राजद (लालटेन), जदयू (तीर) आदि अनेक दल मतदाताओं को विकल्प देते हैं।",
+            "en": "==Majority Rule & Multi-Party Choice==: After the ==2005 Bihar Assembly election==, ==Nitish Kumar== formed the government with majority (>50% MLAs). Multiple parties — ==Congress (Hand)==, BJP (Lotus), RJD (Lantern), JD(U) (Arrow) — give voters real choice."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. लोकतंत्र ही क्यों? — तर्क और ऐतिहासिक प्रमाण",
+          "en": "3. Why Democracy? — Arguments & Historical Proof"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "हालांकि लोकतंत्र एक आदर्श शासन नहीं है—इसमें फैसले में देरी, चुनावी खर्च, सत्ता संघर्ष और भ्रष्ट राजनीति जैसे दोष हैं—फिर भी उपलब्ध सभी शासन व्यवस्थाओं में यह सर्वश्रेष्ठ है।",
+          "en": "Although democracy is not a magical/ideal system—facing delays, high election costs, power struggles, and corrupt politics—it remains better than every other known form of government."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==जवाबदेह शासन==: ==1958–61 में चीन में विश्व इतिहास का सबसे भयावह अकाल== पड़ा जिसमें करोड़ों लोग भूख से मरे, जबकि ==अगस्त–सितम्बर 2008 में उत्तरी बिहार में आई प्रलयंकारी बाढ़== से भारत की लोकतांत्रिक व्यवस्था (विपक्षी दल व स्वतंत्र मीडिया के दबाव) के कारण जल्दी निजात पा ली गई।",
+            "en": "==Accountable Government==: ==China's 1958–61 famine==—the worst in world history—killed crores, whereas India's democratic system (opposition parties & free media) responded rapidly to the ==August–September 2008 North Bihar floods==."
+          },
+          {
+            "hi": "==लोककल्याण व मानवाधिकार==: चुने हुए प्रतिनिधि जनता की भावनाओं से परिचित होते हैं। स्वतंत्रता, समानता और जीवन के ==मानवाधिकार== केवल लोकतंत्र में सुरक्षित रहते हैं।",
+            "en": "==Public Welfare & Human Rights==: Elected representatives understand people's needs. ==Human rights== (freedom, equality, life) are safeguarded only in democracy."
+          },
+          {
+            "hi": "==गलती सुधारने का अवसर==: ==1975 में श्रीमती इंदिरा गांधी== द्वारा लगाए गए ==आपातकाल== को जनता ने गलत माना और ==1977 के चुनाव== में उन्हें सत्ता से हटाकर फैसला बदल दिया।",
+            "en": "==Room to Correct Mistakes==: When people viewed the ==1975 Emergency== imposed by ==Smt. Indira Gandhi== as wrong, they voted her out in the ==1977 election==."
+          },
+          {
+            "hi": "==राजनीतिक प्रशिक्षण==: चुनाव व सार्वजनिक बहसें नागरिकों को अपने अधिकारों व कर्तव्यों के प्रति जागरूक बनाती हैं।",
+            "en": "==Political Training==: Elections and public debates educate citizens continuously about their rights and duties."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. लोकतंत्र का व्यापक अर्थ",
+          "en": "4. Broader Meaning of Democracy"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "अपने व्यापक अर्थ में लोकतंत्र केवल सरकार का एक रूप नहीं, बल्कि ==निर्णय लेने का एक बुनियादी तरीका== और ==जीवन जीने का ढंग== है। परिवार में आपसी सहमति से फैसले (जैसे प्रफुल्ल की बहन गीता की शादी की व्यवस्था) या गाँव में सबकी राय से ==दुर्गा पूजा== का आयोजन लोकतांत्रिक मूल्यों के उदाहरण हैं। यह एक ==आदर्श== भी है जहाँ कोई भूखा न सोए और सबको समान शिक्षा व अवसर मिलें।",
+          "en": "In its broader sense, democracy is not merely a form of government but a ==method of decision-making== and a ==way of life==. Consensus decisions in a family (like Prafulla's sister Geeta's wedding) or a village meeting for ==Durga Puja== reflect democratic values. It is also an ==ideal== where no one sleeps hungry and all get equal education and opportunity."
+        }
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र अक्सर यह मान लेते हैं कि 'जहाँ भी चुनाव होते हैं, वहाँ लोकतंत्र है'। !!याद रखें!!—पाकिस्तान (मुशर्रफ काल) और चीन में चुनाव होने के बावजूद वे लोकतंत्र नहीं थे क्योंकि जनता के पास वास्तविक विकल्प और अंतिम शक्ति नहीं थी।",
+          "en": "Common Mistake: Students often assume 'wherever elections occur, there is democracy'. !!Remember!!—despite elections in Musharraf's Pakistan and China, they were not democracies because citizens lacked real choice and final authority."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली (Key Terms)",
+          "en": "Key Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==लोकतंत्र (Democracy)==: लोगों का, लोगों के लिए और लोगों द्वारा शासन (अब्राहम लिंकन)।",
+            "en": "==Democracy==: Government of the people, by the people, and for the people (Abraham Lincoln)."
+          },
+          {
+            "hi": "==प्रत्यक्ष लोकतंत्र (Direct Democracy)==: जहाँ नागरिक स्वयं शासन व कानून निर्माण में भाग लेते हैं (उदा. स्विट्जरलैंड)।",
+            "en": "==Direct Democracy==: System where citizens directly participate in governance and lawmaking (e.g., Switzerland)."
+          },
+          {
+            "hi": "==प्रतिनिधि / अप्रत्यक्ष लोकतंत्र (Representative Democracy)==: जहाँ जनता अपने चुने हुए प्रतिनिधियों के माध्यम से शासन चलाती है (उदा. भारत, ब्रिटेन)।",
+            "en": "==Representative / Indirect Democracy==: System where citizens govern through elected representatives (e.g., India, Britain)."
+          },
+          {
+            "hi": "==सैनिक तख्तापलट (Military Coup)==: सेना द्वारा बलपूर्वक चुनी हुई सरकार को हटाकर सत्ता हथियाना (उदा. पाकिस्तान, अक्टूबर 1999)।",
+            "en": "==Military Coup==: Forcible overthrow of an elected government by the military (e.g., Pakistan, Oct 1999)."
+          },
+          {
+            "hi": "==जनमत संग्रह (Referendum)==: किसी प्रस्ताव पर सीधे जनता का 'हाँ' या 'ना' में मतदान (उदा. मुशर्रफ द्वारा 2002 में)।",
+            "en": "==Referendum==: Direct vote by the electorate on a specific proposal (e.g., by Musharraf in 2002)."
+          },
+          {
+            "hi": "==बहुदलीय व्यवस्था (Multi-Party System)==: ऐसी चुनावी व्यवस्था जिसमें कई राजनीतिक दल चुनाव लड़ते हैं और मतदाताओं को विकल्प मिलता है।",
+            "en": "==Multi-Party System==: Electoral system where multiple political parties compete, offering voters real choice."
+          },
+          {
+            "hi": "==मानवाधिकार (Human Rights)==: प्रकृति द्वारा प्रदत्त बुनियादी अधिकार—स्वतंत्रता, समानता और जीवन का अधिकार।",
+            "en": "==Human Rights==: Basic natural rights including right to freedom, equality, and life."
+          },
+          {
+            "hi": "==आपातकाल (Emergency)==: 1975 में श्रीमती इंदिरा गांधी द्वारा भारत में लागू की गई विशेष संवैधानिक स्थिति।",
+            "en": "==Emergency==: Extraordinary constitutional situation imposed in India in 1975 by Smt. Indira Gandhi."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-23-FC-001",
+      "f": {
+        "hi": "अब्राहम लिंकन के अनुसार लोकतंत्र की परिभाषा क्या है?",
+        "en": "What is Abraham Lincoln's definition of democracy?"
+      },
+      "b": {
+        "hi": "'लोकतंत्र ऐसा शासन है जिसमें लोगों का, लोगों के लिए और लोगों द्वारा शासन किया जाता है।'",
+        "en": "'Democracy is government of the people, by the people, and for the people.'"
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-002",
+      "f": {
+        "hi": "पाकिस्तान में जनरल परवेज मुशर्रफ ने सैनिक तख्तापलट कब किया?",
+        "en": "When did General Pervez Musharraf lead a military coup in Pakistan?"
+      },
+      "b": {
+        "hi": "अक्टूबर 1999 में (स्वयं को 'मुख्य कार्यकारी' घोषित किया)।",
+        "en": "In October 1999 (declared himself 'Chief Executive')."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-003",
+      "f": {
+        "hi": "परवेज मुशर्रफ ने 2002 में जनमत संग्रह क्यों कराया?",
+        "en": "Why did Pervez Musharraf hold a referendum in 2002?"
+      },
+      "b": {
+        "hi": "अपना राष्ट्रपति कार्यकाल 5 वर्ष बढ़ाने के लिए (जिसमें व्यापक धोखाधड़ी हुई)।",
+        "en": "To extend his presidential term by 5 years (marred by widespread fraud)."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-004",
+      "f": {
+        "hi": "पाकिस्तान में 2002 के संवैधानिक बदलाव से मंत्रिपरिषद पर किसकी निगरानी रखी गई?",
+        "en": "Which body was placed over the cabinet by Pakistan's 2002 constitutional change?"
+      },
+      "b": {
+        "hi": "राष्ट्रीय सुरक्षा परिषद (जिसके अधिकतर सदस्य फौजी अधिकारी थे)।",
+        "en": "National Security Council (dominated by military officers)."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-005",
+      "f": {
+        "hi": "फरवरी 2008 में पाकिस्तान के आम चुनाव में राष्ट्रपति और प्रधानमंत्री कौन बने?",
+        "en": "Who became President and PM of Pakistan after the February 2008 elections?"
+      },
+      "b": {
+        "hi": "राष्ट्रपति: आसिफ अली जरदारी; प्रधानमंत्री: यूसुफ रजा गिलानी।",
+        "en": "President: Asif Ali Zardari; Prime Minister: Yusuf Raza Gilani."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-006",
+      "f": {
+        "hi": "चीन में चुनाव होने के बावजूद वह लोकतांत्रिक क्यों नहीं है?",
+        "en": "Why is China not democratic despite holding elections every 5 years?"
+      },
+      "b": {
+        "hi": "हर उम्मीदवार को कम्युनिस्ट पार्टी की मंजूरी अनिवार्य है और सरकार हमेशा कम्युनिस्ट पार्टी की ही बनती है।",
+        "en": "Every candidate needs Communist Party approval and the government is always formed by the Communist Party."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-007",
+      "f": {
+        "hi": "विश्व में किस देश में प्रत्यक्ष लोकतंत्र है?",
+        "en": "Which country in the world has direct democracy?"
+      },
+      "b": {
+        "hi": "स्विट्जरलैंड (लोग स्वयं शासन व कानून निर्माण में भाग लेते हैं)।",
+        "en": "Switzerland (citizens directly participate in governance and lawmaking)."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-008",
+      "f": {
+        "hi": "भारत और ब्रिटेन में किस प्रकार का लोकतंत्र है?",
+        "en": "What type of democracy exists in India and Britain?"
+      },
+      "b": {
+        "hi": "प्रतिनिधि (अप्रत्यक्ष) लोकतंत्र, जहाँ 18 वर्ष+ नागरिक हर 5 वर्ष में प्रतिनिधि चुनते हैं।",
+        "en": "Representative (indirect) democracy, where 18+ citizens elect representatives every 5 years."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-009",
+      "f": {
+        "hi": "पाठ्यपुस्तक के अनुसार किस देश में महिलाओं को मतदान का अधिकार नहीं है?",
+        "en": "According to the textbook, in which country do women not have the right to vote?"
+      },
+      "b": {
+        "hi": "सऊदी अरब।",
+        "en": "Saudi Arabia."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-010",
+      "f": {
+        "hi": "फिजी में मतदान प्रणाली में क्या असमानता है?",
+        "en": "What inequality exists in Fiji's voting system?"
+      },
+      "b": {
+        "hi": "फिजी के मूलवासियों के वोट का महत्व भारतीय मूल के फिजी नागरिक के वोट से ज्यादा है।",
+        "en": "An indigenous Fijian's vote has greater value than that of an Indian-Fijian citizen."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-011",
+      "f": {
+        "hi": "बिहार के 4 प्रमुख दलों के चुनाव चिह्न क्या हैं?",
+        "en": "What are the election symbols of 4 major parties mentioned in the chapter?"
+      },
+      "b": {
+        "hi": "कांग्रेस (पंजा), भाजपा (कमल), राजद (लालटेन), जदयू (तीर)।",
+        "en": "Congress (Hand), BJP (Lotus), RJD (Lantern), JD(U) (Arrow)."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-012",
+      "f": {
+        "hi": "लोकतंत्र में सरकार किसकी बनती है?",
+        "en": "Who forms the government in a democracy?"
+      },
+      "b": {
+        "hi": "उस दल या गठबंधन की जिसे विधानसभा/संसद में बहुमत (आधे से अधिक प्रतिनिधि) प्राप्त हो।",
+        "en": "The party or coalition commanding a majority (more than half the representatives)."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-013",
+      "f": {
+        "hi": "वर्ष 2005 में बिहार में किसके नेतृत्व में बहुमत की सरकार बनी?",
+        "en": "Under whose leadership was a majority government formed in Bihar in 2005?"
+      },
+      "b": {
+        "hi": "श्री नीतीश कुमार।",
+        "en": "Shri Nitish Kumar."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-014",
+      "f": {
+        "hi": "लोकतंत्र में नागरिकों के अधिकारों की रक्षा कौन करता है?",
+        "en": "Who protects citizens' fundamental rights in a democracy?"
+      },
+      "b": {
+        "hi": "स्वतंत्र न्यायपालिका (जो संविधान के विरुद्ध बने कानून को समाप्त कर सकती है)।",
+        "en": "Independent judiciary (which can strike down unconstitutional laws)."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-015",
+      "f": {
+        "hi": "विश्व इतिहास का अब तक का सबसे भयावह अकाल कब और कहाँ पड़ा?",
+        "en": "When and where did the worst famine in world history occur?"
+      },
+      "b": {
+        "hi": "चीन में 1958–61 के दौरान (करोड़ों लोग भूख से मरे)।",
+        "en": "In China during 1958–61 (crores died of starvation)."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-016",
+      "f": {
+        "hi": "उत्तरी बिहार में प्रलयंकारी बाढ़ कब आई थी जिसका उल्लेख पाठ में है?",
+        "en": "When did the devastating North Bihar flood mentioned in the chapter occur?"
+      },
+      "b": {
+        "hi": "अगस्त–सितम्बर 2008 में (लोकतांत्रिक व्यवस्था से शीघ्र राहत मिली)।",
+        "en": "In August–September 2008 (swift relief was ensured due to democracy)."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-017",
+      "f": {
+        "hi": "स्वतंत्र और लोकतांत्रिक देशों में बड़ा अकाल क्यों नहीं पड़ता?",
+        "en": "Why has no major famine occurred in an independent democratic country?"
+      },
+      "b": {
+        "hi": "बहुदलीय चुनावी व्यवस्था, मजबूत विपक्ष और स्वतंत्र मीडिया सरकार को जवाबदेह बनाते हैं।",
+        "en": "Multi-party elections, strong opposition, and free media hold the government accountable."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-018",
+      "f": {
+        "hi": "भारत में 1975 में आपातकाल किसने लगाया और इसका चुनावी परिणाम क्या हुआ?",
+        "en": "Who imposed the 1975 Emergency in India and what was its electoral outcome?"
+      },
+      "b": {
+        "hi": "श्रीमती इंदिरा गांधी ने; 1977 के चुनाव में जनता ने उन्हें सत्ता से हटा दिया।",
+        "en": "Smt. Indira Gandhi; voters removed her from power in the 1977 election."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-019",
+      "f": {
+        "hi": "लोकतंत्र के विपक्ष में कोई दो प्रमुख तर्क बताइए।",
+        "en": "State any two arguments against democracy."
+      },
+      "b": {
+        "hi": "1. बहस के कारण फैसले में देरी; 2. खर्चीली चुनाव प्रणाली व सत्ता की लड़ाई।",
+        "en": "1. Delays in decision-making due to debate; 2. Expensive elections and power struggles."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-020",
+      "f": {
+        "hi": "लोकतंत्र के पक्ष में कोई दो प्रमुख तर्क बताइए।",
+        "en": "State any two arguments in favour of democracy."
+      },
+      "b": {
+        "hi": "1. अधिक जवाबदेह व लोककल्याणकारी शासन; 2. नागरिकों की गरिमा व गलती सुधारने का अवसर।",
+        "en": "1. More accountable and welfare-oriented rule; 2. Enhances dignity and allows correcting mistakes."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-021",
+      "f": {
+        "hi": "मानवाधिकार किसे कहते हैं?",
+        "en": "What are Human Rights?"
+      },
+      "b": {
+        "hi": "प्रकृति द्वारा प्रदत्त स्वतंत्रता, समानता और जीवन जीने जैसे बुनियादी अधिकार।",
+        "en": "Basic natural rights such as right to freedom, equality, and right to life."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-022",
+      "f": {
+        "hi": "नेपाल में वर्तमान लोकतंत्र से पहले कैसी शासन व्यवस्था थी?",
+        "en": "What form of government existed in Nepal before its current democracy?"
+      },
+      "b": {
+        "hi": "राजशाही शासन व्यवस्था (जहाँ राजपरिवार में जन्म लेने वाला शासक बनता था)।",
+        "en": "Monarchy (where a person born in the royal family became ruler)."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-023",
+      "f": {
+        "hi": "लोकतंत्र का व्यापक अर्थ क्या है?",
+        "en": "What is the broader meaning of democracy?"
+      },
+      "b": {
+        "hi": "केवल सरकार नहीं, बल्कि परिवार, गाँव, समाज व अर्थव्यवस्था में सहमति से निर्णय लेने का जीवन-ढंग।",
+        "en": "Not just government, but a consensus-based way of decision-making in family, village, society, and economy."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-024",
+      "f": {
+        "hi": "कामचलाऊ (न्यूनतम) लोकतंत्र और आदर्श लोकतंत्र में क्या अंतर है?",
+        "en": "What is the difference between minimal/working democracy and ideal democracy?"
+      },
+      "b": {
+        "hi": "कामचलाऊ लोकतंत्र में न्यूनतम शर्तें (चुनाव, अधिकार) पूरी होती हैं; आदर्श लोकतंत्र में कोई भूखा न रहे व सबको समान अवसर मिले।",
+        "en": "Working democracy meets basic conditions (elections, rights); ideal democracy ensures no hunger and equal opportunity for all."
+      }
+    },
+    {
+      "id": "B9-SST-23-FC-025",
+      "f": {
+        "hi": "प्रश्नावली प्रश्न: इनमें से कौन लोकतंत्र के लिए आवश्यक नहीं है?",
+        "en": "Exercise Q: Which of these is NOT essential for democracy?"
+      },
+      "b": {
+        "hi": "न्यायालय पर किसी व्यक्ति का नियंत्रण हो (क्योंकि लोकतंत्र में स्वतंत्र न्यायपालिका अनिवार्य है)।",
+        "en": "Control of a person over the judiciary (since an independent judiciary is mandatory in democracy)."
+      }
+    }
+  ]
+}

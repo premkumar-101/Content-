@@ -1,0 +1,684 @@
+{
+  "schema": 1,
+  "id": "9-SST-26",
+  "cls": "9",
+  "sub": "sst",
+  "part": "civics",
+  "ch": "26",
+  "v": 1,
+  "lang": "both",
+  "icon": "🏛️",
+  "title": {
+    "hi": "संसदीय लोकतंत्र की संस्थाएँ",
+    "en": "Institutions of Parliamentary Democracy"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "संवैधानिक बनाम गैर-संवैधानिक संस्थाएँ एवं मंडल आयोग केस स्टडी (1990–1993)",
+        "en": "Constitutional vs Non-Constitutional Bodies & Mandal Commission Case Study (1990–1993)"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "केंद्रीय कार्यपालिका — राष्ट्रपति, उपराष्ट्रपति, प्रधानमंत्री एवं मंत्रिपरिषद",
+        "en": "Union Executive — President, Vice President, Prime Minister & Council of Ministers"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "संसद (लोकसभा, राज्यसभा, कानून निर्माण के 5 चरण) तथा राज्य कार्यपालिका व विधानमंडल",
+        "en": "Parliament (Lok Sabha, Rajya Sabha, 5 Stages of Lawmaking) & State Executive/Legislature"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "भारतीय न्यायपालिका — सर्वोच्च न्यायालय, पटना उच्च न्यायालय एवं ग्राम कचहरी",
+        "en": "Indian Judiciary — Supreme Court, Patna High Court & Gram Kutchery"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "एक नजर में: संसदीय लोकतंत्र की संस्थाएँ",
+          "en": "At a Glance: Institutions of Parliamentary Democracy"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "लोकतांत्रिक शासन के तीन प्रमुख अंग हैं— ==विधायिका== (कानून बनाना), ==कार्यपालिका== (कानून लागू करना) और ==न्यायपालिका== (न्याय व संविधान की रक्षा)। इस अध्याय में ==मंडल आयोग (27% आरक्षण)== के उदाहरण से इन संस्थाओं की व्यावहारिक कार्यप्रणाली को समझाया गया है।",
+          "en": "Democratic governance has three core organs—==Legislature== (lawmaking), ==Executive== (implementation), and ==Judiciary== (justice & constitutional protection). This chapter uses the ==Mandal Commission (27% reservation)== order to show how these institutions work together."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==मंडल आयोग (27% OBC आरक्षण)==: ==1979== में बी. पी. मंडल की अध्यक्षता में गठित; रिपोर्ट ==31 दिसम्बर 1980==; ==6 अगस्त 1990== कैबिनेट निर्णय व 13 अगस्त 1990 को O.M. जारी (पीएम वी. पी. सिंह); 1992 में इंदिरा साहनी केस (11 न्यायाधीश) ने वैध ठहराया; संशोधित आदेश 8 सितम्बर 1993।",
+            "en": "==Mandal Commission (27% OBC Reservation)==: Appointed ==1979== under B. P. Mandal; report ==31 Dec 1980==; Cabinet decision ==6 Aug 1990== & O.M. 13 Aug 1990 (PM V. P. Singh); upheld in Indira Sawhney Case (1992) by 11 judges; modified O.M. 8 Sep 1993."
+          },
+          {
+            "hi": "==केंद्रीय कार्यपालिका व संसद==: ==राष्ट्रपति== संवैधानिक प्रधान (कार्यकाल 5 वर्ष, महाभियोग, आपातकाल 1962/1971/1975); ==प्रधानमंत्री व मंत्रिपरिषद== (60–80 मंत्री) वास्तविक प्रधान; संसद के दो सदन—==लोकसभा== (प्रथम सदन) और राज्यसभा (द्वितीय सदन, गणपूर्ति 1/10)।",
+            "en": "==Union Executive & Parliament==: ==President== is constitutional head (5 yrs, impeachment, Emergencies 1962/1971/1975); ==PM & Council of Ministers== (60–80 ministers) hold real power; Parliament has ==Lok Sabha== (Lower) and Rajya Sabha (Upper, quorum 1/10)."
+          },
+          {
+            "hi": "==राज्य विधानमंडल (बिहार)==: ==राज्यपाल== (5 वर्ष, मृत्युदंड माफ नहीं कर सकते); ==बिहार विधानसभा 243 सदस्य==; ==बिहार विधान परिषद 75 सदस्य== (स्थायी सदन, 6 वर्ष कार्यकाल, अनुच्छेद 169)।",
+            "en": "==State Legislature (Bihar)==: ==Governor== (5 yrs, cannot pardon death sentence); ==Bihar Vidhan Sabha 243 members==; ==Bihar Vidhan Parishad 75 members== (permanent house, 6-yr term, Article 169)."
+          },
+          {
+            "hi": "==एकीकृत न्यायपालिका==: ==सर्वोच्च न्यायालय== (स्थापना ==26 जनवरी 1950==, दिल्ली, सेवानिवृत्ति ==65 वर्ष==) → पटना उच्च न्यायालय (स्थापना 1 मार्च 1916, सेवानिवृत्ति 62 वर्ष) → जिला न्यायालय → ग्राम कचहरी।",
+            "en": "==Integrated Judiciary==: ==Supreme Court== (est. ==26 Jan 1950==, Delhi, retirement ==65 yrs==) → Patna High Court (est. 1 March 1916, retirement 62 yrs) → District Courts → Gram Kutchery."
+          }
+        ]
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "बोर्ड परीक्षा टिप: ==13 अगस्त 1990 (मंडल आदेश)==, ==इंदिरा साहनी केस (1992)==, ==साधारण विधेयक के 5 चरण==, ==बिहार विधानसभा (243) व विधान परिषद (75)==, पटना हाईकोर्ट (1 मार्च 1916) और SC/HC सेवानिवृत्ति आयु (65/62 वर्ष) पक्के याद रखें!",
+          "en": "Board Exam Tip: Memorize ==13 Aug 1990 (Mandal O.M.)==, ==Indira Sawhney Case (1992)==, ==5 stages of Ordinary Bill==, ==Bihar Assembly (243) & Council (75)==, Patna HC (1 March 1916), and SC/HC retirement ages (65/62 yrs)!"
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. प्रमुख देशों की संसद के नाम (पाठ्यपुस्तक पृष्ठ 86–87)",
+          "en": "1. Names of Parliaments Around the World (Textbook pp. 86–87)"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "देश",
+            "en": "Country"
+          },
+          {
+            "hi": "संसद का नाम",
+            "en": "Name of Parliament"
+          },
+          {
+            "hi": "प्रथम / द्वितीय सदन",
+            "en": "Lower / Upper House"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "भारत",
+              "en": "India"
+            },
+            {
+              "hi": "संसद (Parliament)",
+              "en": "Parliament"
+            },
+            {
+              "hi": "लोकसभा / राज्यसभा",
+              "en": "Lok Sabha / Rajya Sabha"
+            }
+          ],
+          [
+            {
+              "hi": "संयुक्त राज्य अमेरिका",
+              "en": "USA"
+            },
+            {
+              "hi": "कांग्रेस (Congress)",
+              "en": "Congress"
+            },
+            {
+              "hi": "प्रतिनिधि सभा / सीनेट",
+              "en": "House of Representatives / Senate"
+            }
+          ],
+          [
+            {
+              "hi": "इंग्लैंड (ब्रिटेन)",
+              "en": "England (UK)"
+            },
+            {
+              "hi": "पार्लियामेंट (Parliament)",
+              "en": "Parliament"
+            },
+            {
+              "hi": "हाउस ऑफ कॉमन्स / हाउस ऑफ लॉर्ड्स",
+              "en": "House of Commons / House of Lords"
+            }
+          ],
+          [
+            {
+              "hi": "फ्रांस",
+              "en": "France"
+            },
+            {
+              "hi": "नेशनल एसेम्बली",
+              "en": "National Assembly"
+            },
+            {
+              "hi": "अध्यक्षीय व संसदीय का संयुक्त रूप",
+              "en": "Hybrid presidential-parliamentary"
+            }
+          ],
+          [
+            {
+              "hi": "जापान / रूस",
+              "en": "Japan / Russia"
+            },
+            {
+              "hi": "डायट (जापान) / ड्यूमा (रूस)",
+              "en": "Diet (Japan) / Duma (Russia)"
+            },
+            {
+              "hi": "लोकतांत्रिक विधायिकाएँ",
+              "en": "Democratic legislatures"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. केंद्र, राज्य और न्यायपालिका के प्रमुख आँकड़े",
+          "en": "2. Key Constitutional Figures — Union, State & Judiciary"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "संस्था / पद",
+            "en": "Institution / Office"
+          },
+          {
+            "hi": "प्रमुख तथ्य / संख्या",
+            "en": "Key Fact / Figure"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "राष्ट्रपति चुनाव",
+              "en": "Presidential Election"
+            },
+            {
+              "hi": "कार्यकाल 5 वर्ष; जमानत ₹15,000; 50 प्रस्तावक + 50 अनुमोदक; महाभियोग 14 दिन पूर्व सूचना (1/4 हस्ताक्षर)",
+              "en": "Term 5 yrs; deposit ₹15,000; 50 proposers + 50 seconders; impeachment 14 days notice (1/4 sign)"
+            }
+          ],
+          [
+            {
+              "hi": "लोकसभा व राज्यसभा",
+              "en": "Lok Sabha & Rajya Sabha"
+            },
+            {
+              "hi": "लोकसभा अधिकतम 550 (530+20), 2026 तक सीटें फ्रीज; राज्यसभा गणपूर्ति 1/10, उपराष्ट्रपति पदेन सभापति",
+              "en": "LS max 550 (530+20), frozen till 2026; RS quorum 1/10, VP ex-officio Chairman"
+            }
+          ],
+          [
+            {
+              "hi": "बिहार विधानमंडल",
+              "en": "Bihar Legislature"
+            },
+            {
+              "hi": "द्विसदनीय (6 राज्यों में); विधानसभा 243 (अधिकतम 500, न्यूनतम 60); विधान परिषद 75 (न्यूनतम 40)",
+              "en": "Bicameral (in 6 states); Assembly 243 (max 500, min 60); Council 75 (min 40)"
+            }
+          ],
+          [
+            {
+              "hi": "विधान परिषद गठन",
+              "en": "Legislative Council Composition"
+            },
+            {
+              "hi": "1/3 स्थानीय निकाय, 1/3 विधायक, 1/12 स्नातक, 1/12 शिक्षक, 1/6 राज्यपाल मनोनीत; कार्यकाल 6 वर्ष",
+              "en": "1/3 local bodies, 1/3 MLAs, 1/12 graduates, 1/12 teachers, 1/6 Governor-nominated; 6-yr term"
+            }
+          ],
+          [
+            {
+              "hi": "सर्वोच्च न्यायालय",
+              "en": "Supreme Court"
+            },
+            {
+              "hi": "स्थापना 26 जनवरी 1950 (नई दिल्ली); सेवानिवृत्ति आयु 65 वर्ष; 5 रिट व न्यायिक पुनर्विलोकन",
+              "en": "Est. 26 Jan 1950 (New Delhi); retirement 65 yrs; 5 writs & judicial review"
+            }
+          ],
+          [
+            {
+              "hi": "पटना उच्च न्यायालय व ग्राम कचहरी",
+              "en": "Patna HC & Gram Kutchery"
+            },
+            {
+              "hi": "पटना हाईकोर्ट स्थापना 1 मार्च 1916 (सेवानिवृत्ति 62 वर्ष); ग्राम कचहरी: ₹100 जुर्माना / ₹500 दीवानी",
+              "en": "Patna HC est. 1 March 1916 (retirement 62 yrs); Gram Kutchery: ₹100 fine / ₹500 civil"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. संवैधानिक-गैर संवैधानिक संस्थाएँ एवं मंडल आयोग केस स्टडी",
+          "en": "1. Constitutional vs Non-Constitutional Bodies & Mandal Case Study"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==संवैधानिक संस्थाएँ== वे हैं जिनका उल्लेख संविधान में है और बदलाव हेतु संविधान संशोधन चाहिए—जैसे राष्ट्रपति, संसद, न्यायपालिका, UPSC, निर्वाचन आयोग, वित्त आयोग, CAG। ==गैर-संवैधानिक संस्थाएँ== विधायिका के अधिनियम से बनती हैं—जैसे राष्ट्रीय मानवाधिकार आयोग, राष्ट्रीय महिला आयोग, राष्ट्रीय विकास परिषद।",
+          "en": "==Constitutional bodies== are mentioned in the Constitution and need amendments to change—President, Parliament, Judiciary, UPSC, Election Commission, Finance Commission, CAG. ==Non-constitutional bodies== are created by legislative acts—NHRC, NCW, National Development Council."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==मंडल आयोग (1979–1993)==: भारत सरकार ने ==1979== में ==बी. पी. मंडल== की अध्यक्षता में द्वितीय पिछड़ी जाति आयोग बनाया, जिसने ==31 दिसम्बर 1980== को सामाजिक-शैक्षणिक पिछड़े वर्गों (SEBC) हेतु 27% आरक्षण की सिफारिश की। 1989 चुनाव में जनता दल ने वादा किया; प्रधानमंत्री वी. पी. सिंह की कैबिनेट ने 6 अगस्त 1990 को निर्णय लिया और 13 अगस्त 1990 को O.M. No. 36012/31/90-Est. (SCT) जारी हुआ।",
+            "en": "==Mandal Commission (1979–1993)==: Appointed in ==1979== under ==B. P. Mandal==; submitted report on ==31 Dec 1980== recommending 27% reservation for SEBC. After Janata Dal's 1989 promise, PM V. P. Singh's Cabinet decided on 6 Aug 1990 and issued O.M. No. 36012/31/90-Est. (SCT) on 13 Aug 1990."
+          },
+          {
+            "hi": "==सर्वोच्च न्यायालय का निर्णय==: सभी मुकदमों को जोड़कर ==इंदिरा साहनी एवं अन्य बनाम भारत सरकार== नाम दिया गया। ==11 वरिष्ठतम न्यायाधीशों== ने ==1992== में बहुमत से आदेश को वैध ठहराया और सम्पन्न वर्ग (क्रीमी लेयर) को बाहर रखने को कहा। इसके अनुसार 8 सितम्बर 1993 को संशोधित आदेश जारी हुआ।",
+            "en": "==Supreme Court Verdict==: All cases were clubbed as ==Indira Sawhney and others vs Union of India==. In ==1992==, ==11 senior-most judges== upheld the order by majority while excluding well-to-do sections. Accordingly, a modified O.M. was issued on 8 September 1993."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. कार्यपालिका — राष्ट्रपति, प्रधानमंत्री एवं मंत्रिपरिषद",
+          "en": "2. The Executive — President, PM & Council of Ministers"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==राजनैतिक बनाम स्थायी कार्यपालिका==: ==राजनैतिक कार्यपालिका== (राष्ट्रपति, प्रधानमंत्री, मंत्री) जनता द्वारा चुनी जाती है और वास्तविक शक्ति रखती है; ==स्थायी कार्यपालिका== (नौकरशाह/अधिकारी) अवकाश ग्रहण तक नीतियाँ लागू करते हैं।",
+            "en": "==Political vs Permanent Executive==: ==Political executive== (President, PM, Ministers) is elected and holds real power; ==Permanent executive== (civil servants) serves till retirement to implement policies."
+          },
+          {
+            "hi": "==राष्ट्रपति==: अप्रत्यक्ष चुनाव ==निर्वाचक मंडल== (संसद व राज्य विधानसभाओं के निर्वाचित सदस्य) द्वारा एकल संक्रमणीय मतविधि से ==5 वर्ष== के लिए। ==महाभियोग== (1/4 हस्ताक्षर, 14 दिन पूर्व सूचना, 2/3 बहुमत) से हटाया जा सकता है (मनोनीत सदस्य महाभियोग में भाग लेते हैं)। आपातकाल का प्रयोग 1962, 1971, 1975 में हुआ। 42वें संशोधन (1976) में पहली बार 'कैबिनेट' शब्द आया और सलाह मानना बाध्य हुआ; 44वें संशोधन से राष्ट्रपति एक बार पुनर्विचार हेतु वापस भेज सकते हैं।",
+            "en": "==President==: Indirectly elected for ==5 years== by ==Electoral College== (elected MPs & MLAs) via single transferable vote. Removed by ==Impeachment== (1/4 sign, 14 days notice, 2/3 majority; nominated MPs participate). Emergency used in 1962, 1971, 1975. 42nd Amendment (1976) introduced the word 'Cabinet' making advice binding; 44th Amendment allowed returning advice once."
+          },
+          {
+            "hi": "==प्रधानमंत्री एवं मंत्रिपरिषद==: वास्तविक कार्यपालक; मंत्रिपरिषद में ==60 से 80 मंत्री== (कैबिनेट मंत्री, राज्यमंत्री) होते हैं। संविधान में ==उपप्रधानमंत्री== का पद नहीं है, पर 1978 (बाबू जगजीवन राम व चरण सिंह), 1990 (देवी लाल) और 2002 (लालकृष्ण आडवाणी) में नियुक्त हुए।",
+            "en": "==PM & Council of Ministers==: Real executive; Council has ==60 to 80 ministers== (Cabinet Ministers, Ministers of State). No constitutional post of ==Deputy PM==, yet appointed in 1978 (Jagjivan Ram & Charan Singh), 1990 (Devi Lal), and 2002 (L. K. Advani)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. संसद, कानून निर्माण के 5 चरण एवं राज्य विधानमंडल",
+          "en": "3. Parliament, 5 Stages of Lawmaking & State Legislature"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==साधारण विधेयक के 5 चरण==: (1) ==प्रथम वाचन== (प्रस्तुति व शीर्षक), (2) ==द्वितीय वाचन== (प्रवर समिति / जनमत / विस्तृत बहस), (3) ==तृतीय वाचन== (भाषा शुद्धि व मतदान, कोई बदलाव नहीं), (4) दूसरे सदन में पारित होना (मतभेद पर संयुक्त बैठक जिसकी अध्यक्षता लोकसभा अध्यक्ष करते हैं; धन विधेयक पर संयुक्त बैठक नहीं), (5) राष्ट्रपति की स्वीकृति (2007 में डॉ. ए. पी. जे. अब्दुल कलाम ने लाभ के पद का विधेयक लौटाया था)।",
+            "en": "==5 Stages of an Ordinary Bill==: (1) ==First Reading== (introduction), (2) ==Second Reading== (Select Committee / debate), (3) ==Third Reading== (voting, no amendments), (4) Second House (deadlock resolved by Joint Sitting chaired by Lok Sabha Speaker; not for Money Bills), (5) President's Assent (in 2007 Dr. A. P. J. Abdul Kalam returned the Office of Profit Bill)."
+          },
+          {
+            "hi": "==राज्य कार्यपालिका व विधानमंडल==: ==राज्यपाल== (राष्ट्रपति द्वारा 5 वर्ष हेतु नियुक्त, मृत्युदंड माफ नहीं कर सकते, विश्वविद्यालयों के कुलाधिपति) व ==मुख्यमंत्री== (वास्तविक प्रमुख)। भारत के ==6 राज्यों== (बिहार, यूपी, आंध्र, कर्नाटक, ज-क, महाराष्ट्र) में द्विसदनीय विधानमंडल है। बिहार विधानसभा 243 सदस्य (धन विधेयक केवल यहीं, सामूहिक उत्तरदायित्व); बिहार विधान परिषद 75 सदस्य (अनुच्छेद 169, स्थायी सदन, 1/3 हर 2 वर्ष में सेवानिवृत्त, साधारण विधेयक को अधिकतम 4 माह व धन विधेयक को 14 दिन रोक सकती है)।",
+            "en": "==State Executive & Legislature==: ==Governor== (appointed by President for 5 yrs, cannot pardon death sentence, Chancellor of universities) and ==Chief Minister== (real head). ==6 states== (Bihar, UP, AP, Karnataka, J&K, Maharashtra) are bicameral. Bihar Assembly: 243 members (Money Bill only here, collective responsibility); Bihar Council: 75 members (Art 169, permanent house, 1/3 retire every 2 yrs, can delay Ordinary Bill max 4 months & Money Bill 14 days)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. भारतीय न्यायपालिका (सर्वोच्च, उच्च एवं अधीनस्थ न्यायालय)",
+          "en": "4. Indian Judiciary (Supreme Court, High Court & Lower Courts)"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "भारत में ==एकीकृत न्यायपालिका== है। शीर्ष पर ==सर्वोच्च न्यायालय== (स्थापना ==26 जनवरी 1950==, नई दिल्ली, सेवानिवृत्ति ==65 वर्ष==) है, जिसे प्रारंभिक, अपीलीय, परामर्शदायी (राष्ट्रपति सलाह ले सकते हैं पर कोई बाध्य नहीं), संविधान की व्याख्या और 5 रिट जारी करने का अधिकार है। राज्यों में उच्च न्यायालय हैं—पटना उच्च न्यायालय की स्थापना 1 मार्च 1916 को हुई (सेवानिवृत्ति 62 वर्ष)। जिले में फौजदारी (सेशन्स), दीवानी (डिस्ट्रिक्ट जज) व राजस्व न्यायालय तथा सबसे निचले स्तर पर ग्राम कचहरी (अधिकतम ₹100 जुर्माना व ₹500 तक दीवानी मामले) होती है।",
+          "en": "India has an ==integrated judiciary==. At the apex is the ==Supreme Court== (est. ==26 Jan 1950==, New Delhi, retirement ==65 yrs==) with Original, Appellate, Advisory (President may seek advice, neither bound), constitutional interpretation, and 5 Writ jurisdictions. Patna High Court was established on 1 March 1916 (retirement 62 yrs). District level has Criminal (Sessions), Civil (District Judge), and Revenue courts, with Gram Kutchery at the lowest tier (max ₹100 fine & ₹500 civil cases)."
+        }
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र सोचते हैं कि राज्यपाल भी राष्ट्रपति की तरह मृत्युदंड माफ कर सकते हैं या धन विधेयक पर संयुक्त बैठक बुलाई जा सकती है। !!याद रखें!!—राज्यपाल मृत्युदंड माफ नहीं कर सकते और धन विधेयक पर संसद की संयुक्त बैठक नहीं हो सकती।",
+          "en": "Common Mistake: Students think Governors can pardon death sentences like the President, or that a Joint Sitting can be called for Money Bills. !!Remember!!—Governors cannot pardon death penalties, and no Joint Sitting is allowed for Money Bills."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली (पाठ्यपुस्तक पृष्ठ 103)",
+          "en": "Key Glossary (Textbook p. 103)"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==गठबंधन सरकार (Coalition Government)==: विधायिका में किसी एक पार्टी को बहुमत न मिलने पर दो या अधिक दलों के गठबंधन से बनी सरकार।",
+            "en": "==Coalition Government==: Government formed by an alliance of two or more parties when no single party wins a majority."
+          },
+          {
+            "hi": "==कार्यपालिका (Executive)==: व्यक्तियों का निकाय जिसके पास संविधान व कानून के आधार पर प्रमुख नीतियाँ बनाने, फैसले लेने व लागू करने का अधिकार होता है।",
+            "en": "==Executive==: Body of persons authorized to frame major policies, take decisions, and implement them under the Constitution and law."
+          },
+          {
+            "hi": "==विधायिका (Legislature)==: जनप्रतिनिधियों की सभा जिसके पास कानून बनाने, कर बढ़ाने, बजट व वित्त विधेयक पास करने का अधिकार होता है।",
+            "en": "==Legislature==: Assembly of people's representatives authorized to make laws, levy taxes, and pass budgets."
+          },
+          {
+            "hi": "==न्यायपालिका (Judiciary)==: देश की सभी अदालतों का सामूहिक नाम जिसके पास न्याय करने व कानूनी विवादों के निपटारे का अधिकार होता है।",
+            "en": "==Judiciary==: Collective name for all courts of a country empowered to administer justice and settle disputes."
+          },
+          {
+            "hi": "==कार्यालय ज्ञापन (Office Memorandum)==: सक्षम अधिकारी द्वारा जारी सरकारी पत्र जिसमें सरकार के फैसले या नीति की जानकारी होती है।",
+            "en": "==Office Memorandum==: Official letter issued by a competent authority communicating a government policy or decision."
+          },
+          {
+            "hi": "==आरक्षण (Reservation)==: भेदभाव के शिकार, वंचित व पिछड़े समुदायों के लिए शैक्षणिक संस्थाओं व सरकारी नौकरियों में पद/सीटें आरक्षित करने की नीति।",
+            "en": "==Reservation==: Policy reserving seats/posts in education and government jobs for disadvantaged and backward communities."
+          },
+          {
+            "hi": "==राज्य (State)==: निश्चित क्षेत्र में फैली राजनीतिक इकाई जिसके पास संगठित सरकार और घरेलू-विदेश नीतियाँ बनाने का अधिकार हो।",
+            "en": "==State==: Political association occupying a definite territory with an organized government making domestic and foreign policies."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-26-FC-001",
+      "f": {
+        "hi": "संवैधानिक और गैर-संवैधानिक संस्थाओं में क्या अंतर है?",
+        "en": "What is the difference between Constitutional and Non-Constitutional bodies?"
+      },
+      "b": {
+        "hi": "संवैधानिक संस्थाओं का उल्लेख संविधान में है (जैसे संसद, निर्वाचन आयोग, UPSC); गैर-संवैधानिक विधायिका के कानून से बनती हैं (जैसे NHRC, महिला आयोग)।",
+        "en": "Constitutional bodies are in the Constitution (Parliament, EC, UPSC); non-constitutional are created by statutes (NHRC, NCW)."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-002",
+      "f": {
+        "hi": "मंडल आयोग कब गठित हुआ और इसके अध्यक्ष कौन थे?",
+        "en": "When was the Mandal Commission appointed and who chaired it?"
+      },
+      "b": {
+        "hi": "1979 में; अध्यक्ष बी. पी. मंडल (रिपोर्ट 31 दिसम्बर 1980 को सौंपी)।",
+        "en": "In 1979; chaired by B. P. Mandal (report submitted 31 December 1980)."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-003",
+      "f": {
+        "hi": "27% OBC आरक्षण का कार्यालय ज्ञापन (O.M.) कब और किस प्रधानमंत्री के समय जारी हुआ?",
+        "en": "When and under which PM was the 27% OBC reservation Office Memorandum issued?"
+      },
+      "b": {
+        "hi": "13 अगस्त 1990 को (कैबिनेट निर्णय 6 अगस्त 1990; प्रधानमंत्री वी. पी. सिंह)।",
+        "en": "13 August 1990 (Cabinet decision 6 August 1990; PM V. P. Singh)."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-004",
+      "f": {
+        "hi": "मंडल आरक्षण विवाद पर सर्वोच्च न्यायालय के ऐतिहासिक फैसले का नाम और वर्ष क्या है?",
+        "en": "What is the name and year of the Supreme Court verdict on Mandal reservation?"
+      },
+      "b": {
+        "hi": "इंदिरा साहनी एवं अन्य बनाम भारत सरकार (1992, 11 न्यायाधीश); संशोधित आदेश 8 सितम्बर 1993।",
+        "en": "Indira Sawhney and others vs Union of India (1992, 11 judges); modified order 8 Sep 1993."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-005",
+      "f": {
+        "hi": "राजनैतिक कार्यपालिका और स्थायी कार्यपालिका में क्या अंतर है?",
+        "en": "What is the difference between Political Executive and Permanent Executive?"
+      },
+      "b": {
+        "hi": "राजनैतिक कार्यपालिका निर्वाचित व निश्चित अवधि की होती है (वास्तविक शक्ति); स्थायी कार्यपालिका नौकरशाह हैं जो अवकाश ग्रहण तक रहते हैं।",
+        "en": "Political executive is elected for a fixed term (real power); permanent executive comprises civil servants serving till retirement."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-006",
+      "f": {
+        "hi": "भारत के राष्ट्रपति के निर्वाचक मंडल में कौन शामिल होते हैं?",
+        "en": "Who forms the Electoral College for electing the President of India?"
+      },
+      "b": {
+        "hi": "संसद (लोकसभा व राज्यसभा) और राज्यों की विधानसभाओं के निर्वाचित सदस्य।",
+        "en": "Elected members of both Houses of Parliament and state Legislative Assemblies."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-007",
+      "f": {
+        "hi": "राष्ट्रपति चुनाव की जमानत राशि और प्रस्तावक/अनुमोदक संख्या क्या है?",
+        "en": "What is the security deposit and proposer/seconder requirement for Presidential election?"
+      },
+      "b": {
+        "hi": "₹15,000 जमानत राशि; 50 प्रस्तावक और 50 अनुमोदक मतदाता।",
+        "en": "₹15,000 security deposit; 50 proposers and 50 seconders."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-008",
+      "f": {
+        "hi": "राष्ट्रपति पर महाभियोग (Impeachment) की पूर्व सूचना कितने दिन पहले देनी होती है?",
+        "en": "How many days' prior notice is required for Presidential impeachment?"
+      },
+      "b": {
+        "hi": "14 दिन पूर्व (सदन के 1/4 सदस्यों के हस्ताक्षर सहित)।",
+        "en": "14 days in advance (signed by 1/4 of the House's total members)."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-009",
+      "f": {
+        "hi": "भारत में राष्ट्रपति की आपातकालीन शक्ति का प्रयोग किन वर्षों में हुआ?",
+        "en": "In which years were the President's emergency powers invoked in India?"
+      },
+      "b": {
+        "hi": "1962, 1971 और 1975 ई. में।",
+        "en": "In 1962, 1971, and 1975."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-010",
+      "f": {
+        "hi": "संविधान में 'कैबिनेट' शब्द का प्रयोग पहली बार किस संशोधन में हुआ?",
+        "en": "In which amendment was the word 'Cabinet' used for the first time in the Constitution?"
+      },
+      "b": {
+        "hi": "42वें संविधान संशोधन (1976) में (44वें संशोधन ने राष्ट्रपति को सलाह एक बार लौटाने का अधिकार दिया)।",
+        "en": "42nd Amendment (1976) (44th Amendment allowed returning advice once)."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-011",
+      "f": {
+        "hi": "राज्यसभा का पदेन सभापति कौन होता है?",
+        "en": "Who is the ex-officio Chairman of the Rajya Sabha?"
+      },
+      "b": {
+        "hi": "भारत के उपराष्ट्रपति (जिनका चुनाव संसद के दोनों सदनों के सभी सदस्य करते हैं)।",
+        "en": "The Vice President of India (elected by all members of both Houses of Parliament)."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-012",
+      "f": {
+        "hi": "अमेरिका, इंग्लैंड, जापान और रूस की संसद को क्या कहते हैं?",
+        "en": "What are the parliaments of USA, England, Japan, and Russia called?"
+      },
+      "b": {
+        "hi": "अमेरिका: कांग्रेस; इंग्लैंड: पार्लियामेंट; जापान: डायट; रूस: ड्यूमा।",
+        "en": "USA: Congress; England: Parliament; Japan: Diet; Russia: Duma."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-013",
+      "f": {
+        "hi": "साधारण विधेयक कानून बनने से पहले कितने चरणों से गुजरता है?",
+        "en": "How many stages does an Ordinary Bill pass through before becoming a law?"
+      },
+      "b": {
+        "hi": "पाँच चरण (प्रथम वाचन, द्वितीय वाचन, तृतीय वाचन, दूसरा सदन, राष्ट्रपति की स्वीकृति)।",
+        "en": "Five stages (First Reading, Second Reading, Third Reading, Second House, President's Assent)."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-014",
+      "f": {
+        "hi": "संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता कौन करता है?",
+        "en": "Who presides over a Joint Sitting of both Houses of Parliament?"
+      },
+      "b": {
+        "hi": "लोकसभा के अध्यक्ष (संयुक्त बैठक केवल साधारण विधेयक पर होती है, धन विधेयक पर नहीं)।",
+        "en": "The Speaker of the Lok Sabha (allowed only for Ordinary Bills, not Money Bills)."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-015",
+      "f": {
+        "hi": "वर्ष 2007 में किस राष्ट्रपति ने 'लाभ के पद' का विधेयक संसद को पुनर्विचार हेतु लौटाया था?",
+        "en": "Which President returned the Office of Profit Bill to Parliament in 2007?"
+      },
+      "b": {
+        "hi": "डॉ. ए. पी. जे. अब्दुल कलाम ने।",
+        "en": "Dr. A. P. J. Abdul Kalam."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-016",
+      "f": {
+        "hi": "राज्यसभा की कार्यवाही चलाने के लिए गणपूर्ति (Quorum) कितनी होती है?",
+        "en": "What is the quorum required to conduct Rajya Sabha proceedings?"
+      },
+      "b": {
+        "hi": "कुल सदस्यों का 1/10 भाग।",
+        "en": "1/10th of the total membership."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-017",
+      "f": {
+        "hi": "भारत में लोकसभा व विधानसभा की कुल सीटें किस वर्ष तक जाम (Freeze) की गई हैं?",
+        "en": "Until which year were Lok Sabha and Vidhan Sabha seat counts frozen (per textbook)?"
+      },
+      "b": {
+        "hi": "2026 तक (अगस्त 2001 के संवैधानिक संशोधन द्वारा)।",
+        "en": "Until 2026 (by the August 2001 constitutional amendment)."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-018",
+      "f": {
+        "hi": "क्या राज्यपाल किसी अपराधी का मृत्युदंड माफ कर सकते हैं?",
+        "en": "Can a Governor pardon a convict's death sentence?"
+      },
+      "b": {
+        "hi": "नहीं, राज्यपाल अन्य दंड कम/माफ कर सकते हैं, परंतु मृत्युदंड माफ नहीं कर सकते।",
+        "en": "No, Governors can commute/pardon other sentences, but cannot pardon a death sentence."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-019",
+      "f": {
+        "hi": "बिहार विधानसभा और बिहार विधान परिषद में सदस्यों की संख्या कितनी है?",
+        "en": "How many members are in Bihar Vidhan Sabha and Bihar Vidhan Parishad?"
+      },
+      "b": {
+        "hi": "बिहार विधानसभा: 243 सदस्य; बिहार विधान परिषद: 75 सदस्य।",
+        "en": "Bihar Vidhan Sabha: 243 members; Bihar Vidhan Parishad: 75 members."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-020",
+      "f": {
+        "hi": "विधान परिषद के गठन या समाप्ति का प्रावधान किस अनुच्छेद में है?",
+        "en": "Which Article provides for creation or abolition of a Legislative Council?"
+      },
+      "b": {
+        "hi": "अनुच्छेद 169 (विधानसभा के 2/3 बहुमत के प्रस्ताव पर संसद कानून बना सकती है)।",
+        "en": "Article 169 (Parliament may legislate upon a 2/3 majority resolution by Vidhan Sabha)."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-021",
+      "f": {
+        "hi": "विधान परिषद का कार्यकाल और इसके सदस्यों का कार्यकाल कितना होता है?",
+        "en": "What is the term of a Legislative Council and its individual members?"
+      },
+      "b": {
+        "hi": "विधान परिषद स्थायी सदन है (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त); प्रत्येक सदस्य का कार्यकाल 6 वर्ष होता है।",
+        "en": "It is a permanent house (1/3 retire every 2 years); each member serves 6 years."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-022",
+      "f": {
+        "hi": "विधान परिषद धन विधेयक को अधिकतम कितने दिन रोक सकती है?",
+        "en": "For how many days at most can a Legislative Council delay a Money Bill?"
+      },
+      "b": {
+        "hi": "अधिकतम 14 दिन (और साधारण विधेयक को अधिकतम 4 महीने)।",
+        "en": "Maximum 14 days (and an Ordinary Bill for maximum 4 months)."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-023",
+      "f": {
+        "hi": "भारत के सर्वोच्च न्यायालय की स्थापना कब हुई और इसके न्यायाधीश की सेवानिवृत्ति आयु क्या है?",
+        "en": "When was the Supreme Court of India established and what is its judges' retirement age?"
+      },
+      "b": {
+        "hi": "स्थापना: 26 जनवरी 1950 (नई दिल्ली); सेवानिवृत्ति आयु: 65 वर्ष।",
+        "en": "Established: 26 January 1950 (New Delhi); Retirement age: 65 years."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-024",
+      "f": {
+        "hi": "पटना उच्च न्यायालय की स्थापना कब हुई और उच्च न्यायालय के न्यायाधीश की सेवानिवृत्ति आयु क्या है?",
+        "en": "When was Patna High Court established and what is a High Court judge's retirement age?"
+      },
+      "b": {
+        "hi": "पटना उच्च न्यायालय: 1 मार्च 1916; सेवानिवृत्ति आयु: 62 वर्ष।",
+        "en": "Patna High Court: 1 March 1916; Retirement age: 62 years."
+      }
+    },
+    {
+      "id": "B9-SST-26-FC-025",
+      "f": {
+        "hi": "ग्राम कचहरी को अधिकतम कितना जुर्माना और कितने रुपये तक के दीवानी मुकदमे सुनने का अधिकार है?",
+        "en": "What are the maximum fine and civil case limits of a Gram Kutchery (per textbook)?"
+      },
+      "b": {
+        "hi": "अधिकतम ₹100 जुर्माना और ₹500 तक के दीवानी मुकदमों की सुनवाई।",
+        "en": "Maximum ₹100 fine and civil cases up to ₹500."
+      }
+    }
+  ]
+}

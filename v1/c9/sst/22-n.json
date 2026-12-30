@@ -1,0 +1,592 @@
+{
+  "schema": 1,
+  "id": "9-SST-22",
+  "cls": "9",
+  "sub": "sst",
+  "part": "civics",
+  "ch": "22",
+  "v": 1,
+  "lang": "both",
+  "icon": "🗳️",
+  "title": {
+    "hi": "लोकतंत्र का क्रमिक विकास",
+    "en": "Gradual Development of Democracy"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "चिली (आयेंदे, पिनोशे, मिशेल बैशले) एवं पोलैण्ड (लेक वालेशा, सोलिडेरिटी)",
+        "en": "Chile (Allende, Pinochet, Bachelet) & Poland (Walesa, Solidarity)"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "लोकतंत्र की विशेषताएँ एवं प्राचीन भारतीय गणराज्य (वैशाली के लिच्छवी)",
+        "en": "Features of Democracy & Ancient Indian Republics (Vaishali Lichchhavis)"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "आधुनिक विस्तार — फ्रांस (1789), सार्वभौमिक मताधिकार एवं उपनिवेशवाद का अंत",
+        "en": "Modern Expansion — France (1789), Universal Suffrage & Decolonization"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "पड़ोसी देशों में संघर्ष (नेपाल, पाकिस्तान, म्यांमार) एवं वैश्विक लोकतंत्र (संयुक्त राष्ट्र)",
+        "en": "Struggles in Neighbours (Nepal, Pakistan, Myanmar) & Global Democracy (UN)"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "एक नजर में: लोकतंत्र का क्रमिक विकास",
+          "en": "At a Glance: Gradual Development of Democracy"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "विश्व में लोकतंत्र का विस्तार ==लोगों के लंबे संघर्षों== का परिणाम है। चिली और पोलैण्ड के संघर्षों से लेकर प्राचीन ==वैशाली गणराज्य==, ==1789 की फ्रांसीसी क्रांति==, उपनिवेशवाद के अंत तथा ==संयुक्त राष्ट्र (1945)== तक लोकतंत्र ने अनेक उतार-चढ़ाव देखे हैं।",
+          "en": "The spread of democracy worldwide is the outcome of ==people's long struggles==. From Chile and Poland to ancient ==Vaishali Republic==, the ==1789 French Revolution==, decolonization, and the ==United Nations (1945)==, democracy has evolved through many trials."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==चिली (द० अमेरिका)==: 1970 में ==सल्वाडोर आयेंदे== राष्ट्रपति बने; ==11 सितम्बर 1973== को जनरल ==अगस्तो पिनोशे== ने सैनिक तख्तापलट कर 17 वर्ष शासन किया; 1988 जनमत संग्रह में लोकतंत्र लौटा; 2006 में मिशेल बैशले राष्ट्रपति बनीं।",
+            "en": "==Chile (S. America)==: ==Salvador Allende== elected President (1970); ==11 Sept 1973== coup by Gen. ==Augusto Pinochet== (17-yr rule); 1988 referendum restored democracy; Michelle Bachelet elected (2006)."
+          },
+          {
+            "hi": "==पोलैण्ड (यूरोप)==: जनरल ==जारूजेल्स्की== के साम्यवादी शासन के विरुद्ध ==14 अगस्त 1980== को ग्डांस्क में हड़ताल; ==लेक वालेशा== के नेतृत्व में स्वतंत्र मजदूर संघ 'सोलिडेरिटी' बना; 1990 में वालेशा पहले निर्वाचित राष्ट्रपति बने।",
+            "en": "==Poland (Europe)==: ==14 Aug 1980== strike at Gdansk against Gen. ==Jaruzelski's== Communist regime; ==Lech Walesa== led independent union 'Solidarity'; Walesa became first elected President in 1990."
+          },
+          {
+            "hi": "==वैश्विक विस्तार==: ==1789== फ्रांसीसी क्रांति (स्वतंत्रता, समानता, भ्रातृत्व); ==1893== में ==न्यूजीलैण्ड== सार्वभौम वयस्क मताधिकार देने वाला पहला देश (भारत 1950, दक्षिण अफ्रीका 1994); 1957 में घाना (क्वामे एनक्रूमा) आजाद; 1991 में सोवियत संघ का 15 गणराज्यों में विघटन।",
+            "en": "==Global Spread==: ==1789== French Revolution; ==New Zealand (1893)== first to grant universal adult suffrage (India ==1950==, South Africa 1994); Ghana independent (1957, Kwame Nkrumah); USSR split into 15 republics (1991)."
+          },
+          {
+            "hi": "==पड़ोसी देश व संयुक्त राष्ट्र==: नेपाल में ==मई 2008== में गणतंत्र (राष्ट्रपति डॉ० रामबर्द्धन यादव, पीएम प्रचंड); म्यांमार में ==आंग सान सूची== (NLD, नोबेल शांति पुरस्कार); ==संयुक्त राष्ट्र (1945)== के 6 अंग, सुरक्षा परिषद में 15 सदस्य (5 स्थायी को वीटो)।",
+            "en": "==Neighbours & UN==: Nepal republic in ==May 2008== (Pres. Ram Baran Yadav, PM Prachanda); Myanmar's ==Aung San Suu Kyi== (NLD, Nobel Peace Prize); ==UN (1945)== has 6 organs, Security Council has 15 members (5 permanent with Veto)."
+          }
+        ]
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. चिली और पोलैण्ड के लोकतांत्रिक संघर्ष की तुलना",
+          "en": "1. Comparison of Democratic Struggles in Chile & Poland"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "आधार",
+            "en": "Basis"
+          },
+          {
+            "hi": "चिली (Chile)",
+            "en": "Chile"
+          },
+          {
+            "hi": "पोलैण्ड (Poland)",
+            "en": "Poland"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "अलोकतांत्रिक शासन",
+              "en": "Non-Democratic Rule"
+            },
+            {
+              "hi": "सैनिक तानाशाही (जनरल अगस्तो पिनोशे, 1973–1988)",
+              "en": "Military dictatorship (Gen. Augusto Pinochet, 1973–1988)"
+            },
+            {
+              "hi": "एकदलीय साम्यवादी शासन (जनरल जारूजेल्स्की, पोलिश यूनाइटेड वर्कर्स पार्टी)",
+              "en": "One-party Communist rule (Gen. Jaruzelski, Polish United Workers' Party)"
+            }
+          ],
+          [
+            {
+              "hi": "जन-नायक व संगठन",
+              "en": "People's Leader & Movement"
+            },
+            {
+              "hi": "सल्वाडोर आयेंदे (1970, पॉपुलर यूनिटी) व मिशेल बैशले (2006)",
+              "en": "Salvador Allende (1970, Popular Unity) & Michelle Bachelet (2006)"
+            },
+            {
+              "hi": "लेक वालेशा (इलेक्ट्रीशियन) व 'सोलिडेरिटी' (ग्डांस्क संधि 1980, 1990 राष्ट्रपति)",
+              "en": "Lech Walesa (electrician) & 'Solidarity' (Gdansk Agreement 1980, 1990 Pres.)"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. सार्वभौमिक वयस्क मताधिकार व संयुक्त राष्ट्र के प्रमुख तथ्य",
+          "en": "2. Universal Adult Suffrage & UN Key Facts"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "विषय",
+            "en": "Topic"
+          },
+          {
+            "hi": "महत्वपूर्ण वर्ष / संख्या",
+            "en": "Key Years / Numbers"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "सार्वभौमिक वयस्क मताधिकार",
+              "en": "Universal Adult Franchise"
+            },
+            {
+              "hi": "न्यूजीलैण्ड (1893 — प्रथम), रूस (1917), ब्रिटेन (1928), श्रीलंका (1931), फ्रांस (1944), भारत (1950), अमेरिका (1965), द० अफ्रीका (1994)",
+              "en": "New Zealand (1893 — 1st), Russia (1917), Britain (1928), Sri Lanka (1931), France (1944), India (1950), USA (1965), S. Africa (1994)"
+            }
+          ],
+          [
+            {
+              "hi": "संयुक्त राष्ट्र (UN, 1945)",
+              "en": "United Nations (1945)"
+            },
+            {
+              "hi": "192 सदस्य (पाठ्यपुस्तक), 6 मुख्य अंग; सुरक्षा परिषद: 15 (5 स्थायी — अमेरिका, रूस, ब्रिटेन, फ्रांस, चीन को वीटो + 10 अस्थायी 2 वर्ष); ECOSOC: 54; ICJ: 15 न्यायाधीश; सचिवालय: न्यूयॉर्क",
+              "en": "192 members (textbook), 6 organs; Security Council: 15 (5 permanent — USA, Russia, Britain, France, China with Veto + 10 non-permanent for 2 yrs); ECOSOC: 54; ICJ: 15 judges; Secretariat: New York"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. चिली और पोलैण्ड में लोकतंत्र का संघर्ष",
+          "en": "1. Struggles for Democracy in Chile and Poland"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==चिली==: ==सल्वाडोर आयेंदे== ने सोशलिस्ट पार्टी बनाकर 1970 में 'पॉपुलर यूनिटी' गठबंधन से राष्ट्रपति चुनाव जीता और गरीबों हेतु मुफ्त दूध, भूमि वितरण व विदेशी तांबा कंपनियों का विरोध किया। ==11 सितम्बर 1973== को अमेरिकी सहयोग से जनरल ==अगस्तो पिनोशे== ने सैनिक तख्तापलट कर आयेंदे की हत्या कर दी और 17 वर्ष शासन किया। 1988 के जनमत संग्रह में जनता ने पिनोशे को ठुकरा दिया और जनवरी 2006 में मिशेल बैशले (शहीद वायुसेना प्रमुख अलबर्टो बैशले की पुत्री) राष्ट्रपति चुनी गईं।",
+            "en": "==Chile==: ==Salvador Allende== (Socialist Party, 'Popular Unity') won the 1970 presidency, giving free milk to kids, land to landless, and opposing foreign copper firms. On ==11 Sept 1973==, US-backed Gen. ==Augusto Pinochet== staged a military coup, killing Allende and ruling 17 years. In the 1988 referendum, citizens rejected Pinochet; in Jan 2006, Michelle Bachelet became President."
+          },
+          {
+            "hi": "==पोलैण्ड==: जनरल ==जारूजेल्स्की== की 'पोलिश यूनाइटेड वर्कर्स पार्टी' (सोवियत समर्थित) का एकदलीय शासन था। ==14 अगस्त 1980== को ग्डांस्क के 'लेनिन जहाज कारखाना' में क्रेन चालक महिला की बर्खास्तगी पर हड़ताल हुई जिसका नेतृत्व इलेक्ट्रीशियन ==लेक वालेशा== ने किया। 21 सूत्री ग्डांस्क संधि से पहला स्वतंत्र मजदूर संघ 'सोलिडेरिटी' (सोलिडरनोस्क) बना (1 वर्ष में 1 करोड़ सदस्य)। 1989 में बहुदलीय चुनाव में सोलिडेरिटी ने सीनेट की 99 सीटें जीतीं और अक्टूबर 1990 में लेक वालेशा राष्ट्रपति बने।",
+            "en": "==Poland==: Gen. ==Jaruzelski's== USSR-backed Polish United Workers' Party ruled as a one-party Communist state. On ==14 Aug 1980==, workers struck at Lenin Shipyard (Gdansk) over an unfair firing; electrician ==Lech Walesa== led the 21-point Gdansk Agreement forming 'Solidarity' (1 crore members in a year). In 1989 Solidarity won 99 Senate seats, and in Oct 1990 Walesa became elected President."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. लोकतंत्र की विशेषताएँ एवं प्राचीन व आधुनिक विस्तार",
+          "en": "2. Features of Democracy & Ancient to Modern Expansion"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==लोकतंत्र के 5 प्रमुख लक्षण==: लोग अपनी मर्जी की सरकार चुनें; केवल चुने हुए नेता शासन करें; अभिव्यक्ति की स्वतंत्रता; विरोध करने की आजादी; तथा संगठन बनाने का अधिकार।",
+            "en": "==5 Core Features==: Citizens choose their own government; only elected leaders rule; freedom of expression; freedom to protest; and right to form associations."
+          },
+          {
+            "hi": "==प्राचीन भारत व प्रारंभिक आधुनिक चरण==: 6वीं सदी ई०पू० के बुद्धकाल में ==वैशाली के लिच्छवी== (केंद्रीय समिति में ==1707== राजा प्रतिनिधि, बहुमत से निर्णय), कपिलवस्तु के शाक्य, कुशीनारा के मल्ल व मिथिला के विदेह गणराज्य थे। आधुनिक विश्व में ==1789 की फ्रांसीसी क्रांति== (स्वतंत्रता, समानता, भ्रातृत्व), ब्रिटेन की 1688 की गौरवपूर्ण क्रांति तथा अमेरिका की 1776 स्वतंत्रता व 1789 का संविधान प्रमुख पड़ाव रहे।",
+            "en": "==Ancient India & Early Modern Phase==: 6th-century BCE republics included ==Vaishali Lichchhavis== (==1707== representative rajas deciding by majority), Shakyas, Mallas, and Videhas. Modern milestones: ==1789 French Revolution==, Britain's 1688 Glorious Revolution, US independence (1776) & constitution (1789)."
+          },
+          {
+            "hi": "==मताधिकार व उपनिवेशवाद का अंत==: ==न्यूजीलैण्ड (1893)== सार्वभौम वयस्क मताधिकार देने वाला पहला देश था (भारत 1950, दक्षिण अफ्रीका 1994)। 1947 में भारत स्वतंत्र हुआ; ==घाना (गोल्डकोस्ट)== 1957 में ==क्वामे एनक्रूमा== के नेतृत्व में आजाद हुआ (पर 1966 में सैनिक तख्तापलट)। 1991 में सोवियत संघ टूटकर 15 स्वतंत्र गणराज्यों में बंटा।",
+            "en": "==Suffrage & Decolonization==: ==New Zealand (1893)== was first to grant universal adult suffrage (India 1950, S. Africa 1994). India gained freedom in 1947; ==Ghana (Gold Coast)== freed in 1957 under ==Kwame Nkrumah== (1966 military coup). In 1991 the USSR broke into 15 republics."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. पड़ोसी देशों में संघर्ष एवं वैश्विक स्तर पर संयुक्त राष्ट्र",
+          "en": "3. Struggles in Neighbouring Nations & the United Nations"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==नेपाल, पाकिस्तान व म्यांमार==: नेपाल में 1948 पहला संविधान, 1990 बहुदलीय लोकतंत्र, फरवरी 2005 में राजा ज्ञानेन्द्र द्वारा संसद भंग और ==मई 2008== में गणतंत्र (राष्ट्रपति ==डॉ० रामबर्द्धन यादव==, पीएम =='प्रचंड'==)। पाकिस्तान में 1999 में जनरल परवेज मुशर्रफ ने नवाज शरीफ का तख्तापलट किया; 2008 में चुनाव से आसिफ अली जरदारी राष्ट्रपति व युसुफ रजा गिलानी पीएम बने। म्यांमार (बर्मा) में 1962 सैनिक शासन; 1990 चुनाव में आंग सान सूची (NLD) की जीत को फौज ने ठुकराया — उन्हें नोबेल शांति पुरस्कार मिला।",
+            "en": "==Nepal, Pakistan & Myanmar==: Nepal's 1948 constitution, 1990 democracy, King Gyanendra's 2005 dismissal, and ==May 2008== republic (Pres. ==Dr. Ram Baran Yadav==, PM ==Prachanda==). Pakistan's 1999 coup by Gen. Pervez Musharraf; 2008 polls brought Zardari & Gilani. Myanmar's 1962 coup; Aung San Suu Kyi (NLD) won 1990 polls, placed under house arrest, won Nobel Peace Prize."
+          },
+          {
+            "hi": "==संयुक्त राष्ट्र (UN)==: स्थापना ==1945==, सदस्य ==192== (पाठ्यपुस्तक), ==6 मुख्य अंग==: महासभा (सभी को 1-1 वोट), सुरक्षा परिषद (15 सदस्य: 5 स्थायी — अमेरिका, रूस, ब्रिटेन, फ्रांस, चीन को वीटो अधिकार + 10 अस्थायी 2 वर्ष हेतु), आर्थिक-सामाजिक परिषद (54 सदस्य), न्यास परिषद, अंतर्राष्ट्रीय न्यायालय (15 न्यायाधीश) और सचिवालय (न्यूयॉर्क, महासचिव)।",
+            "en": "==United Nations (UN)==: Founded ==1945==, ==192 members== (textbook), ==6 organs==: General Assembly (1 country 1 vote), Security Council (15 members: 5 permanent — USA, Russia, Britain, France, China with Veto + 10 non-permanent for 2 yrs), ECOSOC (54), Trusteeship Council, ICJ (15 judges), and Secretariat (New York, Secretary-General)."
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "प्रमुख शब्द",
+            "en": "Key Term"
+          },
+          {
+            "hi": "अर्थ / परिभाषा",
+            "en": "Meaning / Definition"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "सैनिक तख्तापलट (Military Coup)",
+              "en": "Military Coup"
+            },
+            {
+              "hi": "सेना द्वारा चुनी हुई लोकतांत्रिक सरकार को बलपूर्वक हटाकर सत्ता हथिया लेना (जैसे 1973 में चिली)।",
+              "en": "Forcible overthrow of an elected government by the military (e.g., Chile 1973)."
+            }
+          ],
+          [
+            {
+              "hi": "जनमत संग्रह (Referendum)",
+              "en": "Referendum"
+            },
+            {
+              "hi": "किसी महत्वपूर्ण प्रस्ताव या शासन पर देश के सभी मतदाताओं से सीधे 'हाँ' या 'नहीं' में राय लेना (जैसे चिली 1988)।",
+              "en": "Direct vote by all citizens to accept or reject a key proposal or regime (e.g., Chile 1988)."
+            }
+          ],
+          [
+            {
+              "hi": "सार्वभौमिक वयस्क मताधिकार",
+              "en": "Universal Adult Franchise"
+            },
+            {
+              "hi": "जाति, धर्म, लिंग या संपत्ति के भेदभाव के बिना सभी वयस्क नागरिकों को वोट देने का समान अधिकार।",
+              "en": "Equal right of all adult citizens to vote without discrimination of caste, gender, race, or wealth."
+            }
+          ],
+          [
+            {
+              "hi": "वीटो अधिकार (Veto Power)",
+              "en": "Veto Power"
+            },
+            {
+              "hi": "संयुक्त राष्ट्र सुरक्षा परिषद के 5 स्थायी सदस्यों का निषेधाधिकार, जिससे एक भी स्थायी सदस्य किसी प्रस्ताव को रोक सकता है।",
+              "en": "Special power of the 5 permanent UN Security Council members to block any resolution singly."
+            }
+          ],
+          [
+            {
+              "hi": "सेंसरशिप (Censorship)",
+              "en": "Censorship"
+            },
+            {
+              "hi": "सरकार द्वारा समाचार पत्रों, मीडिया या अभिव्यक्ति पर लगाया गया प्रतिबंध।",
+              "en": "Government control or restriction over press, media, and free expression."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-22-FC-001",
+      "f": {
+        "hi": "चिली में 1970 में कौन राष्ट्रपति चुने गए और किस गठबंधन से?",
+        "en": "Who was elected President of Chile in 1970 and from which coalition?"
+      },
+      "b": {
+        "hi": "सल्वाडोर आयेंदे (सोशलिस्ट पार्टी व 'पॉपुलर यूनिटी' गठबंधन)।",
+        "en": "Salvador Allende (Socialist Party & 'Popular Unity' coalition)."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-002",
+      "f": {
+        "hi": "चिली में सैनिक तख्तापलट कब और किसके नेतृत्व में हुआ?",
+        "en": "When and under whom did the military coup occur in Chile?"
+      },
+      "b": {
+        "hi": "11 सितम्बर 1973 को जनरल अगस्तो पिनोशे के नेतृत्व में (17 वर्षों तक सैनिक शासन रहा)।",
+        "en": "On 11 September 1973 under General Augusto Pinochet (ruled for 17 years)."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-003",
+      "f": {
+        "hi": "चिली में लोकतंत्र कब लौटा और 2006 में कौन राष्ट्रपति बनीं?",
+        "en": "When did democracy return to Chile and who became President in 2006?"
+      },
+      "b": {
+        "hi": "1988 के जनमत संग्रह में पिनोशे की हार से लोकतंत्र लौटा; जनवरी 2006 में मिशेल बैशले राष्ट्रपति बनीं।",
+        "en": "Democracy returned in the 1988 referendum; Michelle Bachelet became President in January 2006."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-004",
+      "f": {
+        "hi": "पोलैण्ड में 1980 में किस दल व नेता का साम्यवादी शासन था?",
+        "en": "Which party and leader ruled Poland in 1980?"
+      },
+      "b": {
+        "hi": "जनरल जारूजेल्स्की के नेतृत्व में 'पोलिश यूनाइटेड वर्कर्स पार्टी'।",
+        "en": "Polish United Workers' Party led by General Jaruzelski."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-005",
+      "f": {
+        "hi": "पोलैण्ड के ग्डांस्क शहर में 14 अगस्त 1980 की हड़ताल का नेतृत्व किसने किया?",
+        "en": "Who led the 14 August 1980 strike at Gdansk in Poland?"
+      },
+      "b": {
+        "hi": "इलेक्ट्रीशियन लेक वालेशा ने (लेनिन जहाज कारखाने में)।",
+        "en": "Electrician Lech Walesa (at Lenin Shipyard)."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-006",
+      "f": {
+        "hi": "किसी साम्यवादी देश में बना पहला स्वतंत्र मजदूर संगठन कौन-सा था?",
+        "en": "Which was the first independent trade union formed in a Communist country?"
+      },
+      "b": {
+        "hi": "सोलिडेरिटी (सोलिडरनोस्क) — 21 सूत्री ग्डांस्क संधि के बाद पोलैण्ड में बना।",
+        "en": "Solidarity (Solidarnosc) — formed in Poland after the 21-point Gdansk Agreement."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-007",
+      "f": {
+        "hi": "लेक वालेशा पोलैण्ड के पहले निर्वाचित राष्ट्रपति कब बने?",
+        "en": "When did Lech Walesa become Poland's first elected President?"
+      },
+      "b": {
+        "hi": "अक्टूबर 1990 में (1989 में सोलिडेरिटी ने सीनेट की 99 सीटें जीती थीं)।",
+        "en": "In October 1990 (Solidarity won 99 Senate seats in 1989)."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-008",
+      "f": {
+        "hi": "प्राचीन भारत के किस गणराज्य की केंद्रीय समिति में 1707 राजा प्रतिनिधि थे?",
+        "en": "Which ancient Indian republic had 1707 representative rajas in its central committee (per textbook)?"
+      },
+      "b": {
+        "hi": "वैशाली के लिच्छवी गणराज्य में (6वीं सदी ई०पू० बुद्धकाल)।",
+        "en": "The Lichchhavi Republic of Vaishali (6th century BCE)."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-009",
+      "f": {
+        "hi": "आधुनिक विश्व में लोकतंत्र की नींव किस क्रांति ने डाली?",
+        "en": "Which revolution laid the foundation of modern democracy?"
+      },
+      "b": {
+        "hi": "1789 ई० की फ्रांसीसी क्रांति ने (स्वतंत्रता, समानता एवं भ्रातृत्व के सिद्धांत)।",
+        "en": "The French Revolution of 1789 (ideals of Liberty, Equality, and Fraternity)."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-010",
+      "f": {
+        "hi": "ब्रिटेन में गौरवपूर्ण क्रांति (Glorious Revolution) कब हुई थी?",
+        "en": "When did the Glorious Revolution occur in Britain?"
+      },
+      "b": {
+        "hi": "1688 ई० में (जिसके बाद राजशाही की शक्तियाँ घटने लगीं)।",
+        "en": "In 1688 (after which royal powers steadily declined)."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-011",
+      "f": {
+        "hi": "विश्व में सबसे पहले सार्वभौमिक वयस्क मताधिकार किस देश ने दिया?",
+        "en": "Which country was the first in the world to grant universal adult suffrage?"
+      },
+      "b": {
+        "hi": "न्यूजीलैण्ड ने 1893 ई० में।",
+        "en": "New Zealand in 1893."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-012",
+      "f": {
+        "hi": "भारत और दक्षिण अफ्रीका में सार्वभौमिक वयस्क मताधिकार कब मिला?",
+        "en": "When did India and South Africa adopt universal adult suffrage?"
+      },
+      "b": {
+        "hi": "भारत: 1950 में; दक्षिण अफ्रीका: 1994 में।",
+        "en": "India: 1950; South Africa: 1994."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-013",
+      "f": {
+        "hi": "घाना का पुराना नाम क्या था और इसके स्वतंत्रता नायक कौन थे?",
+        "en": "What was Ghana's former name and who led its independence?"
+      },
+      "b": {
+        "hi": "पुराना नाम: गोल्डकोस्ट; नायक: क्वामे एनक्रूमा (1957 में आजाद, 1966 में सैनिक तख्तापलट)।",
+        "en": "Former name: Gold Coast; Leader: Kwame Nkrumah (freed 1957, military coup 1966)."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-014",
+      "f": {
+        "hi": "सोवियत संघ का विघटन कब हुआ और कितने गणराज्य स्वतंत्र हुए?",
+        "en": "When did the USSR disintegrate and how many republics became independent?"
+      },
+      "b": {
+        "hi": "1991 में सोवियत संघ के विघटन से 15 गणराज्य स्वतंत्र हुए।",
+        "en": "In 1991, the USSR broke up into 15 independent republics."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-015",
+      "f": {
+        "hi": "नेपाल में मई 2008 में गणतंत्र बनने पर पहले राष्ट्रपति व प्रधानमंत्री कौन बने?",
+        "en": "Who became Nepal's first President and PM when it became a republic in May 2008?"
+      },
+      "b": {
+        "hi": "राष्ट्रपति: डॉ० रामबर्द्धन यादव; प्रधानमंत्री: 'प्रचंड'।",
+        "en": "President: Dr. Ram Baran Yadav; Prime Minister: 'Prachanda'."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-016",
+      "f": {
+        "hi": "पाकिस्तान में 1999 में किस जनरल ने नवाज शरीफ का तख्तापलट किया था?",
+        "en": "Which general overthrew PM Nawaz Sharif in Pakistan in 1999?"
+      },
+      "b": {
+        "hi": "जनरल परवेज मुशर्रफ ने।",
+        "en": "General Pervez Musharraf."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-017",
+      "f": {
+        "hi": "म्यांमार (बर्मा) में लोकतंत्र संघर्ष की प्रमुख नेता और उनके दल का नाम क्या है?",
+        "en": "Who is Myanmar's famous pro-democracy leader and what is her party's name?"
+      },
+      "b": {
+        "hi": "आंग सान सूची (नोबेल शांति पुरस्कार विजेता); दल: नेशनल लीग फॉर डेमोक्रेसी (NLD)।",
+        "en": "Aung San Suu Kyi (Nobel Peace Prize winner); Party: National League for Democracy (NLD)."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-018",
+      "f": {
+        "hi": "संयुक्त राष्ट्र (UN) की स्थापना कब हुई और इसके कितने मुख्य अंग हैं?",
+        "en": "When was the United Nations founded and how many main organs does it have?"
+      },
+      "b": {
+        "hi": "स्थापना: 1945 में; 6 मुख्य अंग हैं (पाठ्यपुस्तक अनुसार 192 सदस्य देश)।",
+        "en": "Founded in 1945; 6 main organs (192 member nations per textbook)."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-019",
+      "f": {
+        "hi": "संयुक्त राष्ट्र सुरक्षा परिषद में कुल कितने सदस्य हैं और 5 स्थायी सदस्य कौन हैं?",
+        "en": "How many members are in the UN Security Council and who are the 5 permanent members?"
+      },
+      "b": {
+        "hi": "कुल 15 सदस्य (5 स्थायी + 10 अस्थायी)। 5 स्थायी (वीटो प्राप्त): अमेरिका, रूस, ब्रिटेन, फ्रांस और चीन।",
+        "en": "15 total (5 permanent + 10 non-permanent). 5 permanent (with Veto): USA, Russia, Britain, France, China."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-020",
+      "f": {
+        "hi": "संयुक्त राष्ट्र सुरक्षा परिषद के 10 अस्थायी सदस्यों का चुनाव कौन और कितने वर्ष के लिए करता है?",
+        "en": "Who elects the 10 non-permanent UNSC members and for what term?"
+      },
+      "b": {
+        "hi": "महासभा द्वारा दो (2) वर्षों के लिए।",
+        "en": "By the General Assembly for a 2-year term."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-021",
+      "f": {
+        "hi": "संयुक्त राष्ट्र का सचिवालय कहाँ स्थित है और इसके मुख्य अधिकारी को क्या कहते हैं?",
+        "en": "Where is the UN Secretariat located and who heads it?"
+      },
+      "b": {
+        "hi": "न्यूयॉर्क (अमेरिका) में; इसके मुख्य प्रशासनिक अधिकारी को महासचिव (Secretary-General) कहते हैं।",
+        "en": "In New York (USA); headed by the Secretary-General."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-022",
+      "f": {
+        "hi": "अंतर्राष्ट्रीय न्यायालय (ICJ) में कुल कितने न्यायाधीश होते हैं?",
+        "en": "How many judges are there in the International Court of Justice (ICJ)?"
+      },
+      "b": {
+        "hi": "कुल 15 न्यायाधीश।",
+        "en": "15 judges."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-023",
+      "f": {
+        "hi": "संयुक्त राष्ट्र की आर्थिक एवं सामाजिक परिषद (ECOSOC) में कितने सदस्य होते हैं?",
+        "en": "How many members are in the UN Economic and Social Council (ECOSOC)?"
+      },
+      "b": {
+        "hi": "54 सदस्य।",
+        "en": "54 members."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-024",
+      "f": {
+        "hi": "संयुक्त राज्य अमेरिका कब स्वतंत्र हुआ और उसका लोकतांत्रिक संविधान कब लागू हुआ?",
+        "en": "When did the USA gain independence and adopt its democratic constitution?"
+      },
+      "b": {
+        "hi": "1776 ई० में स्वतंत्र हुआ और 1789 ई० में लोकतांत्रिक संविधान लागू हुआ।",
+        "en": "Independent in 1776 and democratic constitution adopted in 1789."
+      }
+    },
+    {
+      "id": "B9-SST-22-FC-025",
+      "f": {
+        "hi": "लोकतंत्र के विस्तार में सबसे अधिक मदद किससे मिलती है?",
+        "en": "What helps most in the expansion of democracy?"
+      },
+      "b": {
+        "hi": "लोगों के संघर्ष (People's struggle) से।",
+        "en": "People's struggle."
+      }
+    }
+  ]
+}

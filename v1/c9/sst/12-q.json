@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-12",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "12",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-12-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जाड़े में तमिलनाडु के तटीय भागों में वर्षा का क्या कारण है?",
+        "en": "What causes rainfall in coastal Tamil Nadu during winter?"
+      },
+      "o": [
+        {
+          "hi": "दक्षिण-पश्चिमी मॉनसून",
+          "en": "South-West Monsoon"
+        },
+        {
+          "hi": "उत्तर-पूर्वी मॉनसून",
+          "en": "North-East Monsoon"
+        },
+        {
+          "hi": "शीतोष्ण कटिबंधीय चक्रवात",
+          "en": "Temperate cyclone"
+        },
+        {
+          "hi": "स्थानीय वायु परिसंचरण",
+          "en": "Local wind circulation"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जाड़े में लौटती उत्तर-पूर्वी मॉनसून बंगाल की खाड़ी से नमी लेकर तमिलनाडु के पूर्वी तट पर वर्षा करती है।",
+        "en": "In winter, the retreating North-East Monsoon picks up moisture from the Bay of Bengal and rains over coastal Tamil Nadu."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-002",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "दक्षिण भारत के संदर्भ में कौन-सा तथ्य गलत है?",
+        "en": "Which statement is INCORRECT regarding South India?"
+      },
+      "o": [
+        {
+          "hi": "दैनिक तापांतर कम होता है",
+          "en": "Diurnal temperature range is low"
+        },
+        {
+          "hi": "वार्षिक तापांतर कम होता है",
+          "en": "Annual temperature range is low"
+        },
+        {
+          "hi": "तापांतर वर्ष भर अधिक रहता है",
+          "en": "Temperature range remains high throughout the year"
+        },
+        {
+          "hi": "समुद्र के प्रभाव से सम जलवायु पाई जाती है",
+          "en": "Equable climate due to sea influence"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "समुद्र से घिरे होने के कारण दक्षिण भारत में दैनिक व वार्षिक तापांतर कम रहता है, वर्ष भर अधिक नहीं रहता।",
+        "en": "Surrounded by seas, South India has a low diurnal and annual temperature range, not a high range."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जब सूर्य कर्क रेखा पर सीधा चमकता है, तो उसका क्या प्रभाव होता है?",
+        "en": "What is the effect when the sun shines directly over the Tropic of Cancer?"
+      },
+      "o": [
+        {
+          "hi": "उत्तरी-पश्चिमी भारत में उच्च वायुदाब रहता है",
+          "en": "High pressure in NW India"
+        },
+        {
+          "hi": "उत्तरी-पश्चिमी भारत में निम्न वायुदाब रहता है",
+          "en": "Low pressure develops in NW India"
+        },
+        {
+          "hi": "तापमान एवं वायुदाब में कोई परिवर्तन नहीं होता",
+          "en": "No change in temperature or pressure"
+        },
+        {
+          "hi": "उत्तरी-पश्चिमी भारत से मॉनसून लौटने लगता है",
+          "en": "Monsoon starts retreating from NW India"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गर्मी में सूर्य कर्क रेखा पर सीधा चमकने से उत्तर-पश्चिमी भारत अत्यधिक गर्म होकर निम्न वायुदाब का क्षेत्र बन जाता है।",
+        "en": "Direct sun over the Tropic of Cancer intensely heats NW India, creating a deep low-pressure zone."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विश्व में सबसे अधिक वर्षा किस स्थान पर होती है?",
+        "en": "Which place receives the highest rainfall in the world?"
+      },
+      "o": [
+        {
+          "hi": "सिलचर",
+          "en": "Silchar"
+        },
+        {
+          "hi": "चेरापूँजी",
+          "en": "Cherrapunji"
+        },
+        {
+          "hi": "मौसिमराम",
+          "en": "Mawsynram"
+        },
+        {
+          "hi": "गुवाहाटी",
+          "en": "Guwahati"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "मेघालय की खासी पहाड़ियों में स्थित मौसिमराम (1,180–1,187 सेमी) में विश्व की सर्वाधिक वर्षा होती है।",
+        "en": "Mawsynram in the Khasi hills of Meghalaya receives the world's highest rainfall (1,180–1,187 cm)."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मई महीने में पश्चिम बंगाल में चलने वाली धूल भरी आँधी को क्या कहते हैं?",
+        "en": "What is the dust storm blowing in West Bengal during May called?"
+      },
+      "o": [
+        {
+          "hi": "लू",
+          "en": "Loo"
+        },
+        {
+          "hi": "व्यापारिक पवन",
+          "en": "Trade wind"
+        },
+        {
+          "hi": "काल बैशाखी",
+          "en": "Kaal Baisakhi"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "मई में पश्चिम बंगाल में चलने वाली धूल भरी आँधी व वर्षा को 'काल बैशाखी' या 'नॉर्वेस्टर' कहते हैं।",
+        "en": "Dust storms with rain in West Bengal during May are called Kaal Baisakhi or Nor'westers."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में दक्षिण-पश्चिम मॉनसून का आगमन कब से होता है?",
+        "en": "When does the South-West Monsoon arrive in India?"
+      },
+      "o": [
+        {
+          "hi": "1 मई से",
+          "en": "1 May"
+        },
+        {
+          "hi": "1 जून से",
+          "en": "1 June"
+        },
+        {
+          "hi": "1 जुलाई से",
+          "en": "1 July"
+        },
+        {
+          "hi": "1 अगस्त से",
+          "en": "1 August"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दक्षिण-पश्चिम मॉनसून 1 जून को केरल तट पर पहुँचता है।",
+        "en": "The South-West Monsoon reaches the Kerala coast on 1 June."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जाड़े में सबसे ज्यादा ठंडा कहाँ पड़ता है?",
+        "en": "Which of the following is the coldest in winter?"
+      },
+      "o": [
+        {
+          "hi": "गुलमर्ग",
+          "en": "Gulmarg"
+        },
+        {
+          "hi": "पहलगाँव",
+          "en": "Pahalgam"
+        },
+        {
+          "hi": "खिलनमर्ग",
+          "en": "Khilanmarg"
+        },
+        {
+          "hi": "जम्मू",
+          "en": "Jammu"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "दिए गए विकल्पों में ऊँचे पर्वतीय क्षेत्र गुलमर्ग में जाड़े में सर्वाधिक ठंड पड़ती है।",
+        "en": "Among the given options, high-altitude Gulmarg experiences the severest winter cold."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "उत्तर-पश्चिमी भारत में शीतकालीन वर्षा का क्या कारण है?",
+        "en": "What causes winter rainfall in north-western India?"
+      },
+      "o": [
+        {
+          "hi": "उत्तर-पूर्वी मॉनसून",
+          "en": "North-East Monsoon"
+        },
+        {
+          "hi": "दक्षिण-पश्चिमी मॉनसून",
+          "en": "South-West Monsoon"
+        },
+        {
+          "hi": "पश्चिमी विक्षोभ",
+          "en": "Western Disturbances"
+        },
+        {
+          "hi": "उष्णकटिबंधीय चक्रवात",
+          "en": "Tropical cyclone"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भूमध्य सागर से आने वाले पश्चिमी विक्षोभ के कारण उत्तर-पश्चिमी भारत में शीतकालीन वर्षा (3–6 सेमी) होती है।",
+        "en": "Western disturbances from the Mediterranean cause winter rainfall (3–6 cm) in NW India."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कितने वर्षों से अधिक की मौसमी दशाओं के औसत को 'जलवायु' कहते हैं?",
+        "en": "The average weather conditions over more than how many years is called 'climate'?"
+      },
+      "o": [
+        {
+          "hi": "5 वर्ष",
+          "en": "5 years"
+        },
+        {
+          "hi": "10 वर्ष",
+          "en": "10 years"
+        },
+        {
+          "hi": "30 वर्ष",
+          "en": "30 years"
+        },
+        {
+          "hi": "100 वर्ष",
+          "en": "100 years"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "किसी विस्तृत क्षेत्र में 30 वर्षों से अधिक की वायुमंडलीय दशाओं के औसत को जलवायु कहते हैं।",
+        "en": "Climate is the average of atmospheric conditions over more than 30 years."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'मॉनसून' शब्द की उत्पत्ति किस भाषा के 'मौसिम' शब्द से हुई है?",
+        "en": "The word 'Monsoon' originated from the word 'mausim' of which language?"
+      },
+      "o": [
+        {
+          "hi": "फारसी",
+          "en": "Persian"
+        },
+        {
+          "hi": "अरबी",
+          "en": "Arabic"
+        },
+        {
+          "hi": "लैटिन",
+          "en": "Latin"
+        },
+        {
+          "hi": "ग्रीक",
+          "en": "Greek"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मॉनसून की उत्पत्ति अरबी शब्द 'मौसिम' से हुई है जिसका अर्थ मौसम या ऋतु होता है।",
+        "en": "Monsoon is derived from the Arabic word 'mausim', meaning season or weather."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-011",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "दिसंबर की रात में कारगिल का तापमान लगभग कितने डिग्री तक गिर जाता है?",
+        "en": "To approximately what temperature does Kargil drop on December nights?"
+      },
+      "o": [
+        {
+          "hi": "-10°C",
+          "en": "-10°C"
+        },
+        {
+          "hi": "-20°C",
+          "en": "-20°C"
+        },
+        {
+          "hi": "-40°C",
+          "en": "-40°C"
+        },
+        {
+          "hi": "0°C",
+          "en": "0°C"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "दिसंबर की रात में कारगिल जैसे स्थानों में तापमान -40°C तक गिर जाता है।",
+        "en": "On December nights, temperatures in places like Kargil drop as low as -40°C."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-012",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "राजस्थान के किस जिले में वार्षिक वर्षा 12 सेमी से भी कम होती है?",
+        "en": "In which district of Rajasthan is annual rainfall less than 12 cm?"
+      },
+      "o": [
+        {
+          "hi": "जयपुर",
+          "en": "Jaipur"
+        },
+        {
+          "hi": "जैसलमेर",
+          "en": "Jaisalmer"
+        },
+        {
+          "hi": "उदयपुर",
+          "en": "Udaipur"
+        },
+        {
+          "hi": "अजमेर",
+          "en": "Ajmer"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पश्चिमी राजस्थान के जैसलमेर में वार्षिक वर्षा 12 सेमी से अधिक नहीं होती।",
+        "en": "Jaisalmer in western Rajasthan receives less than 12 cm of annual rainfall."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में कर्क रेखा (23.5° उ.) के उत्तर और दक्षिण में क्रमशः कैसी जलवायु पाई जाती है?",
+        "en": "What climates lie north and south of the Tropic of Cancer (23.5°N) in India?"
+      },
+      "o": [
+        {
+          "hi": "उष्ण और उपोष्ण",
+          "en": "Tropical and Subtropical"
+        },
+        {
+          "hi": "उपोष्ण और उष्ण कटिबंधीय",
+          "en": "Subtropical and Tropical"
+        },
+        {
+          "hi": "ध्रुवीय और शीतोष्ण",
+          "en": "Polar and Temperate"
+        },
+        {
+          "hi": "मरुस्थलीय और टुंड्रा",
+          "en": "Desert and Tundra"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कर्क रेखा के उत्तर में उपोष्ण तथा दक्षिण में उष्ण कटिबंधीय जलवायु पाई जाती है।",
+        "en": "North of the Tropic of Cancer lies the Subtropical zone and south lies the Tropical zone."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-014",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ऊँचाई बढ़ने के साथ तापमान पर क्या प्रभाव पड़ता है?",
+        "en": "What happens to temperature as altitude increases?"
+      },
+      "o": [
+        {
+          "hi": "बढ़ता है",
+          "en": "Increases"
+        },
+        {
+          "hi": "घटता जाता है",
+          "en": "Decreases"
+        },
+        {
+          "hi": "समान रहता है",
+          "en": "Remains constant"
+        },
+        {
+          "hi": "पहले बढ़ता फिर घटता है",
+          "en": "Rises then falls"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ऊँचाई बढ़ने के साथ तापमान घटता जाता है; इसलिए निम्न अक्षांश में होकर भी ऊटी (तमिलनाडु) ठंडा रहता है।",
+        "en": "Temperature drops with altitude, which is why Ooty (Tamil Nadu) stays cool despite its low latitude."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-015",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पर्वत का पवन-विमुख ढाल जहाँ बहुत कम वर्षा होती है, क्या कहलाता है?",
+        "en": "The leeward slope of a mountain that receives very little rainfall is called—"
+      },
+      "o": [
+        {
+          "hi": "पवन अभिमुख ढाल",
+          "en": "Windward slope"
+        },
+        {
+          "hi": "वृष्टि छाया प्रदेश",
+          "en": "Rain-shadow region"
+        },
+        {
+          "hi": "डेल्टा प्रदेश",
+          "en": "Delta region"
+        },
+        {
+          "hi": "तराई प्रदेश",
+          "en": "Terai region"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पश्चिमी घाट का पूर्वी ढाल वृष्टि छाया प्रदेश में पड़ता है, इसलिए वहाँ कम वर्षा होती है।",
+        "en": "The eastern slope of the Western Ghats lies in the rain-shadow region and gets little rain."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-016",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "किस नियम के कारण दक्षिणी गोलार्ध की पवनें विषुवत् रेखा पार कर दाहिनी ओर मुड़ जाती हैं?",
+        "en": "Due to which law do Southern Hemisphere winds deflect right after crossing the equator?"
+      },
+      "o": [
+        {
+          "hi": "न्यूटन का नियम",
+          "en": "Newton's Law"
+        },
+        {
+          "hi": "फेरल का नियम (कोरिआलिस बल)",
+          "en": "Ferrel's Law (Coriolis force)"
+        },
+        {
+          "hi": "बॉयल्स का नियम",
+          "en": "Boyle's Law"
+        },
+        {
+          "hi": "ओम का नियम",
+          "en": "Ohm's Law"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "विषुवत् रेखा पार करने के बाद फेरल के नियम (कोरिआलिस बल) से पवनें दाहिनी ओर मुड़कर दक्षिण-पश्चिम मॉनसून बनती हैं।",
+        "en": "Under Ferrel's Law (Coriolis force), winds deflect right after crossing the equator to become the SW Monsoon."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-017",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "उपोष्ण कटिबंधीय पश्चिमी जेट धाराएँ किन अक्षांशों के बीच चलती हैं?",
+        "en": "Between which latitudes do Subtropical Westerly Jet Streams blow?"
+      },
+      "o": [
+        {
+          "hi": "10° से 15° उ.",
+          "en": "10°–15°N"
+        },
+        {
+          "hi": "27° से 30° उ.",
+          "en": "27°–30°N"
+        },
+        {
+          "hi": "45° से 60° उ.",
+          "en": "45°–60°N"
+        },
+        {
+          "hi": "0° से 10° उ.",
+          "en": "0°–10°N"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पश्चिमी जेट धाराएँ लगभग 27° से 30° उत्तरी अक्षांशों के बीच ऊपरी वायुमंडल में चलती हैं।",
+        "en": "Westerly Jet Streams blow in the upper atmosphere around 27°–30°N latitudes."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ग्रीष्म ऋतु (अप्रैल–अगस्त) में पूर्वी जेट धारा दक्षिण भारत के ऊपर किस अक्षांश के आसपास बहती है?",
+        "en": "Around which latitude does the Easterly Jet Stream blow over South India in summer?"
+      },
+      "o": [
+        {
+          "hi": "14° उत्तरी अक्षांश",
+          "en": "14°N latitude"
+        },
+        {
+          "hi": "27° उत्तरी अक्षांश",
+          "en": "27°N latitude"
+        },
+        {
+          "hi": "37° उत्तरी अक्षांश",
+          "en": "37°N latitude"
+        },
+        {
+          "hi": "5° उत्तरी अक्षांश",
+          "en": "5°N latitude"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "उष्ण कटिबंधीय पूर्वी जेट धारा गर्मी (अप्रैल–अगस्त) में लगभग 14° उत्तरी अक्षांश पर बहती है।",
+        "en": "The Tropical Easterly Jet Stream flows around 14°N latitude from April to August."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'एल निनो' किस भाषा का शब्द है और इसका अर्थ क्या है?",
+        "en": "From which language does 'El Nino' come and what does it mean?"
+      },
+      "o": [
+        {
+          "hi": "अरबी — ऋतु",
+          "en": "Arabic — season"
+        },
+        {
+          "hi": "स्पेनिश — शिशु (Child)",
+          "en": "Spanish — Child"
+        },
+        {
+          "hi": "फ्रेंच — पवन",
+          "en": "French — wind"
+        },
+        {
+          "hi": "लैटिन — सागर",
+          "en": "Latin — sea"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एल निनो स्पेनिश शब्द है जिसका अर्थ शिशु (Child) होता है; यह पेरू व इक्वेडोर तट की गर्म जलधारा है।",
+        "en": "El Nino is a Spanish term meaning 'Child', referring to a warm current off Peru and Ecuador."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत में 1987 का भीषण सूखा मौसम वैज्ञानिकों के अनुसार किसके कारण पड़ा था?",
+        "en": "According to meteorologists, what caused India's severe 1987 drought?"
+      },
+      "o": [
+        {
+          "hi": "ला निना",
+          "en": "La Nina"
+        },
+        {
+          "hi": "एल निनो",
+          "en": "El Nino"
+        },
+        {
+          "hi": "पश्चिमी विक्षोभ",
+          "en": "Western disturbance"
+        },
+        {
+          "hi": "काल बैशाखी",
+          "en": "Kaal Baisakhi"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पेरू तट पर एल निनो गर्म जलधारा के प्रभाव से 1987 में भारत में सूखा पड़ा था।",
+        "en": "The 1987 drought in India was caused by the warm El Nino ocean current."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पेरू तट पर उत्पन्न होने वाली किस ठंडी जलधारा से भारत में सामान्य से अधिक वर्षा व बाढ़ आती है?",
+        "en": "Which cold current off the Peru coast brings above-normal rain and floods to India?"
+      },
+      "o": [
+        {
+          "hi": "एल निनो",
+          "en": "El Nino"
+        },
+        {
+          "hi": "ला निना",
+          "en": "La Nina"
+        },
+        {
+          "hi": "गल्फ स्ट्रीम",
+          "en": "Gulf Stream"
+        },
+        {
+          "hi": "क्यूरोशियो",
+          "en": "Kuroshio"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ला निना ठंडी जलधारा दक्षिण-पश्चिम मॉनसून में जलवाष्प बढ़ा देती है, जिससे भारत में अधिक वर्षा व बाढ़ आती है।",
+        "en": "La Nina increases moisture in the SW Monsoon, leading to heavy rain and floods in India."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत में हवाओं की दिशा 6 माह किस ओर और 6 माह किस ओर रहती है?",
+        "en": "For 6 months each, from which directions do monsoon winds blow in India?"
+      },
+      "o": [
+        {
+          "hi": "6 माह द.-प. और 6 माह उ.-पू.",
+          "en": "6 months SW and 6 months NE"
+        },
+        {
+          "hi": "6 माह पूर्व और 6 माह पश्चिम",
+          "en": "6 months East and 6 months West"
+        },
+        {
+          "hi": "6 माह उत्तर और 6 माह दक्षिण",
+          "en": "6 months North and 6 months South"
+        },
+        {
+          "hi": "साल भर पश्चिम",
+          "en": "West all year"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भारत में हवाएँ 6 माह दक्षिण-पश्चिम (मॉनसून) और 6 माह उत्तर-पूर्व दिशा से चलती हैं।",
+        "en": "Winds blow from the South-West for 6 months and North-East for 6 months in India."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "दक्षिण-पश्चिम मॉनसून मुंबई और कोलकाता कब तक पहुँच जाता है?",
+        "en": "By when does the SW Monsoon reach Mumbai and Kolkata?"
+      },
+      "o": [
+        {
+          "hi": "1 जून",
+          "en": "1 June"
+        },
+        {
+          "hi": "13 से 15 जून",
+          "en": "13 to 15 June"
+        },
+        {
+          "hi": "1 जुलाई",
+          "en": "1 July"
+        },
+        {
+          "hi": "15 अगस्त",
+          "en": "15 August"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 जून को केरल पहुँचने के बाद 13 से 15 जून तक मॉनसून मुंबई एवं कोलकाता तथा मध्य जुलाई तक पूरे भारत में पहुँच जाता है।",
+        "en": "After Kerala on 1 June, the monsoon reaches Mumbai and Kolkata by 13–15 June and all India by mid-July."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "लौटता हुआ मॉनसून कब तक पूरे भारत को छोड़ देता है?",
+        "en": "By when does the retreating monsoon completely leave India?"
+      },
+      "o": [
+        {
+          "hi": "15 सितंबर",
+          "en": "15 September"
+        },
+        {
+          "hi": "10 अक्टूबर",
+          "en": "10 October"
+        },
+        {
+          "hi": "15 नवंबर",
+          "en": "15 November"
+        },
+        {
+          "hi": "25 दिसंबर",
+          "en": "25 December"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "लौटता मॉनसून 10 अक्टूबर तक उत्तरी भारत और 15 नवंबर तक पूरे भारत को छोड़ देता है।",
+        "en": "Retreating monsoon leaves North India by 10 October and all of India by 15 November."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "समुद्र से दूरी बढ़ने पर वर्षा की मात्रा पर क्या प्रभाव पड़ता है?",
+        "en": "How does increasing distance from the sea affect rainfall?"
+      },
+      "o": [
+        {
+          "hi": "बढ़ती है",
+          "en": "Increases"
+        },
+        {
+          "hi": "घटती है",
+          "en": "Decreases"
+        },
+        {
+          "hi": "कोई असर नहीं",
+          "en": "No effect"
+        },
+        {
+          "hi": "दोगुनी हो जाती है",
+          "en": "Doubles"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "समुद्र से दूरी बढ़ने पर नमी घटती है, अतः कोलकाता (162.5 सेमी) से पटना (135), इलाहाबाद (100) व दिल्ली (67) की ओर वर्षा घटती है।",
+        "en": "Moisture depletes inland, so rainfall drops from Kolkata (162.5 cm) to Patna (135), Allahabad (100), and Delhi (67)."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार पटना में औसत वार्षिक वर्षा कितनी होती है?",
+        "en": "According to the textbook, what is Patna's average annual rainfall?"
+      },
+      "o": [
+        {
+          "hi": "67 सेमी",
+          "en": "67 cm"
+        },
+        {
+          "hi": "100 सेमी",
+          "en": "100 cm"
+        },
+        {
+          "hi": "135 सेमी",
+          "en": "135 cm"
+        },
+        {
+          "hi": "162.5 सेमी",
+          "en": "162.5 cm"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "वार्षिक वर्षा: कोलकाता 162.5 सेमी, पटना 135 सेमी, इलाहाबाद 100 सेमी और दिल्ली 67 सेमी।",
+        "en": "Annual rainfall: Kolkata 162.5 cm, Patna 135 cm, Allahabad 100 cm, and Delhi 67 cm."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में वर्षा का असमान वितरण औसत कितने से कितने सेमी के बीच पाया जाता है?",
+        "en": "Between what limits does India's uneven annual rainfall range?"
+      },
+      "o": [
+        {
+          "hi": "50 से 200 सेमी",
+          "en": "50 to 200 cm"
+        },
+        {
+          "hi": "12 सेमी से 1,180 सेमी",
+          "en": "12 cm to 1,180 cm"
+        },
+        {
+          "hi": "100 से 500 सेमी",
+          "en": "100 to 500 cm"
+        },
+        {
+          "hi": "0 से 100 सेमी",
+          "en": "0 to 100 cm"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत में मॉनसूनी वर्षा का वितरण 12 सेमी (जैसलमेर) से 1,180 सेमी (मौसिमराम) के बीच पाया जाता है।",
+        "en": "India's annual rainfall varies sharply from 12 cm (Jaisalmer) to 1,180 cm (Mawsynram)."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ग्रीष्मकालीन वर्षा किस फसल के लिए और शीतकालीन वर्षा किस फसल के लिए विशेष उपयोगी है?",
+        "en": "Summer rainfall and winter rainfall are especially beneficial for which crops respectively?"
+      },
+      "o": [
+        {
+          "hi": "रबी और खरीफ",
+          "en": "Rabi and Kharif"
+        },
+        {
+          "hi": "खरीफ और रबी",
+          "en": "Kharif and Rabi"
+        },
+        {
+          "hi": "केवल चाय",
+          "en": "Only tea"
+        },
+        {
+          "hi": "केवल कपास",
+          "en": "Only cotton"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ग्रीष्मकालीन मॉनसून खरीफ फसलों (धान आदि) को तथा शीतकालीन वर्षा रबी फसलों (गेहूँ आदि) को लाभ पहुँचाती है।",
+        "en": "Summer monsoon benefits Kharif crops, while winter rain benefits Rabi crops."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारतीय परंपरा में कुल कितनी ऋतुएँ मानी जाती हैं, जबकि मौसम विभाग ने मुख्यतः कितनी ऋतुएँ मानी हैं?",
+        "en": "How many traditional seasons exist in India vs. main seasons recognized by the Met Department?"
+      },
+      "o": [
+        {
+          "hi": "4 और 2",
+          "en": "4 and 2"
+        },
+        {
+          "hi": "6 और 4",
+          "en": "6 and 4"
+        },
+        {
+          "hi": "8 और 4",
+          "en": "8 and 4"
+        },
+        {
+          "hi": "3 और 6",
+          "en": "3 and 6"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "परंपरागत रूप से 6 ऋतुएँ (वसंत, ग्रीष्म, वर्षा, शरद, हेमंत, शिशिर) और मौसम विभाग के अनुसार 4 मुख्य ऋतुएँ हैं।",
+        "en": "Traditionally there are 6 seasons, while the Meteorological Department recognizes 4 main seasons."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जनवरी महीने में पटना का औसत तापमान लगभग कितना रहता है?",
+        "en": "What is the approximate average temperature of Patna in January?"
+      },
+      "o": [
+        {
+          "hi": "25°C",
+          "en": "25°C"
+        },
+        {
+          "hi": "20°C",
+          "en": "20°C"
+        },
+        {
+          "hi": "17°C",
+          "en": "17°C"
+        },
+        {
+          "hi": "10°C",
+          "en": "10°C"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "जनवरी में चेन्नई 25°C, कोलकाता 20°C, पटना 17°C तथा दिल्ली 14°C के आसपास रहता है।",
+        "en": "In January, average temperatures are Chennai 25°C, Kolkata 20°C, Patna 17°C, and Delhi 14°C."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "उत्तर-पश्चिम भारत में शीत ऋतु की चक्रवाती वर्षा (पश्चिमी विक्षोभ) कहाँ से चलकर भारत पहुँचती है?",
+        "en": "From where do winter cyclonic rains (western disturbances) travel to reach NW India?"
+      },
+      "o": [
+        {
+          "hi": "प्रशांत महासागर",
+          "en": "Pacific Ocean"
+        },
+        {
+          "hi": "पूर्वी भूमध्य सागर (इराक, ईरान, पाकिस्तान होकर)",
+          "en": "Eastern Mediterranean (via Iraq, Iran, Pakistan)"
+        },
+        {
+          "hi": "अटलांटिक महासागर",
+          "en": "Atlantic Ocean"
+        },
+        {
+          "hi": "हिन्द महासागर",
+          "en": "Indian Ocean"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पश्चिमी विक्षोभ दिसंबर से मार्च तक पूर्वी भूमध्य सागर से इराक, ईरान और पाकिस्तान होते हुए भारत पहुँचते हैं।",
+        "en": "Western disturbances originate in the eastern Mediterranean and travel via Iraq, Iran, and Pakistan."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-032",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "तिरुवनंतपुरम और दिल्ली का वार्षिक तापांतर क्रमशः कितना है?",
+        "en": "What is the annual range of temperature in Thiruvananthapuram and Delhi respectively?"
+      },
+      "o": [
+        {
+          "hi": "30°C और 2.8°C",
+          "en": "30°C and 2.8°C"
+        },
+        {
+          "hi": "2.8°C और 30°C",
+          "en": "2.8°C and 30°C"
+        },
+        {
+          "hi": "15°C और 15°C",
+          "en": "15°C and 15°C"
+        },
+        {
+          "hi": "5°C और 10°C",
+          "en": "5°C and 10°C"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तटीय तिरुवनंतपुरम में वार्षिक तापांतर केवल 2.8°C है, जबकि आंतरिक दिल्ली में 30°C है।",
+        "en": "Coastal Thiruvananthapuram has a tiny 2.8°C annual range vs. 30°C in inland Delhi."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ग्रीष्म ऋतु में उत्तर भारत में चलने वाली गर्म एवं शुष्क पछुआ हवा क्या कहलाती है?",
+        "en": "What is the hot, dry westerly wind blowing in North India during summer called?"
+      },
+      "o": [
+        {
+          "hi": "काल बैशाखी",
+          "en": "Kaal Baisakhi"
+        },
+        {
+          "hi": "लू (Loo)",
+          "en": "Loo"
+        },
+        {
+          "hi": "व्यापारिक पवन",
+          "en": "Trade wind"
+        },
+        {
+          "hi": "समुद्री समीर",
+          "en": "Sea breeze"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ग्रीष्म ऋतु में उत्तर भारत में चलने वाली गर्म एवं शुष्क पछुआ हवा को 'लू' कहते हैं।",
+        "en": "The hot, dry westerly summer wind of North India is known as 'Loo'."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पश्चिम बंगाल में चलने वाली 'काल बैशाखी' (नॉर्वेस्टर) वर्षा से किस फसल को काफी लाभ मिलता है?",
+        "en": "Which crop benefits significantly from 'Kaal Baisakhi' (Nor'wester) rains in West Bengal?"
+      },
+      "o": [
+        {
+          "hi": "गेहूँ",
+          "en": "Wheat"
+        },
+        {
+          "hi": "चाय (Tea)",
+          "en": "Tea"
+        },
+        {
+          "hi": "सरसों",
+          "en": "Mustard"
+        },
+        {
+          "hi": "चना",
+          "en": "Gram"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पश्चिम बंगाल में शाम के समय आने वाली काल बैशाखी वर्षा से चाय की फसल को काफी लाभ मिलता है।",
+        "en": "Evening showers from Kaal Baisakhi in West Bengal are very beneficial for tea crops."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "'आम की बौछार' (Mango Shower) किस राज्य से संबंधित है?",
+        "en": "'Mango Shower' is associated with which Indian state?"
+      },
+      "o": [
+        {
+          "hi": "पंजाब",
+          "en": "Punjab"
+        },
+        {
+          "hi": "कर्नाटक",
+          "en": "Karnataka"
+        },
+        {
+          "hi": "जम्मू-कश्मीर",
+          "en": "Jammu & Kashmir"
+        },
+        {
+          "hi": "राजस्थान",
+          "en": "Rajasthan"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ग्रीष्मकालीन पूर्व-मॉनसूनी आँधी-वर्षा को कर्नाटक में 'आम की बौछार' कहा जाता है।",
+        "en": "Pre-monsoon summer storms in Karnataka are termed 'Mango Showers'."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जून के प्रारंभ में गर्जन-तर्जन के साथ अचानक भारी मॉनसूनी वर्षा शुरू होना क्या कहलाता है?",
+        "en": "The sudden onset of heavy monsoon rains with thunder and lightning in early June is called—"
+      },
+      "o": [
+        {
+          "hi": "मॉनसून का निवर्तन",
+          "en": "Retreat of monsoon"
+        },
+        {
+          "hi": "मॉनसून का फटना (Monsoon Burst)",
+          "en": "Monsoon Burst"
+        },
+        {
+          "hi": "वृष्टि छाया",
+          "en": "Rain shadow"
+        },
+        {
+          "hi": "पश्चिमी विक्षोभ",
+          "en": "Western disturbance"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जून में गर्जन-तर्जन के साथ अचानक भारी मॉनसूनी वर्षा का प्रारंभ 'मॉनसून का फटना' (Monsoon Burst) कहलाता है।",
+        "en": "The abrupt onset of heavy thunderous monsoon showers in early June is called 'Monsoon Burst'."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बंगाल की खाड़ी की मॉनसून शाखा मेघालय की किन तीन पहाड़ियों से टकराकर सर्वाधिक वर्षा करती है?",
+        "en": "Against which three hills of Meghalaya does the Bay of Bengal branch strike to cause heaviest rain?"
+      },
+      "o": [
+        {
+          "hi": "अरावली, विंध्याचल, सतपुड़ा",
+          "en": "Aravalli, Vindhya, Satpura"
+        },
+        {
+          "hi": "गारो, खासी और जयंतिया",
+          "en": "Garo, Khasi, and Jaintia"
+        },
+        {
+          "hi": "नीलगिरी, अन्नामलाई, पलनी",
+          "en": "Nilgiri, Anaimalai, Palani"
+        },
+        {
+          "hi": "शिवालिक, पीरपंजाल, काराकोरम",
+          "en": "Shiwalik, Pir Panjal, Karakoram"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बंगाल की खाड़ी शाखा गारो, खासी व जयंतिया पहाड़ियों से टकराकर मेघालय (मौसिमराम व चेरापूँजी) में भारी वर्षा करती है।",
+        "en": "The Bay of Bengal branch strikes the Garo, Khasi, and Jaintia hills, causing record rain at Mawsynram and Cherrapunji."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-038",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में अधिकतर वर्षा (लगभग 85%) किस मॉनसून से होती है?",
+        "en": "Most of India's rainfall (~85%) comes from which monsoon?"
+      },
+      "o": [
+        {
+          "hi": "उत्तर-पूर्वी मॉनसून",
+          "en": "North-East Monsoon"
+        },
+        {
+          "hi": "दक्षिण-पश्चिमी मॉनसून",
+          "en": "South-West Monsoon"
+        },
+        {
+          "hi": "पश्चिमी विक्षोभ",
+          "en": "Western Disturbances"
+        },
+        {
+          "hi": "स्थानीय चक्रवात",
+          "en": "Local cyclones"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत में लगभग 85% वर्षा दक्षिण-पश्चिम मॉनसून (जून–सितंबर) से होती है।",
+        "en": "About 85% of India's annual rainfall is brought by the South-West Monsoon (June–September)."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "राजस्थान का पश्चिमी भाग मरुस्थल क्यों बन गया है?",
+        "en": "Why has western Rajasthan become a desert?"
+      },
+      "o": [
+        {
+          "hi": "हिमालय के कारण",
+          "en": "Because of Himalayas"
+        },
+        {
+          "hi": "अरावली पर्वत अरब सागर शाखा के समानांतर है और बंगाल की खाड़ी शाखा वहाँ तक सूख जाती है",
+          "en": "Aravallis lie parallel to Arabian Sea branch and Bay of Bengal branch dries up"
+        },
+        {
+          "hi": "बहुत अधिक ठंड के कारण",
+          "en": "Due to extreme cold"
+        },
+        {
+          "hi": "अधिक वनों के कारण",
+          "en": "Due to dense forests"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अरावली पर्वत अरब सागर की मॉनसून हवाओं के समानांतर पड़ने से उन्हें रोक नहीं पाता और बंगाल की खाड़ी शाखा वहाँ तक सूख जाती है।",
+        "en": "The Aravalli range runs parallel to Arabian Sea monsoon winds without blocking them, while the Bay of Bengal branch loses its moisture."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "केरल के तट पर स्थानीय जनजाति (मोपला) जाड़े में भी हल्के वस्त्र क्यों पहनती है?",
+        "en": "Why do people on the Kerala coast wear light clothes even in December?"
+      },
+      "o": [
+        {
+          "hi": "वहाँ समुद्र के प्रभाव व विषुवत् निकटता से जाड़े में भी तापमान 25–30°C रहता है",
+          "en": "Due to sea influence and proximity to equator, winter temperatures stay 25–30°C"
+        },
+        {
+          "hi": "वहाँ बर्फबारी होती है",
+          "en": "It snows there"
+        },
+        {
+          "hi": "वहाँ ऊन नहीं मिलता",
+          "en": "Wool is unavailable"
+        },
+        {
+          "hi": "वहाँ हमेशा लू चलती है",
+          "en": "Loo blows all year"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "विषुवत् रेखा व समुद्र के निकट होने के कारण केरल में दिसंबर में भी मौसम गर्म व सम रहता है।",
+        "en": "Nearness to the equator and sea keeps Kerala warm and equable even in December."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "उत्तरी भारत में वर्षा की मात्रा किस दिशा से किस दिशा की ओर घटती जाती है?",
+        "en": "In North India, rainfall decreases in which direction?"
+      },
+      "o": [
+        {
+          "hi": "पश्चिम से पूर्व",
+          "en": "West to East"
+        },
+        {
+          "hi": "पूर्व से पश्चिम",
+          "en": "East to West"
+        },
+        {
+          "hi": "दक्षिण से उत्तर",
+          "en": "South to North"
+        },
+        {
+          "hi": "उत्तर से दक्षिण",
+          "en": "North to South"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बंगाल की खाड़ी से आने वाली मॉनसूनी हवाएँ पूर्व से पश्चिम बढ़ते हुए नमी खोती जाती हैं, अतः वर्षा पूर्व से पश्चिम घटती है।",
+        "en": "Bay of Bengal monsoon winds lose moisture moving inland, so rainfall decreases from east to west."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-042",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "तमिलनाडु के पूर्वी तट पर जनवरी-फरवरी की उत्तर-पूर्वी मॉनसून वर्षा किस फसल की खेती में सहायक है?",
+        "en": "Winter rain from the NE Monsoon along Tamil Nadu's coast helps cultivate which crop?"
+      },
+      "o": [
+        {
+          "hi": "गेहूँ",
+          "en": "Wheat"
+        },
+        {
+          "hi": "चावल (धान)",
+          "en": "Rice (Paddy)"
+        },
+        {
+          "hi": "सेब",
+          "en": "Apple"
+        },
+        {
+          "hi": "जौ",
+          "en": "Barley"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तमिलनाडु के दक्षिणी-पूर्वी तट पर उत्तर-पूर्वी मॉनसून की शीतकालीन वर्षा से चावल की कृषि होती है।",
+        "en": "Winter NE monsoon rains along Tamil Nadu's coast support rice cultivation."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "असम में भारी वर्षा के कारण किस नदी में भयंकर बाढ़ आती है?",
+        "en": "Heavy monsoon rains in Assam cause severe floods in which river?"
+      },
+      "o": [
+        {
+          "hi": "नर्मदा",
+          "en": "Narmada"
+        },
+        {
+          "hi": "ब्रह्मपुत्र",
+          "en": "Brahmaputra"
+        },
+        {
+          "hi": "लूनी",
+          "en": "Luni"
+        },
+        {
+          "hi": "कावेरी",
+          "en": "Kaveri"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जून में असम में भारी वर्षा से ब्रह्मपुत्र नदी में भयंकर बाढ़ आती है।",
+        "en": "Heavy rains in Assam cause severe flooding in the Brahmaputra River."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "हिमालय पर्वत भारत की जलवायु को किस प्रकार प्रभावित करता है?",
+        "en": "How do the Himalayas influence India's climate?"
+      },
+      "o": [
+        {
+          "hi": "मध्य एशिया की बर्फीली हवाओं को रोकता है और मॉनसूनी हवाओं को रोककर वर्षा कराता है",
+          "en": "Blocks icy Central Asian winds and traps monsoon winds to cause rain"
+        },
+        {
+          "hi": "केवल गर्मी बढ़ाता है",
+          "en": "Only increases heat"
+        },
+        {
+          "hi": "मॉनसून को भारत से बाहर भेजता है",
+          "en": "Pushes monsoon out of India"
+        },
+        {
+          "hi": "कोई प्रभाव नहीं डालता",
+          "en": "Has no effect"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "हिमालय जाड़े में मध्य एशिया की बर्फीली हवाओं को रोकता है और गर्मी में मॉनसूनी हवाओं को रोककर अच्छी वर्षा कराता है।",
+        "en": "The Himalayas block icy Central Asian winds in winter and trap monsoon winds in summer for heavy rain."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बंगाल की खाड़ी की मॉनसून शाखा से भारत के किस द्वीप समूह में भारी वर्षा होती है?",
+        "en": "In which Indian island group does the Bay of Bengal monsoon branch bring heavy rainfall?"
+      },
+      "o": [
+        {
+          "hi": "लक्षद्वीप",
+          "en": "Lakshadweep"
+        },
+        {
+          "hi": "अंडमान-निकोबार द्वीपसमूह",
+          "en": "Andaman & Nicobar Islands"
+        },
+        {
+          "hi": "दमन-दीव",
+          "en": "Daman & Diu"
+        },
+        {
+          "hi": "माजुली",
+          "en": "Majuli"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बंगाल की खाड़ी की शाखा से अंडमान-निकोबार द्वीपसमूह में भारी वर्षा होती है।",
+        "en": "The Bay of Bengal branch brings heavy rain to the Andaman & Nicobar Islands."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मॉनसून के लौटते समय (अक्टूबर–नवंबर) भारत के अधिकांश भागों का मौसम कैसा होने लगता है?",
+        "en": "How does the weather over most of India become during the retreating monsoon (Oct–Nov)?"
+      },
+      "o": [
+        {
+          "hi": "अत्यधिक बर्फबारी",
+          "en": "Heavy snowfall"
+        },
+        {
+          "hi": "तापमान गिरने व स्थल से हवा चलने से मौसम शुष्क होने लगता है",
+          "en": "Temperature drops and dry offshore winds make weather dry"
+        },
+        {
+          "hi": "पूरे देश में बाढ़",
+          "en": "Nationwide floods"
+        },
+        {
+          "hi": "लू चलने लगती है",
+          "en": "Loo starts blowing"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मॉनसून के निवर्तन के समय तापमान गिरने लगता है और स्थल से चलने वाली हवा से मौसम शुष्क हो जाता है।",
+        "en": "During monsoon retreat, temperatures fall and dry land winds bring clear, dry weather."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा शहर जून से सितंबर के बीच सर्वाधिक वर्षा प्राप्त करता है?",
+        "en": "Which of the following cities receives the highest rainfall during June–September?"
+      },
+      "o": [
+        {
+          "hi": "दिल्ली (55 सेमी)",
+          "en": "Delhi (55 cm)"
+        },
+        {
+          "hi": "इलाहाबाद (90 सेमी)",
+          "en": "Allahabad (90 cm)"
+        },
+        {
+          "hi": "पटना (100 सेमी)",
+          "en": "Patna (100 cm)"
+        },
+        {
+          "hi": "कोलकाता (118 सेमी)",
+          "en": "Kolkata (118 cm)"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "जून से सितंबर के बीच कोलकाता 118 सेमी, पटना 100 सेमी, इलाहाबाद 90 सेमी और दिल्ली 55 सेमी वर्षा पाती है।",
+        "en": "From June to September, rainfall is 118 cm in Kolkata, 100 cm in Patna, 90 cm in Allahabad, and 55 cm in Delhi."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पश्चिमी घाट (सह्याद्रि) के किस ढाल पर भारी वर्षा और किस ढाल पर कम वर्षा होती है?",
+        "en": "Which slope of the Western Ghats gets heavy rain and which gets scanty rain?"
+      },
+      "o": [
+        {
+          "hi": "पूर्वी ढाल पर भारी, पश्चिमी पर कम",
+          "en": "Heavy on eastern, less on western"
+        },
+        {
+          "hi": "पश्चिमी ढाल पर भारी, पूर्वी ढाल (वृष्टि छाया) पर कम",
+          "en": "Heavy on western slope, less on eastern (rain-shadow) slope"
+        },
+        {
+          "hi": "दोनों पर बराबर",
+          "en": "Equal on both"
+        },
+        {
+          "hi": "दोनों पर वर्षा नहीं",
+          "en": "No rain on either"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अरब सागर की मॉनसून शाखा पश्चिमी घाट के पश्चिमी (पवन-अभिमुख) ढाल पर भारी वर्षा करती है, जबकि पूर्वी ढाल वृष्टि छाया में पड़ता है।",
+        "en": "Arabian Sea winds cause heavy rain on the western windward slope, leaving the eastern slope in the rain shadow."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "उत्तर भारत में जाड़े में ऊनी कपड़े और गर्मी में बर्फ दोनों की खूब बिक्री क्यों होती है?",
+        "en": "Why do both woollens in winter and ice in summer sell heavily in North India (like Delhi)?"
+      },
+      "o": [
+        {
+          "hi": "समुद्र से दूरी के कारण विषम (महाद्वीपीय) जलवायु व उच्च वार्षिक तापांतर होने से",
+          "en": "Due to distance from the sea causing extreme continental climate and high temperature range"
+        },
+        {
+          "hi": "विषुवत् रेखा के निकट होने से",
+          "en": "Due to proximity to equator"
+        },
+        {
+          "hi": "समुद्र के किनारे होने से",
+          "en": "Due to coastal location"
+        },
+        {
+          "hi": "एल निनो के कारण",
+          "en": "Due to El Nino"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "समुद्र से दूर होने के कारण उत्तर भारत (दिल्ली) में जाड़े में खूब ठंड और गर्मी में खूब गर्मी पड़ती है।",
+        "en": "Far from the sea, North India (like Delhi) experiences extreme winters and intense summers."
+      }
+    },
+    {
+      "id": "B9-SST-12-MCQ-050",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस तथ्य के कारण भारतीय कृषि को 'मॉनसून के साथ जुआ' कहा जाता है?",
+        "en": "Why is Indian agriculture called a 'gamble with the monsoon'?"
+      },
+      "o": [
+        {
+          "hi": "मॉनसून की अनिश्चितता (कभी देर, कभी सूखा, कभी बाढ़)",
+          "en": "Uncertainty of monsoon (delays, droughts, or floods)"
+        },
+        {
+          "hi": "किसानों की कमी",
+          "en": "Lack of farmers"
+        },
+        {
+          "hi": "मिट्टी की कमी",
+          "en": "Lack of soil"
+        },
+        {
+          "hi": "सूर्य के प्रकाश की कमी",
+          "en": "Lack of sunlight"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मॉनसून के समय पर न आने, अतिवृष्टि या अनावृष्टि से फसलें प्रभावित होती हैं, इसलिए भारतीय कृषि को मॉनसून के साथ जुआ कहते हैं।",
+        "en": "Monsoon irregularity — late arrival, drought, or floods — directly threatens crops, making Indian farming a gamble with the monsoon."
+      }
+    },
+    {
+      "id": "B9-SST-12-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मौसम और जलवायु में क्या अंतर है?",
+        "en": "What is the difference between weather and climate?"
+      },
+      "m": {
+        "hi": "किसी स्थान की किसी विशेष समय की वायुमंडलीय दशा को 'मौसम' कहते हैं, जो दिन में कई बार बदल सकता है। किसी विस्तृत क्षेत्र में 30 वर्षों से अधिक की मौसमी दशाओं के औसत को 'जलवायु' कहते हैं, जो लगभग स्थायी होती है।",
+        "en": "Weather is the atmospheric condition at a specific time and place that can change daily. Climate is the average of weather conditions over a large area for more than 30 years and is relatively permanent."
+      },
+      "pts": [
+        {
+          "hi": "मौसम: सामयिक, जल्दी बदलने वाली दशा।",
+          "en": "Weather: short-term, frequently changing state."
+        },
+        {
+          "hi": "जलवायु: 30+ वर्षों का औसत, दीर्घकालिक।",
+          "en": "Climate: 30+ year average, long-term."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारत में जलवायु को प्रभावित करने वाले प्रमुख कारक (LANDFORMS) कौन-से हैं?",
+        "en": "What are the main factors (LANDFORMS) affecting India's climate?"
+      },
+      "m": {
+        "hi": "भारत की जलवायु को अक्षांश (L), ऊँचाई (A), समुद्र से निकटता (N), पवन की दिशा (D), वन (F), महासागरीय धाराएँ (O), वर्षा (R), पर्वत (M) और मिट्टी (S) प्रभावित करते हैं। इनके अतिरिक्त जेट धाराएँ तथा एल निनो व ला निना भी महत्वपूर्ण हैं।",
+        "en": "India's climate is controlled by Latitude (L), Altitude (A), Nearness to sea (N), Direction of wind (D), Forest (F), Ocean currents (O), Rainfall (R), Mountains (M), and Soil (S), along with jet streams, El Nino, and La Nina."
+      },
+      "pts": [
+        {
+          "hi": "LANDFORMS के प्रमुख कारक (अक्षांश, ऊँचाई, समुद्र से दूरी, पवन)।",
+          "en": "Key LANDFORMS controls (latitude, altitude, sea distance, wind)."
+        },
+        {
+          "hi": "जेट धाराएँ व एल निनो/ला निना का उल्लेख।",
+          "en": "Mention of jet streams and El Nino/La Nina."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-SHT-003",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "एल निनो और ला निना का भारतीय मॉनसून पर क्या प्रभाव पड़ता है?",
+        "en": "How do El Nino and La Nina affect the Indian monsoon?"
+      },
+      "m": {
+        "hi": "एल निनो (पेरू तट की गर्म जलधारा) के कारण पूर्वी द्वीप समूह में निम्न दाब बनता है और भारतीय मॉनसून कमजोर होकर सूखा लाता है (जैसे 1987)। इसके विपरीत ला निना (ठंडी जलधारा) मॉनसूनी हवाओं में नमी बढ़ाकर सामान्य से अधिक वर्षा व बाढ़ लाती है।",
+        "en": "El Nino (warm current off Peru) weakens the Indian monsoon and causes droughts (e.g., 1987). Conversely, La Nina (cold current) increases moisture in SW monsoon winds, bringing excess rainfall and floods."
+      },
+      "pts": [
+        {
+          "hi": "एल निनो: गर्म जलधारा → कम वर्षा व सूखा (1987)।",
+          "en": "El Nino: warm current → weak rain & drought (1987)."
+        },
+        {
+          "hi": "ला निना: ठंडी जलधारा → अधिक वर्षा व बाढ़।",
+          "en": "La Nina: cold current → excess rain & floods."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "वृष्टि छाया प्रदेश किसे कहते हैं? भारत का एक उदाहरण दीजिए।",
+        "en": "What is a rain-shadow region? Give one example from India."
+      },
+      "m": {
+        "hi": "जब नमीयुक्त पवन पर्वत के पवन-अभिमुख ढाल पर चढ़कर भारी वर्षा कर देती है और पर्वत पार कर दूसरी ओर (पवन-विमुख ढाल) उतरती है, तो वहाँ बहुत कम वर्षा होती है — इसे वृष्टि छाया प्रदेश कहते हैं। उदाहरण: पश्चिमी घाट (सह्याद्रि) का पूर्वी ढाल।",
+        "en": "When moisture-laden winds shed heavy rain on the windward slope and descend dry on the leeward slope, that dry zone is a rain-shadow region. Example: the eastern slope of the Western Ghats."
+      },
+      "pts": [
+        {
+          "hi": "पर्वत का पवन-विमुख कम वर्षा वाला क्षेत्र।",
+          "en": "Leeward side of mountain with scanty rain."
+        },
+        {
+          "hi": "उदाहरण: पश्चिमी घाट का पूर्वी ढाल।",
+          "en": "Example: eastern slope of the Western Ghats."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "तमिलनाडु के पूर्वी तट पर जाड़े में वर्षा क्यों होती है?",
+        "en": "Why does coastal Tamil Nadu receive rainfall in winter?"
+      },
+      "m": {
+        "hi": "नवंबर से फरवरी के बीच सूर्य के दक्षिणायन होने पर उत्तर-पूर्वी मॉनसूनी हवाएँ स्थल से समुद्र की ओर चलती हैं। जब ये हवाएँ बंगाल की खाड़ी से होकर गुजरती हैं तो नमी ग्रहण कर लेती हैं और तमिलनाडु के पूर्वी तट पर अच्छी वर्षा करती हैं।",
+        "en": "From November to February, retreating North-East Monsoon winds blow offshore; while crossing the Bay of Bengal they pick up moisture and bring heavy winter rainfall to Tamil Nadu's coast."
+      },
+      "pts": [
+        {
+          "hi": "उत्तर-पूर्वी (लौटते) मॉनसून का बंगाल की खाड़ी से नमी लेना।",
+          "en": "NE monsoon picking up moisture over Bay of Bengal."
+        },
+        {
+          "hi": "तमिलनाडु के पूर्वी तट पर जाड़े में वर्षा।",
+          "en": "Winter rainfall on Tamil Nadu's eastern coast."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "पश्चिमी विक्षोभ क्या है? यह उत्तर भारत के लिए क्यों उपयोगी है?",
+        "en": "What are Western Disturbances? Why are they useful for North India?"
+      },
+      "m": {
+        "hi": "शीत ऋतु (दिसंबर से मार्च) में पूर्वी भूमध्य सागर से उत्पन्न चक्रवात पश्चिमी जेट धारा के साथ उत्तर-पश्चिमी भारत (राजस्थान, पंजाब, हरियाणा, उ.प्र., बिहार) में आते हैं और 3–6 सेमी वर्षा करते हैं। यह वर्षा गेहूँ जैसी रबी फसलों के लिए अत्यंत लाभदायक होती है।",
+        "en": "Winter cyclones originating in the eastern Mediterranean travel via westerly jet streams to NW India (Dec–Mar), bringing 3–6 cm of rain. This rainfall is highly beneficial for Rabi crops like wheat."
+      },
+      "pts": [
+        {
+          "hi": "भूमध्य सागर से आने वाले शीतकालीन चक्रवात (3–6 सेमी वर्षा)।",
+          "en": "Mediterranean winter cyclones bringing 3–6 cm rain."
+        },
+        {
+          "hi": "रबी फसलों (गेहूँ आदि) के लिए अत्यंत लाभदायक।",
+          "en": "Very beneficial for Rabi crops like wheat."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-SHT-007",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "लू, काल बैशाखी और आम की बौछार को संक्षेप में समझाइए।",
+        "en": "Briefly explain Loo, Kaal Baisakhi, and Mango Shower."
+      },
+      "m": {
+        "hi": "ग्रीष्म ऋतु में उत्तर भारत में चलने वाली गर्म-शुष्क पछुआ हवा 'लू' कहलाती है। मई में पश्चिम बंगाल में धूल भरी आँधी व वर्षा को 'काल बैशाखी' (नॉर्वेस्टर) कहते हैं। कर्नाटक में ग्रीष्मकालीन पूर्व-मॉनसून वर्षा को 'आम की बौछार' कहा जाता है।",
+        "en": "'Loo' is the hot dry summer wind of North India. 'Kaal Baisakhi' (Nor'wester) refers to May dust storms with rain in West Bengal. 'Mango Shower' refers to pre-monsoon summer rains in Karnataka."
+      },
+      "pts": [
+        {
+          "hi": "लू (उत्तर भारत की गर्म-शुष्क हवा) व काल बैशाखी (पश्चिम बंगाल)।",
+          "en": "Loo (North India) and Kaal Baisakhi (West Bengal)."
+        },
+        {
+          "hi": "आम की बौछार (कर्नाटक)।",
+          "en": "Mango Shower (Karnataka)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "भारत में पूर्व से पश्चिम की ओर वर्षा की मात्रा क्यों घटती जाती है?",
+        "en": "Why does rainfall decrease from east to west in North India?"
+      },
+      "m": {
+        "hi": "बंगाल की खाड़ी की मॉनसून शाखा पूर्वोत्तर भारत से मुड़कर गंगा के मैदान में पश्चिम की ओर बढ़ती है। रास्ते में लगातार वर्षा करते जाने से हवा की नमी घटती जाती है, इसलिए कोलकाता (162.5 सेमी), पटना (135 सेमी), इलाहाबाद (100 सेमी) से दिल्ली (67 सेमी) की ओर वर्षा घटती है।",
+        "en": "The Bay of Bengal monsoon branch moves westward across the Ganga plain, progressively losing moisture through rainfall; hence annual rain drops from Kolkata (162.5 cm) to Patna (135), Allahabad (100), and Delhi (67 cm)."
+      },
+      "pts": [
+        {
+          "hi": "बंगाल की खाड़ी शाखा में पश्चिम बढ़ते हुए नमी की कमी।",
+          "en": "Depletion of moisture moving westward."
+        },
+        {
+          "hi": "उदाहरण: कोलकाता (162.5) → पटना (135) → दिल्ली (67 सेमी)।",
+          "en": "Example: Kolkata (162.5) → Patna (135) → Delhi (67 cm)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "तिरुवनंतपुरम में वार्षिक तापांतर कम (2.8°C) और दिल्ली में अधिक (30°C) क्यों होता है?",
+        "en": "Why is the annual temperature range low in Thiruvananthapuram (2.8°C) and high in Delhi (30°C)?"
+      },
+      "m": {
+        "hi": "तिरुवनंतपुरम समुद्र तट और विषुवत् रेखा के निकट है; जल देर से गर्म व देर से ठंडा होने के कारण वहाँ सम जलवायु (तापांतर 2.8°C) रहती है। दिल्ली समुद्र से दूर आंतरिक भाग में है, इसलिए वहाँ जाड़े में खूब ठंड और गर्मी में खूब गर्मी (तापांतर 30°C) पड़ती है।",
+        "en": "Thiruvananthapuram is coastal and near the equator, where moderating sea influence keeps climate equable (2.8°C range). Delhi lies deep inland without sea moderation, causing extreme summers and winters (30°C range)."
+      },
+      "pts": [
+        {
+          "hi": "तिरुवनंतपुरम: समुद्र व विषुवत् निकटता → सम जलवायु (2.8°C)।",
+          "en": "Thiruvananthapuram: sea & equator → equable climate (2.8°C)."
+        },
+        {
+          "hi": "दिल्ली: समुद्र से दूरी → विषम जलवायु (30°C)।",
+          "en": "Delhi: inland distance → extreme climate (30°C)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "राजस्थान का पश्चिमी भाग मरुस्थल क्यों है?",
+        "en": "Why is western Rajasthan a desert?"
+      },
+      "m": {
+        "hi": "अरब सागर से आने वाली मॉनसूनी हवाएँ अरावली पर्वत के समानांतर आगे बढ़ जाती हैं और वर्षा नहीं कर पातीं। दूसरी ओर, बंगाल की खाड़ी की शाखा उत्तर भारत में वर्षा करते हुए पश्चिमी राजस्थान पहुँचने से पहले ही सूख जाती है, जिससे वहाँ वर्षा 12–25 सेमी से भी कम होती है।",
+        "en": "Arabian Sea monsoon winds blow parallel to the Aravalli Range without being obstructed, while the Bay of Bengal branch loses almost all its moisture before reaching western Rajasthan, keeping rainfall below 12–25 cm."
+      },
+      "pts": [
+        {
+          "hi": "अरावली पर्वत का अरब सागर शाखा के समानांतर होना।",
+          "en": "Aravallis lying parallel to Arabian Sea branch."
+        },
+        {
+          "hi": "बंगाल की खाड़ी शाखा का पहुँचने से पहले सूख जाना।",
+          "en": "Bay of Bengal branch drying out before reaching Rajasthan."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारतीय जलवायु को प्रभावित करने वाले प्रमुख कारकों का विस्तार से वर्णन कीजिए।",
+        "en": "Describe in detail the major factors affecting the climate of India."
+      },
+      "m": {
+        "hi": "भारत की मॉनसूनी जलवायु में भारी क्षेत्रीय विविधता है, जिसे निम्नलिखित प्रमुख कारक नियंत्रित करते हैं: (1) अक्षांश: कर्क रेखा (23.5° उ.) भारत को दक्षिण में उष्ण कटिबंध और उत्तर में उपोष्ण कटिबंध में बाँटती है। (2) ऊँचाई व हिमालय: ऊँचाई बढ़ने पर तापमान घटता है (जैसे ऊटी ठंडा है); 6,000 मी. ऊँचा हिमालय मध्य एशिया की बर्फीली हवाएँ रोकता है और मॉनसूनी हवाओं को रोककर वर्षा कराता है। (3) जल व स्थल का वितरण: तटीय क्षेत्रों (तिरुवनंतपुरम 2.8°C तापांतर) में सम जलवायु और आंतरिक भागों (दिल्ली 30°C तापांतर) में विषम जलवायु होती है। (4) वायुदाब, पवनें व जेट धाराएँ: फेरल के नियम से दक्षिण-पश्चिम मॉनसून बनता है; पश्चिमी जेट धारा शीतकालीन पश्चिमी विक्षोभ लाती है। (5) एल निनो व ला निना: एल निनो सूखा (1987) और ला निना अधिक वर्षा/बाढ़ लाती है।",
+        "en": "India's monsoon climate shows wide regional variations controlled by: (1) Latitude: Tropic of Cancer (23.5°N) divides India into Tropical south and Subtropical north. (2) Altitude & Himalayas: Temperature drops with height (e.g., Ooty); the 6,000 m Himalayas block icy Central Asian winds and trap monsoon rains. (3) Land-sea distribution: Coastal areas (Thiruvananthapuram, 2.8°C range) have equable climate, while interiors (Delhi, 30°C range) have extreme climate. (4) Pressure, winds & jet streams: Ferrel's Law deflects winds into the SW Monsoon; westerly jet brings winter disturbances. (5) El Nino & La Nina: El Nino causes drought (1987) and La Nina causes excess rain."
+      },
+      "pts": [
+        {
+          "hi": "अक्षांश (कर्क रेखा) व ऊँचाई (हिमालय की भूमिका)।",
+          "en": "Latitude (Tropic of Cancer) and altitude (role of Himalayas)."
+        },
+        {
+          "hi": "समुद्र से दूरी (सम बनाम विषम जलवायु — तिरुवनंतपुरम vs दिल्ली)।",
+          "en": "Distance from sea (equable vs extreme climate)."
+        },
+        {
+          "hi": "वायुदाब, फेरल नियम व पश्चिमी/पूर्वी जेट धाराएँ।",
+          "en": "Pressure, Ferrel's Law, and Westerly/Easterly Jet Streams."
+        },
+        {
+          "hi": "एल निनो (सूखा) व ला निना (बाढ़) का प्रभाव।",
+          "en": "Impact of El Nino (drought) and La Nina (floods)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारतीय मॉनसून की क्रियाविधि, दोनों शाखाओं तथा इसके आगमन व निवर्तन का वर्णन कीजिए।",
+        "en": "Describe the mechanism, two branches, onset, and withdrawal of the Indian Monsoon."
+      },
+      "m": {
+        "hi": "गर्मी में सूर्य कर्क रेखा पर लंबवत चमकने से उत्तर-पश्चिमी भारत में गहन निम्न वायुदाब बनता है, जबकि मकर रेखा पर उच्च दाब रहता है। दक्षिणी गोलार्ध की व्यापारिक पवनें हिन्द महासागर पार कर विषुवत् रेखा के बाद कोरिआलिस बल (फेरल के नियम) से दाहिनी ओर मुड़कर 'दक्षिण-पश्चिम मॉनसून' बन जाती हैं। ये 1 जून को केरल तट पर 'मॉनसून का फटना' करती हैं और दो शाखाओं में बँटती हैं: (1) अरब सागर शाखा — पश्चिमी घाट के पश्चिमी ढाल पर भारी वर्षा (पूर्वी ढाल वृष्टि छाया)। (2) बंगाल की खाड़ी शाखा — अंडमान-निकोबार व मेघालय की गारो-खासी-जयंतिया पहाड़ियों (मौसिमराम 1,187 सेमी) में भारी वर्षा कर गंगा मैदान में पश्चिम की ओर घटती वर्षा करती है। सितंबर के अंत से सूर्य दक्षिणायन होने पर मॉनसून लौटने लगता है और 15 नवंबर तक पूरे भारत से लौट जाता है।",
+        "en": "In summer, intense heating over NW India creates low pressure, pulling southern trade winds across the Indian Ocean; deflected right by the Coriolis force (Ferrel's Law), they form the SW Monsoon. Reaching Kerala on 1 June ('Monsoon Burst'), it splits into: (1) Arabian Sea branch — heavy rain on western slope of Western Ghats (eastern slope rain-shadow); (2) Bay of Bengal branch — heavy rain in Andaman-Nicobar and Meghalaya's Garo-Khasi-Jaintia hills (Mawsynram 1,187 cm), then moving west across the Ganga plains with decreasing rain. From late September, the monsoon retreats and exits India completely by 15 November."
+      },
+      "pts": [
+        {
+          "hi": "निम्न वायुदाब, कोरिआलिस बल (फेरल नियम) व 1 जून केरल आगमन।",
+          "en": "Low pressure, Coriolis force, and 1 June Kerala onset."
+        },
+        {
+          "hi": "अरब सागर शाखा व पश्चिमी घाट का वृष्टि छाया क्षेत्र।",
+          "en": "Arabian Sea branch and Western Ghats rain shadow."
+        },
+        {
+          "hi": "बंगाल की खाड़ी शाखा, मौसिमराम (1,187 सेमी) व पूर्व-पश्चिम ढाल।",
+          "en": "Bay of Bengal branch, Mawsynram (1,187 cm), east-west decline."
+        },
+        {
+          "hi": "सितंबर से 15 नवंबर तक मॉनसून का निवर्तन।",
+          "en": "Monsoon retreat from September to 15 November."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत की चार प्रमुख ऋतुओं की विशेषताओं का संक्षिप्त वर्णन कीजिए।",
+        "en": "Briefly describe the characteristics of the four main seasons of India."
+      },
+      "m": {
+        "hi": "मौसम विभाग के अनुसार भारत में 4 मुख्य ऋतुएँ हैं: (1) शीत ऋतु (मध्य नवंबर–मध्य मार्च): स्वच्छ आकाश, उत्तर भारत में उच्च दाब, जनवरी में पटना 17°C व दिल्ली 14°C। उत्तर-पश्चिम भारत में पश्चिमी विक्षोभ से 3–6 सेमी वर्षा (रबी को लाभ) और तमिलनाडु में उत्तर-पूर्वी मॉनसून से वर्षा। (2) ग्रीष्म ऋतु (मध्य मार्च–मध्य जून): मई में 40–50°C तापमान; उत्तर भारत में 'लू', प. बंगाल में 'काल बैशाखी' (चाय को लाभ) व कर्नाटक में 'आम की बौछार'। (3) वर्षा ऋतु (मध्य जून–मध्य सितंबर): 1 जून केरल से 'मॉनसून का फटना', देश की 85% वर्षा, चारों ओर हरियाली व खरीफ खेती। (4) लौटते मॉनसून का मौसम (मध्य सितंबर–मध्य नवंबर): 15 नवंबर तक वापसी, तापमान में गिरावट, शुष्क मौसम व पूर्वी तट पर वर्षा।",
+        "en": "India has 4 main seasons per the Met Department: (1) Winter (mid-Nov–mid-Mar): clear skies, high pressure in north (Jan: Patna 17°C, Delhi 14°C), 3–6 cm rain from western disturbances in NW India (good for Rabi) and NE monsoon in Tamil Nadu. (2) Summer (mid-Mar–mid-Jun): 40–50°C heat; 'Loo' in North India, 'Kaal Baisakhi' in WB, 'Mango Shower' in Karnataka. (3) Rainy (mid-Jun–mid-Sep): 'Monsoon Burst' from 1 June, 85% of India's annual rain, Kharif farming. (4) Retreating Monsoon (mid-Sep–mid-Nov): complete withdrawal by 15 Nov, falling temperatures, dry weather, rain on eastern coast."
+      },
+      "pts": [
+        {
+          "hi": "शीत ऋतु: पश्चिमी विक्षोभ व तमिलनाडु वर्षा।",
+          "en": "Winter: western disturbances & Tamil Nadu rain."
+        },
+        {
+          "hi": "ग्रीष्म ऋतु: लू, काल बैशाखी व आम की बौछार।",
+          "en": "Summer: Loo, Kaal Baisakhi, and Mango Shower."
+        },
+        {
+          "hi": "वर्षा ऋतु: मॉनसून का फटना व 85% वर्षा।",
+          "en": "Rainy: Monsoon Burst and 85% rainfall."
+        },
+        {
+          "hi": "लौटता मॉनसून: 15 नवंबर तक वापसी व शुष्क मौसम।",
+          "en": "Retreating monsoon: withdrawal by 15 Nov & dry weather."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत में वर्षा के असमान वितरण और मॉनसून के स्वभाव की प्रमुख विशेषताएँ लिखिए।",
+        "en": "Describe the uneven distribution of rainfall in India and key features of the monsoon's nature."
+      },
+      "m": {
+        "hi": "भारत में मॉनसूनी वर्षा का वितरण अत्यंत असमान है (12 सेमी से 1,180 सेमी के बीच): (1) अधिक वर्षा वाले क्षेत्र (>200 सेमी): पश्चिमी घाट का पश्चिमी ढाल, अंडमान-निकोबार तथा पूर्वोत्तर भारत (मौसिमराम 1,187 सेमी)। (2) मध्यम वर्षा (100–200 सेमी): गंगा का पूर्वी व मध्यवर्ती मैदान — कोलकाता 162.5 सेमी, पटना 135 सेमी, इलाहाबाद 100 सेमी। (3) कम वर्षा (<60 सेमी): दिल्ली (67 सेमी), पश्चिमी घाट का वृष्टि छाया क्षेत्र और पश्चिमी राजस्थान (जैसलमेर <12 सेमी)। मॉनसून का स्वभाव: मौसमी (जून–सितंबर), भू-आकृति द्वारा नियंत्रित, समुद्र से दूरी पर घटती वर्षा, मूसलाधार प्रवृत्ति (मृदा अपरदन व बाढ़), और अनिश्चितता (कभी अतिवृष्टि, कभी सूखा)।",
+        "en": "India's rainfall distribution is highly uneven (12 cm to 1,180 cm): (1) Heavy rainfall (>200 cm): Western Ghats windward slope, Andaman-Nicobar, and NE India (Mawsynram 1,187 cm). (2) Moderate (100–200 cm): Eastern & middle Ganga plain — Kolkata 162.5 cm, Patna 135 cm, Allahabad 100 cm. (3) Low (<60 cm): Delhi (67 cm), Western Ghats rain shadow, and western Rajasthan (Jaisalmer <12 cm). Nature of monsoon: seasonal (June–Sep), relief-controlled, decreases inland, torrential (causing soil erosion & floods), and uncertain (floods or droughts)."
+      },
+      "pts": [
+        {
+          "hi": "अधिक, मध्यम व कम वर्षा के क्षेत्र (आंकड़ों सहित)।",
+          "en": "Heavy, moderate, and low rainfall zones with figures."
+        },
+        {
+          "hi": "समुद्र से दूरी पर घटती वर्षा (कोलकाता → पटना → दिल्ली)।",
+          "en": "East-to-west decline (Kolkata → Patna → Delhi)."
+        },
+        {
+          "hi": "मौसमी, भू-आकृति नियंत्रित व मूसलाधार स्वभाव।",
+          "en": "Seasonal, relief-controlled, and torrential nature."
+        },
+        {
+          "hi": "अनिश्चितता से बाढ़, सूखा व मृदा अपरदन।",
+          "en": "Uncertainty leading to floods, droughts, and soil erosion."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-12-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "'भारतीय मॉनसूनी जलवायु एक ओर वरदान है तो दूसरी ओर अभिशाप भी है।' इस कथन की विवेचना कीजिए।",
+        "en": "'India's monsoon climate is a boon on one hand and a curse on the other.' Discuss this statement."
+      },
+      "m": {
+        "hi": "मॉनसून भारतीय अर्थव्यवस्था और जन-जीवन की रीढ़ है: (1) वरदान के रूप में: मॉनसून की क्षेत्रीय विविधता से भारत में अनेक प्रकार की खरीफ व रबी फसलें उगाई जाती हैं; समय पर अच्छी वर्षा से किसान समृद्ध होते हैं, नदी-तालाब भरते हैं, जल-विद्युत उत्पादन बढ़ता है और देश के खान-पान, वस्त्र व आवास में सांस्कृतिक विविधता पनपती है। (2) अभिशाप के रूप में: मॉनसून अत्यंत अनिश्चित है — देर से आना, जल्दी चले जाना या लंबे अंतराल से सूखा (अकाल) पड़ता है (जैसे 1987 का सूखा)। दूसरी ओर अतिवृष्टि व मूसलाधार वर्षा से विनाशकारी बाढ़ (ब्रह्मपुत्र, कोसी), तीव्र मृदा अपरदन और पर्वतीय क्षेत्रों में भूस्खलन जैसी आपदाएँ आती हैं, जिससे प्रतिवर्ष लाखों लोग प्रभावित होते हैं।",
+        "en": "The monsoon is the backbone of Indian life and economy: (1) As a boon: regional climatic variety enables diverse Kharif and Rabi crops; timely rains ensure bumper harvests, refill rivers/reservoirs, boost hydropower, and shape India's rich diversity in food, clothing, and housing. (2) As a curse: monsoon uncertainty — delayed arrival, early retreat, or long breaks — triggers droughts (like 1987). Conversely, excessive torrential rains cause devastating floods (Brahmaputra, Kosi), severe soil erosion, and landslides in mountain regions, affecting millions every year."
+      },
+      "pts": [
+        {
+          "hi": "वरदान: कृषि उत्पादन, फसल विविधता, जल व ऊर्जा स्रोत।",
+          "en": "Boon: crop diversity, farm output, water & energy."
+        },
+        {
+          "hi": "जन-जीवन (खान-पान, वस्त्र, आवास) में विविधता।",
+          "en": "Cultural diversity in food, dress, and housing."
+        },
+        {
+          "hi": "अभिशाप: अनिश्चितता से सूखा व फसल बर्बादी।",
+          "en": "Curse: uncertainty causing droughts and crop failure."
+        },
+        {
+          "hi": "अतिवृष्टि से बाढ़, मृदा अपरदन व भूस्खलन।",
+          "en": "Excess rain causing floods, soil erosion, and landslides."
+        }
+      ]
+    }
+  ]
+}

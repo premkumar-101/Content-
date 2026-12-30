@@ -1,0 +1,796 @@
+{
+  "schema": 1,
+  "cls": "9",
+  "id": "sst",
+  "code": "SST",
+  "v": 1,
+  "lang": "both",
+  "title": {
+    "hi": "सामाजिक विज्ञान",
+    "en": "Social Science (SST)"
+  },
+  "line": {
+    "hi": "इतिहास, भूगोल, राजनीति विज्ञान एवं अर्थशास्त्र",
+    "en": "History, Geography, Political Science & Economics"
+  },
+  "parts": [
+    {
+      "id": "history",
+      "title": {
+        "hi": "इतिहास",
+        "en": "History"
+      }
+    },
+    {
+      "id": "geography",
+      "title": {
+        "hi": "भूगोल एवं आपदा",
+        "en": "Geography & Disaster"
+      }
+    },
+    {
+      "id": "civics",
+      "title": {
+        "hi": "राजनीति विज्ञान",
+        "en": "Civics"
+      }
+    },
+    {
+      "id": "economics",
+      "title": {
+        "hi": "अर्थशास्त्र",
+        "en": "Economics"
+      }
+    }
+  ],
+  "pattern": {
+    "split": {
+      "objective": 50,
+      "subjective": 50
+    },
+    "objective": {
+      "marks": 1,
+      "mins": 60
+    },
+    "vsa": {
+      "marks": 2
+    },
+    "short": {
+      "marks": 2
+    },
+    "long": {
+      "marks": 4
+    },
+    "counts": {
+      "vsa": 0,
+      "short": 10,
+      "long": 5
+    },
+    "negative": 0
+  },
+  "chapters": [
+    {
+      "id": "01",
+      "part": "history",
+      "icon": "🧭",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "भौगोलिक खोजें",
+        "en": "Geographical Discoveries"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "02",
+      "part": "history",
+      "icon": "🗽",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम",
+        "en": "American War of Independence"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "03",
+      "part": "history",
+      "icon": "⚔️",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "फ्रांस की क्रांति",
+        "en": "French Revolution"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "04",
+      "part": "history",
+      "icon": "🌍",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "विश्व युद्धों का इतिहास",
+        "en": "History of World Wars"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "05",
+      "part": "history",
+      "icon": "🏛️",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "नाजीवाद",
+        "en": "Nazism"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "06",
+      "part": "history",
+      "icon": "🌲",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "वन्य समाज और उपनिवेशवाद",
+        "en": "Forest Society and Colonialism"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "07",
+      "part": "history",
+      "icon": "🕊️",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "शान्ति के प्रयास",
+        "en": "Efforts for Peace"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "08",
+      "part": "history",
+      "icon": "🌾",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "कृषि और खेतिहर समाज",
+        "en": "Agriculture and Agrarian Society"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "09",
+      "part": "geography",
+      "icon": "🗺️",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "स्थिति एवं विस्तार",
+        "en": "Location and Extent"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "10",
+      "part": "geography",
+      "icon": "⛰️",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "भौतिक स्वरूप : संरचना एवं उच्चावच",
+        "en": "Physical Features: Structure and Relief"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "11",
+      "part": "geography",
+      "icon": "🏞️",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "अपवाह स्वरूप",
+        "en": "Drainage System"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "12",
+      "part": "geography",
+      "icon": "🌦️",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "जलवायु",
+        "en": "Climate"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "13",
+      "part": "geography",
+      "icon": "🌿",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "प्राकृतिक वनस्पति एवं वन्य प्राणी",
+        "en": "Natural Vegetation and Wildlife"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "14",
+      "part": "geography",
+      "icon": "👥",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "जनसंख्या",
+        "en": "Population"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "15",
+      "part": "geography",
+      "icon": "🌏",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "भारत के पड़ोसी देश",
+        "en": "Neighbouring Countries of India"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "16",
+      "part": "geography",
+      "icon": "🗺️",
+      "mins": 20,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "मानचित्र अध्ययन",
+        "en": "Map Reading"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "17",
+      "part": "geography",
+      "icon": "📋",
+      "mins": 20,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "क्षेत्रीय अध्ययन",
+        "en": "Regional Study"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "18",
+      "part": "geography",
+      "icon": "🛡️",
+      "mins": 20,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "आपदा प्रबंधन : एक परिचय",
+        "en": "Disaster Management: An Introduction"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "19",
+      "part": "geography",
+      "icon": "☢️",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "मानवीय गलतियों के कारण घटित आपदायें : नाभिकीय, जैविक और रासायनिक",
+        "en": "Disasters Due to Human Errors: Nuclear, Biological and Chemical"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "20",
+      "part": "geography",
+      "icon": "🚦",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "सामान्य आपदायें : निवारण एवं नियंत्रण",
+        "en": "Common Disasters: Eradication and Control"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "21",
+      "part": "geography",
+      "icon": "🤝",
+      "mins": 20,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "समुदाय आधारित आपदा प्रबंधन",
+        "en": "Community Based Disaster Management"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "22",
+      "part": "civics",
+      "icon": "🗳️",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "लोकतंत्र का क्रमिक विकास",
+        "en": "Gradual Development of Democracy"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "23",
+      "part": "civics",
+      "icon": "⚖️",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "लोकतंत्र क्या और क्यों?",
+        "en": "What is Democracy? Why Democracy?"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "24",
+      "part": "civics",
+      "icon": "📜",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "संविधान निर्माण",
+        "en": "Constitutional Design"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "25",
+      "part": "civics",
+      "icon": "🗳️",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "चुनावी राजनीति",
+        "en": "Electoral Politics"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "26",
+      "part": "civics",
+      "icon": "🏛️",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "संसदीय लोकतंत्र की संस्थाएँ",
+        "en": "Institutions of Parliamentary Democracy"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "27",
+      "part": "civics",
+      "icon": "🛡️",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "लोकतांत्रिक अधिकार",
+        "en": "Democratic Rights"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "28",
+      "part": "economics",
+      "icon": "🌾",
+      "mins": 25,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "बिहार के एक गाँव की कहानी",
+        "en": "Story of a Village in Bihar"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "29",
+      "part": "economics",
+      "icon": "👥",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "मानव एक संसाधन",
+        "en": "Human as a Resource"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "30",
+      "part": "economics",
+      "icon": "📉",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "गरीबी",
+        "en": "Poverty"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "31",
+      "part": "economics",
+      "icon": "💼",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "बेकारी",
+        "en": "Unemployment"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "32",
+      "part": "economics",
+      "icon": "🌾",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "कृषि, खाद्यान्न सुरक्षा एवं गुणवत्ता",
+        "en": "Agriculture, Food Security & Quality"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "33",
+      "part": "economics",
+      "icon": "🚜",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "कृषक मजदूर",
+        "en": "Agricultural Labourers"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    }
+  ],
+  "tests": [
+    {
+      "id": "ST-01",
+      "kind": "subject",
+      "title": {
+        "hi": "इतिहास संपूर्ण अभ्यास टेस्ट (पाठ 01–08)",
+        "en": "History Complete Practice Test (Ch. 01–08)"
+      },
+      "chapters": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08"
+      ],
+      "mix": {
+        "mcq": 40
+      },
+      "mins": 45,
+      "neg": 0
+    },
+    {
+      "id": "ST-02",
+      "kind": "subject",
+      "title": {
+        "hi": "भूगोल एवं आपदा प्रबंधन अभ्यास टेस्ट (पाठ 09–21)",
+        "en": "Geography & Disaster Complete Practice Test (Ch. 09–21)"
+      },
+      "chapters": [
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "mix": {
+        "mcq": 40
+      },
+      "mins": 45,
+      "neg": 0
+    },
+    {
+      "id": "ST-03",
+      "kind": "subject",
+      "title": {
+        "hi": "राजनीति विज्ञान संपूर्ण अभ्यास टेस्ट (पाठ 22–27)",
+        "en": "Civics Complete Practice Test (Ch. 22–27)"
+      },
+      "chapters": [
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27"
+      ],
+      "mix": {
+        "mcq": 40
+      },
+      "mins": 45,
+      "neg": 0
+    },
+    {
+      "id": "ST-04",
+      "kind": "subject",
+      "title": {
+        "hi": "अर्थशास्त्र संपूर्ण अभ्यास टेस्ट (पाठ 28–33)",
+        "en": "Economics Complete Practice Test (Ch. 28–33)"
+      },
+      "chapters": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33"
+      ],
+      "mix": {
+        "mcq": 40
+      },
+      "mins": 45,
+      "neg": 0
+    },
+    {
+      "id": "FP-01",
+      "kind": "full",
+      "title": {
+        "hi": "BSEB पूर्ण पैटर्न मॉडल पेपर 1 (80 अंक)",
+        "en": "BSEB Full Pattern Model Paper 1 (80 Marks)"
+      },
+      "chapters": "all",
+      "mix": {
+        "mcq": 40,
+        "vsa": 0,
+        "short": 10,
+        "long": 5
+      },
+      "mins": 165,
+      "neg": 0
+    },
+    {
+      "id": "FP-02",
+      "kind": "full",
+      "title": {
+        "hi": "BSEB पूर्ण पैटर्न मॉडल पेपर 2 (80 अंक)",
+        "en": "BSEB Full Pattern Model Paper 2 (80 Marks)"
+      },
+      "chapters": "all",
+      "mix": {
+        "mcq": 40,
+        "vsa": 0,
+        "short": 10,
+        "long": 5
+      },
+      "mins": 165,
+      "neg": 0
+    }
+  ]
+}

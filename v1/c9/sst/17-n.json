@@ -1,0 +1,665 @@
+{
+  "schema": 1,
+  "id": "9-SST-17",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "17",
+  "v": 1,
+  "lang": "both",
+  "icon": "📋",
+  "title": {
+    "hi": "क्षेत्रीय अध्ययन",
+    "en": "Regional Study"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "क्षेत्रीय अध्ययन का अर्थ, कार्य-विधि एवं आँकड़ों के प्रकार",
+        "en": "Meaning, Methodology & Types of Data in Regional Study"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "प्रश्नावली (Questionnaire) एवं सर्वेक्षण प्रतिवेदन",
+        "en": "Questionnaire & Survey Report"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "भूमिगत जल-स्तर में गिरावट: कारण, बिहार के जिले एवं उपाय",
+        "en": "Groundwater Depletion: Causes, Bihar Districts & Remedies"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "भूमि उपयोग का सर्वेक्षण (भूकर मानचित्र) एवं प्रदूषण अध्ययन",
+        "en": "Land-Use Survey (Cadastral Map) & Pollution Study"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "एक नजर में: क्षेत्रीय अध्ययन (Regional Study)",
+          "en": "At a Glance: Regional Study"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "क्षेत्रीय अध्ययन भूगोल का एक महत्वपूर्ण ==उपागम (Approach)== है जिसके द्वारा किसी क्षेत्र विशेष के मानव और उसके परिवेश (मानव-वातावरण संबंध) की प्रत्यक्ष जानकारी एकत्र कर विश्लेषण किया जाता है।",
+          "en": "Regional Study is an important ==approach== in Geography used to directly gather and analyze information about humans and their environment (human-environment relationship) in a specific area."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "दो प्रकार के आँकड़े: ==प्राथमिक आँकड़े== (क्षेत्र में जाकर स्वयं अवलोकन व प्रश्नावली से एकत्र) और ==द्वितीयक आँकड़े== (नगरपालिका, ग्राम पंचायत, कृषि विभाग, जनगणना विभाग आदि स्रोतों से प्राप्त)।",
+            "en": "Two data types: ==Primary Data== (collected directly in the field via observation & questionnaires) and ==Secondary Data== (obtained from Municipality, Gram Panchayat, Agriculture Dept, Census Dept, etc.)."
+          },
+          {
+            "hi": "==भूमिगत जल-स्तर में गिरावट==: जनसंख्या वृद्धि, उद्योग व नलकूप सिंचाई से बिहार के ==गया, नवादा, नालन्दा, जहानाबाद और औरंगाबाद== जिलों में गंभीर जल संकट। उपाय: ==चार्जिंग पिट== व छतों के वर्षा जल संचयन की ==वाटर हार्वेस्टिंग== विधि।",
+            "en": "==Groundwater Depletion==: Population growth, industry & tube-well irrigation caused severe decline in Bihar's ==Gaya, Nawada, Nalanda, Jehanabad, and Aurangabad== districts. Remedies: ==Charging Pits== and rooftop ==Water Harvesting==."
+          },
+          {
+            "hi": "==भूमि उपयोग व प्रदूषण==: गाँव का सर्वेक्षण ==भूकर (कैडेस्ट्रल) मानचित्र== पर (गेहूँ = 'ग', धान = 'ध'); मानचित्रों को अध्यारोपित कर ==संयुक्त मानचित्र== बनता है। स्थानीय स्तर पर ==मृदा, वायु, जल एवं ध्वनि प्रदूषण== का अध्ययन किया जाता है।",
+            "en": "==Land Use & Pollution==: Village survey uses a ==Cadastral Map== (wheat = 'ग', paddy = 'ध'); overlaying maps creates a ==Composite Map==. Local pollution study covers ==soil, air, water, and noise pollution==."
+          }
+        ]
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. प्राथमिक आँकड़े बनाम द्वितीयक आँकड़े",
+          "en": "1. Primary Data vs Secondary Data"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "आधार",
+            "en": "Basis"
+          },
+          {
+            "hi": "प्राथमिक आँकड़े (Primary Data)",
+            "en": "Primary Data"
+          },
+          {
+            "hi": "द्वितीयक आँकड़े (Secondary Data)",
+            "en": "Secondary Data"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "संग्रहण विधि",
+              "en": "Collection Method"
+            },
+            {
+              "hi": "निश्चित क्षेत्र में जाकर स्वयं अवलोकन, साक्षात्कार व प्रश्नावली से एकत्र",
+              "en": "Collected directly by visiting the field via observation, interviews & questionnaires"
+            },
+            {
+              "hi": "किसी पूर्व-उपलब्ध संस्था या प्रकाशित स्रोत से प्राप्त",
+              "en": "Obtained from pre-existing agencies or published records"
+            }
+          ],
+          [
+            {
+              "hi": "उदाहरण / स्रोत",
+              "en": "Examples / Sources"
+            },
+            {
+              "hi": "कुएँ की गहराई मापना, किसानों से फसल की जानकारी लेना",
+              "en": "Measuring well depth, interviewing farmers on crops"
+            },
+            {
+              "hi": "नगरपालिका, ग्राम पंचायत, कृषि विभाग, जनगणना विभाग",
+              "en": "Municipality, Gram Panchayat, Agriculture Dept, Census Dept"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. क्षेत्रीय अध्ययन के तीन प्रमुख उदाहरण",
+          "en": "2. Three Key Case Studies in Regional Study"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "अध्ययन विषय",
+            "en": "Study Theme"
+          },
+          {
+            "hi": "मुख्य उपकरण / विधि",
+            "en": "Key Tool / Method"
+          },
+          {
+            "hi": "प्रमुख तथ्य / समाधान",
+            "en": "Key Fact / Solution"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "भूमिगत जल-स्तर",
+              "en": "Groundwater Level"
+            },
+            {
+              "hi": "कुएँ में रस्सी-फीता / नलकूप पाइप; 4–5 वर्ष तुलना; समोच्च रेखा मानचित्र",
+              "en": "Rope-tape in wells / boring pipe; 4–5 yr comparison; contour map"
+            },
+            {
+              "hi": "गया, नवादा, नालन्दा, जहानाबाद, औरंगाबाद प्रभावित; चार्जिंग पिट व वाटर हार्वेस्टिंग",
+              "en": "Gaya, Nawada, Nalanda, Jehanabad, Aurangabad hit; Charging Pit & Water Harvesting"
+            }
+          ],
+          [
+            {
+              "hi": "भूमि उपयोग",
+              "en": "Land Use"
+            },
+            {
+              "hi": "गाँव का भूकर (कैडेस्ट्रल) मानचित्र, संदर्भ बिन्दु, संकेत ('ग' गेहूँ, 'ध' धान)",
+              "en": "Village Cadastral Map, reference point, symbols ('ग' wheat, 'ध' paddy)"
+            },
+            {
+              "hi": "भूमि उपयोग, मिट्टी व भू-आकृति मानचित्र मिलाकर संयुक्त मानचित्र",
+              "en": "Overlaying land-use, soil & relief maps forms a Composite Map"
+            }
+          ],
+          [
+            {
+              "hi": "प्रदूषण अध्ययन",
+              "en": "Pollution Study"
+            },
+            {
+              "hi": "कारखाना, चौराहा, कृषि क्षेत्र या जलाशय का चयन व स्थानीय बातचीत",
+              "en": "Selecting factory, intersection, farm or water body + resident survey"
+            },
+            {
+              "hi": "मृदा, वायु, जल व ध्वनि प्रदूषण; स्वास्थ्य व मिट्टी की उर्वरता पर प्रभाव",
+              "en": "Soil, air, water & noise pollution; impact on health & soil fertility"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. क्षेत्रीय अध्ययन का अर्थ एवं कार्य-विधि",
+          "en": "1. Meaning and Methodology of Regional Study"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "क्षेत्रीय अध्ययन भूगोल का एक महत्वपूर्ण ==उपागम (Approach)== है जो मानव-वातावरण संबंध को समझने में संजीवनी का काम करता है। किसी क्षेत्र के निवासियों के जीवन पर स्थलाकृति, जलवायु, अपवाह, कृषि, उद्योग और नगरीकरण का सीधा प्रभाव पड़ता है। क्षेत्रीय अध्ययन में क्षेत्र में जाकर प्रत्यक्ष रूप से सूचनाएँ एकत्र की जाती हैं और उनका विश्लेषण कर ==प्रतिवेदन (Report)== तैयार किया जाता है।",
+          "en": "Regional Study is an important ==approach== in Geography that illuminates human-environment relationships. Relief, climate, drainage, agriculture, industry, and urbanization directly shape human life. In regional study, data is gathered directly in the field, analyzed, and compiled into a ==report==."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==कार्य-विधि के चरण==: (1) क्षेत्र का चयन (ज्वलंत मुद्दों जैसे जलस्तर गिरावट, भूमि उपयोग, प्रदूषण को शामिल करना), (2) क्षेत्र का अवलोकन, (3) शिक्षक की सहायता से ==प्रश्नावली (Questionnaire)== तैयार करना (हाँ/नहीं व बहुविकल्पीय प्रश्न), (4) प्राथमिक व द्वितीयक आँकड़ों का संग्रहण, (5) सारणीयन, मानचित्रण और प्रतिवेदन लेखन।",
+            "en": "==Steps of Methodology==: (1) Selecting the area (covering burning issues like groundwater drop, land use, pollution), (2) Field observation, (3) Preparing a ==Questionnaire== with teacher's help (Yes/No & MCQ questions), (4) Gathering primary & secondary data, (5) Tabulating, mapping, and writing the report."
+          },
+          {
+            "hi": "==प्राथमिक बनाम द्वितीयक आँकड़े==: जो आँकड़े निश्चित क्षेत्र में जाकर स्वयं एकत्र किए जाएँ वे ==प्राथमिक आँकड़े== हैं, जबकि नगरपालिका, ग्राम पंचायत, कृषि विभाग या जनगणना विभाग जैसे स्रोतों से प्राप्त आँकड़े ==द्वितीयक आँकड़े== कहलाते हैं।",
+            "en": "==Primary vs Secondary Data==: Data collected directly by visiting the field is ==Primary Data==, whereas data supplied by agencies like Municipality, Gram Panchayat, Agriculture Dept, or Census Dept is ==Secondary Data==."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. भूमिगत जल-स्तर में गिरावट: कारण, सर्वेक्षण एवं उपाय",
+          "en": "2. Groundwater Depletion: Causes, Survey & Remedies"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==कारण व प्रभावित जिले==: जनसंख्या वृद्धि, उद्योग व कृषि विकास, नगरों में जनसंख्या विस्फोट व सीवर सुविधाएँ तथा गाँवों में नलकूपों द्वारा अत्यधिक सिंचाई से जलस्तर तेजी से गिरा है। बिहार के ==गया, नवादा, नालन्दा, जहानाबाद और औरंगाबाद== जिलों में गंभीर जल संकट है। नगरों का कचरा बाहर फेंकने से वर्षा जल के साथ रिसकर भूमिगत जल प्रदूषित होता है।",
+            "en": "==Causes & Affected Districts==: Population growth, industrial/agricultural expansion, urban sewer demand, and excessive tube-well irrigation caused sharp decline. Bihar's ==Gaya, Nawada, Nalanda, Jehanabad, and Aurangabad== districts face severe water crisis. Urban garbage dumped on outskirts contaminates groundwater via rainwater seepage."
+          },
+          {
+            "hi": "==सर्वेक्षण विधि==: कुओं में रस्सी व फीते की सहायता से (या नलकूप वेधन में पाइप से) जल की गहराई मापी जाती है और ==4–5 वर्ष पहले== के स्तर तथा वर्षा ऋतु से पहले व बाद के स्तर से तुलना की जाती है। गहराई मापकर भौम जल-स्तर का ==समोच्च रेखा मानचित्र (Contour Map)== बनाया जा सकता है।",
+            "en": "==Survey Method==: Water depth is measured in wells with rope and tape (or pipe during tube-well boring), compared against levels ==4–5 years ago== and pre-/post-monsoon, and plotted as a ==Contour Map== of the water table."
+          },
+          {
+            "hi": "==उपाय==: व्यवस्थित कॉलोनी/बहुमंजिली इमारतों की छतों पर वर्षा जल संचय, जमीन में गड्ढे बनाकर ==चार्जिंग पिट (Charging Pit)== से भूजल पुनर्भरण, तथा बिहार के सरकारी कार्यालयों की छतों का पानी पाइप से भूमिगत टंकी में जोड़ने की ==वाटर हार्वेस्टिंग (Water Harvesting)== योजना।",
+            "en": "==Remedies==: Rooftop rainwater collection in planned colonies/multi-storey buildings, ground recharge via ==Charging Pits==, and Bihar's ==Water Harvesting== scheme piping government rooftop rainwater into underground tanks."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. भूमि उपयोग के स्वरूप में परिवर्तन (भूकर मानचित्र सर्वेक्षण)",
+          "en": "3. Changes in Land-Use Pattern (Cadastral Map Survey)"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==भूकर (कैडेस्ट्रल) मानचित्र==: गाँव के भूमि उपयोग सर्वेक्षण में ==भूकर मानचित्र== का प्रयोग होता है जिसमें खेतों का आकार और संख्या प्रदर्शित होती है। सर्वेक्षण से पूर्व किसी स्थायी वस्तु को ==संदर्भ बिन्दु (Reference Point)== चुना जाता है।",
+            "en": "==Cadastral Map==: Village land-use surveys use a ==Cadastral Map== showing plot shapes and numbers. A permanent object is chosen as a ==Reference Point== before starting."
+          },
+          {
+            "hi": "==संकेत चिह्न व संयुक्त मानचित्र==: मानचित्र पर गेहूँ के खेत को =='ग'== (या W) और धान के खेत को =='ध'== चिह्न से दर्शाते हैं (रबी फसलों के संकेत: M मक्का, W गेहूँ, B जौ, G चना, P आलू, K खेसारी, O तिलहन)। भूमि उपयोग, मिट्टी व भू-आकृति मानचित्रों को एक-दूसरे पर अध्यारोपित कर ==संयुक्त मानचित्र (Composite Map)== बनाया जाता है।",
+            "en": "==Symbols & Composite Map==: Wheat fields are marked =='ग'== (or W) and paddy fields =='ध'== (Rabi chart: M maize, W wheat, B barley, G gram, P potato, K khesari, O oilseeds). Superimposing land-use, soil, and relief maps yields a ==Composite Map==."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. प्रदूषण: प्रकार, कारण एवं बचाव",
+          "en": "4. Pollution: Types, Causes and Prevention"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "प्रदूषण के चार प्रमुख प्रकार हैं: ==मृदा प्रदूषण, वायु प्रदूषण, जल प्रदूषण एवं ध्वनि प्रदूषण==। स्थानीय स्तर पर प्रदूषण के अध्ययन के लिए विद्यार्थी किसी ==कारखाने या चौराहे== का चयन कर सकते हैं, तथा रासायनिक पदार्थों के प्रदूषण हेतु ==कृषि क्षेत्र या निकटवर्ती जलाशय== चुना जाता है। क्षेत्रीय अध्ययन में मुख्यतः वायु व जल प्रदूषण, स्थानीय लोगों के स्वास्थ्य पर प्रभाव तथा मिट्टी के अनुपजाऊ होने के कारणों की जानकारी एकत्र की जाती है।",
+          "en": "The four major types of pollution are ==soil, air, water, and noise pollution==. For local study, students may select a ==factory or busy intersection==, and for chemical pollution, an ==agricultural field or nearby water body==. Regional studies focus mainly on air and water pollution, impacts on local health, and loss of soil fertility."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "प्रमुख शब्द",
+            "en": "Key Term"
+          },
+          {
+            "hi": "अर्थ / परिभाषा",
+            "en": "Meaning / Definition"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "क्षेत्रीय अध्ययन (Regional Study)",
+              "en": "Regional Study"
+            },
+            {
+              "hi": "भूगोल का एक उपागम जिसमें किसी क्षेत्र विशेष में प्रत्यक्ष जाकर मानव-वातावरण संबंध का अध्ययन किया जाता है।",
+              "en": "A geographical approach studying human-environment relations by directly visiting a specific area."
+            }
+          ],
+          [
+            {
+              "hi": "प्राथमिक आँकड़े (Primary Data)",
+              "en": "Primary Data"
+            },
+            {
+              "hi": "क्षेत्र में जाकर स्वयं अवलोकन, साक्षात्कार या प्रश्नावली द्वारा एकत्र किए गए मूल आँकड़े।",
+              "en": "First-hand data collected directly in the field through observation, interviews, or questionnaires."
+            }
+          ],
+          [
+            {
+              "hi": "द्वितीयक आँकड़े (Secondary Data)",
+              "en": "Secondary Data"
+            },
+            {
+              "hi": "नगरपालिका, ग्राम पंचायत, कृषि विभाग या जनगणना विभाग जैसे पूर्व-उपलब्ध स्रोतों से प्राप्त आँकड़े।",
+              "en": "Data obtained from existing agencies like Municipality, Gram Panchayat, Agriculture or Census Dept."
+            }
+          ],
+          [
+            {
+              "hi": "प्रश्नावली (Questionnaire)",
+              "en": "Questionnaire"
+            },
+            {
+              "hi": "सर्वेक्षण के लिए लोगों से पूछने हेतु पहले से तैयार किए गए प्रश्नों की सूची।",
+              "en": "A pre-prepared list of questions asked to respondents during a field survey."
+            }
+          ],
+          [
+            {
+              "hi": "चार्जिंग पिट (Charging Pit)",
+              "en": "Charging Pit"
+            },
+            {
+              "hi": "वर्षा जल को जमीन के अंदर पहुँचाकर भूमिगत जल-स्तर सुधारने हेतु बनाया गया गड्ढा।",
+              "en": "A pit dug in the ground to channel rainwater underground and recharge the water table."
+            }
+          ],
+          [
+            {
+              "hi": "वाटर हार्वेस्टिंग (Water Harvesting)",
+              "en": "Water Harvesting"
+            },
+            {
+              "hi": "छतों के वर्षा जल को पाइप द्वारा भूमिगत टंकी या जमीन में संचित कर भूजल स्तर सुधारने की विधि।",
+              "en": "Collecting rooftop rainwater via pipes into underground tanks or recharge pits to raise groundwater."
+            }
+          ],
+          [
+            {
+              "hi": "भूकर / कैडेस्ट्रल मानचित्र (Cadastral Map)",
+              "en": "Cadastral Map"
+            },
+            {
+              "hi": "गाँव का विस्तृत मानचित्र जिसमें प्रत्येक खेत का आकार, सीमा और संख्या प्रदर्शित होती है।",
+              "en": "A detailed village map displaying exact shapes, boundaries, and numbers of every land plot."
+            }
+          ],
+          [
+            {
+              "hi": "संयुक्त मानचित्र (Composite Map)",
+              "en": "Composite Map"
+            },
+            {
+              "hi": "भूमि उपयोग, मिट्टी और भू-आकृति आदि के मानचित्रों को एक-दूसरे पर अध्यारोपित कर बनाया गया मानचित्र।",
+              "en": "A map formed by superimposing land-use, soil, and relief maps over one another."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-17-FC-001",
+      "f": {
+        "hi": "भूगोल में क्षेत्रीय अध्ययन क्या है?",
+        "en": "What is Regional Study in Geography?"
+      },
+      "b": {
+        "hi": "यह भूगोल का एक महत्वपूर्ण उपागम (Approach) है जो मानव-वातावरण संबंध को प्रत्यक्ष क्षेत्र भ्रमण से समझता है।",
+        "en": "It is an important geographical approach that studies human-environment relations through direct field visits."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-002",
+      "f": {
+        "hi": "क्षेत्र में जाकर स्वयं इकट्ठे किए गए आँकड़ों को क्या कहा जाता है?",
+        "en": "What is data collected directly in the field called?"
+      },
+      "b": {
+        "hi": "प्राथमिक आँकड़े (Primary Data)।",
+        "en": "Primary Data."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-003",
+      "f": {
+        "hi": "द्वितीयक आँकड़े (Secondary Data) के चार प्रमुख स्रोत कौन-से हैं?",
+        "en": "Name four sources of Secondary Data."
+      },
+      "b": {
+        "hi": "नगरपालिका, ग्राम पंचायत, कृषि विभाग और जनगणना विभाग।",
+        "en": "Municipality, Gram Panchayat, Agriculture Department, and Census Department."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-004",
+      "f": {
+        "hi": "प्रश्नावली (Questionnaire) क्या होती है?",
+        "en": "What is a Questionnaire?"
+      },
+      "b": {
+        "hi": "सर्वेक्षण के लिए शिक्षक की सहायता से पहले से तैयार प्रश्नों की सूची, जिससे लोगों से जानकारी एकत्र की जाती है।",
+        "en": "A pre-prepared list of questions (made with a teacher's help) asked to residents to collect survey data."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-005",
+      "f": {
+        "hi": "प्रश्नावली में किस प्रकार के प्रश्न पूछे जा सकते हैं?",
+        "en": "What types of questions can be included in a Questionnaire?"
+      },
+      "b": {
+        "hi": "हाँ/नहीं वाले प्रश्न, बहुविकल्पीय प्रश्न तथा संक्षिप्त जानकारी वाले प्रश्न।",
+        "en": "Yes/No questions, multiple-choice questions, and short-answer questions."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-006",
+      "f": {
+        "hi": "क्षेत्रीय अध्ययन के अंत में आँकड़ों का विश्लेषण कर क्या तैयार किया जाता है?",
+        "en": "What is prepared after analyzing collected field data?"
+      },
+      "b": {
+        "hi": "प्रतिवेदन (Survey Report), जिसमें उपयुक्त स्थानों पर मानचित्र और सारणियाँ संलग्न होती हैं।",
+        "en": "A Survey Report accompanied by relevant maps and data tables."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-007",
+      "f": {
+        "hi": "बिहार के किन पाँच जिलों में नलकूप सिंचाई से भूमिगत जल-स्तर में स्पष्ट गिरावट आई है?",
+        "en": "Which five Bihar districts saw sharp groundwater decline from tube-well irrigation?"
+      },
+      "b": {
+        "hi": "गया, नवादा, नालन्दा, जहानाबाद और औरंगाबाद।",
+        "en": "Gaya, Nawada, Nalanda, Jehanabad, and Aurangabad."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-008",
+      "f": {
+        "hi": "चार्जिंग पिट (Charging Pit) किसे कहते हैं?",
+        "en": "What is a Charging Pit?"
+      },
+      "b": {
+        "hi": "वर्षा जल को जमीन में रिसाकर भूमिगत जल-स्तर सुधारने के लिए बनाया गया गड्ढा।",
+        "en": "A pit dug in the ground to channel rainwater underground and recharge groundwater."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-009",
+      "f": {
+        "hi": "वाटर हार्वेस्टिंग (Water Harvesting) क्या है?",
+        "en": "What is Water Harvesting?"
+      },
+      "b": {
+        "hi": "छतों के वर्षा जल को पाइप द्वारा भूमिगत टंकी या पुनर्भरण गड्ढे में संचित करने की विधि।",
+        "en": "The method of channeling rooftop rainwater through pipes into underground tanks or recharge pits."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-010",
+      "f": {
+        "hi": "कुओं का जल-स्तर कैसे मापा जाता है?",
+        "en": "How is the water level of a well measured?"
+      },
+      "b": {
+        "hi": "कुएँ में रस्सी डालकर और फिर उसे फीते (Tape) की सहायता से मापकर गहराई नोट की जाती है।",
+        "en": "By lowering a rope into the well and measuring the wet/depth length with a measuring tape."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-011",
+      "f": {
+        "hi": "भूमिगत जल-स्तर में परिवर्तन का अनुमान कितने वर्ष पहले के आँकड़ों से लगाया जाता है?",
+        "en": "Groundwater level change is estimated by comparing with data from how many years ago?"
+      },
+      "b": {
+        "hi": "4 से 5 वर्ष पहले के जल-स्तर से (तथा वर्षा ऋतु के पहले और बाद के स्तर से)।",
+        "en": "4 to 5 years ago (as well as pre-monsoon and post-monsoon levels)."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-012",
+      "f": {
+        "hi": "कुओं की जल गहराई मापकर भौम जल-स्तर का कौन-सा मानचित्र बनाया जा सकता है?",
+        "en": "Which map can be drawn by measuring groundwater depths in wells?"
+      },
+      "b": {
+        "hi": "भौम जल-स्तर का समोच्च रेखा मानचित्र (Contour Map)।",
+        "en": "A Contour Map of the groundwater table."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-013",
+      "f": {
+        "hi": "नगरों का कूड़ा-कचरा बाहरी सीमा पर छोड़ देने से क्या हानि होती है?",
+        "en": "What harm is caused by dumping urban garbage on city outskirts?"
+      },
+      "b": {
+        "hi": "वर्षा जल के साथ प्रदूषक जमीन के अंदर रिसकर भूमिगत जल को प्रदूषित कर देते हैं।",
+        "en": "Pollutants leach into the ground with rainwater and contaminate groundwater."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-014",
+      "f": {
+        "hi": "गाँव के भूमि उपयोग सर्वेक्षण के लिए किस मानचित्र का उपयोग होता है?",
+        "en": "Which map is used for surveying village land use?"
+      },
+      "b": {
+        "hi": "गाँव का भूकर (कैडेस्ट्रल / Cadastral) मानचित्र, जिसमें खेतों का आकार व संख्या होती है।",
+        "en": "The village Cadastral Map, which displays the shape and plot numbers of fields."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-015",
+      "f": {
+        "hi": "भूमि उपयोग सर्वेक्षण शुरू करने से पहले क्षेत्र में क्या चुना जाता है?",
+        "en": "What is selected in the area before starting a land-use survey?"
+      },
+      "b": {
+        "hi": "कोई स्थायी वस्तु 'संदर्भ बिन्दु' (Reference Point) के रूप में चुनी जाती है।",
+        "en": "A permanent object is selected as a Reference Point."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-016",
+      "f": {
+        "hi": "भूमि उपयोग मानचित्र पर गेहूँ और धान के खेतों को किन हिंदी संकेतों से दर्शाया जाता है?",
+        "en": "Which Hindi symbols represent wheat and paddy fields on a land-use map?"
+      },
+      "b": {
+        "hi": "गेहूँ के खेत को 'ग' तथा धान के खेत को 'ध' चिह्न से दर्शाया जाता है।",
+        "en": "Wheat fields are marked 'ग' and paddy fields are marked 'ध'."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-017",
+      "f": {
+        "hi": "संयुक्त मानचित्र (Composite Map) कैसे बनाया जाता है?",
+        "en": "How is a Composite Map prepared?"
+      },
+      "b": {
+        "hi": "भूमि उपयोग, मिट्टी और भू-आकृतियों के अलग-अलग मानचित्रों को एक-दूसरे पर अध्यारोपित (Overlay) करके।",
+        "en": "By superimposing separate maps of land use, soils, and relief onto one another."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-018",
+      "f": {
+        "hi": "पाठ्यपुस्तक के रबी फसल मानचित्र में 'W', 'G', 'P' और 'O' किस फसल के संकेत हैं?",
+        "en": "In the textbook's Rabi crop map, what do 'W', 'G', 'P', and 'O' denote?"
+      },
+      "b": {
+        "hi": "W = गेहूँ, G = चना, P = आलू, O = तिलहन (तथा M = मक्का, B = जौ, K = खेसारी)।",
+        "en": "W = Wheat, G = Gram, P = Potato, O = Oilseeds (plus M = Maize, B = Barley, K = Khesari)."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-019",
+      "f": {
+        "hi": "प्रदूषण के चार प्रमुख प्रकार कौन-से हैं?",
+        "en": "What are the four main types of pollution?"
+      },
+      "b": {
+        "hi": "1. मृदा प्रदूषण, 2. वायु प्रदूषण, 3. जल प्रदूषण और 4. ध्वनि प्रदूषण।",
+        "en": "1. Soil pollution, 2. Air pollution, 3. Water pollution, and 4. Noise pollution."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-020",
+      "f": {
+        "hi": "स्थानीय स्तर पर प्रदूषण के अध्ययन हेतु विद्यार्थी किन स्थानों का चयन कर सकते हैं?",
+        "en": "Which sites can students select to study local pollution?"
+      },
+      "b": {
+        "hi": "किसी कारखाने या व्यस्त चौराहे को, तथा रासायनिक प्रदूषण हेतु कृषि क्षेत्र या निकटवर्ती जलाशय को।",
+        "en": "A factory or busy intersection, and for chemical pollution, a farm or nearby water body."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-021",
+      "f": {
+        "hi": "क्षेत्रीय अध्ययन में मुख्य रूप से किन दो प्रदूषणों का अध्ययन किया जाता है?",
+        "en": "Which two types of pollution are mainly studied in Regional Study?"
+      },
+      "b": {
+        "hi": "वायु प्रदूषण तथा जल प्रदूषण (एवं स्थानीय स्वास्थ्य पर उनके प्रभाव)।",
+        "en": "Air pollution and water pollution (along with their impact on local health)."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-022",
+      "f": {
+        "hi": "मानव के रहन-सहन पर किन भौगोलिक तत्वों का स्पष्ट प्रभाव पड़ता है?",
+        "en": "Which geographical factors clearly influence human lifestyle?"
+      },
+      "b": {
+        "hi": "स्थलाकृति, जलवायु, अपवाह, कृषि-उत्पादकता, औद्योगिक विकास और नगरीकरण।",
+        "en": "Relief, climate, drainage, agricultural productivity, industrial development, and urbanization."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-023",
+      "f": {
+        "hi": "भूमिगत जल-स्तर में गिरावट के दो प्रमुख मानवीय कारण क्या हैं?",
+        "en": "What are two major human causes of groundwater depletion?"
+      },
+      "b": {
+        "hi": "जनसंख्या विस्फोट के कारण बढ़ती माँग और गाँवों में नलकूपों द्वारा अत्यधिक सिंचाई।",
+        "en": "Rising demand from population explosion and excessive tube-well irrigation in villages."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-024",
+      "f": {
+        "hi": "नलकूप बैठाने के समय भौम जल-स्तर की गहराई कैसे मापी जाती है?",
+        "en": "How is water-table depth measured while installing a tube-well?"
+      },
+      "b": {
+        "hi": "वेधन (बोरिंग) के समय प्रयुक्त पाइप की लंबाई की सहायता से।",
+        "en": "With the help of the pipe length used during boring."
+      }
+    },
+    {
+      "id": "B9-SST-17-FC-025",
+      "f": {
+        "hi": "क्षेत्रीय अध्ययन के प्रतिवेदन का मुख्य लाभ क्या है?",
+        "en": "What is the main benefit of a Regional Study report?"
+      },
+      "b": {
+        "hi": "स्थानीय समस्याओं का सूक्ष्म अध्ययन कर उनके समन्वित समाधान व नियंत्रण के उपाय सामने आते हैं।",
+        "en": "It enables micro-level understanding and coordinated solutions to control local problems."
+      }
+    }
+  ]
+}

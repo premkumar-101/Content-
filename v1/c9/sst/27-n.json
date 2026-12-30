@@ -1,0 +1,675 @@
+{
+  "schema": 1,
+  "id": "9-SST-27",
+  "cls": "9",
+  "sub": "sst",
+  "part": "civics",
+  "ch": "27",
+  "v": 1,
+  "lang": "both",
+  "icon": "🛡️",
+  "title": {
+    "hi": "लोकतांत्रिक अधिकार",
+    "en": "Democratic Rights"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "अधिकारों का महत्व, परिभाषा एवं विश्व-भारत में ऐतिहासिक विकास",
+        "en": "Importance of Rights, Meaning & Historical Evolution in World & India"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "भारतीय संविधान के 6 मौलिक अधिकार एवं 5 संवैधानिक रिट (PIL)",
+        "en": "Six Fundamental Rights in the Indian Constitution & 5 Constitutional Writs (PIL)"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "अधिकारों का बढ़ता दायरा — संपत्ति, सूचना का अधिकार (RTI 2005), मानवाधिकार, वरिष्ठ नागरिक व रैगिंग रोक",
+        "en": "Expanding Scope — Property, RTI Act 2005, Human Rights, Senior Citizens & Anti-Ragging"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "महिला व बाल अधिकार, राष्ट्रीय ध्वज (22 जुलाई 1947) एवं मौलिक कर्तव्य (42वाँ संशोधन)",
+        "en": "Women & Child Rights, National Flag (22 July 1947) & Fundamental Duties (42nd Amendment)"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "एक नजर में: लोकतांत्रिक अधिकार",
+          "en": "At a Glance: Democratic Rights"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==अधिकार== लोगों के वे ==तार्किक दावे== हैं जिन्हें समाज से स्वीकृति और कानून व अदालतों द्वारा मान्यता मिलती है। ==मौलिक अधिकार== लोकतंत्र की अनिवार्य शर्त हैं; इनकी गारंटी स्वयं संविधान देता है और ==सर्वोच्च न्यायालय तथा उच्च न्यायालय== इनके रक्षक हैं।",
+          "en": "==Rights== are ==reasonable claims== of persons recognized by society and sanctioned by law and courts. ==Fundamental Rights== are essential for democracy; guaranteed directly by the Constitution and protected by the ==Supreme Court and High Courts==."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==6 मौलिक अधिकार==: (1) समता का अधिकार (अनुच्छेद ==14–18==), (2) स्वतंत्रता का अधिकार (अनुच्छेद ==19–22==), (3) शोषण के विरुद्ध अधिकार (अनुच्छेद 23–24), (4) धार्मिक स्वतंत्रता, (5) सांस्कृतिक-शैक्षणिक अधिकार व शिक्षा का अधिकार (==86वाँ संशोधन 2002==, 6–14 वर्ष), (6) संवैधानिक उपचारों का अधिकार (5 रिट व जनहित याचिका PIL)।",
+            "en": "==6 Fundamental Rights==: (1) Right to Equality (Art ==14–18==), (2) Right to Freedom (Art ==19–22==), (3) Right against Exploitation (Art 23–24), (4) Freedom of Religion, (5) Cultural-Educational Rights & Right to Education (==86th Amend. 2002==, 6–14 yrs), (6) Constitutional Remedies (5 Writs & PIL)."
+          },
+          {
+            "hi": "==संपत्ति, RTI व मानवाधिकार==: ==44वें संशोधन (1978)== से संपत्ति का अधिकार ==कानूनी अधिकार== बना; ==सूचना का अधिकार (RTI) 2005== (₹10 शुल्क, 30 दिन में सूचना, ₹250/दिन अधिकतम ₹25,000 जुर्माना); राष्ट्रीय मानवाधिकार आयोग (1993)।",
+            "en": "==Property, RTI & Human Rights==: ==44th Amendment (1978)== made Right to Property a ==Legal Right==; ==RTI Act 2005== (₹10 fee, 30 days, penalty ₹250/day up to ₹25,000); NHRC (1993)."
+          },
+          {
+            "hi": "==महिला, बाल व वरिष्ठ नागरिक कानून==: वरिष्ठ नागरिक ==60+ वर्ष== (अधिनियम ==2007==); ==भ्रूण हत्या रोकथाम (1994)==; घरेलू हिंसा संरक्षण (2005); बाल मजदूरी अधिनियम (1986); बाल विवाह निषेध (2006, लागू 2007) — लड़की 18 व लड़का 21 वर्ष।",
+            "en": "==Women, Child & Senior Citizen Laws==: Senior citizens ==60+ yrs== (Act ==2007==); ==PCPNDT Act (1994)==; Domestic Violence Act (2005); Child Labour Act (1986); Child Marriage Act (2006, enforced 2007) — girl 18, boy 21 yrs."
+          },
+          {
+            "hi": "==राष्ट्रीय ध्वज व मौलिक कर्तव्य==: ध्वज स्वीकृति ==22 जुलाई 1947==, अनुपात ==3:2==, ==24 तीलियाँ==; 2004 में सुप्रीम कोर्ट ने ध्वज फहराना अनुच्छेद 19(1)(क) के अधीन मौलिक अधिकार माना। 42वें संशोधन (1976) से मौलिक कर्तव्य जुड़े।",
+            "en": "==National Flag & Fundamental Duties==: Flag adopted ==22 July 1947==, ratio ==3:2==, ==24 spokes==; 2004 SC ruled hoisting flag is a Fundamental Right under Art 19(1)(a). Fundamental Duties added by 42nd Amendment (1976)."
+          }
+        ]
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "बोर्ड परीक्षा टिप: ==6 मौलिक अधिकार==, ==5 संवैधानिक रिट==, ==RTI 2005 (30 दिन, ₹10)==, ==44वाँ संशोधन (संपत्ति)==, 86वाँ संशोधन (शिक्षा) और राष्ट्रीय ध्वज (22 जुलाई 1947, 3:2) हर साल पूछे जाते हैं!",
+          "en": "Board Exam Tip: ==6 Fundamental Rights==, ==5 Constitutional Writs==, ==RTI 2005 (30 days, ₹10)==, ==44th Amendment (Property)==, 86th Amendment (Education), and National Flag (22 July 1947, 3:2) are asked every year!"
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. भारतीय संविधान के 6 मौलिक अधिकार व 5 संवैधानिक रिट",
+          "en": "1. Six Fundamental Rights & Five Constitutional Writs"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "मौलिक अधिकार / रिट",
+            "en": "Fundamental Right / Writ"
+          },
+          {
+            "hi": "मुख्य प्रावधान (पाठ्यपुस्तक)",
+            "en": "Key Provisions (Textbook)"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "1. समता का अधिकार (अनु. 14–18)",
+              "en": "1. Right to Equality (Art 14–18)"
+            },
+            {
+              "hi": "विधि का शासन, भेदभाव निषेध, लोक सेवा में समान अवसर, अस्पृश्यता निवारण, उपाधियों का अंत",
+              "en": "Rule of law, no discrimination, equal opportunity in jobs, abolition of untouchability & titles"
+            }
+          ],
+          [
+            {
+              "hi": "2. स्वतंत्रता का अधिकार (अनु. 19–22)",
+              "en": "2. Right to Freedom (Art 19–22)"
+            },
+            {
+              "hi": "अभिव्यक्ति, शांतिपूर्ण सभा, संगठन, आवागमन, निवास, पेशा; जीवन की सुरक्षा (गिरफ्तारी पर 24 घंटे में मजिस्ट्रेट)",
+              "en": "Speech, peaceful assembly, union, movement, residence, profession; life & liberty (24-hr magistrate rule)"
+            }
+          ],
+          [
+            {
+              "hi": "3. शोषण के विरुद्ध अधिकार",
+              "en": "3. Right against Exploitation"
+            },
+            {
+              "hi": "मानव दुर्व्यापार (देवदासी प्रथा) निषेध, बेगार/बंधुआ मजदूरी निषेध, 14 वर्ष से कम बाल मजदूरी निषेध",
+              "en": "Bans human trafficking (Devadasi), begar/bonded labour, and hazardous child labour under 14"
+            }
+          ],
+          [
+            {
+              "hi": "4. धार्मिक स्वतंत्रता",
+              "en": "4. Freedom of Religion"
+            },
+            {
+              "hi": "किसी धर्म को मानने-प्रचार की आजादी (सिखों को कृपाण); सरकारी स्कूलों में धार्मिक शिक्षा व धर्म-कर वर्जित",
+              "en": "Freedom to profess/propagate (Sikhs carry Kirpan); no religious teaching in state schools or religious tax"
+            }
+          ],
+          [
+            {
+              "hi": "5. सांस्कृतिक-शैक्षणिक व शिक्षा अधिकार",
+              "en": "5. Cultural-Educational & RTE"
+            },
+            {
+              "hi": "अल्पसंख्यकों की भाषा-लिपि-संस्कृति की रक्षा; 86वाँ संशोधन (2002): 6–14 वर्ष निःशुल्क अनिवार्य शिक्षा",
+              "en": "Minorities protect language/script/culture; 86th Amend. (2002): free compulsory education for 6–14 yrs"
+            }
+          ],
+          [
+            {
+              "hi": "6. संवैधानिक उपचार (5 रिट)",
+              "en": "6. Constitutional Remedies (5 Writs)"
+            },
+            {
+              "hi": "बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, उत्प्रेषण, अधिकार-पृच्छा; पोस्टकार्ड से भी जनहित याचिका (PIL)",
+              "en": "Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto; PIL even via postcard"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. प्रमुख कानून एवं तिथियाँ (पाठ्यपुस्तक पृष्ठ 122–134)",
+          "en": "2. Key Acts & Dates (Textbook pp. 122–134)"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "कानून / संस्था",
+            "en": "Act / Institution"
+          },
+          {
+            "hi": "वर्ष व प्रमुख प्रावधान",
+            "en": "Year & Key Provision"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "सूचना का अधिकार (RTI)",
+              "en": "Right to Information (RTI)"
+            },
+            {
+              "hi": "2005 — ₹10 शुल्क (BPL माफ), 30 दिन में सूचना, ₹250/दिन (अधिकतम ₹25,000) जुर्माना",
+              "en": "2005 — ₹10 fee (free for BPL), 30-day limit, ₹250/day penalty (max ₹25,000)"
+            }
+          ],
+          [
+            {
+              "hi": "राष्ट्रीय मानवाधिकार आयोग (NHRC)",
+              "en": "NHRC"
+            },
+            {
+              "hi": "1993 — मानवाधिकार उल्लंघन की जाँच व मुआवजे की सिफारिश",
+              "en": "1993 — investigates human rights violations & recommends compensation"
+            }
+          ],
+          [
+            {
+              "hi": "माता-पिता व वरिष्ठ नागरिक अधिनियम",
+              "en": "Parents & Senior Citizens Act"
+            },
+            {
+              "hi": "2007 — 60+ वर्ष वरिष्ठ नागरिक; संतान/संबंधी द्वारा भरण-पोषण अनिवार्य",
+              "en": "2007 — senior citizen 60+ yrs; mandatory maintenance by children/relatives"
+            }
+          ],
+          [
+            {
+              "hi": "गर्भधारण पूर्व लिंग चयन प्रतिषेध",
+              "en": "PCPNDT Act (Female Foeticide)"
+            },
+            {
+              "hi": "1994 — 1st अपराध: 3 वर्ष जेल + ₹50,000; 2nd अपराध: 5 वर्ष + ₹1 लाख",
+              "en": "1994 — 1st offence: 3 yrs + ₹50,000; 2nd offence: 5 yrs + ₹1 lakh"
+            }
+          ],
+          [
+            {
+              "hi": "घरेलू हिंसा संरक्षण अधिनियम",
+              "en": "Domestic Violence Act"
+            },
+            {
+              "hi": "2005 — 1 वर्ष जेल या ₹20,000 जुर्माना या दोनों; निःशुल्क विधिक सहायता",
+              "en": "2005 — 1 yr jail or ₹20,000 fine or both; free legal aid"
+            }
+          ],
+          [
+            {
+              "hi": "बाल विवाह निषेध अधिनियम",
+              "en": "Child Marriage Prohibition Act"
+            },
+            {
+              "hi": "2006 (लागू 2007) — लड़की 18 व लड़का 21 वर्ष; 2 वर्ष जेल या ₹1 लाख जुर्माना",
+              "en": "2006 (enforced 2007) — girl 18, boy 21 yrs; 2 yrs jail or ₹1 lakh fine"
+            }
+          ],
+          [
+            {
+              "hi": "राष्ट्रीय ध्वज (तिरंगा)",
+              "en": "National Flag (Tiranga)"
+            },
+            {
+              "hi": "स्वीकृत 22 जुलाई 1947; अनुपात 3:2; 24 तीलियाँ; अपमान पर 3 वर्ष जेल (1971 एक्ट)",
+              "en": "Adopted 22 July 1947; ratio 3:2; 24 spokes; insult punishable by 3 yrs jail (1971 Act)"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. अधिकारों की आवश्यकता व ऐतिहासिक पृष्ठभूमि",
+          "en": "1. Need for Rights & Historical Background"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==अधिकारों के बिना जीवन== की भयावहता ==भागलपुर जेल में कैदियों की आँख फोड़ने==, ==11 सितम्बर 2001== के अमेरिकी हमले, म्यांमार में ==आंग सान सू ची== की नजरबंदी और युगोस्लाविया के जातीय नरसंहार से समझी जा सकती है। अधिकार बहुसंख्यकों के दमन से अल्पसंख्यकों की रक्षा करते हैं। विश्व में 1789 की फ्रांसीसी क्रांति, अमेरिका के प्रथम 10 संशोधनों (Bill of Rights) और 1948 की संयुक्त राष्ट्र मानवाधिकार घोषणा ने इन्हें आधार दिया। भारत में सर्वप्रथम बाल गंगाधर तिलक ने माँग उठाई, फिर 1918 बम्बई, 1928 नेहरू समिति, 1933 कराची और 1945 सप्रू समिति ने इसे आगे बढ़ाया।",
+          "en": "Life ==without rights== is illustrated by the ==Bhagalpur jail blinding incident==, ==11 Sep 2001== US attacks, ==Aung San Suu Kyi's== house arrest in Myanmar, and Yugoslavia's ethnic massacres. Rights protect minorities from majority tyranny. Globally, the 1789 French Revolution, US 10 Amendments (Bill of Rights), and 1948 UDHR shaped them; in India Bal Gangadhar Tilak first raised them, followed by 1918 Bombay, 1928 Nehru Committee, 1933 Karachi, and 1945 Sapru Committee."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. छह मौलिक अधिकार एवं संवैधानिक उपचार (5 रिट व PIL)",
+          "en": "2. Six Fundamental Rights & Constitutional Remedies (5 Writs & PIL)"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==समता का अधिकार (अनुच्छेद 14–18)==: ==विधि का शासन== (कानून के समक्ष सब बराबर), सार्वजनिक स्थलों व सरकारी नौकरियों में भेदभाव निषेध, ==अस्पृश्यता निवारण== (दंडनीय अपराध) तथा सेना-शिक्षा छोड़ उपाधियों का अंत। पिछड़ों के लिए ==आरक्षण== समानता का उल्लंघन नहीं, बल्कि अवसर की समानता सुनिश्चित करता है।",
+            "en": "==Right to Equality (Art 14–18)==: ==Rule of law==, non-discrimination in public places and employment, ==abolition of untouchability==, abolition of titles (except military/academic). ==Reservation== is not a violation of equality—it ensures equality of opportunity."
+          },
+          {
+            "hi": "==स्वतंत्रता का अधिकार (अनुच्छेद 19–22)==: अभिव्यक्ति (44वें संशोधन 1978 से संसद की सच्ची रिपोर्टिंग सुरक्षित), शांतिपूर्ण सभा, संगठन, आवागमन, निवास व व्यवसाय। ==जीवन व व्यक्तिगत स्वतंत्रता==: गिरफ्तारी का कारण बताना, ==24 घंटे में मजिस्ट्रेट== के समक्ष पेश करना व वकील का अधिकार। ==निवारक नजरबंदी== (जैसे POTA 2002, जिसे बाद में UPA सरकार ने निरस्त किया)।",
+            "en": "==Right to Freedom (Art 19–22)==: Speech (44th Amend. 1978 protected true parliamentary reporting), peaceful assembly, unions, movement, residence, profession. ==Life & Personal Liberty==: grounds of arrest, production before ==magistrate within 24 hours==, lawyer access. ==Preventive Detention== (e.g., POTA 2002, later repealed by UPA)."
+          },
+          {
+            "hi": "==शोषण के विरुद्ध, धार्मिक एवं सांस्कृतिक-शैक्षणिक अधिकार==: मानव दुर्व्यापार (देवदासी प्रथा), बेगार-बंधुआ मजदूरी व ==14 वर्ष से कम== बाल मजदूरी निषिद्ध। धर्मनिरपेक्षता के तहत सिखों को ==कृपाण== धारण का अधिकार; सरकारी स्कूलों में धार्मिक शिक्षा वर्जित। ==86वें संशोधन (2002)== से 6–14 वर्ष के बच्चों को निःशुल्क अनिवार्य शिक्षा का मौलिक अधिकार।",
+            "en": "==Against Exploitation, Religion & Cultural-Educational==: Bans trafficking (Devadasi), begar/bonded labour, and hazardous child labour under ==14 years==. Secularism permits Sikhs to carry ==Kirpan== and bans religious teaching in state schools. ==86th Amendment (2002)== made free education for 6–14 years a Fundamental Right."
+          },
+          {
+            "hi": "==संवैधानिक उपचारों का अधिकार (5 रिट व PIL)==: मौलिक अधिकार हनन पर सीधे ==सर्वोच्च न्यायालय या उच्च न्यायालय== जा सकते हैं, जो ==5 रिट== जारी करते हैं—(1) ==बंदी प्रत्यक्षीकरण== (अवैध गिरफ्तारी से मुक्ति), (2) परमादेश (सरकारी कर्तव्य पालन का आदेश), (3) प्रतिषेध (अधीनस्थ अदालत को अधिकार-क्षेत्र से बाहर जाने से रोकना), (4) उत्प्रेषण (निम्न अदालत से रिकॉर्ड मँगाना), (5) अधिकार-पृच्छा (अवैध नियुक्ति रोकना)। जनहित याचिका (PIL) से पोस्टकार्ड पर भी न्याय मिल सकता है।",
+            "en": "==Constitutional Remedies (5 Writs & PIL)==: Citizens can approach ==SC or HC== directly for ==5 Writs==—(1) ==Habeas Corpus==, (2) Mandamus, (3) Prohibition, (4) Certiorari, (5) Quo Warranto. Under PIL, even a postcard to a judge can trigger action."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. बढ़ता दायरा — संपत्ति, RTI 2005, महिला, बाल व वरिष्ठ नागरिक सुरक्षा",
+          "en": "3. Expanding Scope — Property, RTI 2005, Women, Child & Senior Protection"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==संपत्ति, RTI व मानवाधिकार==: ==44वें संशोधन (1978)== से संपत्ति का अधिकार ==कानूनी अधिकार== बना। ==RTI अधिनियम 2005== में लोक सूचना अधिकारी को ₹10 शुल्क (BPL माफ) पर आवेदन से 30 दिन में सूचना अनिवार्य (देरी/गलत सूचना पर ₹250/दिन, अधिकतम ₹25,000 जुर्माना)। 1993 में राष्ट्रीय मानवाधिकार आयोग (NHRC) बना। माता-पिता व वरिष्ठ नागरिक (60+ वर्ष) अधिनियम 2007 और शिक्षण संस्थानों में रैगिंग पर पूर्ण प्रतिबंध।",
+            "en": "==Property, RTI & Human Rights==: ==44th Amendment (1978)== made Property a ==Legal Right==. ==RTI Act 2005== mandates info from PIO within 30 days for ₹10 (BPL exempt; penalty ₹250/day up to ₹25,000). NHRC formed in 1993. Senior Citizens (60+) Act 2007 and strict ban on ragging."
+          },
+          {
+            "hi": "==महिला व बाल अधिकार==: सूर्योदय पूर्व/सूर्यास्त बाद महिला की गिरफ्तारी नहीं; गर्भवती महिला को मृत्युदंड नहीं; बिहार पंचायतों/नगर निकायों में ==50% आरक्षण== वाला पहला राज्य; ==2005== से पैतृक संपत्ति में पुत्री को समान अधिकार; ==PCPNDT 1994== (भ्रूण हत्या); घरेलू हिंसा 2005; 2013 कठोर बलात्कार कानून। बच्चों हेतु बाल मजदूरी एक्ट 1986, केयर एंड प्रोटेक्शन एक्ट 2000, दैहिक दंड पर रोक, व बाल विवाह निषेध कानून 2006 (लागू 2007) (लड़की 18, लड़का 21)।",
+            "en": "==Women & Child Rights==: No arrest of women before sunrise/after sunset; no death penalty for pregnant women; Bihar first with ==50% local reservation==; ==2005== equal ancestral property right for daughters; ==PCPNDT 1994==; Domestic Violence 2005; 2013 strict rape law. For children: Child Labour Act 1986, Care & Protection Act 2000, ban on corporal punishment, and Child Marriage Act 2006 (enforced 2007) (girl 18, boy 21)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. राष्ट्रीय ध्वज (तिरंगा) एवं मौलिक कर्तव्य",
+          "en": "4. National Flag (Tiranga) & Fundamental Duties"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "संविधान सभा ने ==22 जुलाई 1947== को तिरंगे को राष्ट्रीय ध्वज स्वीकार किया। लंबाई-चौड़ाई का अनुपात ==3:2== है; केसरिया (त्याग-शक्ति), श्वेत (शांति), हरा (प्रगति-समृद्धि) और बीच में सारनाथ अशोक स्तंभ से लिया ==24 तीलियों== वाला नीला चक्र। नियम '==प्रिवेंशन ऑफ इंसल्ट टू नेशनल ऑनर एक्ट 1971==' व 'फ्लैग कोड ऑफ इंडिया' में हैं (अपमान पर अधिकतम 3 वर्ष जेल/जुर्माना)। 2004 में सुप्रीम कोर्ट ने ध्वज फहराना अनुच्छेद 19(1)(क) के तहत मौलिक अधिकार माना। 42वें संशोधन (1976) से संविधान में मौलिक कर्तव्य जोड़े गए तथा 2002 में अनुच्छेद 51(क) में 6–14 वर्ष के बच्चों की शिक्षा का 11वाँ कर्तव्य जुड़ा। पर्यावरण प्रदूषण पर 3 माह जेल या ₹10,000 जुर्माने का प्रावधान है।",
+          "en": "The Constituent Assembly adopted the Tricolour on ==22 July 1947== (ratio ==3:2==; saffron = sacrifice/strength, white = peace, green = prosperity, navy-blue Ashoka Chakra with ==24 spokes== from Sarnath). Governed by the ==1971 Act== & Flag Code of India (insult = up to 3 yrs jail/fine). In 2004, the Supreme Court held flag hoisting a Fundamental Right under Art 19(1)(a). Fundamental Duties were added by the 42nd Amendment (1976) and the 11th duty (6–14 education) under Art 51(A) in 2002. Environmental pollution carries 3 months jail or ₹10,000 fine."
+        }
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र आपातकाल में मौलिक अधिकारों को 'समाप्त' लिख देते हैं। !!याद रखें!!—आपातकाल में मौलिक अधिकार '==स्थगित==' (suspended) किए जाते हैं (और जीवन के अधिकार से आपातकाल में भी वंचित नहीं किया जा सकता)।",
+          "en": "Common Mistake: Students write that Fundamental Rights are 'abolished' during Emergency. !!Remember!!—they are '==suspended==' during Emergency (and Right to Life cannot be suspended even in Emergency)."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली एवं 5 रिट (Key Terms & 5 Writs)",
+          "en": "Key Terms & 5 Writs"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==बंदी प्रत्यक्षीकरण (Habeas Corpus)==: गैर-कानूनी ढंग से गिरफ्तार व्यक्ति को न्यायालय के समक्ष प्रस्तुत कर रिहा करने का आदेश।",
+            "en": "==Habeas Corpus==: Court order to produce an illegally detained person before the court and release them if unlawful."
+          },
+          {
+            "hi": "==परमादेश (Mandamus)==: न्यायालय द्वारा किसी व्यक्ति या संस्था को अपने कानूनी कर्तव्य के पालन हेतु बाध्य करने का आदेश।",
+            "en": "==Mandamus==: Court command compelling a public authority/person to perform their legal duty."
+          },
+          {
+            "hi": "==प्रतिषेध (Prohibition)==: उच्च न्यायालय/SC द्वारा अधीनस्थ न्यायालय को अपने अधिकार-क्षेत्र से बाहर काम करने से रोकने की रिट।",
+            "en": "==Prohibition==: Writ by higher court stopping a lower court from exceeding its jurisdiction."
+          },
+          {
+            "hi": "==उत्प्रेषण (Certiorari)==: उच्च न्यायालय द्वारा निम्न न्यायालय से किसी अभियोग के सभी रिकॉर्ड अपने पास मँगाने की रिट।",
+            "en": "==Certiorari==: Writ by higher court calling up records of a case from a lower court."
+          },
+          {
+            "hi": "==अधिकार-पृच्छा (Quo Warranto)==: गैर-कानूनी रूप से नियुक्त किसी व्यक्ति को सरकारी पद पर कार्य करने से रोकने की रिट।",
+            "en": "==Quo Warranto==: Writ restraining a person appointed unlawfully from holding a public office."
+          },
+          {
+            "hi": "==जनहित याचिका (PIL)==: सार्वजनिक हित की रक्षा हेतु किसी भी नागरिक या समूह द्वारा SC/HC में (पोस्टकार्ड से भी) दायर याचिका।",
+            "en": "==Public Interest Litigation (PIL)==: Petition filed in SC/HC by any citizen/group (even via postcard) to protect public interest."
+          },
+          {
+            "hi": "==बेगार / बंधुआ मजदूरी==: बिना पारिश्रमिक या कर्ज के बदले जीवन भर जबरन काम कराना (अनुच्छेद 23 द्वारा निषिद्ध)।",
+            "en": "==Begar / Bonded Labour==: Forced labour without pay or lifelong servitude against debt (prohibited by Art 23)."
+          },
+          {
+            "hi": "==वरिष्ठ नागरिक (Senior Citizen)==: 60 वर्ष या उससे अधिक आयु के भारतीय नागरिक।",
+            "en": "==Senior Citizen==: An Indian citizen who has attained the age of 60 years or above."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-27-FC-001",
+      "f": {
+        "hi": "अधिकार किसे कहते हैं?",
+        "en": "What are Rights?"
+      },
+      "b": {
+        "hi": "लोगों के वे तार्किक दावे जिन्हें समाज से स्वीकृति और कानून व अदालतों द्वारा मान्यता प्राप्त होती है।",
+        "en": "Reasonable claims of persons recognized by society and sanctioned by law and courts."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-002",
+      "f": {
+        "hi": "विश्व में मौलिक अधिकारों की घोषणा सर्वप्रथम कब और कहाँ हुई?",
+        "en": "When and where were human/fundamental rights first declared globally?"
+      },
+      "b": {
+        "hi": "1789 में फ्रांस की क्रांति के समय (संयुक्त राष्ट्र की मानवाधिकार घोषणा 1948 में)।",
+        "en": "In 1789 during the French Revolution (UN Universal Declaration of Human Rights in 1948)."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-003",
+      "f": {
+        "hi": "भारत में सबसे पहले मौलिक अधिकारों की माँग किसने उठाई?",
+        "en": "Who first raised the demand for Fundamental Rights in India?"
+      },
+      "b": {
+        "hi": "बाल गंगाधर तिलक ने (बाद में 1918 बम्बई, 1928 नेहरू समिति, 1933 कराची, 1945 सप्रू समिति)।",
+        "en": "Bal Gangadhar Tilak (followed by 1918 Bombay, 1928 Nehru Committee, 1933 Karachi, 1945 Sapru Committee)."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-004",
+      "f": {
+        "hi": "मौलिक अधिकारों के रक्षक के रूप में कौन कार्य करता है?",
+        "en": "Who acts as the guardian/protector of Fundamental Rights?"
+      },
+      "b": {
+        "hi": "सर्वोच्च न्यायालय तथा उच्च न्यायालय।",
+        "en": "The Supreme Court and High Courts."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-005",
+      "f": {
+        "hi": "समता का अधिकार संविधान के किन अनुच्छेदों में वर्णित है?",
+        "en": "Which Articles contain the Right to Equality?"
+      },
+      "b": {
+        "hi": "अनुच्छेद 14 से 18 तक (विधि का शासन, भेदभाव निषेध, अस्पृश्यता निवारण, उपाधियों का अंत)।",
+        "en": "Articles 14 to 18 (rule of law, no discrimination, untouchability abolition, title abolition)."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-006",
+      "f": {
+        "hi": "स्वतंत्रता का अधिकार किन अनुच्छेदों में है और गिरफ्तार व्यक्ति को कितने घंटे में मजिस्ट्रेट के सामने पेश करना अनिवार्य है?",
+        "en": "Which Articles cover Right to Freedom and within how many hours must an arrested person be produced before a magistrate?"
+      },
+      "b": {
+        "hi": "अनुच्छेद 19 से 22; गिरफ्तारी के 24 घंटे के अंदर निकटस्थ दंडाधिकारी (मजिस्ट्रेट) के समक्ष।",
+        "en": "Articles 19 to 22; within 24 hours before the nearest magistrate."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-007",
+      "f": {
+        "hi": "शोषण के विरुद्ध अधिकार के तहत कितने वर्ष से कम के बच्चों से खतरनाक काम कराना अपराध है?",
+        "en": "Under Right against Exploitation, employing children below what age in hazardous work is prohibited?"
+      },
+      "b": {
+        "hi": "14 वर्ष से कम उम्र के बच्चे (कारखाना, खदान, रेलवे, बंदरगाह आदि में); बाल मजदूरी अधिनियम 1986।",
+        "en": "Children below 14 years (factories, mines, railways, ports); Child Labour Act 1986."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-008",
+      "f": {
+        "hi": "शिक्षा के अधिकार को मौलिक अधिकार कब और किस संशोधन द्वारा बनाया गया?",
+        "en": "When and by which amendment was the Right to Education made a Fundamental Right?"
+      },
+      "b": {
+        "hi": "86वें संविधान संशोधन (2002) द्वारा—6 से 14 वर्ष के सभी बच्चों के लिए निःशुल्क व अनिवार्य शिक्षा।",
+        "en": "By 86th Amendment (2002)—free and compulsory education for all children aged 6 to 14 years."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-009",
+      "f": {
+        "hi": "संवैधानिक उपचारों के अधिकार के अंतर्गत न्यायालय कौन-सी 5 रिट जारी कर सकता है?",
+        "en": "Which 5 writs can courts issue under the Right to Constitutional Remedies?"
+      },
+      "b": {
+        "hi": "1. बंदी प्रत्यक्षीकरण, 2. परमादेश, 3. प्रतिषेध, 4. उत्प्रेषण, 5. अधिकार-पृच्छा।",
+        "en": "1. Habeas Corpus, 2. Mandamus, 3. Prohibition, 4. Certiorari, 5. Quo Warranto."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-010",
+      "f": {
+        "hi": "जनहित याचिका (PIL) क्या है?",
+        "en": "What is Public Interest Litigation (PIL)?"
+      },
+      "b": {
+        "hi": "सार्वजनिक हित की रक्षा हेतु कोई भी व्यक्ति या समूह सीधे SC/HC में (पोस्टकार्ड से भी) मामला उठा सकता है।",
+        "en": "Any citizen or group can approach SC/HC (even via a postcard) to protect public interest."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-011",
+      "f": {
+        "hi": "संपत्ति के अधिकार को मौलिक अधिकार की सूची से कब और किस संशोधन द्वारा हटाया गया?",
+        "en": "When and by which amendment was the Right to Property removed from Fundamental Rights?"
+      },
+      "b": {
+        "hi": "44वें संविधान संशोधन अधिनियम, 1978 द्वारा (अब यह कानूनी अधिकार है)।",
+        "en": "By the 44th Constitutional Amendment Act, 1978 (now a Legal Right)."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-012",
+      "f": {
+        "hi": "सूचना का अधिकार अधिनियम (RTI) कब बना और सूचना देने की समय सीमा क्या है?",
+        "en": "When was the Right to Information (RTI) Act enacted and what is its time limit?"
+      },
+      "b": {
+        "hi": "2005 में; आवेदन शुल्क ₹10 (BPL माफ) और 30 दिनों के अंदर सूचना देना अनिवार्य है।",
+        "en": "In 2005; ₹10 fee (free for BPL) and mandatory reply within 30 days."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-013",
+      "f": {
+        "hi": "RTI में समय पर या सही सूचना न देने पर लोक सूचना अधिकारी पर कितना जुर्माना लग सकता है?",
+        "en": "What penalty can be imposed on a PIO for denying or delaying information under RTI?"
+      },
+      "b": {
+        "hi": "₹250 प्रतिदिन की दर से अधिकतम ₹25,000 तक का जुर्माना।",
+        "en": "₹250 per day up to a maximum of ₹25,000."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-014",
+      "f": {
+        "hi": "राष्ट्रीय मानवाधिकार आयोग (NHRC) की स्थापना कब हुई?",
+        "en": "When was the National Human Rights Commission (NHRC) established?"
+      },
+      "b": {
+        "hi": "1993 ई. में।",
+        "en": "In 1993."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-015",
+      "f": {
+        "hi": "वरिष्ठ नागरिक किन्हें कहते हैं और उनकी सुरक्षा का कानून कब बना?",
+        "en": "Who are Senior Citizens and when was their protection act passed?"
+      },
+      "b": {
+        "hi": "60 वर्ष या अधिक आयु के भारतीय नागरिक; माता-पिता एवं वरिष्ठ नागरिक भरण-पोषण अधिनियम 2007।",
+        "en": "Indian citizens aged 60+ years; Maintenance and Welfare of Parents and Senior Citizens Act, 2007."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-016",
+      "f": {
+        "hi": "भ्रूण हत्या रोकने का कानून कब बना और इसमें क्या सजा है?",
+        "en": "When was the law against female foeticide passed and what is its punishment?"
+      },
+      "b": {
+        "hi": "PCPNDT अधिनियम 1994—पहली बार: 3 वर्ष जेल + ₹50,000 जुर्माना; दूसरी बार: 5 वर्ष जेल + ₹1 लाख।",
+        "en": "PCPNDT Act 1994—1st offence: 3 yrs + ₹50,000; 2nd offence: 5 yrs + ₹1 lakh."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-017",
+      "f": {
+        "hi": "घरेलू हिंसा से महिलाओं का संरक्षण अधिनियम कब बना और इसमें क्या दंड है?",
+        "en": "When was the Protection of Women from Domestic Violence Act passed and what is the penalty?"
+      },
+      "b": {
+        "hi": "2005 में—1 वर्ष तक कारावास या ₹20,000 जुर्माना या दोनों (पीड़िता को निःशुल्क विधिक सहायता)।",
+        "en": "In 2005—up to 1 year jail or ₹20,000 fine or both (free legal aid to victim)."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-018",
+      "f": {
+        "hi": "महिलाओं की गिरफ्तारी और मृत्युदंड के संबंध में कौन-से दो विशेष कानूनी संरक्षण हैं?",
+        "en": "What are two special legal protections for women regarding arrest and death penalty?"
+      },
+      "b": {
+        "hi": "1. सूर्योदय से पूर्व व सूर्यास्त के बाद गिरफ्तारी नहीं; 2. गर्भवती महिला को किसी अवस्था में मृत्युदंड नहीं।",
+        "en": "1. No arrest before sunrise or after sunset; 2. No death penalty to a pregnant woman."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-019",
+      "f": {
+        "hi": "पुत्री को पिता की पैतृक संपत्ति में पुत्र के समान अधिकार कब से मिला?",
+        "en": "Since when did daughters get equal rights to sons in ancestral property?"
+      },
+      "b": {
+        "hi": "वर्ष 2005 के बाद कानून में संशोधन से।",
+        "en": "Since 2005."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-020",
+      "f": {
+        "hi": "बाल विवाह निषेध कानून कब बना और विवाह की न्यूनतम आयु क्या है?",
+        "en": "When was the Prohibition of Child Marriage Act enacted and what is the minimum marriage age?"
+      },
+      "b": {
+        "hi": "2006 में (लागू 2007)—लड़की 18 वर्ष, लड़का 21 वर्ष; उल्लंघन पर 2 वर्ष जेल या ₹1 लाख जुर्माना।",
+        "en": "2006 (enforced 2007)—girl 18 yrs, boy 21 yrs; penalty 2 yrs jail or ₹1 lakh fine."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-021",
+      "f": {
+        "hi": "भारत के राष्ट्रीय ध्वज को संविधान सभा ने कब स्वीकार किया और इसका अनुपात क्या है?",
+        "en": "When did the Constituent Assembly adopt the National Flag and what is its ratio?"
+      },
+      "b": {
+        "hi": "22 जुलाई 1947 को; लंबाई-चौड़ाई का अनुपात 3:2 है और बीच में 24 तीलियों वाला अशोक चक्र है।",
+        "en": "22 July 1947; length-to-width ratio is 3:2 with a 24-spoke Ashoka Chakra."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-022",
+      "f": {
+        "hi": "राष्ट्रीय ध्वज फहराना किस अनुच्छेद के तहत मौलिक अधिकार माना गया?",
+        "en": "Under which Article was hoisting the National Flag ruled a Fundamental Right?"
+      },
+      "b": {
+        "hi": "अनुच्छेद 19(1)(क) के अधीन (वर्ष 2004 में सर्वोच्च न्यायालय के निर्णय द्वारा)।",
+        "en": "Under Article 19(1)(a) (by Supreme Court judgment in 2004)."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-023",
+      "f": {
+        "hi": "राष्ट्रीय ध्वज का अपमान करने पर अधिकतम कितनी सजा हो सकती है?",
+        "en": "What is the maximum punishment for insulting the National Flag?"
+      },
+      "b": {
+        "hi": "अधिकतम 3 वर्ष का कारावास या जुर्माना या दोनों (1971 एक्ट के तहत)।",
+        "en": "Up to 3 years imprisonment or fine or both (under the 1971 Act)."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-024",
+      "f": {
+        "hi": "संविधान में मौलिक कर्तव्य किस संशोधन द्वारा जोड़े गए?",
+        "en": "By which amendment were Fundamental Duties added to the Constitution?"
+      },
+      "b": {
+        "hi": "42वें संविधान संशोधन (1976) द्वारा (तथा 2002 में अनुच्छेद 51(क) में 6–14 वर्ष शिक्षा का कर्तव्य जुड़ा)।",
+        "en": "By 42nd Amendment (1976) (and 6–14 yrs education duty added under Art 51(A) in 2002)."
+      }
+    },
+    {
+      "id": "B9-SST-27-FC-025",
+      "f": {
+        "hi": "पाठ्यपुस्तक के अनुसार पर्यावरण प्रदूषण करने वाले व्यक्ति को क्या दंड हो सकता है?",
+        "en": "Per the textbook, what punishment can be given for causing environmental pollution?"
+      },
+      "b": {
+        "hi": "तीन महीने का कारावास या ₹10,000 तक का अर्थदंड (पृष्ठ 134)।",
+        "en": "Three months imprisonment or fine up to ₹10,000 (p. 134)."
+      }
+    }
+  ]
+}

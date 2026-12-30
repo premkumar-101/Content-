@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-09",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "09",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-09-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "क्षेत्रफल की दृष्टि से भारत का विश्व में कौन-सा स्थान है?",
+        "en": "What is India's rank in the world in terms of area?"
+      },
+      "o": [
+        {
+          "hi": "7वाँ",
+          "en": "7th"
+        },
+        {
+          "hi": "9वाँ",
+          "en": "9th"
+        },
+        {
+          "hi": "5वाँ",
+          "en": "5th"
+        },
+        {
+          "hi": "8वाँ",
+          "en": "8th"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भारत 32.8 लाख वर्ग किमी क्षेत्रफल के साथ विश्व का 7वाँ सबसे बड़ा देश है।",
+        "en": "With 3.28 million sq km, India is the 7th largest country in the world."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत के अक्षांशीय एवं देशांतरीय विस्तार में लगभग कितने डिग्री का अंतर है?",
+        "en": "Approximately how many degrees is the difference in India's latitudinal and longitudinal extent?"
+      },
+      "o": [
+        {
+          "hi": "45°",
+          "en": "45°"
+        },
+        {
+          "hi": "40°",
+          "en": "40°"
+        },
+        {
+          "hi": "30°",
+          "en": "30°"
+        },
+        {
+          "hi": "35°",
+          "en": "35°"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भारत का अक्षांशीय (8°4' से 37°6') व देशांतरीय (68°7' से 97°25') विस्तार दोनों लगभग 30° हैं।",
+        "en": "Both India's latitudinal and longitudinal extents are approximately 30°."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत की मानक मध्याह्न रेखा का मान क्या है?",
+        "en": "What is the value of India's Standard Meridian?"
+      },
+      "o": [
+        {
+          "hi": "82°30' पूर्वी देशांतर",
+          "en": "82°30'E"
+        },
+        {
+          "hi": "82°30' पश्चिमी देशांतर",
+          "en": "82°30'W"
+        },
+        {
+          "hi": "23°30' उत्तरी अक्षांश",
+          "en": "23°30'N"
+        },
+        {
+          "hi": "68°7' पूर्वी देशांतर",
+          "en": "68°7'E"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "82°30' पूर्वी देशांतर (इलाहाबाद/नैनी) भारत की मानक देशांतर रेखा है।",
+        "en": "82°30'E longitude (Naini, Allahabad) is India's Standard Meridian."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत की स्थलीय सीमा रेखा तटीय सीमा रेखा की लगभग कितनी बड़ी है?",
+        "en": "Approximately how large is India's land frontier compared to its coastline?"
+      },
+      "o": [
+        {
+          "hi": "आधी",
+          "en": "Half"
+        },
+        {
+          "hi": "लगभग दोगुनी",
+          "en": "Nearly double"
+        },
+        {
+          "hi": "तीन गुनी",
+          "en": "Triple"
+        },
+        {
+          "hi": "बराबर",
+          "en": "Equal"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत की स्थल सीमा 15,200 किमी है, जो कुल तटीय सीमा (7,516.6 किमी) की लगभग दोगुनी है।",
+        "en": "India's land frontier (15,200 km) is nearly double its total coastline (7,516.6 km)."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत एवं चीन के बीच की सीमा रेखा का क्या नाम है?",
+        "en": "What is the name of the boundary line between India and China?"
+      },
+      "o": [
+        {
+          "hi": "रेड क्लिफ लाइन",
+          "en": "Radcliffe Line"
+        },
+        {
+          "hi": "मैकमोहन रेखा",
+          "en": "McMahon Line"
+        },
+        {
+          "hi": "डूरंड रेखा",
+          "en": "Durand Line"
+        },
+        {
+          "hi": "कर्क रेखा",
+          "en": "Tropic of Cancer"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भूटान के पूरब में भारत एवं चीन की सीमा रेखा को मैकमोहन रेखा कहते हैं।",
+        "en": "The boundary line between India and China east of Bhutan is the McMahon Line."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिहार में स्थित कौन-सा स्थान विश्व का पहला गणराज्य माना जाता है?",
+        "en": "Which place in Bihar is regarded as the world's first republic?"
+      },
+      "o": [
+        {
+          "hi": "पाटलिपुत्र",
+          "en": "Pataliputra"
+        },
+        {
+          "hi": "वैशाली",
+          "en": "Vaishali"
+        },
+        {
+          "hi": "गया",
+          "en": "Gaya"
+        },
+        {
+          "hi": "नालंदा",
+          "en": "Nalanda"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार बिहार में स्थित वैशाली विश्व का पहला गणराज्य है।",
+        "en": "According to the textbook, Vaishali in Bihar is the world's first republic."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विश्व में एकमात्र कौन-सा देश है जिसके नाम पर एक महासागर है?",
+        "en": "Which is the only country in the world after which an ocean is named?"
+      },
+      "o": [
+        {
+          "hi": "चीन",
+          "en": "China"
+        },
+        {
+          "hi": "भारत",
+          "en": "India"
+        },
+        {
+          "hi": "जापान",
+          "en": "Japan"
+        },
+        {
+          "hi": "ब्राजील",
+          "en": "Brazil"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत एकमात्र ऐसा देश है जिसके नाम पर 'हिन्द महासागर' का नाम रखा गया है।",
+        "en": "India is the only country with an ocean (Indian Ocean) named after it."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत के मुख्य भू-भाग का अक्षांशीय विस्तार कितना है?",
+        "en": "What is the latitudinal extent of mainland India?"
+      },
+      "o": [
+        {
+          "hi": "8°4' उ. से 37°6' उ.",
+          "en": "8°4'N to 37°6'N"
+        },
+        {
+          "hi": "6°45' उ. से 35°6' उ.",
+          "en": "6°45'N to 35°6'N"
+        },
+        {
+          "hi": "10°4' उ. से 39°6' उ.",
+          "en": "10°4'N to 39°6'N"
+        },
+        {
+          "hi": "8°4' द. से 37°6' द.",
+          "en": "8°4'S to 37°6'S"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भारत का मुख्य भू-भाग 8°4' उत्तरी अक्षांश से 37°6' उत्तरी अक्षांश तक फैला है।",
+        "en": "Mainland India extends from 8°4'N to 37°6'N latitude."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत का देशांतरीय विस्तार कितना है?",
+        "en": "What is India's longitudinal extent?"
+      },
+      "o": [
+        {
+          "hi": "68°7' पू. से 97°25' पू.",
+          "en": "68°7'E to 97°25'E"
+        },
+        {
+          "hi": "60°7' पू. से 90°25' पू.",
+          "en": "60°7'E to 90°25'E"
+        },
+        {
+          "hi": "68°7' प. से 97°25' प.",
+          "en": "68°7'W to 97°25'W"
+        },
+        {
+          "hi": "72°5' पू. से 99°25' पू.",
+          "en": "72°5'E to 99°25'E"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भारत का देशांतरीय विस्तार 68°7' पूर्वी देशांतर से 97°25' पूर्वी देशांतर तक है।",
+        "en": "India's longitudinal extent is from 68°7'E to 97°25'E."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "द्वीप समूहों को सम्मिलित करने पर भारत का दक्षिणी विस्तार किस अक्षांश से शुरू होता है?",
+        "en": "Including island groups, from which latitude does India's southern extent begin?"
+      },
+      "o": [
+        {
+          "hi": "8°4' उत्तरी",
+          "en": "8°4'N"
+        },
+        {
+          "hi": "6°45' उत्तरी",
+          "en": "6°45'N"
+        },
+        {
+          "hi": "23°30' उत्तरी",
+          "en": "23°30'N"
+        },
+        {
+          "hi": "10°0' उत्तरी",
+          "en": "10°0'N"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "द्वीप समूहों सहित भारत का दक्षिणी विस्तार 6°45' उत्तरी अक्षांश (इंदिरा प्वाइंट) से शुरू होता है।",
+        "en": "Including islands, India's southern extent begins at 6°45'N (Indira Point)."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत का दक्षिणतम् बिंदु 'इंदिरा प्वाइंट' कहाँ स्थित है?",
+        "en": "Where is India's southernmost point 'Indira Point' located?"
+      },
+      "o": [
+        {
+          "hi": "लक्षद्वीप में",
+          "en": "In Lakshadweep"
+        },
+        {
+          "hi": "अंडमान निकोबार द्वीपसमूह में",
+          "en": "In Andaman & Nicobar Islands"
+        },
+        {
+          "hi": "केरल में",
+          "en": "In Kerala"
+        },
+        {
+          "hi": "तमिलनाडु में",
+          "en": "In Tamil Nadu"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इंदिरा प्वाइंट अंडमान निकोबार द्वीपसमूह में स्थित भारत का दक्षिणतम् बिंदु है।",
+        "en": "Indira Point is located in the Andaman and Nicobar Islands."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कौन-सी रेखा भारत को लगभग दो बराबर भागों में बाँटती है?",
+        "en": "Which line divides India into two nearly equal parts?"
+      },
+      "o": [
+        {
+          "hi": "विषुवत् रेखा",
+          "en": "Equator"
+        },
+        {
+          "hi": "मकर रेखा",
+          "en": "Tropic of Capricorn"
+        },
+        {
+          "hi": "कर्क रेखा (23°30' उ.)",
+          "en": "Tropic of Cancer (23°30'N)"
+        },
+        {
+          "hi": "आर्कटिक वृत्त",
+          "en": "Arctic Circle"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "23°30' उत्तरी अक्षांश (कर्क रेखा) भारत के बीचों-बीच से गुजरती है।",
+        "en": "The Tropic of Cancer (23°30'N) passes through the middle of India."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत का कुल क्षेत्रफल कितना है?",
+        "en": "What is the total geographical area of India?"
+      },
+      "o": [
+        {
+          "hi": "22.8 लाख वर्ग किमी",
+          "en": "22.8 lakh sq km"
+        },
+        {
+          "hi": "32.8 लाख वर्ग किमी",
+          "en": "32.8 lakh sq km"
+        },
+        {
+          "hi": "42.8 लाख वर्ग किमी",
+          "en": "42.8 lakh sq km"
+        },
+        {
+          "hi": "15.2 लाख वर्ग किमी",
+          "en": "15.2 lakh sq km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत का कुल क्षेत्रफल 32.8 लाख वर्ग किमी है।",
+        "en": "India's total area is 32.8 lakh (3.28 million) sq km."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत का क्षेत्रफल विश्व के कुल भौगोलिक क्षेत्रफल का कितना प्रतिशत है?",
+        "en": "What percentage of the world's total geographical area does India cover?"
+      },
+      "o": [
+        {
+          "hi": "1.4%",
+          "en": "1.4%"
+        },
+        {
+          "hi": "2.4%",
+          "en": "2.4%"
+        },
+        {
+          "hi": "4.2%",
+          "en": "4.2%"
+        },
+        {
+          "hi": "7.0%",
+          "en": "7.0%"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत विश्व के कुल भौगोलिक क्षेत्रफल का 2.4% हिस्सा रखता है।",
+        "en": "India accounts for 2.4% of the world's total geographical area."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "क्षेत्रफल की दृष्टि से विश्व का सबसे बड़ा देश कौन-सा है?",
+        "en": "Which is the largest country in the world by area?"
+      },
+      "o": [
+        {
+          "hi": "कनाडा",
+          "en": "Canada"
+        },
+        {
+          "hi": "चीन",
+          "en": "China"
+        },
+        {
+          "hi": "रूस",
+          "en": "Russia"
+        },
+        {
+          "hi": "ब्राजील",
+          "en": "Brazil"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "रूस (170.7 लाख वर्ग किमी) विश्व का सबसे बड़ा देश है।",
+        "en": "Russia (170.7 lakh sq km) is the largest country in the world."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-016",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "क्षेत्रफल के अनुसार भारत से ठीक बड़ा (6वाँ) देश कौन-सा है?",
+        "en": "Which country ranks 6th by area, just larger than India?"
+      },
+      "o": [
+        {
+          "hi": "ब्राजील",
+          "en": "Brazil"
+        },
+        {
+          "hi": "ऑस्ट्रेलिया",
+          "en": "Australia"
+        },
+        {
+          "hi": "कनाडा",
+          "en": "Canada"
+        },
+        {
+          "hi": "यू.एस.ए.",
+          "en": "USA"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ऑस्ट्रेलिया (76.8 लाख वर्ग किमी) 6वें स्थान पर और भारत (32.8) 7वें स्थान पर है।",
+        "en": "Australia (76.8 lakh sq km) ranks 6th, just ahead of India (7th)."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत की स्थल सीमा रेखा की कुल लंबाई कितनी है?",
+        "en": "What is the total length of India's land boundary?"
+      },
+      "o": [
+        {
+          "hi": "6,100 किमी",
+          "en": "6,100 km"
+        },
+        {
+          "hi": "7,516.6 किमी",
+          "en": "7,516.6 km"
+        },
+        {
+          "hi": "15,200 किमी",
+          "en": "15,200 km"
+        },
+        {
+          "hi": "12,500 किमी",
+          "en": "12,500 km"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भारत की स्थल सीमा रेखा की कुल लंबाई 15,200 किमी है।",
+        "en": "India's land frontier is 15,200 km long."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत की मुख्य भूमि की तटीय सीमा रेखा कितनी लंबी है?",
+        "en": "What is the length of mainland India's coastline?"
+      },
+      "o": [
+        {
+          "hi": "6,100 किमी",
+          "en": "6,100 km"
+        },
+        {
+          "hi": "7,516.6 किमी",
+          "en": "7,516.6 km"
+        },
+        {
+          "hi": "15,200 किमी",
+          "en": "15,200 km"
+        },
+        {
+          "hi": "3,214 किमी",
+          "en": "3,214 km"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मुख्य भूमि की तटीय सीमा 6,100 किमी तथा द्वीपों सहित कुल 7,516.6 किमी है।",
+        "en": "Mainland coastline is 6,100 km, and total coastline with islands is 7,516.6 km."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारतीय द्वीपों को सम्मिलित करने पर भारत की कुल तटीय सीमा कितनी हो जाती है?",
+        "en": "Including Indian islands, what is the total length of India's coastline?"
+      },
+      "o": [
+        {
+          "hi": "6,100 किमी",
+          "en": "6,100 km"
+        },
+        {
+          "hi": "7,516.6 किमी",
+          "en": "7,516.6 km"
+        },
+        {
+          "hi": "8,200 किमी",
+          "en": "8,200 km"
+        },
+        {
+          "hi": "15,200 किमी",
+          "en": "15,200 km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "द्वीप समूहों सहित भारत की कुल तटीय सीमा 7,516.6 किमी है।",
+        "en": "Including islands, India's total coastline is 7,516.6 km."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत लगभग किस उत्तरी अक्षांश से दक्षिण की ओर क्रमशः पतला होता गया है?",
+        "en": "South of approximately which north latitude does India begin to taper?"
+      },
+      "o": [
+        {
+          "hi": "15° उ.",
+          "en": "15°N"
+        },
+        {
+          "hi": "22° उ.",
+          "en": "22°N"
+        },
+        {
+          "hi": "30° उ.",
+          "en": "30°N"
+        },
+        {
+          "hi": "10° उ.",
+          "en": "10°N"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लगभग 22° उत्तरी अक्षांश से दक्षिण की ओर भारत क्रमशः पतला होकर त्रिभुजाकार हो जाता है।",
+        "en": "South of about 22°N latitude, India gradually tapers toward the Indian Ocean."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत की मुख्य भूमि का सबसे दक्षिणी छोर क्या कहलाता है?",
+        "en": "What is the southernmost tip of mainland India called?"
+      },
+      "o": [
+        {
+          "hi": "इंदिरा प्वाइंट",
+          "en": "Indira Point"
+        },
+        {
+          "hi": "कुमारी अंतरीप (कन्याकुमारी)",
+          "en": "Cape Comorin (Kanyakumari)"
+        },
+        {
+          "hi": "धनुषकोटि",
+          "en": "Dhanushkodi"
+        },
+        {
+          "hi": "रामेश्वरम",
+          "en": "Rameswaram"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अंतिम छोर पर मुख्य भूमि ने अंतरीप का रूप ले लिया है, जिसे कुमारी अंतरीप या कन्याकुमारी कहते हैं।",
+        "en": "At its southern tip, mainland India forms Cape Comorin (Kanyakumari)."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "समुद्र की ओर निकला हुआ स्थल का सँकरा भाग जो तीन ओर समुद्र से घिरा हो, क्या कहलाता है?",
+        "en": "A narrow piece of mainland jutting into the sea surrounded by water on three sides is called—"
+      },
+      "o": [
+        {
+          "hi": "द्वीप",
+          "en": "Island"
+        },
+        {
+          "hi": "अंतरीप (Cape)",
+          "en": "Cape"
+        },
+        {
+          "hi": "खाड़ी",
+          "en": "Gulf"
+        },
+        {
+          "hi": "जलसंधि",
+          "en": "Strait"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तीन ओर समुद्र से घिरे मुख्य स्थल के सँकरे निकले भाग को अंतरीप कहते हैं।",
+        "en": "Such a narrow projection of mainland surrounded by sea on three sides is called a Cape."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत के पूरब, पश्चिम और दक्षिण में क्रमशः कौन-से जल निकाय हैं?",
+        "en": "Which water bodies lie to the east, west, and south of India respectively?"
+      },
+      "o": [
+        {
+          "hi": "अरब सागर, बंगाल की खाड़ी, हिन्द महासागर",
+          "en": "Arabian Sea, Bay of Bengal, Indian Ocean"
+        },
+        {
+          "hi": "बंगाल की खाड़ी, अरब सागर, हिन्द महासागर",
+          "en": "Bay of Bengal, Arabian Sea, Indian Ocean"
+        },
+        {
+          "hi": "हिन्द महासागर, अरब सागर, प्रशांत महासागर",
+          "en": "Indian Ocean, Arabian Sea, Pacific Ocean"
+        },
+        {
+          "hi": "बंगाल की खाड़ी, प्रशांत महासागर, अरब सागर",
+          "en": "Bay of Bengal, Pacific Ocean, Arabian Sea"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत के पूरब में बंगाल की खाड़ी, पश्चिम में अरब सागर तथा दक्षिण में हिन्द महासागर स्थित है।",
+        "en": "India has the Bay of Bengal to the east, Arabian Sea to the west, and Indian Ocean to the south."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अक्षांशीय व देशांतरीय विस्तार समान (30°) होने पर भी भूमि पर वास्तविक दूरी समान क्यों नहीं होती?",
+        "en": "Why are actual ground distances unequal despite equal (30°) latitudinal and longitudinal spans?"
+      },
+      "o": [
+        {
+          "hi": "अंतरअक्षांशीय दूरी ध्रुव की ओर घटती है",
+          "en": "Distance between latitudes shrinks toward poles"
+        },
+        {
+          "hi": "अंतरदेशांतरीय दूरी ध्रुव की ओर घटती जाती है",
+          "en": "Distance between longitudes decreases toward the poles"
+        },
+        {
+          "hi": "पृथ्वी चपटी है",
+          "en": "Earth is flat"
+        },
+        {
+          "hi": "समुद्र के कारण",
+          "en": "Because of oceans"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पृथ्वी पर अंतरअक्षांशीय दूरी समान रहती है, जबकि अंतरदेशांतरीय दूरी ध्रुव की ओर कम होती जाती है।",
+        "en": "Distance between latitudes stays constant, whereas distance between longitudes narrows toward the poles."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अरुणाचल प्रदेश और गुजरात (कच्छ) के स्थानीय समय में कितने घंटे का अंतर है?",
+        "en": "What is the local time difference between Arunachal Pradesh and Kutch (Gujarat)?"
+      },
+      "o": [
+        {
+          "hi": "1 घंटा",
+          "en": "1 hour"
+        },
+        {
+          "hi": "2 घंटे",
+          "en": "2 hours"
+        },
+        {
+          "hi": "3 घंटे",
+          "en": "3 hours"
+        },
+        {
+          "hi": "5½ घंटे",
+          "en": "5½ hours"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दोनों के बीच लगभग 30° देशांतर का अंतर है, इसलिए 30 × 4 = 120 मिनट (2 घंटे) का अंतर होता है।",
+        "en": "Due to roughly 30° longitudinal gap, the time difference is 30 × 4 = 120 minutes (2 hours)."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पृथ्वी को 1° देशांतर पार करने में कितना समय लगता है?",
+        "en": "How much time does Earth take to rotate through 1° of longitude?"
+      },
+      "o": [
+        {
+          "hi": "1 मिनट",
+          "en": "1 minute"
+        },
+        {
+          "hi": "4 मिनट",
+          "en": "4 minutes"
+        },
+        {
+          "hi": "15 मिनट",
+          "en": "15 minutes"
+        },
+        {
+          "hi": "30 मिनट",
+          "en": "30 minutes"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पृथ्वी 24 घंटे (1440 मिनट) में 360° घूमती है, अतः 1° देशांतर में 4 मिनट लगते हैं।",
+        "en": "Earth rotates 360° in 24 hours (1440 minutes), so 1° takes 4 minutes."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत की मानक मध्याह्न रेखा (82°30' पू.) किस स्थान से होकर गुजरती है?",
+        "en": "India's Standard Meridian (82°30'E) passes through which place?"
+      },
+      "o": [
+        {
+          "hi": "दिल्ली",
+          "en": "Delhi"
+        },
+        {
+          "hi": "इलाहाबाद (नैनी)",
+          "en": "Allahabad (Naini)"
+        },
+        {
+          "hi": "पटना",
+          "en": "Patna"
+        },
+        {
+          "hi": "भोपाल",
+          "en": "Bhopal"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत की मानक देशांतर रेखा 82°30' पूर्वी देशांतर इलाहाबाद (नैनी) से होकर गुजरती है।",
+        "en": "India's Standard Meridian (82°30'E) passes through Naini near Allahabad."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-028",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मानक मध्याह्न रेखा चुनते समय इसे कितने डिग्री के गुणांक में रखा जाता है?",
+        "en": "Standard meridians are chosen as multiples of how many degrees?"
+      },
+      "o": [
+        {
+          "hi": "5°",
+          "en": "5°"
+        },
+        {
+          "hi": "7°30'",
+          "en": "7°30'"
+        },
+        {
+          "hi": "10°",
+          "en": "10°"
+        },
+        {
+          "hi": "23°30'",
+          "en": "23°30'"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इसे 7°30' के गुणांक में रखा जाता है ताकि 7°30' दूरी पर स्थित स्थानों के बीच 30 मिनट का समयांतर हो।",
+        "en": "Chosen as multiples of 7°30' so that time zones differ by intervals of 30 minutes."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारतीय मानक समय (IST) ग्रीनविच स्टैण्डर्ड टाइम (GMT) से कितना आगे है?",
+        "en": "How much ahead of Greenwich Mean Time (GMT) is Indian Standard Time (IST)?"
+      },
+      "o": [
+        {
+          "hi": "4 घंटे",
+          "en": "4 hours"
+        },
+        {
+          "hi": "5½ घंटे",
+          "en": "5½ hours"
+        },
+        {
+          "hi": "6 घंटे",
+          "en": "6 hours"
+        },
+        {
+          "hi": "2 घंटे",
+          "en": "2 hours"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारतीय मानक समय ग्रीनविच समय से 5½ घंटे (5 घंटे 30 मिनट) आगे है।",
+        "en": "IST is 5½ hours (5 hours 30 minutes) ahead of GMT."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कर्क रेखा हमारे किस पड़ोसी राज्य की राजधानी और किस पड़ोसी देश से होकर गुजरती है?",
+        "en": "Through which neighbouring state's capital and neighbouring country does the Tropic of Cancer pass?"
+      },
+      "o": [
+        {
+          "hi": "पटना और नेपाल",
+          "en": "Patna and Nepal"
+        },
+        {
+          "hi": "राँची (झारखंड) और बांग्लादेश",
+          "en": "Ranchi (Jharkhand) and Bangladesh"
+        },
+        {
+          "hi": "लखनऊ और भूटान",
+          "en": "Lucknow and Bhutan"
+        },
+        {
+          "hi": "शिमला और पाकिस्तान",
+          "en": "Shimla and Pakistan"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कर्क रेखा झारखंड की राजधानी राँची तथा पड़ोसी देश बांग्लादेश से होकर गुजरती है।",
+        "en": "The Tropic of Cancer passes through Ranchi (capital of Jharkhand) and Bangladesh."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "केरल में सबसे छोटे और सबसे बड़े दिन की अवधि में कितना अंतर होता है?",
+        "en": "What is the difference between the shortest and longest day in Kerala?"
+      },
+      "o": [
+        {
+          "hi": "15 मिनट",
+          "en": "15 minutes"
+        },
+        {
+          "hi": "45 मिनट",
+          "en": "45 minutes"
+        },
+        {
+          "hi": "2 घंटे",
+          "en": "2 hours"
+        },
+        {
+          "hi": "5 घंटे",
+          "en": "5 hours"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "विषुवत् रेखा के निकट होने के कारण केरल में सबसे छोटे और बड़े दिन में केवल 45 मिनट का अंतर है।",
+        "en": "Being close to the equator, Kerala has only a 45-minute difference between its shortest and longest day."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-032",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "लेह (लद्दाख) में सबसे छोटे और सबसे बड़े दिन की अवधि में कितना अंतर पाया जाता है?",
+        "en": "What is the difference between the shortest and longest day in Leh (Ladakh)?"
+      },
+      "o": [
+        {
+          "hi": "45 मिनट",
+          "en": "45 minutes"
+        },
+        {
+          "hi": "2 घंटे",
+          "en": "2 hours"
+        },
+        {
+          "hi": "5 घंटे",
+          "en": "5 hours"
+        },
+        {
+          "hi": "8 घंटे",
+          "en": "8 hours"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "विषुवत् रेखा से अधिक दूरी के कारण लेह में सबसे छोटे और सबसे बड़े दिन में 5 घंटे का अंतर पाया जाता है।",
+        "en": "Being far from the equator, Leh experiences a 5-hour difference between its shortest and longest day."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "प्राचीन काल में हिमालय के दर्रों के रास्ते भारत से विश्व के अन्य भागों तक क्या पहुँचा?",
+        "en": "What spread from India to other parts of the world through Himalayan passes in ancient times?"
+      },
+      "o": [
+        {
+          "hi": "पंचतंत्र, उपनिषद, बौद्ध धर्म, भारतीय अंक व दशमलव प्रणाली",
+          "en": "Panchatantra, Upanishads, Buddhism, Indian numerals & decimal system"
+        },
+        {
+          "hi": "केवल लोहा",
+          "en": "Only iron"
+        },
+        {
+          "hi": "केवल कागज",
+          "en": "Only paper"
+        },
+        {
+          "hi": "केवल बारूद",
+          "en": "Only gunpowder"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "हिमालय के दर्रों से पंचतंत्र की कहानियाँ, उपनिषद, बौद्ध धर्म, भारतीय अंक व दशमलव प्रणाली विश्व तक पहुँचे।",
+        "en": "Panchatantra tales, Upanishads, Buddhism, Indian numerals, and the decimal system spread through these routes."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-034",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सार्क (SAARC) का पूरा नाम क्या है?",
+        "en": "What is the full form of SAARC?"
+      },
+      "o": [
+        {
+          "hi": "South Asian Association for Regional Co-operation",
+          "en": "South Asian Association for Regional Co-operation"
+        },
+        {
+          "hi": "South American Alliance for Regional Commerce",
+          "en": "South American Alliance for Regional Commerce"
+        },
+        {
+          "hi": "Southern Asian Agency for River Conservation",
+          "en": "Southern Asian Agency for River Conservation"
+        },
+        {
+          "hi": "South African Association for Rural Care",
+          "en": "South African Association for Rural Care"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सार्क (SAARC) का पूरा नाम साउथ एशियन एसोसिएशन फॉर रीजनल को-ऑपरेशन है।",
+        "en": "SAARC stands for South Asian Association for Regional Co-operation."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सार्क (SAARC) में कुल कितने सदस्य देश हैं?",
+        "en": "How many member countries are there in SAARC?"
+      },
+      "o": [
+        {
+          "hi": "5",
+          "en": "5"
+        },
+        {
+          "hi": "7",
+          "en": "7"
+        },
+        {
+          "hi": "8",
+          "en": "8"
+        },
+        {
+          "hi": "10",
+          "en": "10"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "सार्क के 8 सदस्य हैं: भारत, पाकिस्तान, बांग्लादेश, श्रीलंका, नेपाल, भूटान, मालदीव और अफगानिस्तान।",
+        "en": "SAARC has 8 members: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives, and Afghanistan."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-036",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा देश सार्क (SAARC) का सदस्य नहीं है?",
+        "en": "Which of the following countries is NOT a member of SAARC?"
+      },
+      "o": [
+        {
+          "hi": "अफगानिस्तान",
+          "en": "Afghanistan"
+        },
+        {
+          "hi": "मालदीव",
+          "en": "Maldives"
+        },
+        {
+          "hi": "चीन",
+          "en": "China"
+        },
+        {
+          "hi": "भूटान",
+          "en": "Bhutan"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "चीन सार्क का सदस्य नहीं है; अफगानिस्तान, मालदीव और भूटान सार्क के सदस्य हैं।",
+        "en": "China is not a SAARC member; Afghanistan, Maldives, and Bhutan are members."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-037",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत की स्थल सीमा कुल कितने पड़ोसी देशों को छूती है?",
+        "en": "How many neighbouring countries share a land border with India?"
+      },
+      "o": [
+        {
+          "hi": "5",
+          "en": "5"
+        },
+        {
+          "hi": "6",
+          "en": "6"
+        },
+        {
+          "hi": "7",
+          "en": "7"
+        },
+        {
+          "hi": "9",
+          "en": "9"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भारत की स्थल सीमा 7 देशों — पाकिस्तान, अफगानिस्तान, चीन, नेपाल, भूटान, बांग्लादेश तथा म्यांमार को छूती है।",
+        "en": "India shares land borders with 7 countries: Pakistan, Afghanistan, China, Nepal, Bhutan, Bangladesh, and Myanmar."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-038",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हिन्द महासागर में स्थित भारत के दो द्वीपीय पड़ोसी देश कौन-से हैं?",
+        "en": "Which two island countries in the Indian Ocean are India's neighbours?"
+      },
+      "o": [
+        {
+          "hi": "श्रीलंका एवं मालदीव",
+          "en": "Sri Lanka and Maldives"
+        },
+        {
+          "hi": "इंडोनेशिया एवं जापान",
+          "en": "Indonesia and Japan"
+        },
+        {
+          "hi": "नेपाल एवं भूटान",
+          "en": "Nepal and Bhutan"
+        },
+        {
+          "hi": "म्यांमार एवं बांग्लादेश",
+          "en": "Myanmar and Bangladesh"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "श्रीलंका एवं मालदीव हिन्द महासागर में स्थित भारत के दो द्वीपीय पड़ोसी देश हैं।",
+        "en": "Sri Lanka and Maldives are India's two island neighbours in the Indian Ocean."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "श्रीलंका भारत से किनके द्वारा अलग होता है?",
+        "en": "Sri Lanka is separated from India by—"
+      },
+      "o": [
+        {
+          "hi": "स्वेज नहर",
+          "en": "Suez Canal"
+        },
+        {
+          "hi": "मन्नार की खाड़ी तथा पाक जलसंधि",
+          "en": "Gulf of Mannar and Palk Strait"
+        },
+        {
+          "hi": "मलक्का जलसंधि",
+          "en": "Malacca Strait"
+        },
+        {
+          "hi": "बेरिंग जलसंधि",
+          "en": "Bering Strait"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "श्रीलंका भारत से मन्नार की खाड़ी तथा पाक जलसंधि द्वारा अलग होता है।",
+        "en": "Sri Lanka is separated from India by the Gulf of Mannar and the Palk Strait."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत की मुख्य भूमि पर स्थित धनुषकोटि से श्रीलंका का तट कितनी दूर है?",
+        "en": "How far is the Sri Lankan coast from Dhanushkodi on mainland India?"
+      },
+      "o": [
+        {
+          "hi": "10 किमी",
+          "en": "10 km"
+        },
+        {
+          "hi": "24 किमी",
+          "en": "24 km"
+        },
+        {
+          "hi": "50 किमी",
+          "en": "50 km"
+        },
+        {
+          "hi": "100 किमी",
+          "en": "100 km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "धनुषकोटि से श्रीलंका का तट मात्र 24 किमी दूर है।",
+        "en": "The Sri Lankan coast is only 24 km from Dhanushkodi."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत और श्रीलंका के बीच रेखीय द्वीपों की श्रृंखला को किस नाम से जाना जाता है?",
+        "en": "What is the linear chain of islets between India and Sri Lanka known as?"
+      },
+      "o": [
+        {
+          "hi": "इंदिरा ब्रिज",
+          "en": "Indira Bridge"
+        },
+        {
+          "hi": "एडम्स ब्रिज (Adam's Bridge)",
+          "en": "Adam's Bridge"
+        },
+        {
+          "hi": "हॉवड़ा ब्रिज",
+          "en": "Howrah Bridge"
+        },
+        {
+          "hi": "गोल्डन ब्रिज",
+          "en": "Golden Bridge"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "धनुषकोटि व श्रीलंका के बीच रेखीय द्वीपों की श्रृंखला को एडम्स ब्रिज कहते हैं।",
+        "en": "The linear chain of islets between Dhanushkodi and Sri Lanka is known as Adam's Bridge."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-042",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कैलाश पर्वत और मानसरोवर झील कहाँ स्थित हैं?",
+        "en": "Where are Mount Kailash and Mansarovar Lake located?"
+      },
+      "o": [
+        {
+          "hi": "नेपाल में",
+          "en": "In Nepal"
+        },
+        {
+          "hi": "तिब्बत के पठार में (चीन)",
+          "en": "In the Tibetan Plateau (China)"
+        },
+        {
+          "hi": "भूटान में",
+          "en": "In Bhutan"
+        },
+        {
+          "hi": "अफगानिस्तान में",
+          "en": "In Afghanistan"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जम्मू-कश्मीर के उत्तर-पूर्व में स्थित तिब्बत के पठार (चीन) में कैलाश पर्वत और मानसरोवर झील हैं।",
+        "en": "Mount Kailash and Mansarovar Lake lie in the Tibetan Plateau (under China), northeast of J&K."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस नदी को 'बिहार का शोक' कहा जाता है और इसका उद्गम कहाँ है?",
+        "en": "Which river is called the 'Sorrow of Bihar' and where does it originate?"
+      },
+      "o": [
+        {
+          "hi": "गंगा — उत्तराखंड",
+          "en": "Ganga — Uttarakhand"
+        },
+        {
+          "hi": "कोसी — नेपाल",
+          "en": "Kosi — Nepal"
+        },
+        {
+          "hi": "सोन — मध्य प्रदेश",
+          "en": "Son — Madhya Pradesh"
+        },
+        {
+          "hi": "गंडक — तिब्बत",
+          "en": "Gandak — Tibet"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कोसी नदी को बिहार का शोक कहा जाता है और इसका उद्गम स्थल नेपाल में है।",
+        "en": "The Kosi River is called the Sorrow of Bihar and originates in Nepal."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "नेपाल में कोसी तटबंध टूटने से उत्तरी बिहार में भयंकर बाढ़ कब आई थी?",
+        "en": "When did the Kosi embankment breach in Nepal cause severe floods in North Bihar?"
+      },
+      "o": [
+        {
+          "hi": "15 अगस्त 2005",
+          "en": "15 August 2005"
+        },
+        {
+          "hi": "18 अगस्त 2008",
+          "en": "18 August 2008"
+        },
+        {
+          "hi": "26 जनवरी 2010",
+          "en": "26 January 2010"
+        },
+        {
+          "hi": "2 अक्टूबर 2004",
+          "en": "2 October 2004"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नेपाल में कोसी तटबंध टूट जाने से 18 अगस्त 2008 को उत्तरी बिहार में भयंकर बाढ़ आई थी।",
+        "en": "The Kosi embankment breach in Nepal on 18 August 2008 caused catastrophic floods in North Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "किस पड़ोसी देश की सुरक्षा एवं विकास की जिम्मेदारी विशेष समझौते के तहत भारत की है?",
+        "en": "Under a special treaty, India has responsibility for the security and development of which neighbour?"
+      },
+      "o": [
+        {
+          "hi": "म्यांमार",
+          "en": "Myanmar"
+        },
+        {
+          "hi": "भूटान",
+          "en": "Bhutan"
+        },
+        {
+          "hi": "पाकिस्तान",
+          "en": "Pakistan"
+        },
+        {
+          "hi": "चीन",
+          "en": "China"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भूटान भारत के साथ एक विशेष समझौते से जुड़ा है और इसकी सुरक्षा व विकास में भारत की भूमिका है।",
+        "en": "Bhutan is linked to India by a special treaty under which India assists in its security and development."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अरुणाचल प्रदेश के उत्तर-पूर्व में किन तीन देशों की सीमाएँ एक बिंदु पर मिलती हैं?",
+        "en": "Which three countries' borders meet at a tri-junction northeast of Arunachal Pradesh?"
+      },
+      "o": [
+        {
+          "hi": "भारत, नेपाल, चीन",
+          "en": "India, Nepal, China"
+        },
+        {
+          "hi": "भारत, चीन, म्यांमार",
+          "en": "India, China, Myanmar"
+        },
+        {
+          "hi": "भारत, भूटान, बांग्लादेश",
+          "en": "India, Bhutan, Bangladesh"
+        },
+        {
+          "hi": "भारत, पाकिस्तान, अफगानिस्तान",
+          "en": "India, Pakistan, Afghanistan"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अरुणाचल प्रदेश के उत्तर-पूर्व में भारत, चीन तथा म्यांमार तीनों देशों की सीमाएँ एक बिंदु पर मिलती हैं।",
+        "en": "Borders of India, China, and Myanmar meet at a single point northeast of Arunachal Pradesh."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कौन-सी पहाड़ियाँ म्यांमार को भारत से अलग करती हैं और दक्षिण में आराकानयोमा से मिल जाती हैं?",
+        "en": "Which hills separate Myanmar from India and merge with the Arakan Yoma in the south?"
+      },
+      "o": [
+        {
+          "hi": "अरावली की पहाड़ियाँ",
+          "en": "Aravalli Hills"
+        },
+        {
+          "hi": "पूर्वांचल की पहाड़ियाँ",
+          "en": "Purvanchal Hills"
+        },
+        {
+          "hi": "नीलगिरी की पहाड़ियाँ",
+          "en": "Nilgiri Hills"
+        },
+        {
+          "hi": "विंध्याचल की पहाड़ियाँ",
+          "en": "Vindhyachal Hills"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पूर्वांचल की पहाड़ियाँ म्यांमार को भारत से अलग करती हैं और दक्षिण में आराकानयोमा पर्वत में मिल जाती हैं।",
+        "en": "Purvanchal Hills separate Myanmar from India and merge into Myanmar's Arakan Yoma mountains."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आराकानयोमा पर्वत बंगाल की खाड़ी में डूबकर पुनः किस रूप में प्रकट होते हैं?",
+        "en": "After submerging in the Bay of Bengal, the Arakan Yoma mountains re-emerge as—"
+      },
+      "o": [
+        {
+          "hi": "लक्षद्वीप समूह",
+          "en": "Lakshadweep Islands"
+        },
+        {
+          "hi": "अंडमान-निकोबार द्वीपसमूह",
+          "en": "Andaman & Nicobar Islands"
+        },
+        {
+          "hi": "मालदीव",
+          "en": "Maldives"
+        },
+        {
+          "hi": "श्रीलंका",
+          "en": "Sri Lanka"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ये पहाड़ियाँ बंगाल की खाड़ी में डूबकर पुनः अंडमान-निकोबार द्वीपसमूह के रूप में प्रकट होती हैं।",
+        "en": "These ranges submerge in the Bay of Bengal and re-emerge as the Andaman & Nicobar Islands."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "इण्डो-तिब्बतन महामार्ग किस दर्रे से होकर गुजरता है?",
+        "en": "Through which mountain pass does the Indo-Tibetan Highway pass?"
+      },
+      "o": [
+        {
+          "hi": "नाथूला दर्रा",
+          "en": "Nathu La"
+        },
+        {
+          "hi": "शिपकी दर्रा",
+          "en": "Shipki La"
+        },
+        {
+          "hi": "जोजिला दर्रा",
+          "en": "Zoji La"
+        },
+        {
+          "hi": "खैबर दर्रा",
+          "en": "Khyber Pass"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इण्डो-तिब्बतन महामार्ग शिपकी दर्रे से होकर गुजरता है।",
+        "en": "The Indo-Tibetan Highway passes through Shipki La pass."
+      }
+    },
+    {
+      "id": "B9-SST-09-MCQ-050",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत और पाकिस्तान के बीच स्थित सीमा रेखा को क्या कहते हैं?",
+        "en": "What is the boundary line between India and Pakistan called?"
+      },
+      "o": [
+        {
+          "hi": "मैकमोहन रेखा",
+          "en": "McMahon Line"
+        },
+        {
+          "hi": "रेड क्लिफ लाइन",
+          "en": "Radcliffe Line"
+        },
+        {
+          "hi": "पाक जलसंधि",
+          "en": "Palk Strait"
+        },
+        {
+          "hi": "कर्क रेखा",
+          "en": "Tropic of Cancer"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत और पाकिस्तान के बीच स्थित सीमा रेखा को रेड क्लिफ लाइन कहते हैं।",
+        "en": "The border between India and Pakistan is called the Radcliffe Line."
+      }
+    },
+    {
+      "id": "B9-SST-09-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारत का अक्षांशीय और देशांतरीय विस्तार लिखिए।",
+        "en": "Write the latitudinal and longitudinal extent of India."
+      },
+      "m": {
+        "hi": "भारत का मुख्य भू-भाग 8°4' उत्तरी अक्षांश से 37°6' उत्तरी अक्षांश तथा 68°7' पूर्वी देशांतर से 97°25' पूर्वी देशांतर तक फैला है। द्वीप समूहों को सम्मिलित करने पर दक्षिणी विस्तार 6°45' उत्तरी अक्षांश (इंदिरा प्वाइंट) से शुरू होता है।",
+        "en": "Mainland India extends from 8°4'N to 37°6'N latitude and 68°7'E to 97°25'E longitude. Including island groups, its southern extent begins at 6°45'N (Indira Point)."
+      },
+      "pts": [
+        {
+          "hi": "मुख्य भूमि: 8°4' उ. से 37°6' उ. एवं 68°7' पू. से 97°25' पू.।",
+          "en": "Mainland: 8°4'N–37°6'N and 68°7'E–97°25'E."
+        },
+        {
+          "hi": "द्वीपों सहित दक्षिणी बिंदु: 6°45' उ. (इंदिरा प्वाइंट)।",
+          "en": "With islands: 6°45'N (Indira Point)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अंतरीप (Cape) किसे कहते हैं? भारत की मुख्य भूमि के अंतरीप का नाम लिखिए।",
+        "en": "What is a Cape? Name the cape at mainland India's southern tip."
+      },
+      "m": {
+        "hi": "समुद्र की ओर मुख्य स्थलीय भाग का निकला हुआ सँकरा या पतला भाग जो तीन ओर समुद्र से घिरा हो, अंतरीप कहलाता है। भारत की मुख्य भूमि का दक्षिणी छोर कुमारी अंतरीप (कन्याकुमारी) कहलाता है।",
+        "en": "A narrow pointed part of the mainland extending into the sea and surrounded by water on three sides is called a Cape. Mainland India's southernmost tip is Cape Comorin (Kanyakumari)."
+      },
+      "pts": [
+        {
+          "hi": "तीन ओर समुद्र से घिरा सँकरा स्थलीय भाग।",
+          "en": "Narrow mainland projection surrounded by sea on three sides."
+        },
+        {
+          "hi": "उदाहरण: कुमारी अंतरीप (कन्याकुमारी)।",
+          "en": "Example: Cape Comorin (Kanyakumari)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-SHT-003",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "अरुणाचल प्रदेश और गुजरात (कच्छ) के सूर्योदय में 2 घंटे का अंतर क्यों होता है?",
+        "en": "Why is there a 2-hour difference in sunrise between Arunachal Pradesh and Kutch (Gujarat)?"
+      },
+      "m": {
+        "hi": "सौराष्ट्र (कच्छ) और अरुणाचल प्रदेश के बीच लगभग 30° देशांतर का अंतर है। पृथ्वी 24 घंटे में 360° घूमती है, अतः 1° देशांतर पार करने में 4 मिनट लगते हैं। इस प्रकार 30° × 4 = 120 मिनट अर्थात् 2 घंटे का स्थानीय समय अंतर होता है।",
+        "en": "There is a longitudinal gap of about 30° between Saurashtra (Kutch) and Arunachal Pradesh. Earth rotates 360° in 24 hours (4 minutes per 1°), creating a 30° × 4 = 120-minute (2-hour) local time difference."
+      },
+      "pts": [
+        {
+          "hi": "लगभग 30° देशांतरीय अंतर।",
+          "en": "Roughly 30° longitudinal difference."
+        },
+        {
+          "hi": "1° = 4 मिनट → 30° × 4 = 120 मिनट (2 घंटे)।",
+          "en": "1° = 4 min → 30° × 4 = 120 min (2 hours)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-SHT-004",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "भारत में 82°30' पूर्वी देशांतर को ही मानक मध्याह्न रेखा क्यों माना गया है?",
+        "en": "Why has 82°30'E longitude been chosen as India's Standard Meridian?"
+      },
+      "m": {
+        "hi": "मानक मध्याह्न रेखा देश के बीचों-बीच से गुजरनी चाहिए तथा 7°30' का गुणांक होनी चाहिए ताकि 30 मिनट का समयांतर रहे। 82°30' पूर्वी देशांतर (इलाहाबाद/नैनी) भारत के लगभग मध्य से गुजरती है और पूरे देश की घड़ियाँ एक ही समय (GMT से 5½ घंटे आगे) बताती हैं।",
+        "en": "A standard meridian should pass through the center of the country and be a multiple of 7°30' (30-minute intervals). 82°30'E (Naini, Allahabad) runs centrally through India, ensuring uniform time (GMT + 5½ hours) nationwide."
+      },
+      "pts": [
+        {
+          "hi": "देश के लगभग बीच से गुजरना और 7°30' का गुणांक होना।",
+          "en": "Passes centrally and is a multiple of 7°30'."
+        },
+        {
+          "hi": "इलाहाबाद (नैनी) से गुजरती है; GMT से 5½ घंटे आगे।",
+          "en": "Passes through Naini (Allahabad); 5½ hours ahead of GMT."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "हिन्द महासागर में भारत की केंद्रीय स्थिति से क्या लाभ हैं?",
+        "en": "What are the benefits of India's central location at the head of the Indian Ocean?"
+      },
+      "m": {
+        "hi": "हिन्द महासागर के शीर्ष पर स्थित होने से भारत का पश्चिमी तट यूरोप, अफ्रीका व दक्षिण-पश्चिम एशिया से तथा पूर्वी तट पूर्वी एशिया व ऑस्ट्रेलिया से आसानी से जुड़ जाता है। इसी महत्वपूर्ण स्थिति के कारण इस महासागर का नाम भारत के नाम पर पड़ा है।",
+        "en": "Situated at the head of the Indian Ocean, India's western coast links easily with Europe, Africa, and SW Asia, while its eastern coast connects to East Asia and Australia. This strategic prominence gave the ocean India's name."
+      },
+      "pts": [
+        {
+          "hi": "पश्चिमी तट से यूरोप, अफ्रीका व पश्चिम एशिया से संपर्क।",
+          "en": "West coast links to Europe, Africa, and West Asia."
+        },
+        {
+          "hi": "पूर्वी तट से दक्षिण-पूर्वी एशिया व ऑस्ट्रेलिया से व्यापारिक संपर्क।",
+          "en": "East coast links to SE Asia and Australia."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "सार्क (SAARC) क्या है? इसके सदस्य देशों के नाम लिखिए।",
+        "en": "What is SAARC? Name its member countries."
+      },
+      "m": {
+        "hi": "सार्क (साउथ एशियन एसोसिएशन फॉर रीजनल को-ऑपरेशन) दक्षिण एशियाई देशों का क्षेत्रीय सहयोग संगठन है। इसके 8 सदस्य देश हैं: भारत, पाकिस्तान, बांग्लादेश, श्रीलंका, नेपाल, भूटान, मालदीव और अफगानिस्तान।",
+        "en": "SAARC (South Asian Association for Regional Co-operation) is a regional organization of South Asian nations. Its 8 members are: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives, and Afghanistan."
+      },
+      "pts": [
+        {
+          "hi": "पूरा नाम: साउथ एशियन एसोसिएशन फॉर रीजनल को-ऑपरेशन।",
+          "en": "Full form: South Asian Association for Regional Co-operation."
+        },
+        {
+          "hi": "सभी 8 सदस्य देशों के नाम।",
+          "en": "Names of all 8 member countries."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "केरल और लेह में दिन-रात की अवधि में इतना अंतर क्यों पाया जाता है?",
+        "en": "Why is there such a big difference in day-night duration between Kerala and Leh?"
+      },
+      "m": {
+        "hi": "केरल विषुवत् रेखा के काफी निकट स्थित है, इसलिए यहाँ सूर्य की किरणें अपेक्षाकृत सीधी पड़ती हैं और सबसे छोटे व बड़े दिन में केवल 45 मिनट का अंतर होता है। इसके विपरीत लेह (लद्दाख) विषुवत् रेखा से बहुत दूर उत्तर में है, जिससे वहाँ यह अंतर 5 घंटे का पाया जाता है।",
+        "en": "Kerala lies close to the equator, receiving relatively direct sunrays, so the gap between its shortest and longest day is only 45 minutes. Leh (Ladakh) is far north of the equator, causing a 5-hour difference."
+      },
+      "pts": [
+        {
+          "hi": "केरल विषुवत् के निकट → केवल 45 मिनट का अंतर।",
+          "en": "Kerala near equator → only 45-minute difference."
+        },
+        {
+          "hi": "लेह विषुवत् से दूर → 5 घंटे का अंतर।",
+          "en": "Leh far from equator → 5-hour difference."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-SHT-008",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारत और श्रीलंका को अलग करने वाले भौगोलिक तत्व कौन-से हैं?",
+        "en": "What geographical features separate India and Sri Lanka?"
+      },
+      "m": {
+        "hi": "श्रीलंका भारत से मन्नार की खाड़ी तथा पाक जलसंधि द्वारा अलग होता है। भारत की मुख्य भूमि पर स्थित धनुषकोटि से श्रीलंका का तट मात्र 24 किमी दूर है और बीच की रेखीय द्वीप श्रृंखला को एडम्स ब्रिज कहते हैं।",
+        "en": "Sri Lanka is separated from India by the Gulf of Mannar and the Palk Strait. The Sri Lankan coast is just 24 km from Dhanushkodi on mainland India, linked by a chain of islets called Adam's Bridge."
+      },
+      "pts": [
+        {
+          "hi": "मन्नार की खाड़ी एवं पाक जलसंधि।",
+          "en": "Gulf of Mannar and Palk Strait."
+        },
+        {
+          "hi": "धनुषकोटि से 24 किमी की दूरी व एडम्स ब्रिज।",
+          "en": "24 km distance from Dhanushkodi and Adam's Bridge."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "नेपाल भारत और विशेषकर बिहार के लिए क्यों महत्वपूर्ण है?",
+        "en": "Why is Nepal important for India and especially for Bihar?"
+      },
+      "m": {
+        "hi": "नेपाल से भारत के प्राचीन सांस्कृतिक संबंध हैं। नेपाल में हिमालय से निकलने वाली नदियाँ बिहार के मैदानी क्षेत्र से होकर गंगा में मिलती हैं। कोसी नदी ('बिहार का शोक') का उद्गम नेपाल में है, जिस पर संयुक्त परियोजना बनी है। 18 अगस्त 2008 को नेपाल में कोसी तटबंध टूटने से उत्तरी बिहार में भीषण बाढ़ आई थी।",
+        "en": "India shares deep cultural ties with Nepal. Himalayan rivers from Nepal flow through Bihar into the Ganga. The Kosi River ('Sorrow of Bihar') originates in Nepal, with a joint river project; its embankment breach in Nepal on 18 August 2008 caused massive floods in North Bihar."
+      },
+      "pts": [
+        {
+          "hi": "सांस्कृतिक संबंध और कोसी संयुक्त परियोजना।",
+          "en": "Cultural ties and Kosi joint project."
+        },
+        {
+          "hi": "कोसी नदी का उद्गम व 18 अगस्त 2008 की बाढ़ का प्रभाव।",
+          "en": "Kosi's origin and impact of the 18 August 2008 flood."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-SHT-010",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मैकमोहन रेखा और रेड क्लिफ लाइन किन देशों के बीच स्थित हैं?",
+        "en": "Between which countries do the McMahon Line and the Radcliffe Line lie?"
+      },
+      "m": {
+        "hi": "मैकमोहन रेखा भूटान के पूरब में भारत और चीन के बीच की अंतर्राष्ट्रीय सीमा रेखा है। रेड क्लिफ लाइन पश्चिम में भारत और पाकिस्तान के बीच की अंतर्राष्ट्रीय सीमा रेखा है।",
+        "en": "The McMahon Line is the international boundary between India and China east of Bhutan. The Radcliffe Line is the international boundary between India and Pakistan in the west."
+      },
+      "pts": [
+        {
+          "hi": "मैकमोहन रेखा: भारत और चीन।",
+          "en": "McMahon Line: India and China."
+        },
+        {
+          "hi": "रेड क्लिफ लाइन: भारत और पाकिस्तान।",
+          "en": "Radcliffe Line: India and Pakistan."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत की भौगोलिक स्थिति, आकार और सीमा रेखाओं का विस्तृत वर्णन कीजिए।",
+        "en": "Describe India's geographical location, size, and boundary lines in detail."
+      },
+      "m": {
+        "hi": "भारत उत्तरी व पूर्वी गोलार्ध में एशिया महाद्वीप के दक्षिण में स्थित एक विशाल प्रायद्वीपीय देश है। (1) स्थिति: मुख्य भू-भाग 8°4' उ. से 37°6' उ. अक्षांश तथा 68°7' पू. से 97°25' पू. देशांतर के मध्य है। द्वीपों सहित दक्षिण में विस्तार 6°45' उ. (इंदिरा प्वाइंट) से शुरू होता है। कर्क रेखा (23°30' उ.) इसे दो बराबर भागों में बाँटती है। (2) आकार: क्षेत्रफल 32.8 लाख वर्ग किमी (विश्व का 2.4%) है और भारत विश्व का 7वाँ बड़ा देश है (रूस, कनाडा, चीन, यू.एस.ए., ब्राजील, ऑस्ट्रेलिया के बाद)। (3) सीमा रेखाएँ: स्थल सीमा 15,200 किमी, मुख्य भूमि की तटीय सीमा 6,100 किमी और द्वीपों सहित कुल तटीय सीमा 7,516.6 किमी है। लगभग 22° उ. अक्षांश से दक्षिण की ओर भारत पतला होकर कुमारी अंतरीप (कन्याकुमारी) बनाता है।",
+        "en": "India is a vast peninsular country in South Asia lying in the Northern and Eastern Hemispheres. (1) Location: Mainland spans 8°4'N–37°6'N latitude and 68°7'E–97°25'E longitude; with islands it starts at 6°45'N (Indira Point). The Tropic of Cancer (23°30'N) divides it into two halves. (2) Size: Area is 3.28 million sq km (2.4% of world), ranking 7th globally (after Russia, Canada, China, USA, Brazil, Australia). (3) Boundaries: Land frontier is 15,200 km, mainland coastline 6,100 km, and total coastline with islands 7,516.6 km. South of ~22°N, India tapers to Cape Comorin (Kanyakumari)."
+      },
+      "pts": [
+        {
+          "hi": "अक्षांशीय-देशांतरीय विस्तार व कर्क रेखा।",
+          "en": "Latitudinal/longitudinal extent and Tropic of Cancer."
+        },
+        {
+          "hi": "क्षेत्रफल (32.8 लाख वर्ग किमी, 2.4%) व विश्व में 7वाँ स्थान।",
+          "en": "Area (3.28M sq km, 2.4%) and 7th world rank."
+        },
+        {
+          "hi": "स्थल सीमा (15,200 किमी) व तटीय सीमा (6,100 / 7,516.6 किमी)।",
+          "en": "Land frontier (15,200 km) and coastline (6,100 / 7,516.6 km)."
+        },
+        {
+          "hi": "त्रिभुजाकार प्रायद्वीपीय आकृति व कन्याकुमारी।",
+          "en": "Triangular peninsular shape and Kanyakumari."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत के अक्षांशीय और देशांतरीय विस्तार का भारतीय जन-जीवन तथा समय पर क्या प्रभाव पड़ता है?",
+        "en": "How do India's latitudinal and longitudinal extents affect Indian life and time?"
+      },
+      "m": {
+        "hi": "भारत का अक्षांशीय और देशांतरीय विस्तार लगभग 30° है, जिसका जन-जीवन व समय पर गहरा प्रभाव पड़ता है: (1) जलवायु व पहनावे पर प्रभाव: उत्तरी किनारा जम्मू-कश्मीर (37°6' उ.) विषुवत् रेखा से दूर होने से तिरछी सूर्य किरणें पाता है, जिससे जाड़े में कड़ाके की ठंड पड़ती है और लोग गर्म कपड़े पहनते हैं। वहीं केरल व तमिलनाडु विषुवत् के निकट होने से सीधी किरणें पाते हैं और वहाँ मौसम गर्म रहता है। (2) दिन-रात की अवधि: केरल में सबसे छोटे व बड़े दिन में केवल 45 मिनट का अंतर है, जबकि लेह (लद्दाख) में यह अंतर 5 घंटे का होता है। (3) स्थानीय समय पर प्रभाव: 30° देशांतर के कारण अरुणाचल प्रदेश व कच्छ में 2 घंटे (30 × 4 = 120 मिनट) का समय अंतर है। एकरूपता के लिए 82°30' पू. (नैनी, इलाहाबाद) को मानक समय (GMT+5½ घंटे) चुना गया है।",
+        "en": "India's roughly 30° latitudinal and longitudinal spans strongly influence life and time: (1) Climate & lifestyle: Northern J&K (37°6'N) is far from the equator and receives slanting sunrays, causing severe winters and warm clothing, whereas Kerala and Tamil Nadu near the equator receive direct sunrays and stay warm. (2) Day-night duration: The gap between shortest and longest day is just 45 minutes in Kerala vs. 5 hours in Leh (Ladakh). (3) Time: The 30° longitudinal span causes a 2-hour (30 × 4 = 120 min) gap between Arunachal and Kutch; hence 82°30'E (Naini, Allahabad) is adopted as IST (GMT + 5½ hours)."
+      },
+      "pts": [
+        {
+          "hi": "जम्मू-कश्मीर बनाम केरल-तमिलनाडु में सूर्य ताप व मौसम का अंतर।",
+          "en": "Solar heat & climate contrast between J&K and Kerala/Tamil Nadu."
+        },
+        {
+          "hi": "दिन-रात की अवधि का अंतर (केरल 45 मिनट, लेह 5 घंटे)।",
+          "en": "Day-night gap (Kerala 45 min, Leh 5 hours)."
+        },
+        {
+          "hi": "अरुणाचल व कच्छ के बीच 2 घंटे का समय अंतर।",
+          "en": "2-hour local time lag between Arunachal and Kutch."
+        },
+        {
+          "hi": "82°30' पू. (नैनी) मानक मध्याह्न रेखा व GMT+5½ घंटे।",
+          "en": "82°30'E (Naini) Standard Meridian and GMT + 5½ hours."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत के पड़ोसी देशों का संक्षिप्त परिचय देते हुए प्रमुख अंतर्राष्ट्रीय सीमाओं का वर्णन कीजिए।",
+        "en": "Introduce India's neighbouring countries and describe the major international borders."
+      },
+      "m": {
+        "hi": "भारत दक्षिण एशिया में सार्क (8 सदस्य) का प्रमुख देश है। इसकी स्थल सीमा 7 देशों से और समुद्री सीमा 2 द्वीपीय देशों से जुड़ी है: (1) पाकिस्तान (पश्चिम) — सीमा रेखा 'रेड क्लिफ लाइन' कहलाती है। (2) अफगानिस्तान (उत्तर-पश्चिम) — जम्मू-कश्मीर के निकट 5 देशों (भारत, अफगानिस्तान, चीन, पाकिस्तान, तजाकिस्तान) की सीमाएँ मिलने से सामरिक संवेदनशीलता। (3) चीन (उत्तर/उत्तर-पूर्व) — तिब्बत के पठार में कैलाश व मानसरोवर; भारत-चीन सीमा 'मैकमोहन रेखा'। (4) नेपाल — हिमालय की गोद में; कोसी नदी ('बिहार का शोक') का उद्गम। (5) भूटान — विशेष समझौते से सुरक्षा व विकास में भारत की भूमिका। (6) म्यांमार (पूर्व) — पूर्वांचल की पहाड़ियाँ अलग करती हैं। (7) बांग्लादेश — पश्चिम बंगाल के पूरब में। (8) श्रीलंका व मालदीव — द्वीपीय पड़ोसी (मन्नार की खाड़ी, पाक जलसंधि, एडम्स ब्रिज)।",
+        "en": "India is a key SAARC (8-member) nation sharing land borders with 7 countries and maritime borders with 2 island nations: (1) Pakistan (west) — 'Radcliffe Line'. (2) Afghanistan (NW) — proximity of 5 borders near J&K makes it strategically sensitive. (3) China (N/NE) — Tibetan Plateau with Kailash & Mansarovar; 'McMahon Line'. (4) Nepal — in the Himalayas; origin of Kosi ('Sorrow of Bihar'). (5) Bhutan — special security/development treaty with India. (6) Myanmar (east) — separated by Purvanchal hills. (7) Bangladesh — east of West Bengal. (8) Sri Lanka & Maldives — island neighbours (Gulf of Mannar, Palk Strait, Adam's Bridge)."
+      },
+      "pts": [
+        {
+          "hi": "7 स्थलीय व 2 द्वीपीय पड़ोसी देश एवं सार्क का उल्लेख।",
+          "en": "7 land + 2 island neighbours and SAARC mention."
+        },
+        {
+          "hi": "रेड क्लिफ लाइन (पाकिस्तान) व मैकमोहन रेखा (चीन)।",
+          "en": "Radcliffe Line (Pakistan) and McMahon Line (China)."
+        },
+        {
+          "hi": "नेपाल (कोसी), भूटान (विशेष समझौता) व म्यांमार (पूर्वांचल)।",
+          "en": "Nepal (Kosi), Bhutan (special treaty), and Myanmar (Purvanchal)."
+        },
+        {
+          "hi": "श्रीलंका (मन्नार की खाड़ी, पाक जलसंधि, एडम्स ब्रिज)।",
+          "en": "Sri Lanka (Gulf of Mannar, Palk Strait, Adam's Bridge)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "प्राचीन काल से भारत का विश्व के अन्य देशों के साथ सांस्कृतिक एवं व्यापारिक संबंध कैसा रहा है?",
+        "en": "How have India's cultural and trade relations with the world been since ancient times?"
+      },
+      "m": {
+        "hi": "हिन्द महासागर के शीर्ष पर भारत की केंद्रीय स्थिति और उत्तर में हिमालय के दर्रों ने प्राचीन काल से भारत को विश्व से जोड़े रखा: (1) समुद्री मार्ग: पश्चिमी तट से यूरोप, अफ्रीका व दक्षिण-पश्चिम एशिया तथा पूर्वी तट से दक्षिण-पूर्वी एशिया व ऑस्ट्रेलिया के साथ घनिष्ठ व्यापारिक संपर्क रहा। (2) स्थलीय दर्रे: हिमालय के दर्रों से होकर विचारों व वस्तुओं का आदान-प्रदान हुआ। (3) भारत से विश्व को देन: पंचतंत्र की कहानियाँ, उपनिषदों के विचार, बौद्ध धर्म, भारतीय अंक एवं दशमलव प्रणाली विश्व के अनेक भागों तक पहुँचे; मसाले व मलमल का बड़े पैमाने पर निर्यात होता था। (4) बाहरी प्रभाव: यूनानी स्थापत्य कला तथा पश्चिम एशिया की वास्तुकला के मीनारों और गुम्बदों का प्रभाव भारत में स्पष्ट दिखता है।",
+        "en": "India's central position on the Indian Ocean and northern Himalayan passes linked it to the world since antiquity: (1) Sea routes: West coast connected to Europe, Africa, and SW Asia; east coast to SE Asia and Australia. (2) Land passes: Himalayan passes enabled trade and cultural exchange. (3) India's gifts to the world: Panchatantra tales, Upanishads, Buddhism, Indian numerals, and the decimal system spread abroad; spices and muslin were widely exported. (4) Foreign influences: Greek sculpture and West Asian architectural domes and minarets influenced Indian art and buildings."
+      },
+      "pts": [
+        {
+          "hi": "हिन्द महासागर के पश्चिमी व पूर्वी तट से समुद्री संपर्क।",
+          "en": "Maritime links via west and east coasts on Indian Ocean."
+        },
+        {
+          "hi": "हिमालय के दर्रों से प्राचीन स्थलीय संपर्क।",
+          "en": "Ancient overland contact via Himalayan passes."
+        },
+        {
+          "hi": "पंचतंत्र, उपनिषद, बौद्ध धर्म, दशमलव प्रणाली, मसाले व मलमल।",
+          "en": "Panchatantra, Upanishads, Buddhism, decimal system, spices, muslin."
+        },
+        {
+          "hi": "यूनानी स्थापत्य व पश्चिम एशियाई मीनारों-गुम्बदों का प्रभाव।",
+          "en": "Influence of Greek sculpture and West Asian domes/minarets."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-09-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "भारत के उत्तर-पूर्वी पर्वतीय क्षेत्र, म्यांमार से सीमा तथा पर्वतीय परिवहन मार्गों का वर्णन कीजिए।",
+        "en": "Describe India's northeastern mountain region, border with Myanmar, and mountain transport routes."
+      },
+      "m": {
+        "hi": "भारत के उत्तर एवं पूर्व में स्थित विशाल पर्वतमालाएँ अत्यंत जटिल व ऊबड़-खाबड़ हैं: (1) अरुणाचल प्रदेश के उत्तर-पूर्व में भारत, चीन और म्यांमार की सीमाएँ एक बिंदु पर मिलती हैं। (2) पूर्वांचल की पहाड़ियाँ म्यांमार को भारत से अलग करती हैं। दक्षिण में ये म्यांमार के आराकानयोमा पर्वत में मिल जाती हैं, आगे बंगाल की खाड़ी में डूबती हैं और पुनः अंडमान-निकोबार द्वीपसमूह के रूप में प्रकट होती हैं। (3) परिवहन मार्ग: पहले इन दुर्गम क्षेत्रों में आवागमन कठिन था, किन्तु अब आधुनिक सड़कों व वायुमार्ग से संपर्क आसान हुआ है — प्रमुख पर्वतीय मार्ग हैं: (क) इण्डो-तिब्बतन महामार्ग (शिपकी दर्रे से होकर), (ख) कश्मीर-लेह मार्ग, और (ग) सिक्किम के दर्रे से गुजरने वाला मार्ग।",
+        "en": "India's northern and eastern mountain ranges are complex and rugged: (1) Northeast of Arunachal Pradesh, the borders of India, China, and Myanmar meet at a tri-junction. (2) Purvanchal hills separate Myanmar from India, merge southwards into Myanmar's Arakan Yoma, submerge in the Bay of Bengal, and re-emerge as the Andaman & Nicobar Islands. (3) Transport routes: Modern highways and air routes have made these rugged terrains accessible — major mountain routes include (a) Indo-Tibetan Highway (via Shipki La), (b) Kashmir–Leh road, and (c) the route via a pass in Sikkim."
+      },
+      "pts": [
+        {
+          "hi": "अरुणाचल में भारत-चीन-म्यांमार त्रि-बिंदु।",
+          "en": "India-China-Myanmar tri-junction in Arunachal."
+        },
+        {
+          "hi": "पूर्वांचल पहाड़ियाँ → आराकानयोमा → अंडमान-निकोबार द्वीपसमूह।",
+          "en": "Purvanchal hills → Arakan Yoma → Andaman & Nicobar."
+        },
+        {
+          "hi": "इण्डो-तिब्बतन महामार्ग (शिपकी दर्रा), कश्मीर-लेह व सिक्किम मार्ग।",
+          "en": "Indo-Tibetan Highway (Shipki La), Kashmir–Leh & Sikkim routes."
+        },
+        {
+          "hi": "वायुमार्ग के विकास से दुर्गम क्षेत्रों की सुगमता।",
+          "en": "Improved accessibility via air routes."
+        }
+      ]
+    }
+  ]
+}

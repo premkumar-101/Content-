@@ -1,0 +1,2004 @@
+{
+  "schema": 1,
+  "id": "9-SST-30",
+  "cls": "9",
+  "sub": "sst",
+  "part": "economics",
+  "ch": "30",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-30-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: बिहार में गरीबी रेखा के नीचे जीवन यापन करने वाली ग्रामीण जनसंख्या का प्रतिशत राष्ट्रीय औसत से—",
+        "en": "Exercise: The percentage of Bihar's rural population below the poverty line compared to national average is—"
+      },
+      "o": [
+        {
+          "hi": "कम है",
+          "en": "Lower"
+        },
+        {
+          "hi": "बराबर है",
+          "en": "Equal"
+        },
+        {
+          "hi": "अधिक है",
+          "en": "Higher"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "बिहार में गरीबी का अनुपात (42.6%) राष्ट्रीय औसत (26.1%) से काफी अधिक है।",
+        "en": "Bihar's poverty ratio (42.6%) is much higher than the national average (26.1%)."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: बिहार में 1999–2000 में गरीबी रेखा के नीचे रहने वाली ग्रामीण जनसंख्या का प्रतिशत था—",
+        "en": "Exercise: In 1999–2000, the percentage of Bihar's population below the poverty line was—"
+      },
+      "o": [
+        {
+          "hi": "42.6",
+          "en": "42.6"
+        },
+        {
+          "hi": "44.3",
+          "en": "44.3"
+        },
+        {
+          "hi": "54.3",
+          "en": "54.3"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पृष्ठ 60 के अनुसार बिहार में गरीबी रेखा से नीचे के लोगों का प्रतिशत 42.6% था।",
+        "en": "Per p. 60, Bihar's poverty ratio was 42.6%."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: भारत की प्रमुख आर्थिक समस्या नहीं है—",
+        "en": "Exercise: Which is NOT a major economic problem of India?"
+      },
+      "o": [
+        {
+          "hi": "आर्थिक विषमता",
+          "en": "Economic inequality"
+        },
+        {
+          "hi": "औद्योगिक विकास",
+          "en": "Industrial development"
+        },
+        {
+          "hi": "गरीबी",
+          "en": "Poverty"
+        },
+        {
+          "hi": "औद्योगिक पिछड़ापन",
+          "en": "Industrial backwardness"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "औद्योगिक विकास एक समाधान है, आर्थिक समस्या नहीं।",
+        "en": "Industrial development is a solution, not an economic problem."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: गरीबी में बिहार राज्य भारत के राज्यों में कौन-सा स्थान है?",
+        "en": "Exercise: What is Bihar's rank among Indian states in poverty?"
+      },
+      "o": [
+        {
+          "hi": "पहला",
+          "en": "First"
+        },
+        {
+          "hi": "दूसरा",
+          "en": "Second"
+        },
+        {
+          "hi": "तीसरा",
+          "en": "Third"
+        },
+        {
+          "hi": "चौथा",
+          "en": "Fourth"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आर्थिक सर्वेक्षण 2001–02 के अनुसार उड़ीसा (47.2%) प्रथम और बिहार (42.6%) दूसरा सबसे गरीब राज्य है।",
+        "en": "Odisha (47.2%) is 1st and Bihar (42.6%) is 2nd."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: 2001 के आँकड़ों के अनुसार भारत के इन राज्यों में सबसे अधिक गरीबी कहाँ है?",
+        "en": "Exercise: According to 2001 data, which of these states has the highest poverty?"
+      },
+      "o": [
+        {
+          "hi": "उड़ीसा",
+          "en": "Odisha"
+        },
+        {
+          "hi": "झारखंड",
+          "en": "Jharkhand"
+        },
+        {
+          "hi": "पं. बंगाल",
+          "en": "West Bengal"
+        },
+        {
+          "hi": "उत्तर प्रदेश",
+          "en": "Uttar Pradesh"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "उड़ीसा में 47.2% लोग गरीबी रेखा से नीचे थे, जो देश में सर्वाधिक था।",
+        "en": "Odisha had the highest poverty ratio at 47.2%."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: गरीबी रेखा के नीचे रहना—",
+        "en": "Exercise: Living below the poverty line is—"
+      },
+      "o": [
+        {
+          "hi": "अमीरी का द्योतक है",
+          "en": "Indicator of wealth"
+        },
+        {
+          "hi": "गरीबी का सूचक है",
+          "en": "Indicator of poverty"
+        },
+        {
+          "hi": "खुशहाली का सूचक है",
+          "en": "Indicator of prosperity"
+        },
+        {
+          "hi": "इनमें से किसी का भी सूचक नहीं है",
+          "en": "Indicator of none"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गरीबी रेखा के नीचे रहना गरीबी का सूचक है।",
+        "en": "Living below the poverty line indicates poverty."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: शहरी क्षेत्र के व्यक्तियों को प्रतिदिन कितनी कैलोरी भोजन की आवश्यकता है?",
+        "en": "Exercise: How many daily calories are required per person in urban areas?"
+      },
+      "o": [
+        {
+          "hi": "2400 कैलोरी",
+          "en": "2400 calories"
+        },
+        {
+          "hi": "2100 कैलोरी",
+          "en": "2100 calories"
+        },
+        {
+          "hi": "2300 कैलोरी",
+          "en": "2300 calories"
+        },
+        {
+          "hi": "2200 कैलोरी",
+          "en": "2200 calories"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "शहरी क्षेत्रों में 2100 कैलोरी तथा ग्रामीण क्षेत्रों में 2400 कैलोरी प्रतिदिन निर्धारित है।",
+        "en": "2100 calories/day for urban areas and 2400 calories/day for rural areas."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: निम्न में से कौन प्राकृतिक आपदा के अंतर्गत आते हैं?",
+        "en": "Exercise: Which of the following falls under natural disasters?"
+      },
+      "o": [
+        {
+          "hi": "कृषि",
+          "en": "Agriculture"
+        },
+        {
+          "hi": "उद्योग",
+          "en": "Industry"
+        },
+        {
+          "hi": "बाढ़",
+          "en": "Flood"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "बाढ़, सूखा, भूकंप व सुनामी प्राकृतिक आपदाएँ हैं जो गरीबी बढ़ाती हैं।",
+        "en": "Flood is a natural disaster that worsens poverty."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: MPCE के द्वारा गरीबी रेखा का निर्धारण ग्रामीण क्षेत्रों में कितना रुपया प्रतिमाह किया गया?",
+        "en": "Exercise: What monthly MPCE poverty line was fixed for rural areas (2000)?"
+      },
+      "o": [
+        {
+          "hi": "328 रु०",
+          "en": "₹328"
+        },
+        {
+          "hi": "524 रु०",
+          "en": "₹524"
+        },
+        {
+          "hi": "454 रु०",
+          "en": "₹454"
+        },
+        {
+          "hi": "354 रु०",
+          "en": "₹354"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "वर्ष 2000 में ग्रामीण क्षेत्रों हेतु ₹328 तथा शहरी क्षेत्रों हेतु ₹454 प्रतिमाह निर्धारित किया गया।",
+        "en": "₹328/month for rural areas and ₹454/month for urban areas in 2000."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: SGSY योजना की शुरुआत कब की गई?",
+        "en": "Exercise: When was the SGSY scheme launched?"
+      },
+      "o": [
+        {
+          "hi": "2000 ई०",
+          "en": "2000"
+        },
+        {
+          "hi": "1999 ई०",
+          "en": "1999"
+        },
+        {
+          "hi": "2001 ई०",
+          "en": "2001"
+        },
+        {
+          "hi": "1998 ई०",
+          "en": "1998"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अप्रैल 1999 में IRDP का नाम बदलकर स्वर्णजयंती ग्राम स्वरोजगार योजना (SGSY) किया गया।",
+        "en": "SGSY was launched in April 1999 by restructuring IRDP."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'गरीबी का दुष्चक्र' (Vicious Circle of Poverty) की अवधारणा किस अर्थशास्त्री ने प्रस्तुत की?",
+        "en": "Which economist presented the concept of 'Vicious Circle of Poverty'?"
+      },
+      "o": [
+        {
+          "hi": "प्रो. मार्शल",
+          "en": "Prof. Marshall"
+        },
+        {
+          "hi": "प्रो. नर्क्स (Nurkse)",
+          "en": "Prof. Nurkse"
+        },
+        {
+          "hi": "एडम स्मिथ",
+          "en": "Adam Smith"
+        },
+        {
+          "hi": "अमर्त्य सेन",
+          "en": "Amartya Sen"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रसिद्ध अर्थशास्त्री नर्क्स ने गरीबी के दुष्चक्र की व्याख्या की।",
+        "en": "Famous economist Nurkse explained the Vicious Circle of Poverty."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ग्रामीण क्षेत्रों में प्रतिव्यक्ति प्रतिदिन कितनी कैलोरी की आवश्यकता निर्धारित की गई है?",
+        "en": "How many calories per person per day are fixed for rural areas?"
+      },
+      "o": [
+        {
+          "hi": "2100 कैलोरी",
+          "en": "2100 calories"
+        },
+        {
+          "hi": "2400 कैलोरी",
+          "en": "2400 calories"
+        },
+        {
+          "hi": "2600 कैलोरी",
+          "en": "2600 calories"
+        },
+        {
+          "hi": "3000 कैलोरी",
+          "en": "3000 calories"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ग्रामीण क्षेत्र में अधिक शारीरिक श्रम के कारण 2400 कैलोरी प्रतिदिन निर्धारित है।",
+        "en": "Due to more physical work in villages, 2400 calories/day is fixed."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वर्ष 2000 में शहरी क्षेत्रों में MPCE के आधार पर गरीबी रेखा कितने रुपये प्रतिमाह तय थी?",
+        "en": "What was the urban MPCE poverty line per person per month in 2000?"
+      },
+      "o": [
+        {
+          "hi": "₹328",
+          "en": "₹328"
+        },
+        {
+          "hi": "₹454",
+          "en": "₹454"
+        },
+        {
+          "hi": "₹600",
+          "en": "₹600"
+        },
+        {
+          "hi": "₹1,640",
+          "en": "₹1,640"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "शहरी क्षेत्रों में ऊँची कीमतों के कारण ₹454 प्रतिव्यक्ति प्रतिमाह तय था।",
+        "en": "₹454 per person per month in urban areas due to higher prices."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में गरीबी रेखा का आकलन प्रतिदर्श सर्वेक्षण द्वारा किस संस्था के माध्यम से होता है?",
+        "en": "Through which organisation is the sample survey for India's poverty line conducted?"
+      },
+      "o": [
+        {
+          "hi": "RBI",
+          "en": "RBI"
+        },
+        {
+          "hi": "NSSO (राष्ट्रीय प्रतिदर्श सर्वेक्षण संगठन)",
+          "en": "NSSO (National Sample Survey Organisation)"
+        },
+        {
+          "hi": "SEBI",
+          "en": "SEBI"
+        },
+        {
+          "hi": "UPSC",
+          "en": "UPSC"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "NSSO द्वारा सामान्यतः हर पाँच वर्ष पर गरीबी का सर्वेक्षण कराया जाता है।",
+        "en": "NSSO conducts the poverty survey normally every 5 years."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विश्व बैंक जैसे अंतरराष्ट्रीय संगठन विकासशील देशों की तुलना हेतु प्रतिदिन कितना मानक प्रयोग करते हैं?",
+        "en": "What daily standard does the World Bank use for comparing developing nations (per textbook)?"
+      },
+      "o": [
+        {
+          "hi": "1 डॉलर प्रतिव्यक्ति प्रतिदिन",
+          "en": "$1 per person per day"
+        },
+        {
+          "hi": "5 डॉलर प्रतिदिन",
+          "en": "$5 per day"
+        },
+        {
+          "hi": "10 डॉलर प्रतिदिन",
+          "en": "$10 per day"
+        },
+        {
+          "hi": "50 सेंट प्रतिदिन",
+          "en": "50 cents per day"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "विश्व बैंक 1 डॉलर प्रतिव्यक्ति प्रतिदिन के समतुल्य न्यूनतम उपलब्धता का मानक प्रयोग करता है।",
+        "en": "The World Bank uses $1 per person per day (per textbook p. 57)."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आर्थिक सर्वेक्षण 2006–07 के अनुसार वर्ष 2004–05 में भारत में कुल निर्धनता अनुपात कितना प्रतिशत था?",
+        "en": "Per Economic Survey 2006–07, what was India's total poverty ratio in 2004–05?"
+      },
+      "o": [
+        {
+          "hi": "54.9%",
+          "en": "54.9%"
+        },
+        {
+          "hi": "36.0%",
+          "en": "36.0%"
+        },
+        {
+          "hi": "26.8%",
+          "en": "26.8%"
+        },
+        {
+          "hi": "21.8%",
+          "en": "21.8%"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "2004–05 में भारत में निर्धनता अनुपात 21.8% (लगभग 20 करोड़ लोग) था।",
+        "en": "In 2004–05, India's poverty ratio was 21.8% (~20 crore people)."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आर्थिक सर्वेक्षण 2006–07 के अनुसार 2004–05 में भारत के ग्रामीण क्षेत्र में कितने करोड़ लोग गरीब थे?",
+        "en": "In 2004–05, how many crore people were poor in rural India (Economic Survey 2006–07)?"
+      },
+      "o": [
+        {
+          "hi": "5.0 करोड़",
+          "en": "5.0 crore"
+        },
+        {
+          "hi": "17.0 करोड़",
+          "en": "17.0 crore"
+        },
+        {
+          "hi": "20.0 करोड़",
+          "en": "20.0 crore"
+        },
+        {
+          "hi": "26.1 करोड़",
+          "en": "26.1 crore"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तालिका 3-1 के अनुसार 2004–05 में ग्रामीण गरीब 17.0 करोड़ और शहरी गरीब 5.0 करोड़ (संयुक्त 20.0 करोड़) थे।",
+        "en": "Per Table 3-1, rural poor were 17.0 crore in 2004–05."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1973–74 में भारत में निर्धनता अनुपात लगभग कितना प्रतिशत था?",
+        "en": "What was India's total poverty ratio in 1973–74?"
+      },
+      "o": [
+        {
+          "hi": "54.9%",
+          "en": "54.9%"
+        },
+        {
+          "hi": "36.0%",
+          "en": "36.0%"
+        },
+        {
+          "hi": "26.8%",
+          "en": "26.8%"
+        },
+        {
+          "hi": "21.8%",
+          "en": "21.8%"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "1973–74 में 54.9% (32.1 करोड़) लोग गरीबी रेखा से नीचे थे।",
+        "en": "In 1973–74, 54.9% (32.1 crore) lived below the poverty line."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वर्ष 2000 में भारत के किस सामाजिक समूह में गरीबी का अनुपात सर्वाधिक (51%) था?",
+        "en": "In 2000, which social group in India had the highest poverty ratio (51%)?"
+      },
+      "o": [
+        {
+          "hi": "अनुसूचित जातियाँ (43%)",
+          "en": "Scheduled Castes (43%)"
+        },
+        {
+          "hi": "अनुसूचित जनजातियाँ (51%)",
+          "en": "Scheduled Tribes (51%)"
+        },
+        {
+          "hi": "औसत भारतीय (26%)",
+          "en": "All-India average (26%)"
+        },
+        {
+          "hi": "शहरी व्यापारी",
+          "en": "Urban traders"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आरेख 3.1 के अनुसार अनुसूचित जनजातियों के 100 में से 51 लोग गरीबी रेखा के नीचे थे।",
+        "en": "Per Chart 3.1, 51% of Scheduled Tribes lived below the poverty line."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वर्ष 2000 में भारत के नगरीय अनियत मजदूर और ग्रामीण खेतिहर मजदूरों में गरीबी अनुपात क्रमशः कितना था?",
+        "en": "In 2000, what were the poverty ratios of urban casual labour and rural farm labour respectively?"
+      },
+      "o": [
+        {
+          "hi": "50% और 47%",
+          "en": "50% and 47%"
+        },
+        {
+          "hi": "30% और 20%",
+          "en": "30% and 20%"
+        },
+        {
+          "hi": "70% और 60%",
+          "en": "70% and 60%"
+        },
+        {
+          "hi": "25% और 15%",
+          "en": "25% and 15%"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "नगरीय अनियत मजदूर 50% और ग्रामीण खेतिहर मजदूर 47% गरीबी रेखा के नीचे थे।",
+        "en": "50% of urban casual labour and 47% of rural agricultural labour were poor."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आर्थिक सर्वेक्षण 2001–02 के अनुसार भारत के किस राज्य में गरीबी का अनुपात सबसे कम (3.5%) था?",
+        "en": "Per Economic Survey 2001–02, which Indian state had the lowest poverty ratio (3.5%)?"
+      },
+      "o": [
+        {
+          "hi": "पंजाब (6.2%)",
+          "en": "Punjab (6.2%)"
+        },
+        {
+          "hi": "केरल (12.7%)",
+          "en": "Kerala (12.7%)"
+        },
+        {
+          "hi": "जम्मू और कश्मीर (3.5%)",
+          "en": "Jammu and Kashmir (3.5%)"
+        },
+        {
+          "hi": "हरियाणा (8.7%)",
+          "en": "Haryana (8.7%)"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "जम्मू और कश्मीर में गरीबी का अनुपात मात्र 3.5% था, जो देश में सबसे कम था।",
+        "en": "Jammu & Kashmir had the lowest poverty ratio at 3.5%."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "शहरी गरीबी के उदाहरण 'रामपुकार' कहाँ काम करता था?",
+        "en": "Where did 'Rampukar', the urban poverty case study, work?"
+      },
+      "o": [
+        {
+          "hi": "पटना के निकट गेहूँ के आटे की एक मिल में",
+          "en": "In a wheat flour mill near Patna"
+        },
+        {
+          "hi": "कोलकाता की जूट मिल में",
+          "en": "In a Kolkata jute mill"
+        },
+        {
+          "hi": "बैंक में",
+          "en": "In a bank"
+        },
+        {
+          "hi": "खेत में",
+          "en": "On a farm"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "रामपुकार पटना के निकट आटा मिल में ₹1,500 प्रतिमाह पर काम करता था।",
+        "en": "Rampukar worked in a flour mill near Patna earning ₹1,500/month."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ग्रामीण गरीबी के उदाहरण 'राजेन्द्र सिंह' बिहार के किस जिले के इस्लामपुर गाँव का निवासी था?",
+        "en": "Rural poverty case 'Rajendra Singh' lived in Islampur village of which Bihar district?"
+      },
+      "o": [
+        {
+          "hi": "पटना",
+          "en": "Patna"
+        },
+        {
+          "hi": "नालंदा",
+          "en": "Nalanda"
+        },
+        {
+          "hi": "गया",
+          "en": "Gaya"
+        },
+        {
+          "hi": "भोजपुर",
+          "en": "Bhojpur"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "राजेन्द्र सिंह नालंदा के पास इस्लामपुर गाँव का भूमिहीन मजदूर था (₹60/दिन)।",
+        "en": "Rajendra Singh lived in Islampur near Nalanda."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'भारत सही अर्थों में तभी स्वतंत्र होगा जब यहाँ के सबसे गरीब व्यक्तियों की हालत में सुधार होगा।' यह कथन किसका है?",
+        "en": "'India will be truly independent only when the poorest of its people become free of human suffering.' Who said this?"
+      },
+      "o": [
+        {
+          "hi": "जवाहरलाल नेहरू",
+          "en": "Jawaharlal Nehru"
+        },
+        {
+          "hi": "महात्मा गांधी",
+          "en": "Mahatma Gandhi"
+        },
+        {
+          "hi": "डॉ. अम्बेडकर",
+          "en": "Dr. Ambedkar"
+        },
+        {
+          "hi": "प्रो. नर्क्स",
+          "en": "Prof. Nurkse"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "राष्ट्रपिता महात्मा गांधी हमेशा इस बात पर जोर देते थे।",
+        "en": "Mahatma Gandhi emphasized this principle."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गरीब परिवारों के भीतर किन लोगों को 'गरीबों में भी गरीब' कहा जाता है?",
+        "en": "Who are described as 'poorest of the poor' within poor families?"
+      },
+      "o": [
+        {
+          "hi": "केवल बड़े पुत्र",
+          "en": "Only eldest sons"
+        },
+        {
+          "hi": "महिलाएँ, शिशु (खासकर बच्चियाँ) और वृद्ध लोग",
+          "en": "Women, children (especially girls), and elderly"
+        },
+        {
+          "hi": "केवल पुरुष",
+          "en": "Only men"
+        },
+        {
+          "hi": "केवल युवा",
+          "en": "Only youth"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उपलब्ध संसाधनों तक कम पहुँच के कारण महिलाएँ, बच्चियाँ और वृद्ध सबसे अधिक प्रभावित होते हैं।",
+        "en": "Women, girl children, and elderly suffer the most due to unequal access within families."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वर्ष 2000 में 5 सदस्यों वाले ग्रामीण परिवार को गरीबी रेखा से ऊपर रहने हेतु कम-से-कम कितनी मासिक आय चाहिए थी?",
+        "en": "In 2000, what minimum monthly income did a rural family of 5 need to stay above the poverty line?"
+      },
+      "o": [
+        {
+          "hi": "₹1,000",
+          "en": "₹1,000"
+        },
+        {
+          "hi": "₹1,640",
+          "en": "₹1,640"
+        },
+        {
+          "hi": "₹2,270",
+          "en": "₹2,270"
+        },
+        {
+          "hi": "₹5,000",
+          "en": "₹5,000"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "₹328 × 5 = ₹1,640 प्रतिमाह ग्रामीण परिवार के लिए (शहरी हेतु ₹454 × 5 = ₹2,270)।",
+        "en": "₹328 × 5 = ₹1,640/month for rural family (₹2,270 for urban)."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वर्ष 2000 में 5 सदस्यों वाले शहरी परिवार को मूल आवश्यकताएँ पूरी करने हेतु कम-से-कम कितनी मासिक आय चाहिए थी?",
+        "en": "In 2000, what minimum monthly income did an urban family of 5 need?"
+      },
+      "o": [
+        {
+          "hi": "₹1,640",
+          "en": "₹1,640"
+        },
+        {
+          "hi": "₹2,270",
+          "en": "₹2,270"
+        },
+        {
+          "hi": "₹3,500",
+          "en": "₹3,500"
+        },
+        {
+          "hi": "₹4,540",
+          "en": "₹4,540"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "₹454 × 5 = ₹2,270 प्रतिमाह।",
+        "en": "₹454 × 5 = ₹2,270 per month."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में लगभग कितने प्रतिशत जनसंख्या कृषि पर निर्भर है (अध्याय 3 के अनुसार)?",
+        "en": "Approximately what percentage of India's population depends on agriculture (per Ch 3)?"
+      },
+      "o": [
+        {
+          "hi": "30%",
+          "en": "30%"
+        },
+        {
+          "hi": "45%",
+          "en": "45%"
+        },
+        {
+          "hi": "64%",
+          "en": "64%"
+        },
+        {
+          "hi": "90%",
+          "en": "90%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पृष्ठ 61 के अनुसार भारत की लगभग 64% जनसंख्या कृषि पर निर्भर है।",
+        "en": "Per p. 61, around 64% of India's population depends on agriculture."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में प्राकृतिक एवं मानवीय संसाधनों का लगभग कितना प्रतिशत आर्थिक विकास के लिए अभी तक प्रयुक्त नहीं हो सका है?",
+        "en": "Roughly what percentage of India's natural and human resources remain underutilized?"
+      },
+      "o": [
+        {
+          "hi": "10%",
+          "en": "10%"
+        },
+        {
+          "hi": "25%",
+          "en": "25%"
+        },
+        {
+          "hi": "50%",
+          "en": "50%"
+        },
+        {
+          "hi": "80%",
+          "en": "80%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अनुमान है कि लगभग 50% प्राकृतिक एवं मानवीय संसाधनों का समुचित उपयोग नहीं हो सका है।",
+        "en": "Roughly 50% of natural and human resources remain unutilized."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-030",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आय बढ़ने के साथ करों की दरों में बढ़ोतरी होने को क्या कहते हैं?",
+        "en": "What is the increase in tax rates with rising income called?"
+      },
+      "o": [
+        {
+          "hi": "प्रतिगामी कर",
+          "en": "Regressive tax"
+        },
+        {
+          "hi": "प्रगतिशील कर (Progressive Tax)",
+          "en": "Progressive Tax"
+        },
+        {
+          "hi": "समानुपातिक कर",
+          "en": "Proportional tax"
+        },
+        {
+          "hi": "अप्रत्यक्ष कर",
+          "en": "Indirect tax"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "धनी लोगों पर प्रगतिशील कर लगाकर आय की असमानता घटाई जा सकती है।",
+        "en": "Progressive taxation levies higher rates on higher incomes."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-031",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राष्ट्रीय काम के बदले अनाज कार्यक्रम 2004 में देश के कितने सबसे पिछड़े जिलों में लागू किया गया?",
+        "en": "In how many of India's most backward districts was the National Food for Work Programme launched in 2004?"
+      },
+      "o": [
+        {
+          "hi": "50 जिले",
+          "en": "50 districts"
+        },
+        {
+          "hi": "100 जिले",
+          "en": "100 districts"
+        },
+        {
+          "hi": "150 जिले",
+          "en": "150 districts"
+        },
+        {
+          "hi": "250 जिले",
+          "en": "250 districts"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "2004 में यह शत-प्रतिशत केंद्र प्रायोजित कार्यक्रम 150 सबसे पिछड़े जिलों में लागू हुआ।",
+        "en": "Launched in 2004 across the 150 most backward districts (100% centrally funded)."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राज्य रोजगार गारंटी कोष के अंतर्गत आवेदक को कितने दिनों के भीतर रोजगार न मिलने पर बेरोजगारी भत्ता मिलता है?",
+        "en": "Under the State Employment Guarantee Fund, within how many days must work be provided to avoid unemployment allowance?"
+      },
+      "o": [
+        {
+          "hi": "7 दिन",
+          "en": "7 days"
+        },
+        {
+          "hi": "15 दिन",
+          "en": "15 days"
+        },
+        {
+          "hi": "30 दिन",
+          "en": "30 days"
+        },
+        {
+          "hi": "60 दिन",
+          "en": "60 days"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "15 दिनों के अंदर रोजगार न मिलने पर आवेदक बेरोजगारी भत्ते का हकदार होता है।",
+        "en": "Allowance is payable if employment is not provided within 15 days."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मध्याह्न भोजन योजना (MDMS) में किन बच्चों को मुफ्त दोपहर का भोजन दिया जाता है?",
+        "en": "Which children receive free lunch under the Mid-Day Meal Scheme (MDMS)?"
+      },
+      "o": [
+        {
+          "hi": "केवल कॉलेज छात्रों को",
+          "en": "Only college students"
+        },
+        {
+          "hi": "प्राथमिक शिक्षा प्राप्त कर रहे स्कूली बच्चों को",
+          "en": "School children receiving primary education"
+        },
+        {
+          "hi": "केवल शहरी बच्चों को",
+          "en": "Only urban children"
+        },
+        {
+          "hi": "विदेशी छात्रों को",
+          "en": "Foreign students"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "MDMS में प्राथमिक शिक्षा प्राप्त कर रहे बच्चों को केंद्र सरकार द्वारा मुफ्त भोजन दिया जाता है।",
+        "en": "MDMS provides free lunch to primary school children."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-034",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "न्यूनतम आवश्यकता कार्यक्रम सबसे पहले किस पंचवर्षीय योजना में शुरू किया गया?",
+        "en": "In which Five-Year Plan was the Minimum Needs Programme first launched?"
+      },
+      "o": [
+        {
+          "hi": "प्रथम योजना",
+          "en": "1st Plan"
+        },
+        {
+          "hi": "तीसरी योजना",
+          "en": "3rd Plan"
+        },
+        {
+          "hi": "पाँचवीं योजना (1974–79)",
+          "en": "5th Plan (1974–79)"
+        },
+        {
+          "hi": "नौवीं योजना",
+          "en": "9th Plan"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाँचवीं पंचवर्षीय योजना (1974–79) में पेयजल, शिक्षा व स्वास्थ्य हेतु इसे लागू किया गया।",
+        "en": "Launched during the 5th Five-Year Plan (1974–79)."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "समेकित ग्रामीण विकास कार्यक्रम (IRDP) देश के सभी प्रखंडों में कब लागू किया गया?",
+        "en": "When was the Integrated Rural Development Programme (IRDP) implemented across all blocks?"
+      },
+      "o": [
+        {
+          "hi": "1974",
+          "en": "1974"
+        },
+        {
+          "hi": "1980",
+          "en": "1980"
+        },
+        {
+          "hi": "1989",
+          "en": "1989"
+        },
+        {
+          "hi": "1999",
+          "en": "1999"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1980 में IRDP लागू किया गया, जिसका नाम अप्रैल 1999 में SGSY कर दिया गया।",
+        "en": "IRDP was implemented in 1980 and renamed SGSY in April 1999."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जवाहर रोजगार योजना (JRY) कब प्रारंभ की गई थी?",
+        "en": "When was the Jawahar Rozgar Yojana (JRY) launched?"
+      },
+      "o": [
+        {
+          "hi": "अप्रैल 1980",
+          "en": "April 1980"
+        },
+        {
+          "hi": "अप्रैल 1989",
+          "en": "April 1989"
+        },
+        {
+          "hi": "दिसम्बर 1997",
+          "en": "December 1997"
+        },
+        {
+          "hi": "अप्रैल 1999",
+          "en": "April 1999"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अप्रैल 1989 में NREP व RLEGP को मिलाकर जवाहर रोजगार योजना शुरू हुई।",
+        "en": "Launched in April 1989 by merging NREP and RLEGP."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-037",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राष्ट्रीय ग्रामीण रोजगार कार्यक्रम (NREP) और RLEGP क्रमशः कब प्रारंभ किए गए थे?",
+        "en": "When were NREP and RLEGP launched respectively?"
+      },
+      "o": [
+        {
+          "hi": "अक्टूबर 1980 और अगस्त 1983",
+          "en": "October 1980 and August 1983"
+        },
+        {
+          "hi": "1975 और 1978",
+          "en": "1975 and 1978"
+        },
+        {
+          "hi": "1990 और 1995",
+          "en": "1990 and 1995"
+        },
+        {
+          "hi": "2000 और 2004",
+          "en": "2000 and 2004"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "NREP अक्टूबर 1980 में और RLEGP अगस्त 1983 में प्रारंभ हुआ था।",
+        "en": "NREP started in Oct 1980 and RLEGP in Aug 1983."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-038",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्रधानमंत्री रोजगार योजना (PMRY) कब प्रारंभ की गई?",
+        "en": "When was the Prime Minister's Rozgar Yojana (PMRY) launched?"
+      },
+      "o": [
+        {
+          "hi": "1989–90",
+          "en": "1989–90"
+        },
+        {
+          "hi": "1993–94",
+          "en": "1993–94"
+        },
+        {
+          "hi": "1999–2000",
+          "en": "1999–2000"
+        },
+        {
+          "hi": "2004–05",
+          "en": "2004–05"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1993–94 में शहरी शिक्षित बेरोजगार युवाओं हेतु शुरू हुई और 1994–95 में ग्रामीण क्षेत्रों तक फैली।",
+        "en": "Started in 1993–94 for educated unemployed youth."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्रधानमंत्री ग्रामोदय योजना (PMGY) कब प्रारंभ की गई?",
+        "en": "When was the Pradhan Mantri Gramodaya Yojana (PMGY) launched?"
+      },
+      "o": [
+        {
+          "hi": "1993–94",
+          "en": "1993–94"
+        },
+        {
+          "hi": "1997–98",
+          "en": "1997–98"
+        },
+        {
+          "hi": "2000–01",
+          "en": "2000–01"
+        },
+        {
+          "hi": "2005–06",
+          "en": "2005–06"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "2000–01 में ग्रामीण स्वास्थ्य, शिक्षा, पेयजल, आवास व सड़क सुधार हेतु PMGY शुरू हुई।",
+        "en": "PMGY was launched in 2000–01."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-040",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "स्वर्णजयंती शहरी रोजगार योजना (SJSRY) कब प्रारंभ की गई?",
+        "en": "When was Swarn Jayanti Shahari Rozgar Yojana (SJSRY) launched?"
+      },
+      "o": [
+        {
+          "hi": "अप्रैल 1989",
+          "en": "April 1989"
+        },
+        {
+          "hi": "दिसम्बर 1997",
+          "en": "December 1997"
+        },
+        {
+          "hi": "अप्रैल 1999",
+          "en": "April 1999"
+        },
+        {
+          "hi": "नवम्बर 2004",
+          "en": "November 2004"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दिसम्बर 1997 में शहरी BPL शिक्षित बेरोजगारों के लिए SJSRY शुरू की गई।",
+        "en": "SJSRY was launched in December 1997."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "स्वयं सहायता समूह (Self Help Group) में सामान्यतः कितने सदस्य होते हैं?",
+        "en": "How many members are normally in a Self Help Group (SHG)?"
+      },
+      "o": [
+        {
+          "hi": "5 से 8",
+          "en": "5 to 8"
+        },
+        {
+          "hi": "15 से 20",
+          "en": "15 to 20"
+        },
+        {
+          "hi": "50 से 100",
+          "en": "50 to 100"
+        },
+        {
+          "hi": "2 से 4",
+          "en": "2 to 4"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एक SHG में 15 से 20 सदस्य होते हैं (एक अध्यक्ष व एक सचिव, अलग महिला-पुरुष समूह)।",
+        "en": "An SHG has 15 to 20 members."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन गरीबी उन्मूलन का एक 'गैर-सरकारी प्रयास' है?",
+        "en": "Which of the following is a 'Non-Governmental Effort' for poverty alleviation?"
+      },
+      "o": [
+        {
+          "hi": "मध्याह्न भोजन योजना",
+          "en": "Mid-Day Meal Scheme"
+        },
+        {
+          "hi": "स्वयं सहायता समूह (SHG) और सामूहिक खेती",
+          "en": "Self Help Groups (SHG) and Collective Farming"
+        },
+        {
+          "hi": "जवाहर रोजगार योजना",
+          "en": "Jawahar Rozgar Yojana"
+        },
+        {
+          "hi": "प्रधानमंत्री ग्रामोदय योजना",
+          "en": "PMGY"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्वरोजगार, सामूहिक खेती, सामुदायिक विकास व स्वयं सहायता समूह गैर-सरकारी प्रयास हैं।",
+        "en": "Self-employment, collective farming, community development, and SHGs are non-govt efforts."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दुनिया के गरीब देशों के समूह को किस नाम से जाना जाता है?",
+        "en": "By what name is the group of poor countries in the world known?"
+      },
+      "o": [
+        {
+          "hi": "पहली दुनिया",
+          "en": "First World"
+        },
+        {
+          "hi": "दूसरी दुनिया",
+          "en": "Second World"
+        },
+        {
+          "hi": "तीसरी दुनिया (Third World)",
+          "en": "Third World"
+        },
+        {
+          "hi": "चौथी दुनिया",
+          "en": "Fourth World"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भारत सहित गरीब विकासशील देशों के समूह को 'तीसरी दुनिया' कहा जाता है।",
+        "en": "Poor developing nations including India are called the 'Third World'."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-044",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गरीबी के मामले में भारत का कौन-सा प्रसिद्ध कथन सही है?",
+        "en": "Which famous statement describes India's economic paradox in the textbook?"
+      },
+      "o": [
+        {
+          "hi": "भारत एक गरीब देश है पर भारतीय धनी हैं",
+          "en": "India is poor but Indians are rich"
+        },
+        {
+          "hi": "भारत एक धनी देश है लेकिन भारतीय गरीब हैं",
+          "en": "India is a rich country inhabited by poor people"
+        },
+        {
+          "hi": "भारत में प्राकृतिक संसाधन नहीं हैं",
+          "en": "India has no natural resources"
+        },
+        {
+          "hi": "भारत में जनसंख्या कम है",
+          "en": "India has low population"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्राकृतिक संसाधनों की प्रचुरता के बावजूद उनका समुचित उपयोग न होने से ऐसा कहा जाता है।",
+        "en": "Rich in natural resources yet poor due to underutilization."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-045",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "देश की कुल गरीबी रेखा के नीचे के लोगों का कितना भाग बिहार में रहता है (सारांश पृष्ठ 69)?",
+        "en": "What fraction of India's total BPL population lives in Bihar (Summary p. 69)?"
+      },
+      "o": [
+        {
+          "hi": "1/2वाँ भाग",
+          "en": "1/2"
+        },
+        {
+          "hi": "1/7वाँ भाग",
+          "en": "1/7th"
+        },
+        {
+          "hi": "1/20वाँ भाग",
+          "en": "1/20th"
+        },
+        {
+          "hi": "1/50वाँ भाग",
+          "en": "1/50th"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सारांश (पृष्ठ 69) के अनुसार देश के कुल BPL लोगों का 1/7वाँ भाग बिहार में रहता है।",
+        "en": "Per Summary (p. 69), 1/7th of India's BPL population resides in Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-046",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गरीबी की किस अवधारणा में कुछ जातियों या समूहों को समान अवसरों से वंचित रखा जाता है?",
+        "en": "Which concept of poverty refers to depriving certain castes/groups of equal opportunities?"
+      },
+      "o": [
+        {
+          "hi": "सामाजिक अपवर्जन (Social Exclusion)",
+          "en": "Social Exclusion"
+        },
+        {
+          "hi": "आर्थिक विकास",
+          "en": "Economic growth"
+        },
+        {
+          "hi": "औद्योगीकरण",
+          "en": "Industrialization"
+        },
+        {
+          "hi": "शहरीकरण",
+          "en": "Urbanization"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सामाजिक अपवर्जन (जैसे जाति-व्यवस्था) गरीबों को बेहतर माहौल व अवसरों से अलग रखता है।",
+        "en": "Social exclusion bars disadvantaged groups from equal opportunities."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिहार के संदर्भ में किस राज्य का गरीबी अनुपात (2001–02) सबसे अधिक 47.2% और दूसरा बिहार का 42.6% था?",
+        "en": "In 2001–02, which state had 47.2% poverty followed by Bihar at 42.6%?"
+      },
+      "o": [
+        {
+          "hi": "असम",
+          "en": "Assam"
+        },
+        {
+          "hi": "मध्य प्रदेश",
+          "en": "Madhya Pradesh"
+        },
+        {
+          "hi": "उड़ीसा",
+          "en": "Odisha"
+        },
+        {
+          "hi": "उत्तर प्रदेश",
+          "en": "Uttar Pradesh"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "उड़ीसा (47.2%) प्रथम, बिहार (42.6%) द्वितीय व मध्य प्रदेश (37.4%) तृतीय स्थान पर था।",
+        "en": "Odisha (47.2%) 1st, Bihar (42.6%) 2nd, MP (37.4%) 3rd."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-048",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मध्याह्न भोजन योजना (MDMS) पर वर्ष 2007–08 में लगभग कितने करोड़ रुपये व्यय का प्रावधान था?",
+        "en": "What was the approximate outlay for Mid-Day Meal Scheme in 2007–08?"
+      },
+      "o": [
+        {
+          "hi": "103 करोड़ रुपये",
+          "en": "₹103 crore"
+        },
+        {
+          "hi": "1,500 करोड़ रुपये",
+          "en": "₹1,500 crore"
+        },
+        {
+          "hi": "7,324 करोड़ रुपये",
+          "en": "₹7,324 crore"
+        },
+        {
+          "hi": "20,000 करोड़ रुपये",
+          "en": "₹20,000 crore"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पृष्ठ 65 के अनुसार 2007–08 में MDMS पर लगभग ₹7,324 करोड़ का प्रावधान था।",
+        "en": "Per p. 65, 2007–08 outlay for MDMS was ₹7,324 crore."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-049",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 के स्वतंत्रता दिवस पर प्रधानमंत्री ने कितने करोड़ रुपये की संपूर्ण रोजगार योजना की घोषणा की?",
+        "en": "On Independence Day 2001, the PM announced a Sampoorna Rozgar Yojana of how many crore rupees?"
+      },
+      "o": [
+        {
+          "hi": "1,000 करोड़",
+          "en": "₹1,000 crore"
+        },
+        {
+          "hi": "5,000 करोड़",
+          "en": "₹5,000 crore"
+        },
+        {
+          "hi": "10,000 करोड़",
+          "en": "₹10,000 crore"
+        },
+        {
+          "hi": "50,000 करोड़",
+          "en": "₹50,000 crore"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "2001 के स्वतंत्रता दिवस पर ₹10,000 करोड़ की संपूर्ण रोजगार योजना की घोषणा हुई।",
+        "en": "₹10,000 crore Sampoorna Rozgar Yojana was announced on 15 Aug 2001."
+      }
+    },
+    {
+      "id": "B9-SST-30-MCQ-050",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गरीबी के दुष्चक्र के 'माँग पक्ष' में नीची वास्तविक आय का सीधा परिणाम क्या होता है?",
+        "en": "On the 'demand side' of the Vicious Circle of Poverty, what is the direct result of low real income?"
+      },
+      "o": [
+        {
+          "hi": "अधिक बचत",
+          "en": "High saving"
+        },
+        {
+          "hi": "कम माँग और छोटा बाजार",
+          "en": "Low demand and small market"
+        },
+        {
+          "hi": "तीव्र औद्योगीकरण",
+          "en": "Rapid industrialization"
+        },
+        {
+          "hi": "अधिक निवेश",
+          "en": "High investment"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नीची वास्तविक आय से कम माँग, छोटा बाजार, कम निवेश और पूंजी की कमी का चक्र चलता है।",
+        "en": "Low real income leads to low demand, small market, low investment, and capital shortage."
+      }
+    },
+    {
+      "id": "B9-SST-30-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "गरीबी किसे कहते हैं? इसके दो प्रमुख सामाजिक सूचक लिखिए।",
+        "en": "What is poverty? Write any two of its social indicators."
+      },
+      "m": {
+        "hi": "गरीबी वह स्थिति है जिसमें व्यक्ति अपने जीवन की न्यूनतम आवश्यकताओं (भोजन, वस्त्र, आवास) को पूरा करने हेतु पर्याप्त आय अर्जित नहीं कर पाता। सामाजिक सूचक: (1) निरक्षरता व कुपोषण, (2) स्वास्थ्य सेवा, स्वच्छ पेयजल व रोजगार का अभाव।",
+        "en": "Poverty is the inability to earn enough income to fulfil basic needs (food, clothing, shelter). Social indicators: (1) illiteracy and malnutrition, (2) lack of healthcare, safe water, and jobs."
+      },
+      "pts": [
+        {
+          "hi": "गरीबी की परिभाषा (1 अंक)",
+          "en": "Definition of poverty (1 mark)"
+        },
+        {
+          "hi": "दो सामाजिक सूचक (1 अंक)",
+          "en": "Two social indicators (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "गरीबी का दुष्चक्र (Vicious Circle of Poverty) क्या है? इसे किसने प्रस्तुत किया?",
+        "en": "What is the Vicious Circle of Poverty? Who propounded it?"
+      },
+      "m": {
+        "hi": "प्रसिद्ध अर्थशास्त्री नर्क्स (Nurkse) के अनुसार गरीबी का दुष्चक्र ऐसी चक्रीय स्थिति है जिसमें अल्प विकास के कारण कम आय → कम बचत (या कम माँग) → कम निवेश → पूंजी की कमी → पुनः अल्प विकास का चक्र चलता रहता है और गरीब देश सदैव गरीब बना रहता है।",
+        "en": "According to economist Nurkse, it is a circular trap where underdevelopment causes low income → low saving/demand → low investment → capital shortage → continued poverty."
+      },
+      "pts": [
+        {
+          "hi": "अर्थशास्त्री नर्क्स का नाम (0.5 अंक)",
+          "en": "Name of economist Nurkse (0.5 mark)"
+        },
+        {
+          "hi": "कम आय → कम बचत/माँग → कम निवेश का चक्र (1.5 अंक)",
+          "en": "Cycle of low income → low saving/demand → low investment (1.5 marks)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारत में गरीबी रेखा का निर्धारण कैसे किया जाता है? ग्रामीण व शहरी मानक लिखिए।",
+        "en": "How is the poverty line determined in India? Write the rural and urban norms."
+      },
+      "m": {
+        "hi": "योजना आयोग ने कैलोरी और MPCE (मासिक प्रतिव्यक्ति उपभोग व्यय) को आधार बनाया है: ग्रामीण क्षेत्रों में 2400 कैलोरी/दिन (वर्ष 2000 में ₹328/माह) और शहरी क्षेत्रों में 2100 कैलोरी/दिन (₹454/माह)। सर्वेक्षण NSSO द्वारा हर 5 वर्ष पर होता है।",
+        "en": "The Planning Commission uses calorie and MPCE norms: Rural 2400 calories/day (₹328/month in 2000) and Urban 2100 calories/day (₹454/month). Surveyed every 5 years by NSSO."
+      },
+      "pts": [
+        {
+          "hi": "ग्रामीण 2400 कैलोरी / ₹328 व शहरी 2100 कैलोरी / ₹454 (1.5 अंक)",
+          "en": "Rural 2400 cal/₹328 & Urban 2100 cal/₹454 (1.5 marks)"
+        },
+        {
+          "hi": "योजना आयोग व NSSO का उल्लेख (0.5 अंक)",
+          "en": "Mention of Planning Commission & NSSO (0.5 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "ग्रामीण क्षेत्रों में शहरी क्षेत्रों की अपेक्षा अधिक कैलोरी (2400) लेकिन कम रुपये (₹328) क्यों निर्धारित हैं?",
+        "en": "Why is the calorie norm higher (2400) in rural areas but monetary amount lower (₹328) than urban areas?"
+      },
+      "m": {
+        "hi": "ग्रामीण क्षेत्रों के लोग अधिक शारीरिक श्रम करते हैं, इसलिए उन्हें अधिक कैलोरी (2400 बनाम शहरी 2100) की आवश्यकता होती है। दूसरी ओर शहरी क्षेत्रों में आवश्यक वस्तुओं की कीमतें अधिक होने के कारण शहरी राशि (₹454) ग्रामीण (₹328) से अधिक तय की गई है।",
+        "en": "Rural people do more physical labour, requiring more calories (2400 vs urban 2100). However, essential commodities cost more in cities, so the urban monetary threshold (₹454) is higher than rural (₹328)."
+      },
+      "pts": [
+        {
+          "hi": "ग्रामीण क्षेत्र में अधिक शारीरिक श्रम → 2400 कैलोरी (1 अंक)",
+          "en": "More physical labour in villages → 2400 calories (1 mark)"
+        },
+        {
+          "hi": "शहरों में ऊँची कीमतें → ₹454 बनाम ₹328 (1 अंक)",
+          "en": "Higher urban prices → ₹454 vs ₹328 (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "'सामाजिक अपवर्जन' (Social Exclusion) और 'असुरक्षा' (Vulnerability) में क्या अंतर है?",
+        "en": "What is the difference between 'Social Exclusion' and 'Vulnerability'?"
+      },
+      "m": {
+        "hi": "सामाजिक अपवर्जन वह प्रक्रिया है जिसमें गरीब व कुछ विशेष जातियों को बेहतर माहौल, सुविधाओं और समान अवसरों से बाहर रखा जाता है। असुरक्षा वह माप है जो पिछड़े वर्गों, विधवाओं या दिव्यांगों के भविष्य में गरीब बने रहने या आपदा में अधिक प्रभावित होने की संभावना बताता है।",
+        "en": "Social exclusion bars poor/disadvantaged castes from better facilities and equal opportunities. Vulnerability measures the higher probability of certain groups (backward castes, widows, disabled) staying poor or suffering more in disasters."
+      },
+      "pts": [
+        {
+          "hi": "सामाजिक अपवर्जन की परिभाषा व जाति उदाहरण (1 अंक)",
+          "en": "Social exclusion definition & caste example (1 mark)"
+        },
+        {
+          "hi": "असुरक्षा की परिभाषा व असुरक्षित वर्ग (1 अंक)",
+          "en": "Vulnerability definition & groups (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारत में गरीबी के प्रति सर्वाधिक असुरक्षित सामाजिक और आर्थिक समूह कौन-से हैं?",
+        "en": "Which social and economic groups are most vulnerable to poverty in India?"
+      },
+      "m": {
+        "hi": "सामाजिक समूहों में अनुसूचित जनजाति (51%) और अनुसूचित जाति (43%) सर्वाधिक असुरक्षित हैं। आर्थिक समूहों में नगरीय अनियत मजदूर (50%) और ग्रामीण खेतिहर मजदूर (47%) सबसे अधिक असुरक्षित हैं; परिवार के भीतर महिलाएँ, बच्चियाँ और वृद्ध 'गरीबों में भी गरीब' हैं।",
+        "en": "Socially, Scheduled Tribes (51%) and Scheduled Castes (43%) are most vulnerable. Economically, urban casual workers (50%) and rural agricultural labourers (47%) suffer most; within families, women, girls, and elderly are 'poorest of the poor'."
+      },
+      "pts": [
+        {
+          "hi": "ST (51%) व SC (43%) सामाजिक समूह (1 अंक)",
+          "en": "ST (51%) & SC (43%) social groups (1 mark)"
+        },
+        {
+          "hi": "नगरीय अनियत (50%) व ग्रामीण खेतिहर (47%) मजदूर (1 अंक)",
+          "en": "Urban casual (50%) & rural farm labour (47%) (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-SHT-007",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारत और बिहार में गरीबी के किन्हीं चार प्रमुख कारणों को लिखिए।",
+        "en": "Write any four major causes of poverty in India and Bihar."
+      },
+      "m": {
+        "hi": "1. जनसंख्या में अत्यधिक वृद्धि।\n2. कृषि का पिछड़ापन (64% आबादी निर्भर) और पूंजी का अभाव।\n3. औद्योगीकरण की कमी तथा व्यापक बेरोजगारी व अदृश्य बेरोजगारी।\n4. आय-धन की विषमता, प्राकृतिक आपदाएँ (बाढ़-सूखा) और ब्रिटिश औपनिवेशिक शोषण।",
+        "en": "1. Rapid population growth.\n2. Agricultural backwardness (~64% dependent) and shortage of capital.\n3. Weak industrialization and widespread/disguised unemployment.\n4. Income inequality, floods/droughts, and colonial exploitation."
+      },
+      "pts": [
+        {
+          "hi": "जनसंख्या वृद्धि व कृषि पिछड़ापन (1 अंक)",
+          "en": "Population growth & backward agriculture (1 mark)"
+        },
+        {
+          "hi": "पूंजी/उद्योग कमी, बेरोजगारी व आय विषमता (1 अंक)",
+          "en": "Capital/industry shortage, unemployment & inequality (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-SHT-008",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "स्वर्णजयंती ग्राम स्वरोजगार योजना (SGSY) और जवाहर रोजगार योजना (JRY) पर संक्षिप्त टिप्पणी लिखिए।",
+        "en": "Write a short note on SGSY and Jawahar Rozgar Yojana (JRY)."
+      },
+      "m": {
+        "hi": "अप्रैल 1999 में IRDP (1980) का नया नाम SGSY रखा गया; यह 9वीं योजना में ग्रामीण BPL परिवारों को स्वरोजगार देने हेतु शुरू हुई। जवाहर रोजगार योजना अप्रैल 1989 में NREP (1980) व RLEGP (1983) को मिलाकर शुरू हुई, जिसका उद्देश्य भूमिहीन परिवारों को वर्ष में 100 दिन मजदूरी देना था।",
+        "en": "SGSY (April 1999) restructured IRDP (1980) for rural BPL self-employment. JRY (April 1989) merged NREP (1980) and RLEGP (1983) to provide 100 days of wage employment per year to landless families."
+      },
+      "pts": [
+        {
+          "hi": "SGSY (अप्रैल 1999, IRDP का नया रूप) (1 अंक)",
+          "en": "SGSY (April 1999, restructured IRDP) (1 mark)"
+        },
+        {
+          "hi": "JRY (अप्रैल 1989, NREP+RLEGP, 100 दिन रोजगार) (1 अंक)",
+          "en": "JRY (April 1989, NREP+RLEGP, 100 days work) (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-SHT-009",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मध्याह्न भोजन योजना (MDMS) और राष्ट्रीय काम के बदले अनाज कार्यक्रम के उद्देश्य बताइए।",
+        "en": "State the objectives of Mid-Day Meal Scheme (MDMS) and National Food for Work Programme."
+      },
+      "m": {
+        "hi": "MDMS केंद्र सरकार द्वारा प्राथमिक स्कूली बच्चों को मुफ्त दोपहर का भोजन देकर पोषण व स्कूल उपस्थिति बढ़ाने की योजना है (2007–08 में ₹7,324 करोड़)। राष्ट्रीय काम के बदले अनाज कार्यक्रम 2004 में 150 पिछड़े जिलों में अकुशल ग्रामीण गरीबों को मजदूरी के बदले निःशुल्क खाद्यान्न देने हेतु शुरू हुआ।",
+        "en": "MDMS provides free lunch to primary school children to boost nutrition and attendance (₹7,324 cr in 2007–08). National Food for Work (2004) gives free foodgrains for manual wage work in 150 backward districts."
+      },
+      "pts": [
+        {
+          "hi": "MDMS का उद्देश्य व प्राथमिक स्कूली बच्चे (1 अंक)",
+          "en": "MDMS aim & primary school children (1 mark)"
+        },
+        {
+          "hi": "काम के बदले अनाज (2004, 150 जिले, निःशुल्क अनाज) (1 अंक)",
+          "en": "Food for Work (2004, 150 districts, free grain) (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-SHT-010",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "स्वयं सहायता समूह (SHG) गरीबी उन्मूलन में कैसे सहायक हैं?",
+        "en": "How do Self Help Groups (SHGs) help in poverty alleviation?"
+      },
+      "m": {
+        "hi": "स्वयं सहायता समूह में 15 से 20 ग्रामीण महिलाएँ या पुरुष अलग-अलग समूह बनाते हैं (एक अध्यक्ष व एक सचिव)। बैंक इस समूह को बिना कठिन शर्तों के सामूहिक कर्ज देता है जिससे अप्रशिक्षित गरीब भी स्वरोजगार कर आय बढ़ा सकते हैं और लाभ आपस में बराबर बाँटते हैं।",
+        "en": "An SHG brings together 15–20 rural women or men (with a president and secretary). Banks extend collective loans enabling even unskilled poor people to start self-employment and share earnings equally."
+      },
+      "pts": [
+        {
+          "hi": "SHG की संरचना: 15–20 सदस्य, अध्यक्ष व सचिव (1 अंक)",
+          "en": "SHG structure: 15–20 members, president & secretary (1 mark)"
+        },
+        {
+          "hi": "सामूहिक बैंक ऋण से स्वरोजगार व गरीबी उन्मूलन (1 अंक)",
+          "en": "Collective bank loans for self-employment & poverty relief (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत में गरीबी रेखा के निर्धारण की विधि, 1973–2005 तक की प्रवृत्ति तथा विभिन्न राज्यों में गरीबी की असमानता का वर्णन कीजिए।",
+        "en": "Describe the method of determining the poverty line in India, trends from 1973 to 2005, and inter-state disparities."
+      },
+      "m": {
+        "hi": "भारत में गरीबी का आकलन योजना आयोग द्वारा तय कैलोरी और MPCE (मासिक प्रतिव्यक्ति उपभोग व्यय) के आधार पर NSSO के 5-वर्षीय सर्वेक्षण से होता है:\n1. गरीबी रेखा मानक: ग्रामीण क्षेत्रों में 2400 कैलोरी/दिन (अधिक शारीरिक श्रम के कारण) और वर्ष 2000 में ₹328/माह; शहरी क्षेत्रों में 2100 कैलोरी/दिन और ₹454/माह (ऊँची कीमतों के कारण)। विश्व बैंक का मानक 1 डॉलर प्रतिदिन है।\n2. 1973 से 2005 की प्रवृत्ति: गरीबी अनुपात 1973–74 में 54.9% (32.1 करोड़) → 1993–94 में 36.0% (32 करोड़) → 1999–2000 में 26.8% (26 करोड़) → 2004–05 में 21.8% (20 करोड़) तक घटा।\n3. राज्यों में असमानता (2001–02): उड़ीसा (47.2%) प्रथम और बिहार (42.6%) दूसरा सबसे गरीब राज्य है (मध्य प्रदेश 37.4%, असम 36.1%); जबकि जम्मू-कश्मीर (3.5%), पंजाब (6.2%), हिमाचल (7.6%) व हरियाणा (8.7%) में गरीबी बहुत कम है।",
+        "en": "India measures poverty via Planning Commission calorie and MPCE norms surveyed every 5 years by NSSO:\n1. Norms: Rural 2400 calories/day (₹328/month in 2000) and Urban 2100 calories/day (₹454/month due to higher prices). World Bank uses $1/day.\n2. Trends (1973–2005): Poverty fell from 54.9% (32.1 cr) in 1973–74 → 36.0% (32 cr) in 1993–94 → 26.8% (26 cr) in 1999–2000 → 21.8% (20 cr) in 2004–05.\n3. Inter-State Disparities (2001–02): Odisha (47.2%) was 1st and Bihar (42.6%) 2nd poorest, whereas J&K (3.5%), Punjab (6.2%), Himachal (7.6%), and Haryana (8.7%) had very low poverty."
+      },
+      "pts": [
+        {
+          "hi": "कैलोरी (2400/2100), MPCE (₹328/₹454) व NSSO (1.5 अंक)",
+          "en": "Calorie, MPCE & NSSO norms (1.5 marks)"
+        },
+        {
+          "hi": "1973–74 (54.9%) से 2004–05 (21.8%) तक प्रवृत्ति (1.5 अंक)",
+          "en": "Trend from 1973–74 to 2004–05 (1.5 marks)"
+        },
+        {
+          "hi": "राज्यों की तुलना: उड़ीसा (47.2%), बिहार (42.6%), ज-क (3.5%) (1 अंक)",
+          "en": "State comparison: Odisha, Bihar, J&K (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत और बिहार में गरीबी के प्रमुख कारणों की विस्तार से व्याख्या कीजिए।",
+        "en": "Explain in detail the major causes of poverty in India and Bihar."
+      },
+      "m": {
+        "hi": "भारत और बिहार में व्यापक गरीबी के लिए अनेक आर्थिक, सामाजिक व ऐतिहासिक कारण उत्तरदायी हैं:\n1. जनसंख्या में अत्यधिक वृद्धि: तेजी से बढ़ती आबादी से प्रतिव्यक्ति आय व जीवन स्तर गिरता है।\n2. कृषि का पिछड़ापन: देश की लगभग 64% (बिहार की ~80% ग्रामीण) आबादी कृषि पर निर्भर है, पर सिंचाई, उन्नत बीज व आधुनिक तकनीक की कमी से उपज कम है।\n3. पूंजी का अभाव व संसाधनों का अल्प उपयोग: कम आय से बचत व पूंजी निर्माण नहीं होता (नर्क्स का दुष्चक्र) तथा ~50% प्राकृतिक-मानवीय संसाधन अप्रयुक्त रहते हैं।\n4. औद्योगीकरण का अभाव एवं बेरोजगारी: उद्योगों की कमी (बिहार विभाजन के बाद प्रमुख उद्योग झारखंड चले गए) से ग्रामीण क्षेत्रों में मौसमी व अदृश्य बेरोजगारी व्याप्त है।\n5. आय-धन की विषमता, ब्रिटिश औपनिवेशिक शोषण (कुटीर उद्योगों का पतन), अशिक्षा, रूढ़िवादिता तथा यातायात व आधारभूत ढाँचे की कमी।",
+        "en": "Multiple economic, social, and historical factors cause widespread poverty in India and Bihar:\n1. Rapid Population Growth: Lowers per capita income and living standards.\n2. Agricultural Backwardness: ~64% of India's workforce depends on farming, yet poor irrigation and traditional methods depress yields.\n3. Capital Shortage & Underutilized Resources: Low saving prevents capital formation (Nurkse's vicious circle), leaving ~50% resources unused.\n4. Weak Industrialization & Unemployment: Lack of industries creates severe seasonal and disguised unemployment.\n5. Income Inequality, Colonial Exploitation (ruin of cottage industries), illiteracy, social conservatism, and poor transport."
+      },
+      "pts": [
+        {
+          "hi": "जनसंख्या वृद्धि व कृषि पिछड़ापन (1 अंक)",
+          "en": "Population growth & backward agriculture (1 mark)"
+        },
+        {
+          "hi": "पूंजी अभाव व संसाधनों का अल्प उपयोग (1 अंक)",
+          "en": "Capital shortage & resource underutilization (1 mark)"
+        },
+        {
+          "hi": "औद्योगीकरण की कमी व बेरोजगारी (1 अंक)",
+          "en": "Weak industrialization & unemployment (1 mark)"
+        },
+        {
+          "hi": "आय विषमता, ब्रिटिश शोषण व सामाजिक-यातायात पिछड़ापन (1 अंक)",
+          "en": "Inequality, colonial rule & social/transport lag (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत सरकार द्वारा गरीबी उन्मूलन के लिए चलाए गए किन्हीं छह प्रमुख सरकारी कार्यक्रमों का वर्णन कीजिए।",
+        "en": "Describe any six major government programmes launched for poverty alleviation in India."
+      },
+      "m": {
+        "hi": "भारत सरकार ने गरीबी दूर करने के लिए अनेक लक्षित कार्यक्रम चलाए हैं:\n1. समेकित ग्रामीण विकास कार्यक्रम (IRDP, 1980) एवं स्वर्णजयंती ग्राम स्वरोजगार योजना (SGSY, अप्रैल 1999): गरीब ग्रामीण परिवारों को उत्पादक परिसंपत्ति व स्वरोजगार देकर गरीबी रेखा से ऊपर उठाना।\n2. जवाहर रोजगार योजना (JRY, अप्रैल 1989): NREP (1980) व RLEGP (1983) को मिलाकर भूमिहीन मजदूरों को वर्ष में 100 दिन मजदूरी रोजगार।\n3. प्रधानमंत्री रोजगार योजना (PMRY, 1993–94): शिक्षित बेरोजगार युवाओं को स्वरोजगार हेतु सहायता।\n4. स्वर्णजयंती शहरी रोजगार योजना (SJSRY, दिसम्बर 1997): शहरी BPL शिक्षित बेरोजगारों को रोजगार।\n5. प्रधानमंत्री ग्रामोदय योजना (PMGY, 2000–01): ग्रामीण स्वास्थ्य, प्राथमिक शिक्षा, पेयजल, आवास व सड़क सुधार।\n6. राष्ट्रीय काम के बदले अनाज (2004, 150 पिछड़े जिले) एवं मध्याह्न भोजन योजना (MDMS): अकुशल गरीबों को निःशुल्क अनाज तथा प्राथमिक स्कूली बच्चों को मुफ्त दोपहर का भोजन।",
+        "en": "The Government of India has implemented several targeted anti-poverty programmes:\n1. IRDP (1980) & SGSY (April 1999): Providing productive assets and self-employment to rural BPL families.\n2. Jawahar Rozgar Yojana (April 1989): Merged NREP (1980) and RLEGP (1983) to give 100 days wage work/year.\n3. PMRY (1993–94): Self-employment for educated unemployed youth.\n4. SJSRY (Dec 1997): Employment for urban BPL educated unemployed.\n5. PMGY (2000–01): Rural health, primary education, drinking water, housing, and roads.\n6. National Food for Work (2004, 150 districts) & Mid-Day Meal Scheme (MDMS): Free grains for manual wage work and free school lunches."
+      },
+      "pts": [
+        {
+          "hi": "IRDP (1980) / SGSY (1999) व JRY (1989) (1.5 अंक)",
+          "en": "IRDP/SGSY & JRY (1.5 marks)"
+        },
+        {
+          "hi": "PMRY (1993–94) व SJSRY (1997) (1 अंक)",
+          "en": "PMRY & SJSRY (1 mark)"
+        },
+        {
+          "hi": "PMGY (2000–01), काम के बदले अनाज (2004) व MDMS (1.5 अंक)",
+          "en": "PMGY, Food for Work & MDMS (1.5 marks)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "गरीबी उन्मूलन के सामान्य आर्थिक उपायों एवं गैर-सरकारी प्रयासों (स्वरोजगार, सामूहिक खेती, SHG) की व्याख्या कीजिए।",
+        "en": "Explain the general economic measures and non-governmental efforts (self-employment, collective farming, SHGs) for poverty alleviation."
+      },
+      "m": {
+        "hi": "गरीबी उन्मूलन के लिए सरकारी योजनाओं के साथ आर्थिक सुधार व जनभागीदारी आवश्यक है:\nआर्थिक उपाय:\n1. प्राकृतिक व मानवीय संसाधनों का समुचित उपयोग व जनसंख्या पर प्रभावी नियंत्रण।\n2. कृषि का आधुनिकीकरण, औद्योगीकरण तथा लघु एवं कुटीर उद्योगों का विकास।\n3. पूंजी निर्माण, यातायात सुधार, धनी वर्ग पर प्रगतिशील कर लगाकर आय-धन का समान वितरण तथा बिहार-उड़ीसा जैसे पिछड़े राज्यों में अधिक निवेश।\nचार गैर-सरकारी प्रयास:\n1. स्वरोजगार: प्रशिक्षण व बैंक ऋण से स्वयं का रोजगार शुरू कर स्वावलंबी बनना।\n2. सामूहिक खेती: छोटे-गरीब किसान मिलकर खेती करें जिससे पूंजी की सुरक्षा हो और जोखिम बँट जाए।\n3. सामुदायिक विकास कार्यक्रम: गाँव के लोग मिलकर विकास कार्य करें और लाभ बराबर बाँटें।\n4. स्वयं सहायता समूह (SHG): 15–20 गरीब महिलाओं/पुरुषों के समूह बैंक ऋण से रोजगार कर गरीबी दूर करते हैं।",
+        "en": "Eradicating poverty requires broad economic reforms alongside community-led non-govt initiatives:\nEconomic Measures:\n1. Optimal resource utilization and effective population control.\n2. Agricultural modernization, industrialization, and cottage/small industries.\n3. Capital formation, transport expansion, progressive taxation for equitable distribution, and higher investment in backward states like Bihar and Odisha.\nFour Non-Govt Efforts:\n1. Self-employment: Training and bank credit to start independent work.\n2. Collective farming: Small farmers pooling efforts to protect capital and share risk.\n3. Community development programmes: Villagers jointly executing works and sharing gains equally.\n4. Self Help Groups (SHGs): 15–20 members accessing collective bank credit for livelihoods."
+      },
+      "pts": [
+        {
+          "hi": "संसाधन उपयोग, जनसंख्या नियंत्रण व कृषि/उद्योग विकास (1.5 अंक)",
+          "en": "Resource use, population control & farm/industry growth (1.5 marks)"
+        },
+        {
+          "hi": "प्रगतिशील कर, आय समानता व पिछड़े राज्यों में निवेश (0.5 अंक)",
+          "en": "Progressive tax, equity & investment in backward states (0.5 mark)"
+        },
+        {
+          "hi": "स्वरोजगार, सामूहिक खेती व सामुदायिक विकास (1 अंक)",
+          "en": "Self-employment, collective farming & community dev (1 mark)"
+        },
+        {
+          "hi": "स्वयं सहायता समूह (SHG — 15–20 सदस्य) (1 अंक)",
+          "en": "Self Help Groups (15–20 members) (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-30-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "नर्क्स के 'गरीबी के दुष्चक्र' सिद्धांत को पूर्ति पक्ष और माँग पक्ष के आधार पर स्पष्ट कीजिए। इसे कैसे तोड़ा जा सकता है?",
+        "en": "Explain Nurkse's 'Vicious Circle of Poverty' from both supply side and demand side. How can it be broken?"
+      },
+      "m": {
+        "hi": "प्रसिद्ध अर्थशास्त्री नर्क्स (Nurkse) ने बताया कि चक्रीय रूप से जुड़ी आर्थिक शक्तियों के कारण एक गरीब देश सदैव गरीब बना रहता है:\n1. पूर्ति पक्ष (Supply Side): अल्प विकास → निम्न उत्पादकता → नीची वास्तविक आय → कम बचत → कम निवेश → पूंजी की कमी → पुनः अल्प विकास। गरीबी के कारण लोग बचत नहीं कर पाते जिससे पूंजी निर्माण रुक जाता है।\n2. माँग पक्ष (Demand Side): अल्प विकास → नीची उत्पादकता → नीची वास्तविक आय → कम माँग (छोटा बाजार) → कम निवेश → पूंजी की कमी → पुनः अल्प विकास। आय कम होने से वस्तुओं की माँग घटती है और निवेशक पूंजी नहीं लगाते।\nदुष्चक्र तोड़ने के उपाय: पूंजी निर्माण व निवेश में वृद्धि, शिक्षा-स्वास्थ्य (मानव पूंजी) में निवेश, कृषि व लघु-कुटीर उद्योगों का विकास, जनसंख्या नियंत्रण और पिछड़े राज्यों में बुनियादी ढाँचे का विस्तार करके इस दुष्चक्र को तोड़ा जा सकता है।",
+        "en": "Economist Nurkse explained how interconnected circular forces trap poor nations in perpetual poverty:\n1. Supply Side: Underdevelopment → low productivity → low real income → low saving → low investment → capital shortage → continued underdevelopment.\n2. Demand Side: Underdevelopment → low productivity → low real income → low demand (small market) → low investment → capital shortage → continued underdevelopment.\nBreaking the Circle: Boosting capital formation and investment, investing in education and health (human capital), modernizing agriculture and cottage industries, controlling population, and expanding infrastructure in backward states."
+      },
+      "pts": [
+        {
+          "hi": "नर्क्स के दुष्चक्र की परिभाषा (1 अंक)",
+          "en": "Definition of Nurkse's Vicious Circle (1 mark)"
+        },
+        {
+          "hi": "पूर्ति पक्ष का चक्र (कम बचत → कम निवेश) (1 अंक)",
+          "en": "Supply-side cycle (low saving → low investment) (1 mark)"
+        },
+        {
+          "hi": "माँग पक्ष का चक्र (कम माँग → छोटा बाजार → कम निवेश) (1 अंक)",
+          "en": "Demand-side cycle (low demand → small market) (1 mark)"
+        },
+        {
+          "hi": "दुष्चक्र तोड़ने के व्यावहारिक उपाय (1 अंक)",
+          "en": "Practical measures to break the circle (1 mark)"
+        }
+      ]
+    }
+  ]
+}

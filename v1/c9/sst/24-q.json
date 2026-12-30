@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-24",
+  "cls": "9",
+  "sub": "sst",
+  "part": "civics",
+  "ch": "24",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-24-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दक्षिण अफ्रीका में किस प्रकार की भेदभावपूर्ण शासन व्यवस्था थी?",
+        "en": "What type of discriminatory governance system existed in South Africa?"
+      },
+      "o": [
+        {
+          "hi": "जाति व्यवस्था",
+          "en": "Caste system"
+        },
+        {
+          "hi": "रंगभेद (Apartheid)",
+          "en": "Apartheid"
+        },
+        {
+          "hi": "दास प्रथा",
+          "en": "Slavery"
+        },
+        {
+          "hi": "सामंतवाद",
+          "en": "Feudalism"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "यूरोप के गोरे शासकों ने दक्षिण अफ्रीका में त्वचा के रंग के आधार पर रंगभेद नीति लागू की थी।",
+        "en": "White European rulers imposed Apartheid based on skin colour in South Africa."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दक्षिण अफ्रीका की आबादी में स्थानीय अश्वेत लोगों का हिस्सा कितना था?",
+        "en": "What share of South Africa's population were local Black people?"
+      },
+      "o": [
+        {
+          "hi": "एक-चौथाई",
+          "en": "One-fourth"
+        },
+        {
+          "hi": "आधा",
+          "en": "Half"
+        },
+        {
+          "hi": "तीन-चौथाई",
+          "en": "Three-fourths"
+        },
+        {
+          "hi": "नब्बे प्रतिशत",
+          "en": "Ninety percent"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "आबादी में अश्वेतों का हिस्सा तीन-चौथाई (3/4) था।",
+        "en": "Black people constituted three-fourths of the population."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दक्षिण अफ्रीका में रंगभेद की व्यवस्था कब से कब तक चली (शब्दावली अनुसार)?",
+        "en": "During which years did Apartheid operate in South Africa (per glossary)?"
+      },
+      "o": [
+        {
+          "hi": "1919 से 1947",
+          "en": "1919 to 1947"
+        },
+        {
+          "hi": "1948 से 1989",
+          "en": "1948 to 1989"
+        },
+        {
+          "hi": "1950 से 2000",
+          "en": "1950 to 2000"
+        },
+        {
+          "hi": "1930 से 1975",
+          "en": "1930 to 1975"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दक्षिण अफ्रीका की सरकार की 1948 से 1989 के बीच नस्ली अलगाव की व्यवस्था रंगभेद थी।",
+        "en": "Apartheid was South Africa's official racial segregation system from 1948 to 1989."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दक्षिण अफ्रीका में रंगभेद के विरुद्ध संघर्ष करने वाला प्रमुख संगठन कौन था?",
+        "en": "Which main organization led the anti-apartheid struggle in South Africa?"
+      },
+      "o": [
+        {
+          "hi": "भारतीय राष्ट्रीय कांग्रेस",
+          "en": "Indian National Congress"
+        },
+        {
+          "hi": "अफ्रीकी नेशनल कांग्रेस (ANC)",
+          "en": "African National Congress (ANC)"
+        },
+        {
+          "hi": "संयुक्त राष्ट्र संघ",
+          "en": "United Nations"
+        },
+        {
+          "hi": "सोलिडेरिटी",
+          "en": "Solidarity"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1950 से अश्वेत, रंगीन चमड़ी वाले व भारतीय मूल के लोग ANC के झंडे तले एकजुट हुए।",
+        "en": "Since 1950, Blacks, Coloureds, and Indians united under the African National Congress (ANC)."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "नेल्सन मंडेला को कितने वर्षों तक जेल में कैद रखा गया?",
+        "en": "For how many years was Nelson Mandela kept in prison?"
+      },
+      "o": [
+        {
+          "hi": "15 वर्ष",
+          "en": "15 years"
+        },
+        {
+          "hi": "20 वर्ष",
+          "en": "20 years"
+        },
+        {
+          "hi": "28 वर्ष",
+          "en": "28 years"
+        },
+        {
+          "hi": "35 वर्ष",
+          "en": "35 years"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "28 वर्षों तक जेल में रहने के बाद नेल्सन मंडेला को आजाद किया गया।",
+        "en": "Nelson Mandela was freed after spending 28 years in prison."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "नए लोकतांत्रिक दक्षिण अफ्रीका के पहले राष्ट्रपति कौन बने?",
+        "en": "Who became the first President of the new democratic South Africa?"
+      },
+      "o": [
+        {
+          "hi": "डेसमंड टूटू",
+          "en": "Desmond Tutu"
+        },
+        {
+          "hi": "नेल्सन मंडेला",
+          "en": "Nelson Mandela"
+        },
+        {
+          "hi": "महात्मा गांधी",
+          "en": "Mahatma Gandhi"
+        },
+        {
+          "hi": "अल्बर्ट लुथुली",
+          "en": "Albert Luthuli"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नेल्सन मंडेला लोकतांत्रिक दक्षिण अफ्रीका के पहले राष्ट्रपति बने।",
+        "en": "Nelson Mandela became the first President of democratic South Africa."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दक्षिण अफ्रीका का नया संविधान कितने वर्षों की चर्चा और बहस के बाद बना?",
+        "en": "After how many years of debate was South Africa's new Constitution completed?"
+      },
+      "o": [
+        {
+          "hi": "1 वर्ष",
+          "en": "1 year"
+        },
+        {
+          "hi": "2 वर्ष",
+          "en": "2 years"
+        },
+        {
+          "hi": "5 वर्ष",
+          "en": "5 years"
+        },
+        {
+          "hi": "7 वर्ष",
+          "en": "7 years"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दो वर्षों की चर्चा और बहस के बाद एक बेमिसाल संविधान तैयार हुआ।",
+        "en": "After two years of discussion and debate, a remarkable constitution was drafted."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दक्षिण अफ्रीका के सभी नस्लों के मेलजोल वाले नए समाज को क्या कहा गया?",
+        "en": "What was South Africa's inclusive new multi-racial society called?"
+      },
+      "o": [
+        {
+          "hi": "स्वर्ण समाज",
+          "en": "Golden society"
+        },
+        {
+          "hi": "इंद्रधनुषी समाज (Rainbow Nation)",
+          "en": "Rainbow Nation"
+        },
+        {
+          "hi": "श्वेत समाज",
+          "en": "White society"
+        },
+        {
+          "hi": "नव-यूरोप",
+          "en": "New Europe"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दक्षिण अफ्रीकी लोगों ने पुराने कड़वे अनुभवों से सीखकर 'इंद्रधनुषी समाज' का निर्माण किया।",
+        "en": "South Africans built a 'Rainbow Nation' learning from past bitter experiences."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दक्षिण अफ्रीका में अश्वेतों को गोरों की बस्तियों में काम करने के लिए क्या जरूरी था?",
+        "en": "What did Black people need to work in white residential areas of South Africa?"
+      },
+      "o": [
+        {
+          "hi": "पासपोर्ट",
+          "en": "Passport"
+        },
+        {
+          "hi": "परमिट",
+          "en": "Permit"
+        },
+        {
+          "hi": "डिग्री",
+          "en": "Degree"
+        },
+        {
+          "hi": "वीजा",
+          "en": "Visa"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "परमिट होने पर ही अश्वेत गोरों की बस्तियों में जाकर काम कर सकते थे।",
+        "en": "Blacks could work in white areas only if they had a permit."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "रंगभेद के तहत गोरे और काले लोगों के लिए अलग-अलग इंतजाम को क्या कहा जाता था?",
+        "en": "What was the separate arrangement for whites and Blacks under Apartheid called?"
+      },
+      "o": [
+        {
+          "hi": "पृथक्करण (Segregation)",
+          "en": "Segregation"
+        },
+        {
+          "hi": "समाजवाद",
+          "en": "Socialism"
+        },
+        {
+          "hi": "संघवाद",
+          "en": "Federalism"
+        },
+        {
+          "hi": "उपनिवेशवाद",
+          "en": "Colonialism"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "रेल, बस, स्कूल, अस्पताल आदि के अलग इंतजाम को पृथक्करण कहा जाता था।",
+        "en": "Separate trains, buses, schools, hospitals, etc., was called segregation."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "संविधान के अभाव में किसी राज्य की स्थिति कैसी होगी?",
+        "en": "What would be the condition of a state without a constitution?"
+      },
+      "o": [
+        {
+          "hi": "समृद्ध",
+          "en": "Prosperous"
+        },
+        {
+          "hi": "एक प्रकार की अराजकता",
+          "en": "A form of anarchy"
+        },
+        {
+          "hi": "पूर्ण शांति",
+          "en": "Complete peace"
+        },
+        {
+          "hi": "अत्यंत सुरक्षित",
+          "en": "Highly secure"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार संविधान के अभाव में राज्य, राज्य न होकर एक प्रकार की अराजकता होगी।",
+        "en": "Per the textbook, without a constitution a state becomes a form of anarchy."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन संविधान का एक प्रमुख कार्य नहीं है?",
+        "en": "Which of the following is NOT a function of a constitution?"
+      },
+      "o": [
+        {
+          "hi": "लोगों के बीच भरोसा व सहयोग बढ़ाना",
+          "en": "Generating trust and coordination"
+        },
+        {
+          "hi": "सरकार के अधिकारों की सीमा तय करना",
+          "en": "Limiting government powers"
+        },
+        {
+          "hi": "नागरिकों के अधिकारों को समाप्त करना",
+          "en": "Abolishing citizens' rights"
+        },
+        {
+          "hi": "सरकार के गठन की प्रक्रिया स्पष्ट करना",
+          "en": "Specifying how government is formed"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "संविधान नागरिकों के अधिकारों की रक्षा करता है, उन्हें समाप्त नहीं करता।",
+        "en": "A constitution protects citizens' rights rather than abolishing them."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आजादी की लड़ाई के बाद सर्वप्रथम किन देशों के लोगों ने लोकतांत्रिक लिखित संविधान अपनाया?",
+        "en": "Which countries pioneered democratic written constitutions after their revolutions/independence?"
+      },
+      "o": [
+        {
+          "hi": "अमेरिका और फ्रांस",
+          "en": "USA and France"
+        },
+        {
+          "hi": "चीन और जापान",
+          "en": "China and Japan"
+        },
+        {
+          "hi": "पाकिस्तान और नेपाल",
+          "en": "Pakistan and Nepal"
+        },
+        {
+          "hi": "रूस और तुर्की",
+          "en": "Russia and Turkey"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आजादी के बाद अमेरिका ने और फ्रांसीसी क्रांति के बाद फ्रांस ने लोकतांत्रिक संविधान अपनाया।",
+        "en": "USA after independence and France after the French Revolution adopted democratic constitutions."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत विभाजन से जुड़ी हिंसा में सीमा के दोनों तरफ कम-से-कम कितने लोग मारे गए?",
+        "en": "At least how many people were killed in Partition violence on both sides of the border?"
+      },
+      "o": [
+        {
+          "hi": "1 लाख",
+          "en": "1 lakh"
+        },
+        {
+          "hi": "5 लाख",
+          "en": "5 lakh"
+        },
+        {
+          "hi": "10 लाख",
+          "en": "10 lakh"
+        },
+        {
+          "hi": "50 लाख",
+          "en": "50 lakh"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "सीमा के दोनों तरफ कम-से-कम दस लाख लोग मारे जा चुके थे।",
+        "en": "At least ten lakh (1 million) people were killed on both sides of the border."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1922 ई. में किसने कहा था कि भारतीय संविधान भारतीयों की इच्छानुसार होगा?",
+        "en": "Who stated in 1922 that the Indian Constitution would be according to Indians' wishes?"
+      },
+      "o": [
+        {
+          "hi": "सुभाष चंद्र बोस",
+          "en": "Subhas Chandra Bose"
+        },
+        {
+          "hi": "महात्मा गांधी",
+          "en": "Mahatma Gandhi"
+        },
+        {
+          "hi": "सरदार पटेल",
+          "en": "Sardar Patel"
+        },
+        {
+          "hi": "बाल गंगाधर तिलक",
+          "en": "Bal Gangadhar Tilak"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1922 ई. में महात्मा गांधी ने यह उद्गार व्यक्त किया था।",
+        "en": "Mahatma Gandhi expressed this view in 1922."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1924 ई. में ब्रिटिश सरकार से संविधान सभा के गठन की माँग किसने की थी?",
+        "en": "Who demanded a Constituent Assembly from the British government in 1924?"
+      },
+      "o": [
+        {
+          "hi": "जवाहरलाल नेहरू",
+          "en": "Jawaharlal Nehru"
+        },
+        {
+          "hi": "मोतीलाल नेहरू",
+          "en": "Motilal Nehru"
+        },
+        {
+          "hi": "डॉ. राजेंद्र प्रसाद",
+          "en": "Dr. Rajendra Prasad"
+        },
+        {
+          "hi": "भगत सिंह",
+          "en": "Bhagat Singh"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1924 में मोतीलाल नेहरू ने संविधान सभा के गठन की माँग की थी।",
+        "en": "Motilal Nehru demanded a Constituent Assembly in 1924."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1928 में मोतीलाल नेहरू और कांग्रेस के कितने अन्य नेताओं ने भारत का एक संविधान लिखा था?",
+        "en": "In 1928, Motilal Nehru and how many other Congress leaders drafted a constitution for India?"
+      },
+      "o": [
+        {
+          "hi": "चार",
+          "en": "Four"
+        },
+        {
+          "hi": "छह",
+          "en": "Six"
+        },
+        {
+          "hi": "आठ",
+          "en": "Eight"
+        },
+        {
+          "hi": "बारह",
+          "en": "Twelve"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1928 में मोतीलाल नेहरू और कांग्रेस के आठ अन्य नेताओं ने संविधान का मसौदा लिखा।",
+        "en": "Motilal Nehru and eight other Congress leaders drafted a constitution in 1928."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1931 में कांग्रेस के किस अधिवेशन में आजाद भारत के संविधान की रूपरेखा रखी गई थी?",
+        "en": "In which 1931 Congress session was the outline of independent India's constitution laid?"
+      },
+      "o": [
+        {
+          "hi": "लाहौर अधिवेशन",
+          "en": "Lahore Session"
+        },
+        {
+          "hi": "कराची अधिवेशन",
+          "en": "Karachi Session"
+        },
+        {
+          "hi": "सूरत अधिवेशन",
+          "en": "Surat Session"
+        },
+        {
+          "hi": "कलकत्ता अधिवेशन",
+          "en": "Calcutta Session"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1931 के कराची अधिवेशन में वयस्क मताधिकार, स्वतंत्रता, समानता व अल्पसंख्यक अधिकारों पर सहमति बनी।",
+        "en": "The 1931 Karachi Session outlined universal suffrage, freedom, equality, and minority rights."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारतीय संविधान ने किस औपनिवेशिक कानून से अनेक संस्थागत व्यवस्थाएँ ज्यों की त्यों अपनाईं?",
+        "en": "From which colonial law did the Indian Constitution adopt many institutional details?"
+      },
+      "o": [
+        {
+          "hi": "1909 का कानून",
+          "en": "Act of 1909"
+        },
+        {
+          "hi": "1919 का कानून",
+          "en": "Act of 1919"
+        },
+        {
+          "hi": "1935 का भारत शासन कानून",
+          "en": "Government of India Act 1935"
+        },
+        {
+          "hi": "1858 का कानून",
+          "en": "Act of 1858"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1935 के भारत शासन कानून से अनेक संस्थाएँ व व्यवस्थाएँ अपनाई गईं।",
+        "en": "Many institutional structures were adopted from the Government of India Act 1935."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ब्रिटिश भारत में प्रांतीय असेंबलियों के लिए चुनाव कब कराए गए थे?",
+        "en": "When were elections to provincial assemblies held in British India?"
+      },
+      "o": [
+        {
+          "hi": "1925",
+          "en": "1925"
+        },
+        {
+          "hi": "1937",
+          "en": "1937"
+        },
+        {
+          "hi": "1942",
+          "en": "1942"
+        },
+        {
+          "hi": "1945",
+          "en": "1945"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1937 में पूरे ब्रिटिश शासन वाले भारत में प्रांतीय असेंबलियों के चुनाव हुए थे।",
+        "en": "Provincial assembly elections were held across British India in 1937."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारतीय संविधान सभा के चुनाव कब हुए थे?",
+        "en": "When were the elections to the Indian Constituent Assembly held?"
+      },
+      "o": [
+        {
+          "hi": "जुलाई 1945",
+          "en": "July 1945"
+        },
+        {
+          "hi": "जुलाई 1946",
+          "en": "July 1946"
+        },
+        {
+          "hi": "अगस्त 1947",
+          "en": "August 1947"
+        },
+        {
+          "hi": "जनवरी 1948",
+          "en": "January 1948"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारतीय संविधान सभा के चुनाव जुलाई 1946 में हुए थे।",
+        "en": "Elections to the Indian Constituent Assembly took place in July 1946."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "संविधान सभा की पहली बैठक कब हुई थी?",
+        "en": "When was the first meeting of the Constituent Assembly held?"
+      },
+      "o": [
+        {
+          "hi": "जुलाई 1946",
+          "en": "July 1946"
+        },
+        {
+          "hi": "दिसम्बर 1946",
+          "en": "December 1946"
+        },
+        {
+          "hi": "अगस्त 1947",
+          "en": "August 1947"
+        },
+        {
+          "hi": "नवम्बर 1949",
+          "en": "November 1949"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "संविधान सभा की पहली बैठक दिसम्बर 1946 में हुई थी।",
+        "en": "The first meeting of the Constituent Assembly was held in December 1946."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विभाजन के बाद भारतीय संविधान लिखने वाली सभा में कितने सदस्य थे?",
+        "en": "How many members were in the Constituent Assembly that wrote India's Constitution?"
+      },
+      "o": [
+        {
+          "hi": "199",
+          "en": "199"
+        },
+        {
+          "hi": "250",
+          "en": "250"
+        },
+        {
+          "hi": "299",
+          "en": "299"
+        },
+        {
+          "hi": "389",
+          "en": "389"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भारतीय संविधान लिखने वाली सभा में 299 सदस्य थे।",
+        "en": "The Assembly that wrote the Indian Constitution had 299 members."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "संविधान सभा की प्रारूप समिति (Drafting Committee) के प्रमुख कौन थे?",
+        "en": "Who was the Chairman of the Drafting Committee of the Constituent Assembly?"
+      },
+      "o": [
+        {
+          "hi": "डॉ. राजेंद्र प्रसाद",
+          "en": "Dr. Rajendra Prasad"
+        },
+        {
+          "hi": "डॉ. बी. आर. अम्बेडकर",
+          "en": "Dr. B. R. Ambedkar"
+        },
+        {
+          "hi": "जवाहरलाल नेहरू",
+          "en": "Jawaharlal Nehru"
+        },
+        {
+          "hi": "सरदार पटेल",
+          "en": "Sardar Patel"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रारूप समिति के प्रमुख डॉ. बी. आर. अम्बेडकर थे।",
+        "en": "Dr. B. R. Ambedkar was the Chairman of the Drafting Committee."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "संविधान सभा ने अपना काम कब पूरा किया (संविधान कब अंगीकृत हुआ)?",
+        "en": "When did the Constituent Assembly complete/adopt the Constitution?"
+      },
+      "o": [
+        {
+          "hi": "15 अगस्त 1947",
+          "en": "15 August 1947"
+        },
+        {
+          "hi": "26 नवम्बर 1949",
+          "en": "26 November 1949"
+        },
+        {
+          "hi": "26 जनवरी 1950",
+          "en": "26 January 1950"
+        },
+        {
+          "hi": "2 अक्टूबर 1949",
+          "en": "2 October 1949"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "संविधान सभा ने 26 नवम्बर 1949 ई. को संविधान पूरा कर अंगीकृत किया।",
+        "en": "The Assembly adopted the Constitution on 26 November 1949."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारतीय संविधान कब लागू हुआ?",
+        "en": "When did the Indian Constitution come into effect?"
+      },
+      "o": [
+        {
+          "hi": "26 नवम्बर 1949",
+          "en": "26 November 1949"
+        },
+        {
+          "hi": "15 अगस्त 1947",
+          "en": "15 August 1947"
+        },
+        {
+          "hi": "26 जनवरी 1950",
+          "en": "26 January 1950"
+        },
+        {
+          "hi": "15 अगस्त 1950",
+          "en": "15 August 1950"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "संविधान 26 जनवरी 1950 को लागू हुआ, जिसे हम गणतंत्र दिवस के रूप में मनाते हैं।",
+        "en": "The Constitution came into effect on 26 January 1950 (Republic Day)."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "संविधान सभा में तीन वर्षों में कुल कितने दिनों तक गंभीर चर्चा हुई?",
+        "en": "For how many total days did serious discussion take place in the Constituent Assembly over three years?"
+      },
+      "o": [
+        {
+          "hi": "60 दिन",
+          "en": "60 days"
+        },
+        {
+          "hi": "114 दिन",
+          "en": "114 days"
+        },
+        {
+          "hi": "200 दिन",
+          "en": "200 days"
+        },
+        {
+          "hi": "365 दिन",
+          "en": "365 days"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तीन वर्षों में कुल 114 दिनों की गंभीर चर्चा हुई और 2,000 से ज्यादा संशोधनों पर विचार हुआ।",
+        "en": "Serious discussion lasted 114 days over three years, considering over 2,000 amendments."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "संविधान सभा की हर बात को 'Constituent Assembly Debates' नाम से कितने मोटे खंडों में प्रकाशित किया गया है?",
+        "en": "In how many bulky volumes are the 'Constituent Assembly Debates' published?"
+      },
+      "o": [
+        {
+          "hi": "5 खंड",
+          "en": "5 volumes"
+        },
+        {
+          "hi": "8 खंड",
+          "en": "8 volumes"
+        },
+        {
+          "hi": "12 खंड",
+          "en": "12 volumes"
+        },
+        {
+          "hi": "20 खंड",
+          "en": "20 volumes"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "संविधान सभा की सभी बहसें 12 मोटे-मोटे खंडों में संकलित हैं।",
+        "en": "The Constituent Assembly Debates are preserved in 12 bulky volumes."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारतीय संविधान निर्माताओं ने संसदीय लोकतंत्र की प्रेरणा किस देश से ली?",
+        "en": "From which country did Indian Constitution makers draw inspiration for parliamentary democracy?"
+      },
+      "o": [
+        {
+          "hi": "अमेरिका",
+          "en": "USA"
+        },
+        {
+          "hi": "ब्रिटेन",
+          "en": "Britain"
+        },
+        {
+          "hi": "रूस",
+          "en": "Russia"
+        },
+        {
+          "hi": "जर्मनी",
+          "en": "Germany"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ब्रिटेन के संसदीय लोकतंत्र के कामकाज से प्रेरणा ली गई।",
+        "en": "Inspiration for parliamentary democracy came from Britain."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-030",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मौलिक अधिकारों को संविधान में शामिल करने की प्रेरणा किस देश के संविधान से मिली?",
+        "en": "Inspiration to include Fundamental Rights came from which country's constitution?"
+      },
+      "o": [
+        {
+          "hi": "अमेरिका",
+          "en": "USA"
+        },
+        {
+          "hi": "फ्रांस",
+          "en": "France"
+        },
+        {
+          "hi": "जापान",
+          "en": "Japan"
+        },
+        {
+          "hi": "दक्षिण अफ्रीका",
+          "en": "South Africa"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मूल अधिकारों की प्रेरणा अमेरिकी संविधान (Bill of Rights) से मिली।",
+        "en": "Fundamental Rights were inspired by the US Constitution (Bill of Rights)."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-031",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सामाजिक एवं आर्थिक समानता की प्रेरणा किस देश की क्रांति से मिली?",
+        "en": "Inspiration for social and economic equality came from which country's revolution?"
+      },
+      "o": [
+        {
+          "hi": "रूस की समाजवादी क्रांति",
+          "en": "Russian Socialist Revolution"
+        },
+        {
+          "hi": "इंग्लैंड की औद्योगिक क्रांति",
+          "en": "English Industrial Revolution"
+        },
+        {
+          "hi": "अमेरिकी क्रांति",
+          "en": "American Revolution"
+        },
+        {
+          "hi": "चीन की क्रांति",
+          "en": "Chinese Revolution"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "रूस की समाजवादी क्रांति ने भारतीयों को सामाजिक व आर्थिक समता आधारित व्यवस्था बनाने को प्रेरित किया।",
+        "en": "The Russian Socialist Revolution inspired the vision of social and economic equality."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "इनमें से कौन भारतीय संविधान सभा के सदस्य नहीं थे?",
+        "en": "Who among the following was NOT a member of the Indian Constituent Assembly?"
+      },
+      "o": [
+        {
+          "hi": "डॉ. बी. आर. अम्बेडकर",
+          "en": "Dr. B. R. Ambedkar"
+        },
+        {
+          "hi": "जवाहरलाल नेहरू",
+          "en": "Jawaharlal Nehru"
+        },
+        {
+          "hi": "महात्मा गांधी",
+          "en": "Mahatma Gandhi"
+        },
+        {
+          "hi": "डॉ. राजेंद्र प्रसाद",
+          "en": "Dr. Rajendra Prasad"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "महात्मा गांधी संविधान सभा के सदस्य नहीं थे, यद्यपि अनेक सदस्य उनके विचारों के अनुयायी थे।",
+        "en": "Mahatma Gandhi was not a member of the Constituent Assembly."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1931 में महात्मा गांधी ने किस पत्रिका में संविधान के प्रति अपनी अपेक्षाएँ लिखी थीं?",
+        "en": "In which magazine did Mahatma Gandhi write his vision for the Constitution in 1931?"
+      },
+      "o": [
+        {
+          "hi": "हरिजन",
+          "en": "Harijan"
+        },
+        {
+          "hi": "यंग इंडिया",
+          "en": "Young India"
+        },
+        {
+          "hi": "केसरी",
+          "en": "Kesari"
+        },
+        {
+          "hi": "नवजीवन",
+          "en": "Navajivan"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1931 में 'यंग इंडिया' में गांधीजी ने छुआछूत व ऊँच-नीच मुक्त भारत का सपना लिखा।",
+        "en": "In 1931, Gandhi wrote his vision in 'Young India'."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-034",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'26 जनवरी 1950 को हम विरोधाभासों से भरे जीवन में प्रवेश करने जा रहे हैं।' यह कथन किसका है?",
+        "en": "'On 26 January 1950 we are going to enter a life of contradictions.' Who said this?"
+      },
+      "o": [
+        {
+          "hi": "महात्मा गांधी",
+          "en": "Mahatma Gandhi"
+        },
+        {
+          "hi": "जवाहरलाल नेहरू",
+          "en": "Jawaharlal Nehru"
+        },
+        {
+          "hi": "डॉ. बी. आर. अम्बेडकर",
+          "en": "Dr. B. R. Ambedkar"
+        },
+        {
+          "hi": "सरदार पटेल",
+          "en": "Sardar Patel"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "संविधान सभा में अपने अंतिम भाषण में डॉ. अम्बेडकर ने यह चेतावनी दी थी।",
+        "en": "Dr. B. R. Ambedkar gave this warning in his concluding speech to the Assembly."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "15 अगस्त 1947 की मध्यरात्रि को 'वर्षों पहले हमने अपनी नियति के साथ साक्षात्कार किया था' भाषण किसने दिया?",
+        "en": "Who delivered the 'Tryst with Destiny' speech at midnight on 15 August 1947?"
+      },
+      "o": [
+        {
+          "hi": "जवाहरलाल नेहरू",
+          "en": "Jawaharlal Nehru"
+        },
+        {
+          "hi": "महात्मा गांधी",
+          "en": "Mahatma Gandhi"
+        },
+        {
+          "hi": "डॉ. अम्बेडकर",
+          "en": "Dr. Ambedkar"
+        },
+        {
+          "hi": "मौलाना आजाद",
+          "en": "Maulana Azad"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पंडित जवाहरलाल नेहरू ने संविधान सभा में यह प्रसिद्ध भाषण दिया था।",
+        "en": "Pandit Jawaharlal Nehru delivered this iconic speech in the Constituent Assembly."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारतीय संविधान की आत्मा किसमें बसती है?",
+        "en": "Where does the soul of the Indian Constitution reside?"
+      },
+      "o": [
+        {
+          "hi": "अनुसूची 12 में",
+          "en": "Schedule 12"
+        },
+        {
+          "hi": "संविधान की प्रस्तावना (उद्देशिका) में",
+          "en": "Preamble of the Constitution"
+        },
+        {
+          "hi": "केवल संसद नियम में",
+          "en": "Parliament rules only"
+        },
+        {
+          "hi": "चुनाव कानून में",
+          "en": "Election law"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रस्तावना में ही भारतीय संविधान की आत्मा बसती है।",
+        "en": "The soul of the Indian Constitution resides in its Preamble."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-037",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारतीय संविधान की प्रस्तावना किन शब्दों से शुरू होती है?",
+        "en": "With which words does the Preamble of the Indian Constitution begin?"
+      },
+      "o": [
+        {
+          "hi": "हम, भारत के नेता",
+          "en": "We, the leaders of India"
+        },
+        {
+          "hi": "हम, भारत के लोग",
+          "en": "We, the people of India"
+        },
+        {
+          "hi": "भारत की संसद",
+          "en": "The Parliament of India"
+        },
+        {
+          "hi": "भारत के राष्ट्रपति",
+          "en": "The President of India"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "'हम, भारत के लोग' लोकप्रिय सम्प्रभुता को दर्शाता है।",
+        "en": "'We, the people of India' signifies popular sovereignty."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-038",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विश्व का सर्वाधिक विशाल और व्यापक लिखित संविधान किस देश का है?",
+        "en": "Which country has the largest and most comprehensive written constitution in the world?"
+      },
+      "o": [
+        {
+          "hi": "अमेरिका",
+          "en": "USA"
+        },
+        {
+          "hi": "ब्रिटेन",
+          "en": "Britain"
+        },
+        {
+          "hi": "भारत",
+          "en": "India"
+        },
+        {
+          "hi": "दक्षिण अफ्रीका",
+          "en": "South Africa"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भारतीय संविधान में 395 से अधिक अनुच्छेद और 12 अनुसूचियाँ हैं।",
+        "en": "India's Constitution has over 395 Articles and 12 Schedules."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्रस्तावना में 'समाजवादी' और 'धर्मनिरपेक्ष' शब्द किस संविधान संशोधन द्वारा जोड़े गए?",
+        "en": "By which Constitutional Amendment were 'Socialist' and 'Secular' added to the Preamble?"
+      },
+      "o": [
+        {
+          "hi": "24वाँ संशोधन",
+          "en": "24th Amendment"
+        },
+        {
+          "hi": "42वाँ संशोधन (1976)",
+          "en": "42nd Amendment (1976)"
+        },
+        {
+          "hi": "44वाँ संशोधन (1978)",
+          "en": "44th Amendment (1978)"
+        },
+        {
+          "hi": "86वाँ संशोधन (2002)",
+          "en": "86th Amendment (2002)"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "42वें संविधान संशोधन (1976) द्वारा भारत को समाजवादी व धर्मनिरपेक्ष राज्य घोषित किया गया।",
+        "en": "The 42nd Amendment (1976) inserted 'Socialist' and 'Secular' into the Preamble."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-040",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'गणराज्य' (Republic) से क्या तात्पर्य है?",
+        "en": "What is meant by a 'Republic'?"
+      },
+      "o": [
+        {
+          "hi": "जहाँ राजा का शासन हो",
+          "en": "Where a king rules"
+        },
+        {
+          "hi": "जहाँ शासनाध्यक्ष वंशानुगत न होकर जनता द्वारा निश्चित अवधि के लिए चुना जाता हो",
+          "en": "Where head of state is elected for a fixed term, not hereditary"
+        },
+        {
+          "hi": "जहाँ सेना शासन करे",
+          "en": "Where army rules"
+        },
+        {
+          "hi": "जहाँ कोई चुनाव न हो",
+          "en": "Where there are no elections"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गणराज्य में शक्ति का स्रोत 'गण' अर्थात जनता है और राष्ट्राध्यक्ष निर्वाचित होता है।",
+        "en": "In a republic, power comes from the people and the head of state is elected."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "धर्मनिरपेक्ष राज्य का क्या अर्थ है?",
+        "en": "What does a Secular State mean?"
+      },
+      "o": [
+        {
+          "hi": "राज्य का एक विशेष धर्म हो",
+          "en": "State has one official religion"
+        },
+        {
+          "hi": "राज्य की दृष्टि में सभी धर्म समान हैं और धर्म के आधार पर कोई भेदभाव नहीं होगा",
+          "en": "All religions are equal before the state with no discrimination"
+        },
+        {
+          "hi": "धार्मिक स्वतंत्रता पर प्रतिबंध",
+          "en": "Ban on religious freedom"
+        },
+        {
+          "hi": "केवल बहुसंख्यक धर्म को बढ़ावा",
+          "en": "Promoting only majority religion"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "राज्य धर्म, जाति या लिंग के आधार पर कोई भेदभाव नहीं करता और सभी धर्मों को समान मानता है।",
+        "en": "The state treats all religions equally and does not discriminate on religious grounds."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "संसदीय शासन प्रणाली में शासन की वास्तविक सत्ता किसमें निहित होती है?",
+        "en": "In a parliamentary system, where does real executive power reside?"
+      },
+      "o": [
+        {
+          "hi": "केवल राष्ट्रपति में",
+          "en": "Only in President"
+        },
+        {
+          "hi": "मंत्रिपरिषद में",
+          "en": "In the Council of Ministers"
+        },
+        {
+          "hi": "केवल राज्यपाल में",
+          "en": "Only in Governor"
+        },
+        {
+          "hi": "न्यायाधीशों में",
+          "en": "In Judges"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "राष्ट्रपति व राज्यपाल संवैधानिक प्रमुख होते हैं, वास्तविक सत्ता उत्तरदायी मंत्रिपरिषद में निहित होती है।",
+        "en": "President and Governors are constitutional heads; real power lies with the Council of Ministers."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारतीय संविधान के संघीय स्वरूप के बारे में कौन-सा कथन सही है?",
+        "en": "Which statement is correct about the federal nature of the Indian Constitution?"
+      },
+      "o": [
+        {
+          "hi": "ढाँचा संघात्मक है, पर व्यावहारिक आत्मा एकात्मक (केंद्र अधिक शक्तिशाली) है",
+          "en": "Federal in structure, but unitary in spirit (strong Centre)"
+        },
+        {
+          "hi": "राज्य केंद्र से अधिक शक्तिशाली हैं",
+          "en": "States are stronger than Centre"
+        },
+        {
+          "hi": "भारत में राज्यों का अस्तित्व नहीं है",
+          "en": "States do not exist in India"
+        },
+        {
+          "hi": "यह अमेरिका जैसा पूर्ण संघ है",
+          "en": "It is identical to the US federation"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भारतीय संविधान राज्यों का संघ है जिसमें केंद्र को अधिक शक्तिशाली बनाया गया है।",
+        "en": "India is a Union of States—federal in structure yet unitary in spirit with a strong Centre."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-044",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारतीय संविधान में प्रारंभ में कितने मौलिक अधिकार थे, जो अब कितने रह गए हैं?",
+        "en": "How many Fundamental Rights were originally in the Constitution, and how many remain now?"
+      },
+      "o": [
+        {
+          "hi": "प्रारंभ में 6, अब 5",
+          "en": "Originally 6, now 5"
+        },
+        {
+          "hi": "प्रारंभ में 7, अब 6",
+          "en": "Originally 7, now 6"
+        },
+        {
+          "hi": "प्रारंभ में 8, अब 6",
+          "en": "Originally 8, now 6"
+        },
+        {
+          "hi": "प्रारंभ में 5, अब 7",
+          "en": "Originally 5, now 7"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मूलतः 7 मौलिक अधिकार थे; संपत्ति का अधिकार हटने के बाद अब 6 मौलिक अधिकार हैं।",
+        "en": "Originally 7; after removing Right to Property, 6 Fundamental Rights remain."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-045",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस संविधान संशोधन द्वारा शिक्षा के अधिकार को मौलिक अधिकार की मान्यता दी गई?",
+        "en": "Which amendment recognized the Right to Education as a Fundamental Right?"
+      },
+      "o": [
+        {
+          "hi": "42वाँ संशोधन (1976)",
+          "en": "42nd Amendment (1976)"
+        },
+        {
+          "hi": "44वाँ संशोधन (1978)",
+          "en": "44th Amendment (1978)"
+        },
+        {
+          "hi": "73वाँ संशोधन (1992)",
+          "en": "73rd Amendment (1992)"
+        },
+        {
+          "hi": "86वाँ संशोधन (2002)",
+          "en": "86th Amendment (2002)"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "86वें संविधान संशोधन 2002 द्वारा शिक्षा के अधिकार को मौलिक अधिकार बनाया गया।",
+        "en": "The 86th Amendment (2002) made Right to Education a Fundamental Right."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-046",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1976 के 42वें संविधान संशोधन द्वारा संविधान में कितने मूल कर्तव्य जोड़े गए?",
+        "en": "How many Fundamental Duties were added by the 42nd Amendment in 1976?"
+      },
+      "o": [
+        {
+          "hi": "6",
+          "en": "6"
+        },
+        {
+          "hi": "8",
+          "en": "8"
+        },
+        {
+          "hi": "10",
+          "en": "10"
+        },
+        {
+          "hi": "12",
+          "en": "12"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1976 के 42वें संशोधन द्वारा 10 मूल कर्तव्य जोड़े गए।",
+        "en": "10 Fundamental Duties were added by the 42nd Amendment in 1976."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राज्य के नीति निर्देशक तत्वों का मुख्य लक्ष्य किस प्रकार के राज्य की स्थापना करना है?",
+        "en": "What kind of state do the Directive Principles of State Policy aim to establish?"
+      },
+      "o": [
+        {
+          "hi": "पुलिस राज्य",
+          "en": "Police state"
+        },
+        {
+          "hi": "लोककल्याणकारी राज्य",
+          "en": "Welfare state"
+        },
+        {
+          "hi": "सैनिक राज्य",
+          "en": "Military state"
+        },
+        {
+          "hi": "राजशाही राज्य",
+          "en": "Monarchical state"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नीति निर्देशक तत्वों का मुख्य लक्ष्य लोककल्याणकारी राज्य व सामाजिक-आर्थिक न्याय स्थापित करना है।",
+        "en": "Directive Principles aim to establish a welfare state with social and economic justice."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-048",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में वयस्क मताधिकार की आयु पहले 21 वर्ष थी, जिसे 1989 में घटाकर कितना कर दिया गया?",
+        "en": "India's voting age was earlier 21 years; to what age was it lowered in 1989?"
+      },
+      "o": [
+        {
+          "hi": "16 वर्ष",
+          "en": "16 years"
+        },
+        {
+          "hi": "18 वर्ष",
+          "en": "18 years"
+        },
+        {
+          "hi": "19 वर्ष",
+          "en": "19 years"
+        },
+        {
+          "hi": "20 वर्ष",
+          "en": "20 years"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1989 में संविधान संशोधन द्वारा मताधिकार की न्यूनतम आयु 21 वर्ष से घटाकर 18 वर्ष कर दी गई।",
+        "en": "In 1989, the minimum voting age was reduced from 21 to 18 years."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-049",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में संघीय प्रणाली होते हुए भी किस प्रकार की नागरिकता की व्यवस्था है?",
+        "en": "Despite having a federal system, what type of citizenship does India provide?"
+      },
+      "o": [
+        {
+          "hi": "दोहरी नागरिकता",
+          "en": "Dual citizenship"
+        },
+        {
+          "hi": "एकल नागरिकता",
+          "en": "Single citizenship"
+        },
+        {
+          "hi": "प्रांतीय नागरिकता",
+          "en": "Provincial citizenship"
+        },
+        {
+          "hi": "अस्थायी नागरिकता",
+          "en": "Temporary citizenship"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "राष्ट्रीय एकता व अखंडता के लिए भारत में एकल नागरिकता की व्यवस्था है।",
+        "en": "India provides single citizenship to foster national unity and integrity."
+      }
+    },
+    {
+      "id": "B9-SST-24-MCQ-050",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "देश की सरकार को उखाड़ फेंकने की कोशिश करने के अपराध को क्या कहते हैं?",
+        "en": "What is the offence of attempting to overthrow the country's government called?"
+      },
+      "o": [
+        {
+          "hi": "संशोधन",
+          "en": "Amendment"
+        },
+        {
+          "hi": "देशद्रोह (Treason)",
+          "en": "Treason"
+        },
+        {
+          "hi": "पृथक्करण",
+          "en": "Segregation"
+        },
+        {
+          "hi": "प्रारूप",
+          "en": "Draft"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक की शब्दावली के अनुसार देश की सरकार को उखाड़ फेंकने की कोशिश देशद्रोह कहलाती है।",
+        "en": "Per the textbook glossary, attempting to overthrow the government is called Treason."
+      }
+    },
+    {
+      "id": "B9-SST-24-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "रंगभेद (Apartheid) क्या था? दक्षिण अफ्रीका में अश्वेतों के साथ कैसा व्यवहार होता था?",
+        "en": "What was Apartheid? How were Black people treated in South Africa?"
+      },
+      "m": {
+        "hi": "रंगभेद दक्षिण अफ्रीका की गोरी सरकार की 1948 से 1989 तक चली नस्ली अलगाव की शासन व्यवस्था थी। अश्वेतों (आबादी का 3/4 हिस्सा) को वोट देने, संगठन बनाने व गोरों की बस्तियों में रहने का अधिकार नहीं था; उनके लिए बस, रेल, स्कूल, अस्पताल और शौचालय तक अलग थे।",
+        "en": "Apartheid was the white South African government's racial segregation system (1948–1989). Black people (3/4 of population) had no voting or organizing rights, needed permits to work in white areas, and faced segregated trains, buses, schools, hospitals, and toilets."
+      },
+      "pts": [
+        {
+          "hi": "रंगभेद का अर्थ व अवधि 1948–1989 (1 अंक)",
+          "en": "Meaning of Apartheid & period 1948–1989 (1 mark)"
+        },
+        {
+          "hi": "अश्वेतों पर प्रतिबंध व पृथक्करण के उदाहरण (1 अंक)",
+          "en": "Restrictions & segregation examples on Blacks (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "दक्षिण अफ्रीका में लोकतंत्र की स्थापना में नेल्सन मंडेला के योगदान का उल्लेख कीजिए।",
+        "en": "Mention Nelson Mandela's contribution to establishing democracy in South Africa."
+      },
+      "m": {
+        "hi": "नेल्सन मंडेला ने अफ्रीकी नेशनल कांग्रेस (ANC) के नेतृत्व में रंगभेद-विरोधी संघर्ष किया और 28 वर्षों तक जेल में रहे। रिहाई के बाद वे लोकतांत्रिक दक्षिण अफ्रीका के पहले राष्ट्रपति बने और सभी नस्लों के मेलजोल वाले 'इंद्रधनुषी समाज' व शांतिपूर्ण संविधान निर्माण का नेतृत्व किया।",
+        "en": "Nelson Mandela led the anti-apartheid struggle under ANC and spent 28 years in jail. After release, he became the first President of democratic South Africa and guided the peaceful creation of a 'Rainbow Nation' and inclusive constitution."
+      },
+      "pts": [
+        {
+          "hi": "रंगभेद-विरोधी संघर्ष व 28 वर्ष की कैद (1 अंक)",
+          "en": "Anti-apartheid struggle & 28 years imprisonment (1 mark)"
+        },
+        {
+          "hi": "प्रथम राष्ट्रपति व इंद्रधनुषी समाज का निर्माण (1 अंक)",
+          "en": "First President & building Rainbow Nation (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "हमें संविधान की आवश्यकता क्यों होती है? किन्हीं दो कार्यों को लिखिए।",
+        "en": "Why do we need a constitution? Write any two functions."
+      },
+      "m": {
+        "hi": "1. यह साथ रह रहे विभिन्न समुदायों के बीच जरूरी भरोसा और सहयोग विकसित करता है।\n2. यह सरकार के गठन की प्रक्रिया व अधिकारों की सीमा तय करता है तथा नागरिकों के अधिकारों की रक्षा करता है।",
+        "en": "1. It generates necessary trust and coordination among diverse communities living together.\n2. It specifies how government is formed, limits its powers, and protects citizens' rights."
+      },
+      "pts": [
+        {
+          "hi": "भरोसा व सहयोग विकसित करना (1 अंक)",
+          "en": "Generating trust & coordination (1 mark)"
+        },
+        {
+          "hi": "सरकार के अधिकारों की सीमा व नागरिकों के अधिकार (1 अंक)",
+          "en": "Limiting govt powers & specifying citizens' rights (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारतीय संविधान निर्माण से पहले 1928 और 1931 के महत्वपूर्ण प्रयासों को लिखिए।",
+        "en": "Write the key pre-independence constitutional efforts of 1928 and 1931."
+      },
+      "m": {
+        "hi": "1928 में मोतीलाल नेहरू और कांग्रेस के आठ अन्य नेताओं ने भारत का एक संविधान मसौदा तैयार किया। 1931 के कराची अधिवेशन में आजाद भारत के संविधान की रूपरेखा रखी गई, जिसमें सार्वभौम वयस्क मताधिकार, स्वतंत्रता, समानता और अल्पसंख्यकों के अधिकारों की रक्षा शामिल थी।",
+        "en": "In 1928, Motilal Nehru and eight other Congress leaders drafted a constitution for India. In 1931, the Karachi Session outlined independent India's constitution including universal adult suffrage, freedom, equality, and minority rights."
+      },
+      "pts": [
+        {
+          "hi": "1928: मोतीलाल नेहरू व 8 नेताओं का मसौदा (1 अंक)",
+          "en": "1928: Motilal Nehru & 8 leaders' draft (1 mark)"
+        },
+        {
+          "hi": "1931: कराची अधिवेशन के बुनियादी मूल्य (1 अंक)",
+          "en": "1931: Karachi Session's core values (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारतीय संविधान सभा के गठन और कार्यकाल पर संक्षिप्त टिप्पणी लिखिए।",
+        "en": "Write a short note on the formation and tenure of the Indian Constituent Assembly."
+      },
+      "m": {
+        "hi": "संविधान सभा के चुनाव जुलाई 1946 में और पहली बैठक दिसम्बर 1946 में हुई। विभाजन के बाद भारतीय संविधान सभा में 299 सदस्य थे और प्रारूप समिति के अध्यक्ष डॉ. बी. आर. अम्बेडकर थे। इसने 26 नवम्बर 1949 को संविधान पूरा किया जो 26 जनवरी 1950 को लागू हुआ।",
+        "en": "Elections were held in July 1946 and the first meeting in December 1946. India's Assembly had 299 members with Dr. B. R. Ambedkar chairing the Drafting Committee. It adopted the Constitution on 26 November 1949, enforced on 26 January 1950."
+      },
+      "pts": [
+        {
+          "hi": "जुलाई/दिसम्बर 1946, 299 सदस्य व डॉ. अम्बेडकर (1 अंक)",
+          "en": "July/Dec 1946, 299 members & Dr. Ambedkar (1 mark)"
+        },
+        {
+          "hi": "26 नवम्बर 1949 अंगीकृत व 26 जनवरी 1950 लागू (1 अंक)",
+          "en": "Adopted 26 Nov 1949 & enforced 26 Jan 1950 (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "संविधान की प्रस्तावना (उद्देशिका) का क्या महत्व है?",
+        "en": "What is the significance of the Preamble to the Constitution?"
+      },
+      "m": {
+        "hi": "प्रस्तावना संविधान का पहला कथन है जिसमें पूरे संविधान का दर्शन और बुनियादी मूल्य (सम्प्रभुता, समाजवाद, धर्मनिरपेक्षता, लोकतंत्र, गणराज्य, न्याय, स्वतंत्रता, समता, बंधुता) निहित हैं। इसे भारतीय संविधान की आत्मा कहा जाता है और इसके सहारे किसी भी कानून को परखा जा सकता है।",
+        "en": "The Preamble is the opening statement containing the Constitution's philosophy and core values (sovereignty, socialism, secularism, democracy, republic, justice, liberty, equality, fraternity). Called the soul of the Constitution, it serves as a yardstick to judge laws."
+      },
+      "pts": [
+        {
+          "hi": "संविधान की आत्मा व बुनियादी मूल्यों का सार (1 अंक)",
+          "en": "Soul of the Constitution & summary of core values (1 mark)"
+        },
+        {
+          "hi": "कानून व सरकारी फैसलों को परखने का मानक (1 अंक)",
+          "en": "Standard to evaluate laws and govt decisions (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-SHT-007",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "'लोकतांत्रिक गणराज्य' और 'धर्मनिरपेक्ष राज्य' से आप क्या समझते हैं?",
+        "en": "What do you understand by 'Democratic Republic' and 'Secular State'?"
+      },
+      "m": {
+        "hi": "लोकतांत्रिक गणराज्य का अर्थ है कि सरकार की शक्ति जनता में निहित है और राष्ट्राध्यक्ष वंशानुगत न होकर निश्चित अवधि के लिए चुना जाता है। धर्मनिरपेक्ष राज्य का अर्थ है कि राज्य की दृष्टि में सभी धर्म समान हैं और राज्य धर्म के आधार पर किसी नागरिक से भेदभाव नहीं करेगा।",
+        "en": "Democratic Republic means power rests in the people and the head of state is elected for a fixed term, not hereditary. Secular State means all religions are equal before the state and no citizen is discriminated against on religious grounds."
+      },
+      "pts": [
+        {
+          "hi": "लोकतांत्रिक गणराज्य की व्याख्या (1 अंक)",
+          "en": "Explanation of Democratic Republic (1 mark)"
+        },
+        {
+          "hi": "धर्मनिरपेक्ष राज्य की व्याख्या (1 अंक)",
+          "en": "Explanation of Secular State (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-SHT-008",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "संविधान संशोधन क्या है और इसकी आवश्यकता क्यों पड़ती है?",
+        "en": "What is a Constitutional Amendment and why is it needed?"
+      },
+      "m": {
+        "hi": "संसद द्वारा समय और समाज की बदलती आवश्यकताओं के अनुरूप संविधान में किए जाने वाले बदलाव को संविधान संशोधन कहते हैं। संविधान निर्माताओं ने इसे जड़ या अपरिवर्तनीय दस्तावेज नहीं माना ताकि यह लोगों की बदलती आकांक्षाओं के साथ चल सके।",
+        "en": "A change made in the Constitution by Parliament to adapt to changing social needs is called a Constitutional Amendment. Constitution makers did not treat it as a rigid, unchangeable text so it could evolve with people's aspirations."
+      },
+      "pts": [
+        {
+          "hi": "संविधान संशोधन की परिभाषा (1 अंक)",
+          "en": "Definition of Constitutional Amendment (1 mark)"
+        },
+        {
+          "hi": "बदलते समाज के अनुरूप जीवंत बनाए रखने की आवश्यकता (1 अंक)",
+          "en": "Need to keep it responsive to changing society (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-SHT-009",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारतीय संविधान में एकल नागरिकता की व्यवस्था क्यों की गई है?",
+        "en": "Why has single citizenship been provided in the Indian Constitution?"
+      },
+      "m": {
+        "hi": "संघीय प्रणाली होते हुए भी भारत में एकल नागरिकता है—चाहे व्यक्ति किसी भी राज्य, धर्म, भाषा या क्षेत्र का हो, वह केवल भारत का नागरिक है। यह व्यवस्था देश की अखंडता और मौलिक एकता को मजबूत करने के लिए की गई है।",
+        "en": "Despite a federal system, India has single citizenship—regardless of state, religion, language, or region, everyone is only a citizen of India. This promotes national unity and integrity."
+      },
+      "pts": [
+        {
+          "hi": "एकल नागरिकता का अर्थ (1 अंक)",
+          "en": "Meaning of single citizenship (1 mark)"
+        },
+        {
+          "hi": "राष्ट्रीय एकता व अखंडता को मजबूत करना (1 अंक)",
+          "en": "Strengthening national unity & integrity (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-SHT-010",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "महात्मा गांधी और डॉ. अम्बेडकर के संविधान संबंधी सपनों में क्या मुख्य बात थी?",
+        "en": "What were the core ideas in Mahatma Gandhi's and Dr. Ambedkar's visions for the Constitution?"
+      },
+      "m": {
+        "hi": "महात्मा गांधी (यंग इंडिया, 1931) ने छुआछूत, नशा व ऊँच-नीच से मुक्त और स्त्री-पुरुष समानता वाले भारत का सपना देखा। डॉ. अम्बेडकर ने राजनीतिक समानता ('एक व्यक्ति, एक वोट') के साथ-साथ सामाजिक और आर्थिक असमानता को दूर करने पर बल दिया।",
+        "en": "Mahatma Gandhi (Young India, 1931) envisioned an India free of untouchability, alcohol, and class hierarchy with gender equality. Dr. Ambedkar emphasized eliminating social and economic inequality alongside political equality ('one person, one vote')."
+      },
+      "pts": [
+        {
+          "hi": "गांधीजी का सपना — यंग इंडिया 1931 (1 अंक)",
+          "en": "Gandhi's vision — Young India 1931 (1 mark)"
+        },
+        {
+          "hi": "डॉ. अम्बेडकर की सामाजिक-आर्थिक समानता की चेतावनी (1 अंक)",
+          "en": "Dr. Ambedkar's warning on social-economic equality (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "दक्षिण अफ्रीका में रंगभेद के विरुद्ध संघर्ष और नए लोकतांत्रिक संविधान के निर्माण का वर्णन कीजिए।",
+        "en": "Describe the anti-apartheid struggle and the making of the new democratic Constitution in South Africa."
+      },
+      "m": {
+        "hi": "दक्षिण अफ्रीका में यूरोपीय गोरे शासकों ने 1948 से 1989 तक रंगभेद की नीति चलाई। आबादी के तीन-चौथाई अश्वेतों, रंगीन चमड़ी वालों और भारतीय मूल के लोगों को वोट का अधिकार नहीं था तथा रेल, बस, स्कूल, अस्पताल आदि में कठोर पृथक्करण था।\n1. संघर्ष: 1950 से अफ्रीकी नेशनल कांग्रेस (ANC) के नेतृत्व में मजदूर संगठनों, कम्युनिस्ट पार्टी व संवेदनशील गोरों ने हड़तालें व प्रदर्शन किए। नेल्सन मंडेला 28 वर्षों तक जेल में रहे।\n2. परिवर्तन: बढ़ते दबाव से गोरी सरकार ने भेदभावपूर्ण कानून व पाबंदियाँ हटाईं, मंडेला को रिहा किया और वे पहले राष्ट्रपति बने।\n3. समझौता: गोरे बहुमत के शासन व 'एक व्यक्ति एक वोट' पर सहमत हुए, जबकि अश्वेतों ने गोरों की संपत्ति न छीनने का भरोसा दिया।\n4. संविधान निर्माण: दो वर्षों की बहस के बाद बना संविधान नागरिकों को व्यापक अधिकार देता है और दुनिया भर में 'इंद्रधनुषी समाज' व लोकतंत्र का आदर्श माना जाता है।",
+        "en": "White European rulers enforced Apartheid in South Africa (1948–1989). Three-fourths of the population (Blacks), along with Coloureds and Indians, lacked voting rights and endured strict segregation in transport, schools, and hospitals.\n1. Struggle: From 1950, ANC led protests and strikes with unions, Communist Party, and sensitive whites. Nelson Mandela spent 28 years in prison.\n2. Transition: Under mounting pressure, the white regime repealed discriminatory laws, freed Mandela, and he became the first President.\n3. Compromise: Whites agreed to majority rule and 'one person, one vote'; Blacks promised not to seize white property.\n4. New Constitution: Drafted after two years of debate, it grants extensive rights and serves globally as a model of a 'Rainbow Nation'."
+      },
+      "pts": [
+        {
+          "hi": "रंगभेद व पृथक्करण की नीति (1 अंक)",
+          "en": "Apartheid & segregation policy (1 mark)"
+        },
+        {
+          "hi": "ANC का संघर्ष व नेल्सन मंडेला (28 वर्ष जेल) (1 अंक)",
+          "en": "ANC struggle & Nelson Mandela (28 yrs jail) (1 mark)"
+        },
+        {
+          "hi": "गोरों व अश्वेतों के बीच ऐतिहासिक समझौता (1 अंक)",
+          "en": "Historic compromise between whites & Blacks (1 mark)"
+        },
+        {
+          "hi": "2 वर्षों में संविधान निर्माण व इंद्रधनुषी समाज (1 अंक)",
+          "en": "2-year constitution making & Rainbow Nation (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारतीय संविधान के निर्माण की प्रक्रिया और संविधान सभा की भूमिका का विस्तार से वर्णन कीजिए।",
+        "en": "Describe in detail the process of making the Indian Constitution and the role of the Constituent Assembly."
+      },
+      "m": {
+        "hi": "भारत का संविधान विभाजन की भयावह हिंसा (कम-से-कम 10 लाख मौतें) और देसी रियासतों के विलय जैसी कठिन परिस्थितियों में बना:\n1. पूर्व तैयारियाँ: 1922 में महात्मा गांधी, 1924 व 1928 में मोतीलाल नेहरू (संविधान मसौदा), 1931 के कराची अधिवेशन और 1935 के भारत शासन अधिनियम से बुनियादी ढाँचा व मूल्यों की सहमति मिल चुकी थी। फ्रांस, ब्रिटेन, अमेरिका व रूस के अनुभवों से भी प्रेरणा ली गई।\n2. संविधान सभा का गठन: चुनाव जुलाई 1946 में और पहली बैठक दिसम्बर 1946 में हुई। विभाजन के बाद इसमें 299 सदस्य थे, जो भारत के सभी क्षेत्रों, जातियों व वर्गों का प्रतिनिधित्व करते थे।\n3. कार्यप्रणाली: डॉ. बी. आर. अम्बेडकर की अध्यक्षता वाली प्रारूप समिति ने प्रारूप बनाया। तीन वर्षों में कुल 114 दिन गंभीर बहस हुई और 2,000 से अधिक संशोधनों पर विचार किया गया। पूरी बहस 12 खंडों ('Constituent Assembly Debates') में सुरक्षित है।\n4. अंगीकरण एवं लागू होना: 26 नवम्बर 1949 को संविधान अंगीकृत हुआ और 26 जनवरी 1950 को लागू हुआ।",
+        "en": "India's Constitution was crafted amid Partition violence (at least 10 lakh dead) and the challenge of princely states:\n1. Historical groundwork: Consensus emerged from Gandhi (1922), Motilal Nehru (1924 demand, 1928 draft), 1931 Karachi Session, and the 1935 Act, alongside inspirations from France, Britain, USA, and Russia.\n2. Formation of Constituent Assembly: Elected in July 1946, first met in Dec 1946; post-Partition it had 299 members representing India's full social and regional diversity.\n3. Working method: Dr. B. R. Ambedkar chaired the Drafting Committee. 114 days of open debate over three years examined 2,000+ amendments, recorded in 12 volumes ('Constituent Assembly Debates').\n4. Adoption & Enforcement: Adopted on 26 November 1949 and enforced on 26 January 1950."
+      },
+      "pts": [
+        {
+          "hi": "विभाजन की चुनौतियाँ व 1922–1935 की ऐतिहासिक पृष्ठभूमि (1 अंक)",
+          "en": "Partition challenges & 1922–1935 background (1 mark)"
+        },
+        {
+          "hi": "संविधान सभा का गठन (जुलाई/दिसम्बर 1946, 299 सदस्य) (1 अंक)",
+          "en": "Formation of Assembly (July/Dec 1946, 299 members) (1 mark)"
+        },
+        {
+          "hi": "डॉ. अम्बेडकर, 114 दिन बहस, 2,000 संशोधन, 12 खंड (1 अंक)",
+          "en": "Dr. Ambedkar, 114 days debate, 2,000 amendments, 12 vols (1 mark)"
+        },
+        {
+          "hi": "26 नवम्बर 1949 अंगीकरण व 26 जनवरी 1950 लागू होना (1 अंक)",
+          "en": "26 Nov 1949 adoption & 26 Jan 1950 enforcement (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारतीय संविधान की किन्हीं आठ प्रमुख विशेषताओं का वर्णन कीजिए।",
+        "en": "Describe any eight salient features of the Indian Constitution."
+      },
+      "m": {
+        "hi": "भारतीय संविधान की प्रमुख विशेषताएँ निम्नलिखित हैं:\n1. सम्प्रभुता: अंतिम शक्ति भारत की जनता में निहित है ('हम, भारत के लोग')।\n2. विशालतम लिखित संविधान: 395 से अधिक अनुच्छेद और 12 अनुसूचियाँ इसे विश्व का सबसे विस्तृत संविधान बनाती हैं।\n3. लोकतांत्रिक गणराज्य: जनता द्वारा चुने प्रतिनिधि शासन करते हैं और राष्ट्राध्यक्ष निर्वाचित होता है।\n4. समाजवादी एवं धर्मनिरपेक्ष राज्य: 42वें संशोधन (1976) से जोड़े गए ये शब्द आर्थिक-सामाजिक समानता और सभी धर्मों के प्रति समान सम्मान सुनिश्चित करते हैं।\n5. संसदीय एवं संघीय शासन प्रणाली: वास्तविक शक्ति मंत्रिपरिषद में है; ढाँचा संघात्मक पर आत्मा एकात्मक (मजबूत केंद्र) है।\n6. स्वतंत्र न्यायपालिका: सर्वोच्च न्यायालय के नेतृत्व में स्वतंत्र न्यायपालिका संविधान व अधिकारों की रक्षा करती है।\n7. मौलिक अधिकार, मूल कर्तव्य एवं नीति निर्देशक तत्व: 6 मौलिक अधिकार (86वें संशोधन 2002 से शिक्षा का अधिकार), 10 मूल कर्तव्य (42वाँ संशोधन) व लोककल्याणकारी नीति निर्देशक तत्व।\n8. वयस्क मताधिकार (18 वर्ष) एवं एकल नागरिकता: बिना भेदभाव 18+ को मतदान और पूरे देश में एकल नागरिकता।",
+        "en": "Key features of the Indian Constitution include:\n1. Popular Sovereignty: Ultimate authority rests with the people ('We, the people of India').\n2. Largest Written Constitution: Over 395 Articles and 12 Schedules make it the world's most detailed constitution.\n3. Democratic Republic: Elected representatives govern and the head of state is elected.\n4. Socialist & Secular State: Added by the 42nd Amendment (1976), ensuring social-economic equality and equal respect for all religions.\n5. Parliamentary & Federal System: Real power lies with Council of Ministers; federal structure with unitary spirit.\n6. Independent Judiciary: Led by the Supreme Court to safeguard rights and the Constitution.\n7. Fundamental Rights, Duties & Directive Principles: 6 Fundamental Rights (including Right to Education via 86th Amendment 2002), 10 Fundamental Duties (42nd Amendment), and welfare-oriented Directive Principles.\n8. Universal Adult Franchise (18 yrs) & Single Citizenship: Equal voting rights for 18+ and single citizenship nationwide."
+      },
+      "pts": [
+        {
+          "hi": "सम्प्रभुता व विशालतम लिखित संविधान (395+ अनुच्छेद, 12 अनुसूचियाँ) (1 अंक)",
+          "en": "Sovereignty & largest written constitution (1 mark)"
+        },
+        {
+          "hi": "लोकतांत्रिक गणराज्य, समाजवादी व धर्मनिरपेक्ष (42वाँ संशोधन) (1 अंक)",
+          "en": "Democratic Republic, Socialist & Secular (42nd Amend.) (1 mark)"
+        },
+        {
+          "hi": "संसदीय-संघीय प्रणाली व स्वतंत्र न्यायपालिका (1 अंक)",
+          "en": "Parliamentary-federal system & independent judiciary (1 mark)"
+        },
+        {
+          "hi": "मौलिक अधिकार/कर्तव्य, नीति निर्देशक तत्व, 18+ मताधिकार, एकल नागरिकता (1 अंक)",
+          "en": "Rights/Duties, DPSP, 18+ suffrage, single citizenship (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "किसी लोकतांत्रिक देश के लिए संविधान क्यों आवश्यक है? संविधान के चार प्रमुख कार्यों की व्याख्या कीजिए।",
+        "en": "Why is a constitution necessary for a democratic country? Explain its four major functions."
+      },
+      "m": {
+        "hi": "संविधान वह सर्वोच्च लिखित दस्तावेज है जो नागरिकों और सरकार के बीच संबंध तय करता है। इसके अभाव में अराजकता फैल सकती है। इसके चार प्रमुख कार्य हैं:\n1. भरोसा और सहयोग विकसित करना: किसी भी देश में विभिन्न धर्मों, जातियों, भाषाओं और हितों के लोग रहते हैं। संविधान बुनियादी लिखित नियम बनाकर सबके बीच आपसी विश्वास पैदा करता है (जैसे दक्षिण अफ्रीका में गोरों व अश्वेतों के बीच)।\n2. सरकार के गठन व निर्णय शक्ति का निर्धारण: यह स्पष्ट करता है कि शासकों का चुनाव कैसे होगा, सरकार कैसे बनेगी और किसे कौन-से फैसले लेने का अधिकार होगा।\n3. सरकार की शक्तियों पर सीमा व नागरिकों के अधिकार: यह सुनिश्चित करता है कि चुनी हुई सरकार भी मनमानी न कर सके तथा नागरिकों के मौलिक अधिकार सुरक्षित रहें।\n4. अच्छे समाज की आकांक्षाओं की अभिव्यक्ति: संविधान न्याय, समानता और कल्याणकारी समाज के निर्माण हेतु देश के लक्ष्यों को व्यक्त करता है।",
+        "en": "A constitution is the supreme written document defining relations between citizens and government; without it, anarchy would prevail. Its four major functions are:\n1. Generates trust & coordination: In diverse societies, written basic rules build mutual trust among different groups (e.g., whites and Blacks in South Africa).\n2. Defines government structure & decision power: Specifies how rulers are elected, how government is formed, and who holds decision-making authority.\n3. Limits government power & guarantees rights: Prevents even elected governments from acting arbitrarily and safeguards citizens' fundamental rights.\n4. Expresses aspirations for a good society: Articulates national ideals of justice, equality, and a welfare society."
+      },
+      "pts": [
+        {
+          "hi": "संविधान का अर्थ व आवश्यकता (1 अंक)",
+          "en": "Meaning & need of constitution (1 mark)"
+        },
+        {
+          "hi": "कार्य 1 व 2: भरोसा/सहयोग तथा सरकार का गठन (1 अंक)",
+          "en": "Functions 1 & 2: trust/coordination & govt formation (1 mark)"
+        },
+        {
+          "hi": "कार्य 3: सरकार पर सीमा व नागरिकों के अधिकार (1 अंक)",
+          "en": "Function 3: limits on govt & citizens' rights (1 mark)"
+        },
+        {
+          "hi": "कार्य 4: अच्छे समाज की आकांक्षाओं की अभिव्यक्ति (1 अंक)",
+          "en": "Function 4: expressing aspirations for good society (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-24-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारतीय संविधान की प्रस्तावना में निहित प्रमुख आदर्शों (न्याय, स्वतंत्रता, समता, बंधुता, सम्प्रभुता) की व्याख्या कीजिए।",
+        "en": "Explain the key ideals enshrined in the Preamble of the Indian Constitution (Justice, Liberty, Equality, Fraternity, Sovereignty)."
+      },
+      "m": {
+        "hi": "भारतीय संविधान की प्रस्तावना ('हम, भारत के लोग...') पूरे संविधान की आत्मा है। इसमें निहित प्रमुख आदर्श इस प्रकार हैं:\n1. सम्प्रभुता: भारत आंतरिक व बाह्य मामलों में पूर्ण स्वतंत्र है और अंतिम शक्ति भारतीय जनता के हाथों में है।\n2. समाजवादी व धर्मनिरपेक्ष लोकतांत्रिक गणराज्य: 42वें संशोधन (1976) सहित यह सुनिश्चित करता है कि समाज में समान अवसर हों, सभी धर्म समान हों, सरकार जनता द्वारा चुनी जाए और राष्ट्राध्यक्ष निर्वाचित हो।\n3. न्याय (सामाजिक, आर्थिक और राजनीतिक): जाति, धर्म या लिंग के आधार पर भेदभाव न हो, आर्थिक असमानता घटे और सबको समान राजनीतिक अधिकार मिलें।\n4. स्वतंत्रता: नागरिकों को विचार, अभिव्यक्ति, विश्वास, धर्म और उपासना की स्वतंत्रता प्राप्त हो।\n5. समता एवं बंधुता: कानून के समक्ष प्रतिष्ठा व अवसर की समता तथा व्यक्ति की गरिमा और राष्ट्र की एकता-अखंडता सुनिश्चित करने वाली बंधुता को बढ़ावा मिले।",
+        "en": "The Preamble ('We, the people of India...') is the soul of the Indian Constitution. Its key ideals are:\n1. Sovereignty: India is fully independent internally and externally, with supreme power resting in the people.\n2. Socialist, Secular, Democratic Republic: Including the 42nd Amendment (1976), ensuring equal opportunity, religious neutrality, elected government, and an elected head of state.\n3. Justice (Social, Economic, Political): No discrimination by caste, religion, or gender; reducing economic disparities; equal political participation.\n4. Liberty: Freedom of thought, expression, belief, faith, and worship.\n5. Equality & Fraternity: Equality of status and opportunity, and fraternity assuring individual dignity and national unity and integrity."
+      },
+      "pts": [
+        {
+          "hi": "प्रस्तावना का महत्व व सम्प्रभुता (1 अंक)",
+          "en": "Importance of Preamble & Sovereignty (1 mark)"
+        },
+        {
+          "hi": "समाजवादी, धर्मनिरपेक्ष, लोकतांत्रिक गणराज्य (1 अंक)",
+          "en": "Socialist, Secular, Democratic Republic (1 mark)"
+        },
+        {
+          "hi": "न्याय (सामाजिक, आर्थिक, राजनीतिक) व स्वतंत्रता (1 अंक)",
+          "en": "Justice (social, economic, political) & Liberty (1 mark)"
+        },
+        {
+          "hi": "समता, बंधुता व राष्ट्र की एकता-अखंडता (1 अंक)",
+          "en": "Equality, Fraternity & national unity-integrity (1 mark)"
+        }
+      ]
+    }
+  ]
+}

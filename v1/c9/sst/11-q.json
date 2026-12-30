@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-11",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "11",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-11-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "लक्ष्मीसागर झील किस राज्य में स्थित है?",
+        "en": "In which state is Lakshmisagar Lake located?"
+      },
+      "o": [
+        {
+          "hi": "मध्य प्रदेश",
+          "en": "Madhya Pradesh"
+        },
+        {
+          "hi": "उत्तर प्रदेश",
+          "en": "Uttar Pradesh"
+        },
+        {
+          "hi": "बिहार",
+          "en": "Bihar"
+        },
+        {
+          "hi": "झारखंड",
+          "en": "Jharkhand"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "लक्ष्मीसागर झील बिहार के दरभंगा जिले में स्थित है।",
+        "en": "Lakshmisagar Lake is located in Darbhanga district of Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्न में से कौन लवणीय (खारे पानी की) झील है?",
+        "en": "Which of the following is a saltwater (saline) lake?"
+      },
+      "o": [
+        {
+          "hi": "वूलर",
+          "en": "Wular"
+        },
+        {
+          "hi": "डल",
+          "en": "Dal"
+        },
+        {
+          "hi": "सांभर",
+          "en": "Sambhar"
+        },
+        {
+          "hi": "गोविन्दसागर",
+          "en": "Govind Sagar"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "राजस्थान में स्थित सांभर झील एक प्रमुख लवणीय झील है, जबकि वूलर, डल और गोविन्दसागर मीठे पानी की झीलें हैं।",
+        "en": "Sambhar Lake in Rajasthan is a famous saltwater lake, while Wular, Dal, and Govind Sagar are freshwater lakes."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गंगा नदी पर गांधी सेतु किस शहर के निकट अवस्थित है?",
+        "en": "Near which city is Gandhi Setu located on the Ganga River?"
+      },
+      "o": [
+        {
+          "hi": "भागलपुर",
+          "en": "Bhagalpur"
+        },
+        {
+          "hi": "कटिहार",
+          "en": "Katihar"
+        },
+        {
+          "hi": "पटना",
+          "en": "Patna"
+        },
+        {
+          "hi": "गया",
+          "en": "Gaya"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पटना स्थित गांधी सेतु गंगा नदी पर बना सड़क पुल है जिसका निर्माण 1984 ई० में हुआ था।",
+        "en": "Gandhi Setu on the Ganga is located near Patna (built in 1984)."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्न में से कौन-सी नदी भ्रंश घाटी से होकर बहती है?",
+        "en": "Which of the following rivers flows through a rift valley?"
+      },
+      "o": [
+        {
+          "hi": "महानदी",
+          "en": "Mahanadi"
+        },
+        {
+          "hi": "कृष्णा",
+          "en": "Krishna"
+        },
+        {
+          "hi": "तापी",
+          "en": "Tapi"
+        },
+        {
+          "hi": "तुंगभद्रा",
+          "en": "Tungabhadra"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "नर्मदा और तापी दोनों नदियाँ भ्रंश घाटी (Rift Valley) से होकर पश्चिम की ओर बहती हैं।",
+        "en": "Both Narmada and Tapi flow westward through rift valleys."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कौन-सी नदी प्रायद्वीपीय भारत की सबसे लंबी नदी है?",
+        "en": "Which river is the longest river of Peninsular India?"
+      },
+      "o": [
+        {
+          "hi": "नर्मदा",
+          "en": "Narmada"
+        },
+        {
+          "hi": "गोदावरी",
+          "en": "Godavari"
+        },
+        {
+          "hi": "कृष्णा",
+          "en": "Krishna"
+        },
+        {
+          "hi": "महानदी",
+          "en": "Mahanadi"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गोदावरी (लगभग 1,450 किमी) प्रायद्वीपीय भारत की सबसे लंबी नदी है; इसे 'दक्षिण की गंगा' या 'वृद्ध गंगा' भी कहते हैं।",
+        "en": "Godavari (~1,450 km) is the longest Peninsular river, also called 'Dakshin Ganga' or 'Vridha Ganga'."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सिन्धु जल समझौता कब हुआ था?",
+        "en": "When was the Indus Waters Treaty signed?"
+      },
+      "o": [
+        {
+          "hi": "1950",
+          "en": "1950"
+        },
+        {
+          "hi": "1955",
+          "en": "1955"
+        },
+        {
+          "hi": "1960",
+          "en": "1960"
+        },
+        {
+          "hi": "1965",
+          "en": "1965"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भारत और पाकिस्तान के बीच सिन्धु जल समझौता 1960 ई० में हुआ था।",
+        "en": "The Indus Waters Treaty between India and Pakistan was signed in 1960."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "शांग-पो (Tsangpo) किस नदी का उपनाम है?",
+        "en": "Tsangpo is another name for which river?"
+      },
+      "o": [
+        {
+          "hi": "गंगा",
+          "en": "Ganga"
+        },
+        {
+          "hi": "ब्रह्मपुत्र",
+          "en": "Brahmaputra"
+        },
+        {
+          "hi": "सतलुज",
+          "en": "Sutlej"
+        },
+        {
+          "hi": "गोदावरी",
+          "en": "Godavari"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ब्रह्मपुत्र नदी को तिब्बत में 'शांग-पो', अरुणाचल में 'दिहांग' और बांग्लादेश में 'जमुना' कहा जाता है।",
+        "en": "The Brahmaputra is known as Tsangpo in Tibet, Dihang in Arunachal, and Jamuna in Bangladesh."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "इनमें से गर्म जल का जलप्रपात कौन-सा है?",
+        "en": "Which of the following is a hot-water waterfall/spring?"
+      },
+      "o": [
+        {
+          "hi": "ककोलत",
+          "en": "Kakolat"
+        },
+        {
+          "hi": "गरसोप्पा",
+          "en": "Gersoppa"
+        },
+        {
+          "hi": "ब्रह्मकुंड",
+          "en": "Brahmakund"
+        },
+        {
+          "hi": "शिवसमुद्रम",
+          "en": "Shivasamudram"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "राजगीर (बिहार) में स्थित ब्रह्मकुंड गर्म जल का झरना है, जबकि ककोलत ठंडे पानी का जलप्रपात है।",
+        "en": "Brahmakund in Rajgir (Bihar) is a hot-water spring/waterfall, while Kakolat is a cold waterfall."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कोसी नदी का उद्गम स्थल कहाँ है?",
+        "en": "Where is the origin of the Kosi River?"
+      },
+      "o": [
+        {
+          "hi": "गंगोत्री",
+          "en": "Gangotri"
+        },
+        {
+          "hi": "मानसरोवर",
+          "en": "Mansarovar"
+        },
+        {
+          "hi": "गोसाईंधाम (गोसाईस्थान)",
+          "en": "Gosainthan"
+        },
+        {
+          "hi": "सतपुड़ा श्रेणी",
+          "en": "Satpura Range"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "कोसी नदी महान हिमालय के गोसाईस्थान/गोसाईंधाम से निकलकर नेपाल होते हुए बिहार के सुपौल में प्रवेश करती है।",
+        "en": "The Kosi River originates from Gosainthan in the Great Himalayas and enters Supaul district of Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विश्व की सबसे बड़ी अपवाह बेसिन किस नदी की है?",
+        "en": "Which river has the world's largest drainage basin?"
+      },
+      "o": [
+        {
+          "hi": "नील नदी",
+          "en": "Nile River"
+        },
+        {
+          "hi": "अमेजन नदी",
+          "en": "Amazon River"
+        },
+        {
+          "hi": "गंगा नदी",
+          "en": "Ganga River"
+        },
+        {
+          "hi": "मिसिसिपी नदी",
+          "en": "Mississippi River"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "विश्व की सबसे बड़ी अपवाह बेसिन अमेजन नदी की है, जबकि भारत में सबसे बड़ी गंगा नदी की है।",
+        "en": "The Amazon has the world's largest drainage basin, while the Ganga has India's largest."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दो निकटवर्ती अपवाह द्रोणियों को अलग करने वाली उच्चभूमि क्या कहलाती है?",
+        "en": "An elevated area separating two adjacent drainage basins is called—"
+      },
+      "o": [
+        {
+          "hi": "डेल्टा",
+          "en": "Delta"
+        },
+        {
+          "hi": "जलविभाजक (Water Divide)",
+          "en": "Water Divide"
+        },
+        {
+          "hi": "गॉर्ज",
+          "en": "Gorge"
+        },
+        {
+          "hi": "विसर्प",
+          "en": "Meander"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दो निकटवर्ती अपवाह द्रोणियों को अलग करने वाले पर्वत या उच्चभूमि को जलविभाजक कहते हैं।",
+        "en": "Any mountain or upland separating two neighbouring drainage basins is a water divide."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भू-आकृति के आधार पर भारत की नदियों को मुख्यतः कितने वर्गों में बाँटा गया है?",
+        "en": "Based on physiography, Indian rivers are divided into how many major groups?"
+      },
+      "o": [
+        {
+          "hi": "2 (हिमालय की नदियाँ व प्रायद्वीपीय नदियाँ)",
+          "en": "2 (Himalayan & Peninsular rivers)"
+        },
+        {
+          "hi": "3",
+          "en": "3"
+        },
+        {
+          "hi": "4",
+          "en": "4"
+        },
+        {
+          "hi": "5",
+          "en": "5"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भारत की नदियों को 2 मुख्य वर्गों में बाँटा जाता है: हिमालय की बारहमासी नदियाँ तथा प्रायद्वीपीय भारत की मौसमी नदियाँ।",
+        "en": "Indian rivers are divided into 2 major groups: perennial Himalayan rivers and seasonal Peninsular rivers."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सिंधु नदी का उद्गम स्थल और कुल लंबाई कितनी है?",
+        "en": "What is the origin and total length of the Indus River?"
+      },
+      "o": [
+        {
+          "hi": "गंगोत्री; 2,525 किमी",
+          "en": "Gangotri; 2,525 km"
+        },
+        {
+          "hi": "मानसरोवर झील (तिब्बत); 2,900 किमी",
+          "en": "Mansarovar Lake (Tibet); 2,900 km"
+        },
+        {
+          "hi": "अमरकंटक; 1,312 किमी",
+          "en": "Amarkantak; 1,312 km"
+        },
+        {
+          "hi": "यमुनोत्री; 1,375 किमी",
+          "en": "Yamunotri; 1,375 km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सिंधु नदी तिब्बत की मानसरोवर झील से निकलती है और इसकी कुल लंबाई लगभग 2,900 किमी है।",
+        "en": "The Indus originates near Mansarovar Lake in Tibet and is about 2,900 km long."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-014",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "लद्दाख में सिंधु नदी किस प्रसिद्ध गॉर्ज का निर्माण करती है?",
+        "en": "Which famous gorge does the Indus River carve in Ladakh?"
+      },
+      "o": [
+        {
+          "hi": "दिहांग गॉर्ज",
+          "en": "Dihang Gorge"
+        },
+        {
+          "hi": "गिलगिट गॉर्ज",
+          "en": "Gilgit Gorge"
+        },
+        {
+          "hi": "भेड़ाघाट गॉर्ज",
+          "en": "Bhedaghat Gorge"
+        },
+        {
+          "hi": "काली गॉर्ज",
+          "en": "Kali Gorge"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लद्दाख में सिंधु नदी गिलगिट गॉर्ज का निर्माण करती है; जास्कर, नुब्रा, श्योक व हुंजा इसकी सहायक हैं।",
+        "en": "The Indus forms the Gilgit Gorge; Zanskar, Nubra, Shyok, and Hunza join it in Ladakh."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-015",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सतलुज, व्यास, रावी, चिनाव और झेलम नदियाँ पाकिस्तान में किस स्थान के पास सिंधु से मिलती हैं?",
+        "en": "Near which place in Pakistan do the Sutlej, Beas, Ravi, Chenab, and Jhelum join the Indus?"
+      },
+      "o": [
+        {
+          "hi": "कराँची",
+          "en": "Karachi"
+        },
+        {
+          "hi": "मिठानकोट",
+          "en": "Mithankot"
+        },
+        {
+          "hi": "लाहौर",
+          "en": "Lahore"
+        },
+        {
+          "hi": "अटक",
+          "en": "Attock"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ये पाँचों नदियाँ पाकिस्तान के मिठानकोट के समीप सिंधु नदी से मिल जाती हैं।",
+        "en": "These five rivers join the Indus near Mithankot in Pakistan."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गंगा नदी की मुख्य धारा 'भागीरथी' का उद्गम कहाँ से होता है?",
+        "en": "Where does the Ganga's main headstream 'Bhagirathi' originate?"
+      },
+      "o": [
+        {
+          "hi": "यमुनोत्री",
+          "en": "Yamunotri"
+        },
+        {
+          "hi": "गंगोत्री हिमानी के गोमुख से",
+          "en": "Gomukh of Gangotri Glacier"
+        },
+        {
+          "hi": "मानसरोवर झील",
+          "en": "Mansarovar Lake"
+        },
+        {
+          "hi": "नासिक",
+          "en": "Nasik"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भागीरथी गंगोत्री हिमानी के गोमुख से निकलती है और देवप्रयाग में अलकनंदा से मिलकर गंगा कहलाती है।",
+        "en": "Bhagirathi rises from Gomukh at Gangotri Glacier and meets Alaknanda at Devprayag to form the Ganga."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गंगा नदी की कुल लंबाई कितनी है?",
+        "en": "What is the total length of the Ganga River?"
+      },
+      "o": [
+        {
+          "hi": "1,450 किमी",
+          "en": "1,450 km"
+        },
+        {
+          "hi": "2,525 किमी",
+          "en": "2,525 km"
+        },
+        {
+          "hi": "2,900 किमी",
+          "en": "2,900 km"
+        },
+        {
+          "hi": "1,375 किमी",
+          "en": "1,375 km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गंगा नदी की कुल लंबाई 2,525 किमी है।",
+        "en": "The total length of the Ganga River is 2,525 km."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बांग्लादेश में गंगा को किस नाम से और गंगा-ब्रह्मपुत्र के संगम को किस नाम से जाना जाता है?",
+        "en": "What are the Ganga and the Ganga–Brahmaputra confluence called in Bangladesh?"
+      },
+      "o": [
+        {
+          "hi": "जमुना और दिहांग",
+          "en": "Jamuna and Dihang"
+        },
+        {
+          "hi": "पद्मा और मेघना",
+          "en": "Padma and Meghna"
+        },
+        {
+          "hi": "हुगली और पद्मा",
+          "en": "Hooghly and Padma"
+        },
+        {
+          "hi": "शांग-पो और जमुना",
+          "en": "Tsangpo and Jamuna"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बांग्लादेश में गंगा को 'पद्मा' और ब्रह्मपुत्र से मिलने के बाद संयुक्त धारा को 'मेघना' कहते हैं।",
+        "en": "In Bangladesh, the Ganga is called Padma, and after joining the Brahmaputra it is called Meghna."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गंगा और ब्रह्मपुत्र नदियाँ बंगाल की खाड़ी में गिरने से पूर्व कौन-सा विशाल डेल्टा बनाती हैं?",
+        "en": "Which vast delta do the Ganga and Brahmaputra form before entering the Bay of Bengal?"
+      },
+      "o": [
+        {
+          "hi": "गोदावरी डेल्टा",
+          "en": "Godavari Delta"
+        },
+        {
+          "hi": "सुंदरवन का डेल्टा",
+          "en": "Sundarban Delta"
+        },
+        {
+          "hi": "कावेरी डेल्टा",
+          "en": "Kaveri Delta"
+        },
+        {
+          "hi": "महानदी डेल्टा",
+          "en": "Mahanadi Delta"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गंगा व ब्रह्मपुत्र बंगाल की खाड़ी में गिरने से पूर्व विश्व का सबसे बड़ा 'सुंदरवन का डेल्टा' बनाती हैं।",
+        "en": "The Ganga and Brahmaputra form the vast Sundarban Delta before emptying into the Bay of Bengal."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बिहार की राजधानी पटना किस नदी के प्राकृतिक तटबंध पर अवस्थित है?",
+        "en": "Bihar's capital Patna is situated on the natural levee of which river?"
+      },
+      "o": [
+        {
+          "hi": "कोसी",
+          "en": "Kosi"
+        },
+        {
+          "hi": "गंगा",
+          "en": "Ganga"
+        },
+        {
+          "hi": "गंडक",
+          "en": "Gandak"
+        },
+        {
+          "hi": "सोन",
+          "en": "Son"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पटना गंगा नदी के प्राकृतिक तटबंध पर अवस्थित है।",
+        "en": "Patna is situated on the natural levee of the Ganga River."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ब्रह्मपुत्र नदी किस शिखर के समीप अंग्रेजी के 'U' आकार का मोड़ बनाकर अरुणाचल प्रदेश में प्रवेश करती है?",
+        "en": "Near which peak does the Brahmaputra make a U-turn to enter Arunachal Pradesh?"
+      },
+      "o": [
+        {
+          "hi": "कंचनजंगा",
+          "en": "Kanchenjunga"
+        },
+        {
+          "hi": "नामचा बरवा शिखर",
+          "en": "Namcha Barwa peak"
+        },
+        {
+          "hi": "नंगा पर्वत",
+          "en": "Nanga Parbat"
+        },
+        {
+          "hi": "माउंट एवरेस्ट",
+          "en": "Mount Everest"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ब्रह्मपुत्र नामचा बरवा शिखर के पास U-आकार का मोड़ बनाकर अरुणाचल में 'दिहांग' के नाम से प्रवेश करती है।",
+        "en": "The Brahmaputra takes a U-turn near Namcha Barwa and enters Arunachal Pradesh as the Dihang."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ब्रह्मपुत्र नदी को बांग्लादेश में किस नाम से पुकारा जाता है?",
+        "en": "By what name is the Brahmaputra known in Bangladesh?"
+      },
+      "o": [
+        {
+          "hi": "पद्मा",
+          "en": "Padma"
+        },
+        {
+          "hi": "जमुना",
+          "en": "Jamuna"
+        },
+        {
+          "hi": "दिहांग",
+          "en": "Dihang"
+        },
+        {
+          "hi": "शांग-पो",
+          "en": "Tsangpo"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ब्रह्मपुत्र को तिब्बत में शांग-पो, अरुणाचल में दिहांग और बांग्लादेश में जमुना कहते हैं।",
+        "en": "The Brahmaputra is called Jamuna in Bangladesh."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "यमुना नदी की लंबाई कितनी है और यह कहाँ गंगा में मिलती है?",
+        "en": "What is the length of the Yamuna River and where does it join the Ganga?"
+      },
+      "o": [
+        {
+          "hi": "1,375 किमी; प्रयाग (इलाहाबाद)",
+          "en": "1,375 km; Prayag (Allahabad)"
+        },
+        {
+          "hi": "890 किमी; पटना",
+          "en": "890 km; Patna"
+        },
+        {
+          "hi": "1,450 किमी; वाराणसी",
+          "en": "1,450 km; Varanasi"
+        },
+        {
+          "hi": "760 किमी; हरिद्वार",
+          "en": "760 km; Haridwar"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "यमुना यमुनोत्री हिमानी से निकलकर 1,375 किमी बहकर प्रयाग (इलाहाबाद) के निकट गंगा में मिलती है।",
+        "en": "Originating at Yamunotri, the Yamuna flows 1,375 km to meet the Ganga at Prayag (Allahabad)."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "घाघरा नदी को पर्वतीय क्षेत्र में और उत्तर प्रदेश में क्रमशः किस नाम से जाना जाता है?",
+        "en": "What is the Ghaghara River called in the mountains and in Uttar Pradesh respectively?"
+      },
+      "o": [
+        {
+          "hi": "अरुण और कोसी",
+          "en": "Arun and Kosi"
+        },
+        {
+          "hi": "करनाली और सरयू",
+          "en": "Karnali and Saryu"
+        },
+        {
+          "hi": "भागीरथी और पद्मा",
+          "en": "Bhagirathi and Padma"
+        },
+        {
+          "hi": "दिहांग और जमुना",
+          "en": "Dihang and Jamuna"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मापचा चुंगो हिमनद से निकलने वाली घाघरा को पर्वत में करनाली व उ.प्र. में सरयू कहते हैं; यह छपरा के पास गंगा में मिलती है।",
+        "en": "Originating at Mapchachungo glacier, Ghaghara is called Karnali in the hills and Saryu in UP; it meets Ganga near Chhapra."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गंडक नदी नेपाल से होकर बिहार के किस जिले में प्रवेश करती है?",
+        "en": "Through which district of Bihar does the Gandak River enter from Nepal?"
+      },
+      "o": [
+        {
+          "hi": "सुपौल",
+          "en": "Supaul"
+        },
+        {
+          "hi": "चम्पारण",
+          "en": "Champaran"
+        },
+        {
+          "hi": "किशनगंज",
+          "en": "Kishanganj"
+        },
+        {
+          "hi": "कैमूर",
+          "en": "Kaimur"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गंडक नदी महान हिमालय से निकलकर नेपाल होते हुए बिहार के चम्पारण में प्रवेश करती है।",
+        "en": "The Gandak enters Bihar through Champaran district after flowing through Nepal."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "उद्गम स्थल के समीप कोसी नदी की मुख्यधारा क्या कहलाती है और यह बिहार के किस जिले में प्रवेश करती है?",
+        "en": "What is the main headstream of the Kosi called near its source and which Bihar district does it enter?"
+      },
+      "o": [
+        {
+          "hi": "सरयू; छपरा",
+          "en": "Saryu; Chhapra"
+        },
+        {
+          "hi": "अरुण; सुपौल",
+          "en": "Arun; Supaul"
+        },
+        {
+          "hi": "करनाली; चम्पारण",
+          "en": "Karnali; Champaran"
+        },
+        {
+          "hi": "मेघना; कटिहार",
+          "en": "Meghna; Katihar"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कोसी की मुख्यधारा प्रारंभ में 'अरुण' कहलाती है; यह बिहार के सुपौल जिले में प्रवेश कर कुरसेला के पास गंगा में मिलती है।",
+        "en": "The Kosi's headstream is called 'Arun'; it enters Supaul district and joins the Ganga near Kursela."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गंगा द्वारा लाई गई नवीन जलोढ़ से निर्मित बाढ़ के मैदान बिहार में किस नाम से पुकारे जाते हैं?",
+        "en": "What are the floodplains formed by fresh alluvial silt of the Ganga called in Bihar?"
+      },
+      "o": [
+        {
+          "hi": "भाबर",
+          "en": "Bhabar"
+        },
+        {
+          "hi": "टाल (Tal)",
+          "en": "Tal"
+        },
+        {
+          "hi": "दून",
+          "en": "Dun"
+        },
+        {
+          "hi": "मर्ग",
+          "en": "Marg"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गंगा द्वारा लाई गई नवीन जलोढ़ से निर्मित बाढ़ मैदान 'टाल' के नाम से पुकारे जाते हैं।",
+        "en": "Floodplains formed by new Ganga alluvium in Bihar are called 'Tal'."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "नर्मदा नदी का उद्गम स्थल और लंबाई क्या है?",
+        "en": "What is the origin and length of the Narmada River?"
+      },
+      "o": [
+        {
+          "hi": "अमरकंटक (मैकाल पहाड़ी); 1,312 किमी",
+          "en": "Amarkantak (Maikal hills); 1,312 km"
+        },
+        {
+          "hi": "बैतूल (सतपुड़ा); 724 किमी",
+          "en": "Betul (Satpura); 724 km"
+        },
+        {
+          "hi": "नासिक; 1,450 किमी",
+          "en": "Nasik; 1,450 km"
+        },
+        {
+          "hi": "रायपुर; 890 किमी",
+          "en": "Raipur; 890 km"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "नर्मदा मध्यप्रदेश के अमरकंटक (मैकाल पहाड़ी) से निकलती है और 1,312 किमी लंबी प्रायद्वीपीय भारत की दूसरी सबसे लंबी नदी है।",
+        "en": "Narmada rises from Maikal hills near Amarkantak and is 1,312 km long — Peninsular India's 2nd longest river."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जबलपुर के निकट भेड़ाघाट में नर्मदा नदी किस प्रसिद्ध जलप्रपात का निर्माण करती है?",
+        "en": "Which famous waterfall does the Narmada form at Bhedaghat near Jabalpur?"
+      },
+      "o": [
+        {
+          "hi": "शिव-समुद्रम प्रपात",
+          "en": "Shivasamudram Falls"
+        },
+        {
+          "hi": "धुआँधार प्रपात (कपिलधारा)",
+          "en": "Dhuandhar Falls (Kapildhara)"
+        },
+        {
+          "hi": "ककोलत प्रपात",
+          "en": "Kakolat Falls"
+        },
+        {
+          "hi": "हुंडरू प्रपात",
+          "en": "Hundru Falls"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भेड़ाघाट के संगमरमर शैलखंडों में नर्मदा नदी धुआँधार (कपिलधारा) जलप्रपात बनाती है।",
+        "en": "The Narmada forms the Dhuandhar (Kapildhara) waterfall amidst marble rocks at Bhedaghat."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "तापी नदी का उद्गम मध्य प्रदेश के किस जिले की सतपुड़ा पहाड़ी से होता है?",
+        "en": "From the Satpura hills of which Madhya Pradesh district does the Tapi River originate?"
+      },
+      "o": [
+        {
+          "hi": "जबलपुर",
+          "en": "Jabalpur"
+        },
+        {
+          "hi": "बैतूल",
+          "en": "Betul"
+        },
+        {
+          "hi": "भोपाल",
+          "en": "Bhopal"
+        },
+        {
+          "hi": "उज्जैन",
+          "en": "Ujjain"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तापी नदी मध्यप्रदेश के बैतूल जिले की सतपुड़ा पहाड़ी से निकलती है और सूरत के निकट पूर्णा इसकी प्रमुख सहायक है।",
+        "en": "The Tapi originates in the Satpura hills of Betul district, MP, with Purna as its major tributary near Surat."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "महानदी का उद्गम कहाँ से होता है और इसकी लंबाई कितनी है?",
+        "en": "Where does the Mahanadi originate and what is its length?"
+      },
+      "o": [
+        {
+          "hi": "रायपुर (छत्तीसगढ़) के निकट; 890 किमी",
+          "en": "Near Raipur (Chhattisgarh); 890 km"
+        },
+        {
+          "hi": "नासिक (महाराष्ट्र); 1,450 किमी",
+          "en": "Nasik (Maharashtra); 1,450 km"
+        },
+        {
+          "hi": "महाबालेश्वर; 1,290 किमी",
+          "en": "Mahabaleshwar; 1,290 km"
+        },
+        {
+          "hi": "ब्रह्मगिरि; 760 किमी",
+          "en": "Brahmagiri; 760 km"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "महानदी छत्तीसगढ़ के रायपुर के निकट से निकलकर 890 किमी बहकर उड़ीसा में बंगाल की खाड़ी में गिरती है।",
+        "en": "The Mahanadi rises near Raipur in Chhattisgarh and flows 890 km into the Bay of Bengal through Odisha."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस नदी को 'दक्षिण की गंगा' या 'वृद्ध गंगा' कहा जाता है?",
+        "en": "Which river is called 'Dakshin Ganga' or 'Vridha Ganga'?"
+      },
+      "o": [
+        {
+          "hi": "कृष्णा",
+          "en": "Krishna"
+        },
+        {
+          "hi": "कावेरी",
+          "en": "Kaveri"
+        },
+        {
+          "hi": "गोदावरी",
+          "en": "Godavari"
+        },
+        {
+          "hi": "महानदी",
+          "en": "Mahanadi"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "बड़े आकार और विस्तार (1,450 किमी) के कारण गोदावरी को दक्षिण की गंगा या वृद्ध गंगा कहते हैं।",
+        "en": "Because of its vast size and length (1,450 km), the Godavari is called Dakshin Ganga or Vridha Ganga."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कृष्णा नदी का उद्गम स्थल और लंबाई क्या है?",
+        "en": "What is the origin and length of the Krishna River?"
+      },
+      "o": [
+        {
+          "hi": "महाबालेश्वर (महाराष्ट्र); 1,290 किमी",
+          "en": "Mahabaleshwar (Maharashtra); 1,290 km"
+        },
+        {
+          "hi": "ब्रह्मगिरि; 760 किमी",
+          "en": "Brahmagiri; 760 km"
+        },
+        {
+          "hi": "नासिक; 1,450 किमी",
+          "en": "Nasik; 1,450 km"
+        },
+        {
+          "hi": "अमरकंटक; 1,312 किमी",
+          "en": "Amarkantak; 1,312 km"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "कृष्णा नदी महाबालेश्वर (महाराष्ट्र) के निकट से निकलकर लगभग 1,290 किमी प्रवाहित होती है।",
+        "en": "The Krishna rises near Mahabaleshwar (Maharashtra) and flows for about 1,290 km."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कावेरी नदी की उत्पत्ति कहाँ से होती है और इस पर कौन-सा प्रमुख जलप्रपात स्थित है?",
+        "en": "Where does the Kaveri River originate and which major waterfall lies on it?"
+      },
+      "o": [
+        {
+          "hi": "ब्रह्मगिरि पहाड़ी; शिव-समुद्रम प्रपात",
+          "en": "Brahmagiri hills; Shivasamudram Falls"
+        },
+        {
+          "hi": "महाबालेश्वर; धुआँधार प्रपात",
+          "en": "Mahabaleshwar; Dhuandhar Falls"
+        },
+        {
+          "hi": "अमरकंटक; ककोलत प्रपात",
+          "en": "Amarkantak; Kakolat Falls"
+        },
+        {
+          "hi": "नासिक; जोग प्रपात",
+          "en": "Nasik; Jog Falls"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "कावेरी (760 किमी) ब्रह्मगिरि पहाड़ी से निकलती है और इस पर भारत का दूसरा सबसे बड़ा जलप्रपात शिव-समुद्रम है।",
+        "en": "The Kaveri (760 km) rises in the Brahmagiri hills and has India's 2nd largest waterfall, Shivasamudram."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिहार में बेगूसराय का कांवर झील और बेतिया का सरैयामान किस प्रकार की झीलें हैं?",
+        "en": "What type of lakes are Kanwar Lake (Begusarai) and Saraiyaman (Bettiah) in Bihar?"
+      },
+      "o": [
+        {
+          "hi": "क्रेटर झील",
+          "en": "Crater lake"
+        },
+        {
+          "hi": "गोखुर (परित्यक्त) झील",
+          "en": "Oxbow lake"
+        },
+        {
+          "hi": "लैगून झील",
+          "en": "Lagoon lake"
+        },
+        {
+          "hi": "हिमानी झील",
+          "en": "Glacial lake"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उत्तरी बिहार के कांवर झील (बेगूसराय) व सरैयामान (बेतिया) नदियों के विसर्पण से बनी गोखुर झीलें हैं।",
+        "en": "Kanwar Lake (Begusarai) and Saraiyaman (Bettiah) in North Bihar are oxbow lakes formed by river meanders."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "महाराष्ट्र की लोनार झील किस प्रकार की झील का उदाहरण है?",
+        "en": "Lonar Lake of Maharashtra is an example of which type of lake?"
+      },
+      "o": [
+        {
+          "hi": "लैगून झील",
+          "en": "Lagoon lake"
+        },
+        {
+          "hi": "क्रेटर झील",
+          "en": "Crater lake"
+        },
+        {
+          "hi": "गोखुर झील",
+          "en": "Oxbow lake"
+        },
+        {
+          "hi": "हिमानी झील",
+          "en": "Glacial lake"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ज्वालामुखी के क्रेटर में वर्षा जल भरने से महाराष्ट्र की लोनार झील (क्रेटर झील) का निर्माण हुआ है।",
+        "en": "Lonar Lake in Maharashtra is a crater lake formed by rainwater collecting in a volcanic crater."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-037",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में स्थित चिल्का और पुलीकट किस प्रकार की झीलें हैं?",
+        "en": "Chilika and Pulicat in India are examples of which type of lake?"
+      },
+      "o": [
+        {
+          "hi": "क्रेटर झील",
+          "en": "Crater lake"
+        },
+        {
+          "hi": "लैगून झील",
+          "en": "Lagoon lake"
+        },
+        {
+          "hi": "हिमानी झील",
+          "en": "Glacial lake"
+        },
+        {
+          "hi": "गोखुर झील",
+          "en": "Oxbow lake"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "समुद्र तट पर स्पिट व रोधिका से अलग हुए जल से बनी चिल्का व पुलीकट लैगून झीलें हैं।",
+        "en": "Chilika and Pulicat are lagoon lakes separated from the sea by coastal spits and bars."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-038",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत की सबसे बड़ी मीठे पानी की झील कौन-सी है?",
+        "en": "Which is the largest freshwater lake in India?"
+      },
+      "o": [
+        {
+          "hi": "सांभर झील",
+          "en": "Sambhar Lake"
+        },
+        {
+          "hi": "चिल्का झील",
+          "en": "Chilika Lake"
+        },
+        {
+          "hi": "वूलर झील (जम्मू-कश्मीर)",
+          "en": "Wular Lake (Jammu & Kashmir)"
+        },
+        {
+          "hi": "लोनार झील",
+          "en": "Lonar Lake"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "जम्मू-कश्मीर में भूगर्भीय क्रिया से बनी वूलर झील भारत की सबसे बड़ी मीठे पानी की झील है।",
+        "en": "Wular Lake in Jammu & Kashmir, formed by tectonic activity, is India's largest freshwater lake."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भाखड़ा-नांगल परियोजना के विकास से किस कृत्रिम झील का निर्माण हुआ है?",
+        "en": "Which artificial lake was created by the Bhakra-Nangal project?"
+      },
+      "o": [
+        {
+          "hi": "वूलर झील",
+          "en": "Wular Lake"
+        },
+        {
+          "hi": "गोविन्द सागर झील",
+          "en": "Govind Sagar Lake"
+        },
+        {
+          "hi": "लोकतक झील",
+          "en": "Loktak Lake"
+        },
+        {
+          "hi": "सांभर झील",
+          "en": "Sambhar Lake"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सतलुज नदी पर भाखड़ा-नांगल बाँध बनने से गोविन्द सागर झील का निर्माण हुआ।",
+        "en": "Govind Sagar Lake was formed by the Bhakra-Nangal dam on the Sutlej River."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पटना में गंगा नदी पर बने गांधी सेतु का निर्माण किस वर्ष हुआ था?",
+        "en": "In which year was Gandhi Setu on the Ganga at Patna built?"
+      },
+      "o": [
+        {
+          "hi": "1975 ई०",
+          "en": "1975"
+        },
+        {
+          "hi": "1984 ई०",
+          "en": "1984"
+        },
+        {
+          "hi": "1995 ई०",
+          "en": "1995"
+        },
+        {
+          "hi": "2002 ई०",
+          "en": "2002"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार पटना स्थित 7 किमी लंबे गांधी सेतु का निर्माण 1984 ई० में हुआ था।",
+        "en": "According to the textbook, the 7 km long Gandhi Setu at Patna was constructed in 1984."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पर्यावरणीय दृष्टि से किसी देश के कुल भूभाग का कितना प्रतिशत वनाच्छादित होना चाहिए?",
+        "en": "Ecologically, what percentage of a country's total land area should be under forest cover?"
+      },
+      "o": [
+        {
+          "hi": "19.25%",
+          "en": "19.25%"
+        },
+        {
+          "hi": "25%",
+          "en": "25%"
+        },
+        {
+          "hi": "33%",
+          "en": "33%"
+        },
+        {
+          "hi": "50%",
+          "en": "50%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पर्यावरणीय संतुलन हेतु किसी राष्ट्र का 33% भूभाग वनाच्छादित होना चाहिए (भारत में पाठ्यपुस्तक अनुसार 19.25%)।",
+        "en": "For ecological balance, 33% of a nation's area should be forested (India has 19.25% per textbook)."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत सरकार ने 'गंगा कार्य योजना' (Ganga Action Plan) कब प्रारंभ की थी?",
+        "en": "When did the Government of India launch the 'Ganga Action Plan'?"
+      },
+      "o": [
+        {
+          "hi": "1975 ई०",
+          "en": "1975"
+        },
+        {
+          "hi": "1985 ई०",
+          "en": "1985"
+        },
+        {
+          "hi": "1995 ई०",
+          "en": "1995"
+        },
+        {
+          "hi": "2000 ई०",
+          "en": "2000"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गंगा कार्य योजना 1985 में प्रारंभ की गई और 31 मार्च 2000 को बंद कर राष्ट्रीय नदी संरक्षण योजना लागू की गई।",
+        "en": "The Ganga Action Plan was launched in 1985 and closed on 31 March 2000, succeeded by NRCP."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "राष्ट्रीय नदी संरक्षण योजना के अंतर्गत प्रारंभ में किन दो झीलों को शामिल किया गया था?",
+        "en": "Which two lakes were initially included under the National River Conservation Plan?"
+      },
+      "o": [
+        {
+          "hi": "डल और वूलर",
+          "en": "Dal and Wular"
+        },
+        {
+          "hi": "पवई (महाराष्ट्र) और ऊटी (तमिलनाडु)",
+          "en": "Powai (Maharashtra) and Ooty (Tamil Nadu)"
+        },
+        {
+          "hi": "चिल्का और सांभर",
+          "en": "Chilika and Sambhar"
+        },
+        {
+          "hi": "कांवर और लक्ष्मीसागर",
+          "en": "Kanwar and Lakshmisagar"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रारंभ में झील संरक्षण कार्य में महाराष्ट्र की पवई और तमिलनाडु की ऊटी झील को शामिल किया गया था।",
+        "en": "Initially, Powai Lake (Maharashtra) and Ooty Lake (Tamil Nadu) were included under lake conservation."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जल में घुले रासायनिक अपशिष्ट पदार्थ किस पर्यावरणीय समस्या को जन्म देते हैं?",
+        "en": "Chemical waste dissolved in water leads to which environmental problem?"
+      },
+      "o": [
+        {
+          "hi": "भूकम्प",
+          "en": "Earthquake"
+        },
+        {
+          "hi": "अम्ल वर्षा (Acid Rain)",
+          "en": "Acid Rain"
+        },
+        {
+          "hi": "सुनामी",
+          "en": "Tsunami"
+        },
+        {
+          "hi": "हिमस्खलन",
+          "en": "Avalanche"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जल में घुले रासायनिक अपशिष्ट पदार्थ अम्ल वर्षा को जन्म देते हैं।",
+        "en": "Chemical pollutants dissolved in water give rise to acid rain."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत की कृषि भूमि का लगभग कितना प्रतिशत भाग जलोढ़ मिट्टी से ढँका हुआ है?",
+        "en": "Approximately what percentage of India's agricultural land is covered by alluvial soil?"
+      },
+      "o": [
+        {
+          "hi": "20%",
+          "en": "20%"
+        },
+        {
+          "hi": "40%",
+          "en": "40%"
+        },
+        {
+          "hi": "65%",
+          "en": "65%"
+        },
+        {
+          "hi": "80%",
+          "en": "80%"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नदियों के प्रभाव से भारत की कृषि भूमि का 40% भाग जलोढ़ मिट्टी से ढँका हुआ है।",
+        "en": "Due to rivers, 40% of India's agricultural land is covered by fertile alluvial soil."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-046",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "नदी घाटी परियोजनाओं को 'आधुनिक भारत का मंदिर' किसने कहा था?",
+        "en": "Who called river valley projects the 'Temples of Modern India'?"
+      },
+      "o": [
+        {
+          "hi": "महात्मा गांधी",
+          "en": "Mahatma Gandhi"
+        },
+        {
+          "hi": "पंडित जवाहरलाल नेहरू",
+          "en": "Pandit Jawaharlal Nehru"
+        },
+        {
+          "hi": "डॉ० राजेन्द्र प्रसाद",
+          "en": "Dr. Rajendra Prasad"
+        },
+        {
+          "hi": "सरदार पटेल",
+          "en": "Sardar Patel"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत के प्रथम प्रधानमंत्री पंडित जवाहरलाल नेहरू ने नदी घाटी परियोजनाओं को 'आधुनिक भारत का मंदिर' कहा था।",
+        "en": "India's first Prime Minister Pandit Jawaharlal Nehru called river valley projects 'Temples of Modern India'."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "टिहरी परियोजना किस नदी पर स्थित है और इसकी विद्युत उत्पादन क्षमता कितनी है?",
+        "en": "On which river is the Tehri Project built and what is its electricity generation capacity?"
+      },
+      "o": [
+        {
+          "hi": "सतलुज; 1,200 मेगावाट",
+          "en": "Sutlej; 1,200 MW"
+        },
+        {
+          "hi": "भागीरथी; 2,400 मेगावाट",
+          "en": "Bhagirathi; 2,400 MW"
+        },
+        {
+          "hi": "कोसी; 500 मेगावाट",
+          "en": "Kosi; 500 MW"
+        },
+        {
+          "hi": "नर्मदा; 1,450 मेगावाट",
+          "en": "Narmada; 1,450 MW"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भागीरथी नदी पर स्थित टिहरी परियोजना (2,400 मेगावाट) एशिया की सबसे बड़ी और विश्व की पाँचवीं नदी घाटी परियोजना है।",
+        "en": "Built on the Bhagirathi (2,400 MW), Tehri is Asia's largest and the world's fifth-largest river valley project."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भाखड़ा-नांगल परियोजना किस नदी पर स्थित है?",
+        "en": "On which river is the Bhakra-Nangal multipurpose project situated?"
+      },
+      "o": [
+        {
+          "hi": "गंगा",
+          "en": "Ganga"
+        },
+        {
+          "hi": "सतलुज",
+          "en": "Sutlej"
+        },
+        {
+          "hi": "गोदावरी",
+          "en": "Godavari"
+        },
+        {
+          "hi": "कृष्णा",
+          "en": "Krishna"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सतलुज नदी पर स्थित भाखड़ा-नांगल परियोजना 1,200 मेगावाट बिजली और ~20 लाख हेक्टेयर सिंचाई प्रदान करती है।",
+        "en": "Located on the Sutlej River, Bhakra-Nangal produces 1,200 MW power and irrigates ~20 lakh hectares."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा नदी घाटी क्षेत्र कोयला निक्षेप के लिए विश्व विख्यात है?",
+        "en": "Which of the following river valleys is world-famous for coal deposits?"
+      },
+      "o": [
+        {
+          "hi": "कावेरी घाटी",
+          "en": "Kaveri Valley"
+        },
+        {
+          "hi": "दामोदर घाटी क्षेत्र",
+          "en": "Damodar Valley region"
+        },
+        {
+          "hi": "तापी घाटी",
+          "en": "Tapi Valley"
+        },
+        {
+          "hi": "कोसी घाटी",
+          "en": "Kosi Valley"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दामोदर घाटी क्षेत्र अपने समृद्ध कोयला निक्षेप के लिए विश्व विख्यात है।",
+        "en": "The Damodar Valley region is world-famous for its rich coal reserves."
+      }
+    },
+    {
+      "id": "B9-SST-11-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार भारत की सर्वाधिक प्रदूषित नदियाँ कौन-सी हैं?",
+        "en": "According to the textbook, which are among India's most polluted rivers?"
+      },
+      "o": [
+        {
+          "hi": "सिंधु, झेलम, रावी",
+          "en": "Indus, Jhelum, Ravi"
+        },
+        {
+          "hi": "साबरमती, माही एवं यमुना",
+          "en": "Sabarmati, Mahi, and Yamuna"
+        },
+        {
+          "hi": "ब्रह्मपुत्र, तीस्ता, मानस",
+          "en": "Brahmaputra, Teesta, Manas"
+        },
+        {
+          "hi": "कावेरी, पेरियार, शरावती",
+          "en": "Kaveri, Periyar, Sharavati"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार भारत की सर्वाधिक प्रदूषित नदियों में साबरमती, माही एवं यमुना प्रमुख हैं।",
+        "en": "According to the textbook, Sabarmati, Mahi, and Yamuna are among India's most polluted rivers."
+      }
+    },
+    {
+      "id": "B9-SST-11-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "जल विभाजक (Water Divide) का क्या कार्य है? एक उदाहरण दीजिए।",
+        "en": "What is the function of a water divide? Give one example."
+      },
+      "m": {
+        "hi": "जब कोई ऊँचा पर्वत या उच्चभूमि दो निकटवर्ती अपवाह द्रोणियों (नदी तंत्रों) के जल प्रवाह को अलग करती है, तो उसे जल विभाजक कहते हैं। उदाहरण: अरावली पर्वत (अम्बाला उच्चभूमि) सिंधु और गंगा नदी प्रणालियों के बीच जल विभाजक का काम करता है।",
+        "en": "Any elevated mountain or highland that separates the water flow of two adjacent drainage basins is called a water divide. Example: the Aravalli/Ambala upland divides the Indus and Ganga river systems."
+      },
+      "pts": [
+        {
+          "hi": "दो निकटवर्ती अपवाह द्रोणियों को अलग करने का कार्य।",
+          "en": "Function of separating two adjacent drainage basins."
+        },
+        {
+          "hi": "उदाहरण: सिंधु और गंगा के बीच अरावली/अम्बाला।",
+          "en": "Example: Aravalli/Ambala between Indus and Ganga."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "हिमालय की नदियों और प्रायद्वीपीय नदियों में कोई दो अंतर लिखिए।",
+        "en": "Write any two differences between Himalayan and Peninsular rivers."
+      },
+      "m": {
+        "hi": "(1) हिमालय की नदियाँ बारहमासी (वर्षा + हिम पिघलने से सालोभर जल) व लंबी होती हैं, जबकि प्रायद्वीपीय नदियाँ अधिकांशतः मौसमी (वर्षा पर निर्भर), छिछली व कम लंबी होती हैं। (2) हिमालयी नदियाँ गॉर्ज, विसर्प व गोखुर झीलें बनाती हैं, जबकि प्रायद्वीपीय नदियाँ जलप्रपात बनाती हैं।",
+        "en": "(1) Himalayan rivers are perennial (rain + snowmelt) and long, whereas Peninsular rivers are mostly seasonal (rain-fed), shallower, and shorter. (2) Himalayan rivers carve gorges, meanders, and oxbow lakes, while Peninsular rivers form waterfalls."
+      },
+      "pts": [
+        {
+          "hi": "बारहमासी बनाम मौसमी जलस्रोत का अंतर।",
+          "en": "Perennial vs. seasonal water source."
+        },
+        {
+          "hi": "लंबाई व स्थलाकृतियों (गॉर्ज/गोखुर बनाम जलप्रपात) का अंतर।",
+          "en": "Difference in length and landforms."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "सिंधु नदी तंत्र का संक्षिप्त परिचय दीजिए।",
+        "en": "Give a brief introduction to the Indus River system."
+      },
+      "m": {
+        "hi": "सिंधु नदी तिब्बत की मानसरोवर झील से निकलकर लद्दाख में प्रवेश करती है (गिलगिट गॉर्ज)। जास्कर, नुब्रा, श्योक, हुंजा इसकी लद्दाखी सहायक हैं, तथा पाकिस्तान के मिठानकोट में सतलुज, व्यास, रावी, चिनाव व झेलम इससे मिलती हैं। इसकी कुल लंबाई 2,900 किमी है और यह अरब सागर में गिरती है।",
+        "en": "The Indus rises near Mansarovar Lake (Tibet) and enters Ladakh (Gilgit Gorge), joined by Zanskar, Nubra, Shyok, Hunza, and later Sutlej, Beas, Ravi, Chenab, and Jhelum at Mithankot (Pakistan). It is 2,900 km long and drains into the Arabian Sea."
+      },
+      "pts": [
+        {
+          "hi": "उद्गम (मानसरोवर), लंबाई (2,900 किमी) व मुहाना (अरब सागर)।",
+          "en": "Origin (Mansarovar), length (2,900 km), and mouth (Arabian Sea)."
+        },
+        {
+          "hi": "प्रमुख सहायक नदियाँ (सतलुज, व्यास, रावी, चिनाव, झेलम)।",
+          "en": "Major tributaries (Sutlej, Beas, Ravi, Chenab, Jhelum)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-SHT-004",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "तिब्बत की अपेक्षा असम में ब्रह्मपुत्र नदी में सिल्ट और बाढ़ अधिक क्यों होती है?",
+        "en": "Why does the Brahmaputra carry more silt and cause severe floods in Assam compared to Tibet?"
+      },
+      "m": {
+        "hi": "तिब्बत एक शीत व शुष्क क्षेत्र है, इसलिए वहाँ ब्रह्मपुत्र (शांग-पो) में जल व सिल्ट नगण्य होती है। किन्तु अरुणाचल व असम के अधिक वर्षा वाले पर्वतीय क्षेत्र में अनेक सहायक नदियों के मिलने से जल व सिल्ट की मात्रा बहुत बढ़ जाती है, जिससे नदी गुंफित होकर तटबंध तोड़ती है और भारी बाढ़ लाती है।",
+        "en": "Tibet is cold and dry, so the Brahmaputra (Tsangpo) carries little water or silt there. In high-rainfall Arunachal and Assam, numerous tributaries add huge water and silt volumes, causing braided channels and devastating annual floods."
+      },
+      "pts": [
+        {
+          "hi": "तिब्बत शीत-शुष्क क्षेत्र → कम जल व सिल्ट।",
+          "en": "Tibet is cold & dry → minimal water and silt."
+        },
+        {
+          "hi": "असम में भारी वर्षा व सहायक नदियाँ → अधिक सिल्ट व बाढ़।",
+          "en": "Heavy rain & tributaries in Assam → heavy silt & floods."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "कोसी नदी को 'बिहार का शोक' क्यों कहा जाता है?",
+        "en": "Why is the Kosi River called the 'Sorrow of Bihar'?"
+      },
+      "m": {
+        "hi": "गोसाईंधाम से निकलकर नेपाल होते हुए बिहार के सुपौल में प्रवेश करने वाली कोसी नदी तीव्र मार्ग परिवर्तन, अत्यधिक अवसाद निक्षेप और भयंकर बाढ़ के लिए कुख्यात है। 1987, 2004, 2007 और 2008 में इसकी बाढ़ से बिहार में अपार जन-धन की क्षति हुई, इसलिए इसे 'बिहार का शोक' कहते हैं।",
+        "en": "Originating at Gosainthan and entering Supaul (Bihar), the Kosi is notorious for abrupt course shifts, heavy siltation, and devastating floods (1987, 2004, 2007, 2008) causing massive loss of life and property, hence called the 'Sorrow of Bihar'."
+      },
+      "pts": [
+        {
+          "hi": "तीव्र मार्ग परिवर्तन व अत्यधिक अवसाद निक्षेप।",
+          "en": "Frequent course shifts and heavy siltation."
+        },
+        {
+          "hi": "1987, 2004, 2007, 2008 की भयंकर बाढ़ व जन-धन की क्षति।",
+          "en": "Severe floods (1987, 2004, 2007, 2008) causing huge loss."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "गोदावरी नदी को 'दक्षिण की गंगा' या 'वृद्ध गंगा' क्यों कहा जाता है?",
+        "en": "Why is the Godavari called 'Dakshin Ganga' or 'Vridha Ganga'?"
+      },
+      "m": {
+        "hi": "नासिक (महाराष्ट्र) के निकट पश्चिमी घाट से निकलने वाली गोदावरी लगभग 1,450 किमी लंबी है और इसका 50% बेसिन महाराष्ट्र में है। अपने विशाल आकार, सबसे लंबी लंबाई और विस्तृत अपवाह तंत्र के कारण इसे दक्षिण भारत में 'दक्षिण की गंगा' या 'वृद्ध गंगा' कहते हैं।",
+        "en": "Originating near Nasik in the Western Ghats, the Godavari is ~1,450 km long (50% basin in Maharashtra). Owing to its vast size, longest length among Peninsular rivers, and wide drainage basin, it is called 'Dakshin Ganga' or 'Vridha Ganga'."
+      },
+      "pts": [
+        {
+          "hi": "उद्गम (नासिक) व लंबाई (1,450 किमी — प्रायद्वीपीय भारत की सबसे लंबी)।",
+          "en": "Origin (Nasik) and length (1,450 km — longest Peninsular river)."
+        },
+        {
+          "hi": "विशाल आकार व विस्तृत अपवाह बेसिन के कारण उपनाम।",
+          "en": "Title due to massive size and drainage basin."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-SHT-007",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "गोखुर झील (Oxbow Lake) कैसे बनती है? बिहार के दो उदाहरण दीजिए।",
+        "en": "How is an oxbow lake formed? Give two examples from Bihar."
+      },
+      "m": {
+        "hi": "मैदान में ढाल कम होने और अवसाद बढ़ने से नदियाँ विसर्पण करने लगती हैं। कालांतर में विसर्पित भाग मुख्यधारा से कटकर अलग हो जाता है और गाय के खुर के समान झील बन जाती है। उदाहरण: बेतिया का सरैयामान और बेगूसराय का कांवर झील।",
+        "en": "When river slope decreases and silt increases, rivers meander; eventually a meander loop gets cut off from the main channel, forming a hoof-shaped oxbow lake. Examples in Bihar: Saraiyaman (Bettiah) and Kanwar Lake (Begusarai)."
+      },
+      "pts": [
+        {
+          "hi": "नदी विसर्प के मुख्यधारा से कटकर अलग होने से निर्माण।",
+          "en": "Formed when a river meander is cut off from the main flow."
+        },
+        {
+          "hi": "उदाहरण: सरैयामान (बेतिया) व कांवर झील (बेगूसराय)।",
+          "en": "Examples: Saraiyaman (Bettiah) and Kanwar Lake (Begusarai)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-SHT-008",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "लैगून झील और क्रेटर झील में उदाहरण सहित अंतर स्पष्ट कीजिए।",
+        "en": "Distinguish between lagoon lakes and crater lakes with examples."
+      },
+      "m": {
+        "hi": "समुद्र तटीय क्षेत्रों में स्पिट व रोधिका द्वारा समुद्री जल के अलग हो जाने से बनी झील 'लैगून झील' कहलाती है (जैसे चिल्का, पुलीकट)। मृत ज्वालामुखी के क्रेटर में वर्षा जल भरने से बनी झील 'क्रेटर झील' कहलाती है (जैसे महाराष्ट्र की लोनार झील)।",
+        "en": "Lagoon lakes form along coasts when spits and bars separate seawater from the sea (e.g., Chilika, Pulicat). Crater lakes form when rainwater fills an extinct volcano's crater (e.g., Lonar Lake in Maharashtra)."
+      },
+      "pts": [
+        {
+          "hi": "लैगून: स्पिट/रोधिका से समुद्र से अलग (चिल्का, पुलीकट)।",
+          "en": "Lagoon: cut off from sea by spits/bars (Chilika, Pulicat)."
+        },
+        {
+          "hi": "क्रेटर: ज्वालामुखी क्रेटर में वर्षा जल (लोनार झील)।",
+          "en": "Crater: rainwater in volcanic crater (Lonar Lake)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "झीलें मानव जीवन और पर्यावरण के लिए क्यों उपयोगी हैं?",
+        "en": "Why are lakes useful for human life and the environment?"
+      },
+      "m": {
+        "hi": "झीलें नदियों के बहाव को संतुलित रखती हैं (बाढ़ रोकती हैं और सूखे में जल देती हैं), जल-विद्युत उत्पादन में सहायक हैं, आसपास की जलवायु को सम बनाती हैं, जलीय परितंत्र को सुदृढ़ करती हैं तथा पर्यटन को बढ़ावा देती हैं।",
+        "en": "Lakes regulate river flow (preventing floods and supplying water during droughts), aid hydroelectric generation, moderate local climate, sustain aquatic ecosystems, and boost tourism."
+      },
+      "pts": [
+        {
+          "hi": "बाढ़ नियंत्रण, सूखे में जलापूर्ति व जल-विद्युत उत्पादन।",
+          "en": "Flood control, drought water supply, and hydropower."
+        },
+        {
+          "hi": "जलवायु संतुलन, जलीय परितंत्र व पर्यटन।",
+          "en": "Climate moderation, aquatic ecosystem, and tourism."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "गंगा कार्य योजना और राष्ट्रीय नदी संरक्षण योजना पर संक्षिप्त टिप्पणी लिखिए।",
+        "en": "Write a short note on the Ganga Action Plan and National River Conservation Plan."
+      },
+      "m": {
+        "hi": "भारत सरकार ने गंगा की स्वच्छता हेतु 1985 में 'गंगा कार्य योजना' प्रारंभ की, जिसे 31 मार्च 2000 को बंद कर 'राष्ट्रीय नदी संरक्षण योजना' लागू की गई। इसके अंतर्गत 16 राज्यों की 27 प्रदूषित नदियों के किनारे 152 नगरों तथा पवई व ऊटी जैसी झीलों के संरक्षण कार्य चलाए जा रहे हैं।",
+        "en": "The Government of India launched the Ganga Action Plan in 1985 (closed 31 March 2000) and expanded it into the National River Conservation Plan covering 152 towns along 27 polluted rivers in 16 states, plus lake conservation (Powai, Ooty)."
+      },
+      "pts": [
+        {
+          "hi": "गंगा कार्य योजना: 1985 से 31 मार्च 2000।",
+          "en": "Ganga Action Plan: 1985 to 31 March 2000."
+        },
+        {
+          "hi": "राष्ट्रीय नदी संरक्षण योजना: 16 राज्य, 27 नदियाँ, 152 नगर।",
+          "en": "NRCP: 16 states, 27 rivers, 152 towns."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "गंगा नदी तंत्र के उद्गम, प्रवाह मार्ग, प्रमुख सहायक नदियों और महत्व का विस्तृत वर्णन कीजिए।",
+        "en": "Describe the origin, course, major tributaries, and significance of the Ganga River system."
+      },
+      "m": {
+        "hi": "गंगा भारत की सबसे बड़ी अपवाह द्रोणी वाली पवित्र नदी है। (1) उद्गम व मार्ग: इसकी मुख्य धारा 'भागीरथी' उत्तराखंड के गंगोत्री हिमानी के गोमुख से निकलती है और देवप्रयाग में अलकनंदा से मिलकर गंगा कहलाती है। हरिद्वार में यह मैदान में प्रवेश करती है और उत्तराखंड, उ.प्र., बिहार व प. बंगाल में 2,525 किमी बहती है। फरक्का पर इसकी एक वितरिका हुगली अलग होती है, जबकि मुख्यधारा बांग्लादेश में 'पद्मा' और ब्रह्मपुत्र से मिलकर 'मेघना' कहलाती हुई विश्व का सबसे बड़ा सुंदरवन डेल्टा बनाती है। (2) सहायक नदियाँ: हिमालय से यमुना (1,375 किमी), घाघरा, गंडक, कोसी तथा पठार से सोन इसमें मिलती हैं। (3) महत्व: इसकी उपजाऊ जलोढ़ मिट्टी (खादर व टाल) से सघन कृषि होती है और पटना जैसे बड़े नगर इसके प्राकृतिक तटबंध पर बसे हैं।",
+        "en": "The Ganga has India's largest drainage basin. (1) Origin & Course: Its headstream Bhagirathi rises at Gomukh (Gangotri glacier) and meets Alaknanda at Devprayag. Entering the plains at Haridwar, it flows 2,525 km across Uttarakhand, UP, Bihar, and West Bengal. At Farakka it splits into Hooghly, while the main branch enters Bangladesh as Padma, joins Brahmaputra as Meghna, and forms the Sundarban Delta. (2) Tributaries: Yamuna (1,375 km), Ghaghara, Gandak, Kosi from the Himalayas, and Son from the plateau. (3) Significance: Its fertile alluvium sustains dense farming and cities like Patna sit on its natural levee."
+      },
+      "pts": [
+        {
+          "hi": "उद्गम (गोमुख/गंगोत्री, देवप्रयाग संगम) व लंबाई (2,525 किमी)।",
+          "en": "Origin (Gomukh/Gangotri, Devprayag) and length (2,525 km)."
+        },
+        {
+          "hi": "फरक्का विभाजन (हुगली), बांग्लादेश में पद्मा/मेघना व सुंदरवन डेल्टा।",
+          "en": "Farakka split (Hooghly), Padma/Meghna in Bangladesh, Sundarban Delta."
+        },
+        {
+          "hi": "प्रमुख सहायक नदियाँ (यमुना, घाघरा, गंडक, कोसी, सोन)।",
+          "en": "Major tributaries (Yamuna, Ghaghara, Gandak, Kosi, Son)."
+        },
+        {
+          "hi": "कृषि, प्राकृतिक तटबंध (पटना) व आर्थिक महत्व।",
+          "en": "Agricultural, natural levee (Patna), and economic significance."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "प्रायद्वीपीय भारत की प्रमुख नदियों (पूर्व और पश्चिम की ओर बहने वाली) का वर्णन कीजिए।",
+        "en": "Describe the major Peninsular rivers of India (both east-flowing and west-flowing)."
+      },
+      "m": {
+        "hi": "प्रायद्वीपीय भारत की नदियाँ मुख्यतः मौसमी व वर्षा-आधारित हैं और दो दिशाओं में बहती हैं: (1) पश्चिम की ओर बहकर अरब सागर में गिरने वाली (ज्वारनदमुख बनाने वाली): (क) नर्मदा — अमरकंटक की मैकाल पहाड़ी से उद्गम, 1,312 किमी लंबी, भ्रंश घाटी में बहती है और भेड़ाघाट में धुआँधार प्रपात बनाती है। (ख) तापी — बैतूल (सतपुड़ा) से उद्गम, भ्रंश घाटी में बहती है। अन्य: साबरमती, माही, शरावती, पेरियार। (2) पूर्व की ओर बहकर बंगाल की खाड़ी में गिरने वाली (डेल्टा बनाने वाली): (क) गोदावरी — नासिक से उद्गम, 1,450 किमी, प्रायद्वीपीय भारत की सबसे लंबी ('दक्षिण की गंगा')। (ख) कृष्णा — महाबालेश्वर से, 1,290 किमी (तुंगभद्रा, भीमा सहायक)। (ग) महानदी — रायपुर के पास से, 890 किमी। (घ) कावेरी — ब्रह्मगिरि से, 760 किमी, इस पर शिव-समुद्रम प्रपात है।",
+        "en": "Peninsular rivers are largely seasonal and flow in two directions: (1) West-flowing into the Arabian Sea (forming estuaries): (a) Narmada — rises from Maikal hills near Amarkantak, 1,312 km, flows in a rift valley creating Dhuandhar Falls at Bhedaghat; (b) Tapi — rises in Betul (Satpura) in a rift valley. Others: Sabarmati, Mahi, Sharavati, Periyar. (2) East-flowing into the Bay of Bengal (forming deltas): (a) Godavari — Nasik, 1,450 km, longest Peninsular river ('Dakshin Ganga'); (b) Krishna — Mahabaleshwar, 1,290 km; (c) Mahanadi — near Raipur, 890 km; (d) Kaveri — Brahmagiri, 760 km, site of Shivasamudram Falls."
+      },
+      "pts": [
+        {
+          "hi": "पश्चिमगामी नदियाँ: नर्मदा (1,312 किमी, धुआँधार) व तापी (भ्रंश घाटी, ज्वारनदमुख)।",
+          "en": "West-flowing: Narmada (1,312 km, Dhuandhar) & Tapi (rift valley, estuaries)."
+        },
+        {
+          "hi": "गोदावरी (1,450 किमी, नासिक, दक्षिण की गंगा)।",
+          "en": "Godavari (1,450 km, Nasik, Dakshin Ganga)."
+        },
+        {
+          "hi": "कृष्णा (1,290 किमी) व महानदी (890 किमी)।",
+          "en": "Krishna (1,290 km) and Mahanadi (890 km)."
+        },
+        {
+          "hi": "कावेरी (760 किमी, ब्रह्मगिरि, शिव-समुद्रम जलप्रपात)।",
+          "en": "Kaveri (760 km, Brahmagiri, Shivasamudram Falls)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "निर्माण की दृष्टि से झीलों के विभिन्न प्रकारों का उदाहरण सहित वर्णन कीजिए।",
+        "en": "Describe the different types of lakes based on their origin, with examples."
+      },
+      "m": {
+        "hi": "निर्माण की दृष्टि से झीलें 7 प्रकार की होती हैं: (1) धँसान घाटी झील: धँसान घाटी में जल भरने से (विक्टोरिया, रुडोल्फ; भारत में तिलैया)। (2) गोखुर झील: नदी के विसर्प के मुख्यधारा से कटने से (बेतिया का सरैयामान, बेगूसराय का कांवर झील)। (3) क्रेटर झील: मृत ज्वालामुखी के क्रेटर में वर्षा जल से (महाराष्ट्र की लोनार झील, टिटिकाका)। (4) लैगून झील: समुद्र तट पर स्पिट व रोधिका से अलग समुद्री जल से (चिल्का, पुलीकट)। (5) अवरोधक झील: पहाड़ों में भू-स्खलन से नदी मार्ग रुकने पर। (6) हिमानी झील: हिमालय में हिमानी अपरदन से (नैनीताल, भीमताल, सातताल)। (7) भूगर्भीय व कृत्रिम झील: भूगर्भीय क्रिया से भारत की सबसे बड़ी मीठे पानी की वूलर झील (ज.-क.) तथा भाखड़ा-नांगल बाँध से गोविन्द सागर झील; राजस्थान में लवणीय सांभर झील।",
+        "en": "Based on origin, lakes are of 7 types: (1) Rift valley lakes (Victoria, Rudolf; Tilaiya in India). (2) Oxbow lakes from cut-off meanders (Saraiyaman in Bettiah, Kanwar Lake in Begusarai). (3) Crater lakes in volcanic craters (Lonar in Maharashtra, Titicaca). (4) Lagoon lakes cut off from sea by coastal bars (Chilika, Pulicat). (5) Barrier lakes caused by landslides blocking rivers. (6) Glacial lakes (Nainital, Bhimtal, Sattal). (7) Tectonic & artificial lakes — India's largest freshwater Wular Lake (J&K), saline Sambhar Lake (Rajasthan), and artificial Govind Sagar (Bhakra-Nangal)."
+      },
+      "pts": [
+        {
+          "hi": "धँसान घाटी व गोखुर झील (कांवर, सरैयामान)।",
+          "en": "Rift valley & oxbow lakes (Kanwar, Saraiyaman)."
+        },
+        {
+          "hi": "क्रेटर (लोनार) व लैगून झील (चिल्का, पुलीकट)।",
+          "en": "Crater (Lonar) & lagoon lakes (Chilika, Pulicat)."
+        },
+        {
+          "hi": "अवरोधक व हिमानी झील (नैनीताल, भीमताल)।",
+          "en": "Barrier & glacial lakes (Nainital, Bhimtal)."
+        },
+        {
+          "hi": "भूगर्भीय (वूलर), लवणीय (सांभर) व कृत्रिम (गोविन्द सागर) झील।",
+          "en": "Tectonic (Wular), saline (Sambhar) & artificial (Govind Sagar) lakes."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "नदी जल प्रदूषण के प्रमुख कारण क्या हैं? इसके संरक्षण के उपाय लिखिए।",
+        "en": "What are the main causes of river water pollution? Write measures for river conservation."
+      },
+      "m": {
+        "hi": "नदी जल प्रदूषण के प्रमुख कारण हैं: (1) बाढ़ व नगरीकरण से घरेलू मल-जल, ठोस व औद्योगिक कचरे का नदियों में बहाया जाना, (2) कृषि में प्रयुक्त रासायनिक उर्वरक, कीटनाशी व खरपतवारनाशी का वर्षा जल में घुलकर नदियों में जाना (जिससे अम्ल वर्षा भी होती है), (3) वनों की अंधाधुंध कटाई से मृदा अपरदन व नदियों में गाद बढ़ना, और (4) कपड़े धोना व मवेशियों की सफाई। संरक्षण के उपाय: (1) वनस्पति का विकास (33% वनाच्छादन लक्ष्य), (2) कृषि खेतों में मेड़ लगाकर रासायनिक बहाव रोकना, (3) गंगा कार्य योजना (1985) के बाद राष्ट्रीय नदी संरक्षण योजना के तहत 152 नगरों में जल शोधन संयंत्र, और (4) राष्ट्रीय जल-संग्रहण केन्द्र व अंतर-राज्यीय नदी जोड़ो नीति द्वारा बाढ़-सूखा व जल विवादों का समाधान।",
+        "en": "Main causes of river pollution: (1) untreated domestic sewage, solid waste, and industrial effluents dumped into rivers, (2) agricultural fertilizers, pesticides, and weedicides washing into rivers (also causing acid rain), (3) deforestation increasing soil erosion and siltation, and (4) washing clothes and bathing livestock. Conservation measures: (1) afforestation toward the 33% forest target, (2) field bunding to trap agrochemical runoff, (3) sewage treatment under the National River Conservation Plan (following Ganga Action Plan 1985) across 152 towns, and (4) National Water Storage Centres and inter-state river linking to manage floods, droughts, and water disputes."
+      },
+      "pts": [
+        {
+          "hi": "प्रदूषण के कारण: घरेलू मल-जल, औद्योगिक व रासायनिक कृषि कचरा।",
+          "en": "Causes: domestic sewage, industrial & agrochemical waste."
+        },
+        {
+          "hi": "वनों की कटाई से मृदा अपरदन व अवसादीकरण।",
+          "en": "Deforestation causing soil erosion and siltation."
+        },
+        {
+          "hi": "संरक्षण: 33% वनाच्छादन, खेतों में मेड़ व NRCP जल शोधन।",
+          "en": "Conservation: 33% forests, bunding, and NRCP treatment."
+        },
+        {
+          "hi": "राष्ट्रीय जल-संग्रहण केन्द्र व अंतर-राज्यीय जल प्रबंधन।",
+          "en": "National Water Storage Centres and inter-state management."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-11-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "मानव सभ्यता के विकास और भारत की अर्थव्यवस्था में नदियों तथा बहुउद्देश्यीय परियोजनाओं का महत्व बताइए।",
+        "en": "Explain the importance of rivers and multipurpose projects in human civilization and India's economy."
+      },
+      "m": {
+        "hi": "नदियों को प्राचीन काल से 'सभ्यता की जननी' कहा गया है — हड़प्पा-मोहनजोदड़ो (सिंधु), चीन (ह्वांग हो) और मिस्र (नील) की सभ्यताएँ नदी घाटियों में ही फली-फूलीं। भारत की अर्थव्यवस्था में नदियों का योगदान: (1) कृषि भूमि का 40% भाग नदियों की उपजाऊ जलोढ़ मिट्टी से ढँका है (उत्तर बिहार में कोसी, बागमती, गंडक प्रतिवर्ष जलोढ़ जमा करती हैं)। (2) बड़े नगरों का विकास, राष्ट्रीय जलमार्ग, पेयजल, मत्स्य पालन और दामोदर घाटी जैसे क्षेत्रों में कोयला व खनिज निक्षेप। (3) बहुउद्देश्यीय परियोजनाएँ: पंडित नेहरू ने इन्हें 'आधुनिक भारत का मंदिर' कहा — इनसे सिंचाई, बाढ़ नियंत्रण, जल-विद्युत व पर्यटन का विकास हुआ (जैसे सतलुज पर भाखड़ा-नांगल से 1,200 MW व 20 लाख हेक्टेयर सिंचाई, भागीरथी पर टिहरी से 2,400 MW और बिहार की सोन परियोजना)।",
+        "en": "Rivers have long been the 'cradle of civilization' — Harappa (Indus), China (Hwang Ho), and Egypt (Nile) flourished in river valleys. Economic role in India: (1) 40% of India's farmland is fertile river alluvium (Kosi, Bagmati, Gandak renew North Bihar's soil yearly). (2) Urban growth, national waterways, drinking water, fisheries, and mineral/coal deposits like the Damodar Valley. (3) Multipurpose projects — termed 'Temples of Modern India' by Pandit Nehru — provide irrigation, flood control, hydropower, and tourism (e.g., Bhakra-Nangal on Sutlej: 1,200 MW & 20 lakh ha irrigation; Tehri on Bhagirathi: 2,400 MW; Son project in Bihar)."
+      },
+      "pts": [
+        {
+          "hi": "नदियाँ 'सभ्यता की जननी' (सिंधु, नील, ह्वांग हो)।",
+          "en": "Rivers as 'cradle of civilization' (Indus, Nile, Hwang Ho)."
+        },
+        {
+          "hi": "40% कृषि भूमि जलोढ़ मिट्टी से; नगर, परिवहन व खनिज (दामोदर घाटी)।",
+          "en": "40% farmland alluvial; cities, waterways, and Damodar coal."
+        },
+        {
+          "hi": "पंडित नेहरू: 'आधुनिक भारत का मंदिर' — सिंचाई, बाढ़ नियंत्रण, विद्युत।",
+          "en": "Nehru's 'Temples of Modern India' — irrigation, flood control, power."
+        },
+        {
+          "hi": "प्रमुख उदाहरण: भाखड़ा-नांगल (1,200 MW), टिहरी (2,400 MW), सोन परियोजना।",
+          "en": "Key examples: Bhakra-Nangal (1,200 MW), Tehri (2,400 MW), Son project."
+        }
+      ]
+    }
+  ]
+}

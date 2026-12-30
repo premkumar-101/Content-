@@ -1,0 +1,2004 @@
+{
+  "schema": 1,
+  "id": "9-SST-25",
+  "cls": "9",
+  "sub": "sst",
+  "part": "civics",
+  "ch": "25",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-25-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दुनिया के लगभग कितने देशों में जनप्रतिनिधि चुनने के लिए चुनाव का सहारा लिया जाता है?",
+        "en": "Roughly how many countries in the world hold elections to choose representatives?"
+      },
+      "o": [
+        {
+          "hi": "25 से अधिक",
+          "en": "Over 25"
+        },
+        {
+          "hi": "50 से अधिक",
+          "en": "Over 50"
+        },
+        {
+          "hi": "100 से अधिक",
+          "en": "Over 100"
+        },
+        {
+          "hi": "केवल 15",
+          "en": "Only 15"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार दुनिया के लगभग 100 से अधिक देशों में चुनाव होते हैं।",
+        "en": "Per the textbook, over 100 countries hold elections to choose representatives."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन लोकतांत्रिक चुनाव की न्यूनतम शर्त नहीं है?",
+        "en": "Which of the following is NOT a minimum condition for democratic elections?"
+      },
+      "o": [
+        {
+          "hi": "हर किसी को समान मूल्य का वोट मिले",
+          "en": "Equal value vote for everyone"
+        },
+        {
+          "hi": "नियमित अंतराल पर चुनाव हों",
+          "en": "Elections at regular intervals"
+        },
+        {
+          "hi": "केवल एक ही दल को चुनाव लड़ने की अनुमति हो",
+          "en": "Only one party allowed to contest"
+        },
+        {
+          "hi": "चुनाव स्वतंत्र एवं निष्पक्ष हों",
+          "en": "Elections are free and fair"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "लोकतांत्रिक चुनाव में मतदाताओं के पास अनेक दलों व उम्मीदवारों का विकल्प होना अनिवार्य है।",
+        "en": "Democratic elections require multiple parties/candidates offering real choice."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "चुनावों में राजनीतिक प्रतिस्पर्धा से लोकतंत्र को मुख्य लाभ क्या होता है?",
+        "en": "What is the main benefit of political competition in elections for democracy?"
+      },
+      "o": [
+        {
+          "hi": "गाँव में बंटवारा बढ़ता है",
+          "en": "Increases village division"
+        },
+        {
+          "hi": "नेता व दल हारने के डर से जनता की सेवा करने को बाध्य होते हैं",
+          "en": "Fear of losing compels leaders/parties to serve people"
+        },
+        {
+          "hi": "चुनाव खर्च बढ़ता है",
+          "en": "Increases election cost"
+        },
+        {
+          "hi": "मतदान कम होता है",
+          "en": "Reduces voting"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नियमित चुनावी मुकाबले में जनता को खुश रखने और समस्याएँ सुलझाने वाले नेता ही जीत पाते हैं।",
+        "en": "Regular electoral competition rewards leaders who serve voters and penalizes those who fail."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में लोकसभा और विधानसभा के आम चुनाव कितने वर्षों के अंतराल पर होते हैं?",
+        "en": "After how many years are general elections held for Lok Sabha and Vidhan Sabha in India?"
+      },
+      "o": [
+        {
+          "hi": "3 वर्ष",
+          "en": "3 years"
+        },
+        {
+          "hi": "4 वर्ष",
+          "en": "4 years"
+        },
+        {
+          "hi": "5 वर्ष",
+          "en": "5 years"
+        },
+        {
+          "hi": "6 वर्ष",
+          "en": "6 years"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "प्रत्येक पाँच वर्ष बाद लोकसभा और विधानसभाएँ भंग हो जाती हैं और आम चुनाव होते हैं।",
+        "en": "Lok Sabha and Vidhan Sabhas complete a 5-year term followed by general elections."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किसी सदस्य की मृत्यु या इस्तीफे से खाली हुई एक सीट के लिए होने वाले चुनाव को क्या कहते हैं?",
+        "en": "What is an election held to fill one seat vacated by death or resignation called?"
+      },
+      "o": [
+        {
+          "hi": "आम चुनाव",
+          "en": "General election"
+        },
+        {
+          "hi": "उपचुनाव (By-election)",
+          "en": "By-election"
+        },
+        {
+          "hi": "मध्यावधि चुनाव",
+          "en": "Mid-term election"
+        },
+        {
+          "hi": "जनमत संग्रह",
+          "en": "Referendum"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "किसी एक क्षेत्र की खाली सीट को भरने के लिए होने वाला चुनाव उपचुनाव कहलाता है।",
+        "en": "An election for a single vacant constituency is called a By-election."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "यदि कोई सरकार अल्पमत के कारण 5 वर्ष से पहले भंग हो जाए, तो होने वाले चुनाव को क्या कहते हैं?",
+        "en": "What is an election called when a house is dissolved before completing 5 years?"
+      },
+      "o": [
+        {
+          "hi": "उपचुनाव",
+          "en": "By-election"
+        },
+        {
+          "hi": "मध्यावधि चुनाव (Mid-term election)",
+          "en": "Mid-term election"
+        },
+        {
+          "hi": "वार्ड चुनाव",
+          "en": "Ward election"
+        },
+        {
+          "hi": "स्थानीय चुनाव",
+          "en": "Local election"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कार्यकाल पूरा होने से पहले सदन भंग होने पर मध्यावधि चुनाव होता है।",
+        "en": "Premature dissolution before 5 years leads to a Mid-term election."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "लोकसभा चुनाव के लिए पूरे भारत को कितने निर्वाचन क्षेत्रों में बाँटा गया है?",
+        "en": "Into how many constituencies is India divided for Lok Sabha elections?"
+      },
+      "o": [
+        {
+          "hi": "243",
+          "en": "243"
+        },
+        {
+          "hi": "450",
+          "en": "450"
+        },
+        {
+          "hi": "543",
+          "en": "543"
+        },
+        {
+          "hi": "600",
+          "en": "600"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "लोकसभा के लिए देश को 543 निर्वाचन क्षेत्रों में बाँटा गया है।",
+        "en": "India is divided into 543 Lok Sabha constituencies."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "लोकसभा निर्वाचन क्षेत्र से चुने गए प्रतिनिधि को क्या कहते हैं?",
+        "en": "What is a representative elected from a Lok Sabha constituency called?"
+      },
+      "o": [
+        {
+          "hi": "विधायक (MLA)",
+          "en": "MLA"
+        },
+        {
+          "hi": "संसद सदस्य या सांसद (MP)",
+          "en": "Member of Parliament (MP)"
+        },
+        {
+          "hi": "वार्ड पार्षद",
+          "en": "Ward Councillor"
+        },
+        {
+          "hi": "मुखिया",
+          "en": "Mukhiya"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लोकसभा के चुने हुए प्रतिनिधि को संसद सदस्य या सांसद (MP) कहते हैं।",
+        "en": "An elected Lok Sabha representative is called a Member of Parliament (MP)."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिहार विधानसभा में कुल कितने निर्वाचन क्षेत्र (सीटें) हैं?",
+        "en": "How many constituencies (seats) are there in Bihar Vidhan Sabha?"
+      },
+      "o": [
+        {
+          "hi": "143",
+          "en": "143"
+        },
+        {
+          "hi": "200",
+          "en": "200"
+        },
+        {
+          "hi": "243",
+          "en": "243"
+        },
+        {
+          "hi": "300",
+          "en": "300"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "बिहार राज्य को विधानसभा चुनाव के लिए 243 निर्वाचन क्षेत्रों में बाँटा गया है।",
+        "en": "Bihar is divided into 243 Vidhan Sabha constituencies."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विधानसभा निर्वाचन क्षेत्र से चुने गए प्रतिनिधि को क्या कहा जाता है?",
+        "en": "What is an elected representative from a Vidhan Sabha constituency called?"
+      },
+      "o": [
+        {
+          "hi": "सांसद (MP)",
+          "en": "MP"
+        },
+        {
+          "hi": "विधायक (MLA)",
+          "en": "MLA"
+        },
+        {
+          "hi": "मेयर",
+          "en": "Mayor"
+        },
+        {
+          "hi": "राज्यपाल",
+          "en": "Governor"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "विधानसभा क्षेत्र से चुने गए प्रतिनिधि को विधायक (MLA) कहते हैं।",
+        "en": "An elected state assembly representative is called an MLA."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पंचायतों एवं नगरपालिकाओं के छोटे निर्वाचन क्षेत्रों को क्या कहा जाता है?",
+        "en": "What are the smaller electoral divisions of Panchayats and Municipalities called?"
+      },
+      "o": [
+        {
+          "hi": "मंडल",
+          "en": "Mandal"
+        },
+        {
+          "hi": "वार्ड (Ward)",
+          "en": "Ward"
+        },
+        {
+          "hi": "प्रखंड",
+          "en": "Block"
+        },
+        {
+          "hi": "जिला",
+          "en": "District"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इन्हें वार्ड कहा जाता है और प्रत्येक वार्ड से एक वार्ड पार्षद चुना जाता है।",
+        "en": "They are called Wards, each electing a Ward Councillor."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार लोकसभा में अनुसूचित जातियों (SC) के लिए कितनी सीटें आरक्षित हैं?",
+        "en": "According to the textbook, how many Lok Sabha seats are reserved for Scheduled Castes (SC)?"
+      },
+      "o": [
+        {
+          "hi": "37",
+          "en": "37"
+        },
+        {
+          "hi": "41",
+          "en": "41"
+        },
+        {
+          "hi": "79",
+          "en": "79"
+        },
+        {
+          "hi": "100",
+          "en": "100"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक (पृष्ठ 63) के अनुसार लोकसभा में 79 सीटें SC और 41 सीटें ST के लिए आरक्षित हैं।",
+        "en": "Per textbook (p. 63), 79 seats are reserved for SC and 41 for ST in Lok Sabha."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार लोकसभा में अनुसूचित जनजातियों (ST) के लिए कितनी सीटें आरक्षित हैं?",
+        "en": "According to the textbook, how many Lok Sabha seats are reserved for Scheduled Tribes (ST)?"
+      },
+      "o": [
+        {
+          "hi": "25",
+          "en": "25"
+        },
+        {
+          "hi": "37",
+          "en": "37"
+        },
+        {
+          "hi": "41",
+          "en": "41"
+        },
+        {
+          "hi": "79",
+          "en": "79"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक (पृष्ठ 63) में लोकसभा की 41 सीटें ST के लिए आरक्षित बताई गई हैं।",
+        "en": "Textbook (p. 63) states 41 Lok Sabha seats are reserved for ST."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार बिहार विधानसभा की कितनी सीटें अनुसूचित जातियों (SC) के लिए आरक्षित हैं?",
+        "en": "According to the textbook, how many Bihar Vidhan Sabha seats are reserved for SC?"
+      },
+      "o": [
+        {
+          "hi": "24",
+          "en": "24"
+        },
+        {
+          "hi": "37",
+          "en": "37"
+        },
+        {
+          "hi": "41",
+          "en": "41"
+        },
+        {
+          "hi": "50",
+          "en": "50"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बिहार विधानसभा की 37 सीटें अनुसूचित जातियों (SC) के लिए आरक्षित हैं।",
+        "en": "37 seats of Bihar Vidhan Sabha are reserved for Scheduled Castes."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पंचायतों, नगरपालिकाओं व नगर निगमों में महिलाओं के लिए आधी (50%) सीटें आरक्षित करने वाला भारत का पहला राज्य कौन है?",
+        "en": "Which is the first state in India to reserve 50% seats for women in Panchayats and urban local bodies?"
+      },
+      "o": [
+        {
+          "hi": "उत्तर प्रदेश",
+          "en": "Uttar Pradesh"
+        },
+        {
+          "hi": "बिहार",
+          "en": "Bihar"
+        },
+        {
+          "hi": "केरल",
+          "en": "Kerala"
+        },
+        {
+          "hi": "महाराष्ट्र",
+          "en": "Maharashtra"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बिहार देश का पहला राज्य है जिसने स्थानीय निकायों में महिलाओं को 50% आरक्षण दिया।",
+        "en": "Bihar is the first state in India to reserve half (50%) of local body seats for women."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मतदान की योग्यता रखने वाले नागरिकों की आधिकारिक सूची को क्या कहते हैं?",
+        "en": "What is the official list of citizens eligible to vote called?"
+      },
+      "o": [
+        {
+          "hi": "जनगणना सूची",
+          "en": "Census list"
+        },
+        {
+          "hi": "मतदाता सूची (Voters' List)",
+          "en": "Voters' List"
+        },
+        {
+          "hi": "नागरिक रजिस्टर",
+          "en": "Citizen register"
+        },
+        {
+          "hi": "राशन सूची",
+          "en": "Ration list"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इसे आधिकारिक रूप से मतदाता सूची और बोलचाल में 'वोटर लिस्ट' कहते हैं।",
+        "en": "Officially called Electoral Roll / Voters' List."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में वयस्क मताधिकार के लिए न्यूनतम आयु कितनी निर्धारित है?",
+        "en": "What is the minimum age for universal adult franchise in India?"
+      },
+      "o": [
+        {
+          "hi": "16 वर्ष",
+          "en": "16 years"
+        },
+        {
+          "hi": "18 वर्ष",
+          "en": "18 years"
+        },
+        {
+          "hi": "21 वर्ष",
+          "en": "21 years"
+        },
+        {
+          "hi": "25 वर्ष",
+          "en": "25 years"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "18 वर्ष और उससे ऊपर के सभी भारतीय नागरिकों को मतदान का अधिकार है।",
+        "en": "All Indian citizens aged 18 years and above have the right to vote."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किन्हें ठोस प्रमाण के आधार पर मताधिकार से वंचित किया जा सकता है?",
+        "en": "Who can be denied the right to vote on solid legal proof?"
+      },
+      "o": [
+        {
+          "hi": "निरक्षर नागरिकों को",
+          "en": "Illiterate citizens"
+        },
+        {
+          "hi": "गरीब लोगों को",
+          "en": "Poor people"
+        },
+        {
+          "hi": "कुछ अपराधियों एवं दिमागी असंतुलन वाले लोगों को",
+          "en": "Certain criminals and persons of unsound mind"
+        },
+        {
+          "hi": "महिलाओं को",
+          "en": "Women"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "संविधान के अनुसार केवल ठोस प्रमाण पर कुछ अपराधियों व दिमागी असंतुलन वाले लोगों को ही वंचित किया जा सकता है।",
+        "en": "Only certain criminals and persons of unsound mind can be denied voting rights on solid proof."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मतदाता सूची का पुनरीक्षण सरकार द्वारा कितने वर्ष पर कराया जाता है?",
+        "en": "How often is the voters' list revised by the government?"
+      },
+      "o": [
+        {
+          "hi": "हर 2 वर्ष",
+          "en": "Every 2 years"
+        },
+        {
+          "hi": "हर 5 वर्ष",
+          "en": "Every 5 years"
+        },
+        {
+          "hi": "हर 10 वर्ष",
+          "en": "Every 10 years"
+        },
+        {
+          "hi": "कभी नहीं",
+          "en": "Never"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "हर पाँच वर्ष में (चुनाव से पूर्व) मतदाता सूची का पुनरीक्षण किया जाता है।",
+        "en": "The voters' list is revised every five years before elections."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फोटो पहचान पत्र (EPIC) न होने पर निर्वाचन आयोग ने कितने अन्य पहचान पत्रों को मतदान हेतु वैध माना है?",
+        "en": "How many other ID proofs are accepted by the Election Commission if a voter lacks EPIC (per textbook)?"
+      },
+      "o": [
+        {
+          "hi": "5",
+          "en": "5"
+        },
+        {
+          "hi": "10",
+          "en": "10"
+        },
+        {
+          "hi": "14",
+          "en": "14"
+        },
+        {
+          "hi": "20",
+          "en": "20"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "राशन कार्ड, बिजली बिल, ड्राइविंग लाइसेंस सहित 14 अन्य प्रमाण वैध हैं।",
+        "en": "14 other proofs like ration card, electricity bill, and driving licence are valid."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में लोकसभा या विधानसभा चुनाव में उम्मीदवार बनने के लिए न्यूनतम आयु कितनी है?",
+        "en": "What is the minimum age to be a candidate in Lok Sabha or Vidhan Sabha elections in India?"
+      },
+      "o": [
+        {
+          "hi": "18 वर्ष",
+          "en": "18 years"
+        },
+        {
+          "hi": "21 वर्ष",
+          "en": "21 years"
+        },
+        {
+          "hi": "25 वर्ष",
+          "en": "25 years"
+        },
+        {
+          "hi": "30 वर्ष",
+          "en": "30 years"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "मतदाता के लिए 18 वर्ष जबकि उम्मीदवार बनने के लिए न्यूनतम 25 वर्ष आयु आवश्यक है।",
+        "en": "Minimum age is 18 for voters and 25 years for candidates."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राजनीतिक दल द्वारा किसी उम्मीदवार के मनोनयन को बोलचाल की भाषा में क्या कहते हैं?",
+        "en": "What is a political party's nomination of a candidate popularly called?"
+      },
+      "o": [
+        {
+          "hi": "पास",
+          "en": "Pass"
+        },
+        {
+          "hi": "टिकट",
+          "en": "Ticket"
+        },
+        {
+          "hi": "परमिट",
+          "en": "Permit"
+        },
+        {
+          "hi": "लाइसेंस",
+          "en": "Licence"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दल के मनोनयन, चुनाव चिह्न व समर्थन को 'टिकट' कहते हैं।",
+        "en": "Party nomination and symbol support is popularly called a 'Ticket'."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किसके निर्देश पर प्रत्येक उम्मीदवार को अपराध, संपत्ति और शिक्षा की घोषणा करनी अनिवार्य हुई?",
+        "en": "On whose directive did legal declaration of criminal cases, assets, and education become mandatory?"
+      },
+      "o": [
+        {
+          "hi": "प्रधानमंत्री",
+          "en": "Prime Minister"
+        },
+        {
+          "hi": "सर्वोच्च न्यायालय",
+          "en": "Supreme Court"
+        },
+        {
+          "hi": "राज्यपाल",
+          "en": "Governor"
+        },
+        {
+          "hi": "वित्त आयोग",
+          "en": "Finance Commission"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सर्वोच्च न्यायालय के निर्देश पर यह घोषणा प्रणाली लागू की गई।",
+        "en": "This mandatory declaration system was introduced on Supreme Court's directive."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में जनप्रतिनिधियों के लिए शैक्षिक योग्यता अनिवार्य क्यों नहीं की गई है?",
+        "en": "Why is educational qualification not made mandatory for elected representatives in India?"
+      },
+      "o": [
+        {
+          "hi": "क्योंकि कोई स्कूल नहीं है",
+          "en": "Because there are no schools"
+        },
+        {
+          "hi": "क्योंकि लगभग आधी आबादी निरक्षर होने से बहुसंख्यक लोग मौलिक अधिकार से वंचित हो जाएँगे",
+          "en": "Because nearly half the population being illiterate would deprive the majority of their right"
+        },
+        {
+          "hi": "क्योंकि संविधान में शिक्षा का उल्लेख नहीं",
+          "en": "Because education is not in Constitution"
+        },
+        {
+          "hi": "क्योंकि केवल डॉक्टर चुनाव लड़ते हैं",
+          "en": "Because only doctors contest"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार अनिवार्य शैक्षिक योग्यता से देश के बहुसंख्यक नागरिक चुनाव लड़ने के अधिकार से वंचित हो जाएँगे।",
+        "en": "Making educational degrees mandatory would bar a large majority of citizens from contesting."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में चुनाव प्रचार के लिए उम्मीदवारों की अंतिम सूची से मतदान तक कितना समय दिया जाता है?",
+        "en": "How much time is usually given for election campaigning between final candidate list and polling?"
+      },
+      "o": [
+        {
+          "hi": "दो दिन",
+          "en": "Two days"
+        },
+        {
+          "hi": "एक सप्ताह",
+          "en": "One week"
+        },
+        {
+          "hi": "दो सप्ताह",
+          "en": "Two weeks"
+        },
+        {
+          "hi": "दो महीने",
+          "en": "Two months"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "आमतौर पर दो सप्ताह (14 दिन) का समय चुनाव प्रचार के लिए दिया जाता है।",
+        "en": "Usually a two-week period is given for election campaigning."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1971 के लोकसभा चुनाव में कांग्रेस पार्टी ने कौन-सा प्रसिद्ध नारा दिया था?",
+        "en": "Which famous slogan did the Congress Party give in the 1971 Lok Sabha election?"
+      },
+      "o": [
+        {
+          "hi": "लोकतंत्र बचाओ",
+          "en": "Save Democracy"
+        },
+        {
+          "hi": "गरीबी हटाओ",
+          "en": "Garibi Hatao"
+        },
+        {
+          "hi": "जमीन जोतने वाले के हक का",
+          "en": "Land to the Tiller"
+        },
+        {
+          "hi": "झारखंड बनाओ",
+          "en": "Create Jharkhand"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1971 में कांग्रेस पार्टी ने 'गरीबी हटाओ' का नारा दिया था।",
+        "en": "Congress gave the 'Garibi Hatao' slogan in 1971."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1977 के चुनाव में जनता पार्टी ने देशभर में कौन-सा नारा दिया था?",
+        "en": "Which slogan did the Janata Party give nationwide in the 1977 election?"
+      },
+      "o": [
+        {
+          "hi": "गरीबी हटाओ",
+          "en": "Garibi Hatao"
+        },
+        {
+          "hi": "लोकतंत्र बचाओ",
+          "en": "Save Democracy"
+        },
+        {
+          "hi": "तेलगू स्वाभिमान",
+          "en": "Telugu Self-Respect"
+        },
+        {
+          "hi": "जय किसान",
+          "en": "Jai Kisan"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आपातकाल के बाद 1977 में जनता पार्टी ने 'लोकतंत्र बचाओ' का नारा दिया।",
+        "en": "In 1977, Janata Party gave the slogan 'Save Democracy'."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'जमीन जोतने वाले के हक का' नारा किस राज्य के विधानसभा चुनाव में दिया गया था?",
+        "en": "In which state's Assembly election was the slogan 'Land to the Tiller' used?"
+      },
+      "o": [
+        {
+          "hi": "बिहार",
+          "en": "Bihar"
+        },
+        {
+          "hi": "पश्चिम बंगाल",
+          "en": "West Bengal"
+        },
+        {
+          "hi": "आंध्र प्रदेश",
+          "en": "Andhra Pradesh"
+        },
+        {
+          "hi": "पंजाब",
+          "en": "Punjab"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पश्चिम बंगाल विधानसभा चुनाव में यह नारा दिया गया था।",
+        "en": "It was used in the West Bengal Assembly elections."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'तेलगू स्वाभिमान' का नारा किस राज्य के चुनाव में दिया गया था?",
+        "en": "In which state's election was the slogan 'Telugu Self-Respect' given?"
+      },
+      "o": [
+        {
+          "hi": "तमिलनाडु",
+          "en": "Tamil Nadu"
+        },
+        {
+          "hi": "कर्नाटक",
+          "en": "Karnataka"
+        },
+        {
+          "hi": "आंध्र प्रदेश",
+          "en": "Andhra Pradesh"
+        },
+        {
+          "hi": "केरल",
+          "en": "Kerala"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "आंध्र प्रदेश के चुनाव में 'तेलगू स्वाभिमान' का नारा दिया गया था।",
+        "en": "The slogan 'Telugu Self-Respect' was given in Andhra Pradesh."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-030",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वर्ष 2000 में कौन-सा प्रसिद्ध क्षेत्रीय नारा दिया गया था (पाठ्यपुस्तक अनुसार)?",
+        "en": "Which regional slogan was given in 2000 (as per textbook)?"
+      },
+      "o": [
+        {
+          "hi": "बिहार बचाओ",
+          "en": "Save Bihar"
+        },
+        {
+          "hi": "झारखंड बनाओ",
+          "en": "Create Jharkhand"
+        },
+        {
+          "hi": "गंगा बचाओ",
+          "en": "Save Ganga"
+        },
+        {
+          "hi": "उत्तराखंड बनाओ",
+          "en": "Create Uttarakhand"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक (पृष्ठ 68) में वर्ष 2000 के 'झारखंड बनाओ' नारे का उल्लेख है।",
+        "en": "Textbook (p. 68) mentions the 2000 'Create Jharkhand' slogan."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-031",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार लोकसभा चुनाव में एक निर्वाचन क्षेत्र में उम्मीदवार अधिकतम कितना खर्च कर सकता है?",
+        "en": "According to the textbook, what is the maximum spending limit for a Lok Sabha constituency?"
+      },
+      "o": [
+        {
+          "hi": "10 लाख रुपये",
+          "en": "₹10 lakh"
+        },
+        {
+          "hi": "15 लाख रुपये",
+          "en": "₹15 lakh"
+        },
+        {
+          "hi": "25 लाख रुपये",
+          "en": "₹25 lakh"
+        },
+        {
+          "hi": "50 लाख रुपये",
+          "en": "₹50 lakh"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक (पृष्ठ 69) के अनुसार लोकसभा में ₹25 लाख और विधानसभा में ₹10 लाख की सीमा है।",
+        "en": "Per textbook (p. 69), limits are ₹25 lakh for Lok Sabha and ₹10 lakh for Assembly."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार विधानसभा चुनाव में खर्च की अधिकतम सीमा कितनी है?",
+        "en": "According to the textbook, what is the maximum spending limit for a Vidhan Sabha election?"
+      },
+      "o": [
+        {
+          "hi": "5 लाख रुपये",
+          "en": "₹5 lakh"
+        },
+        {
+          "hi": "10 लाख रुपये",
+          "en": "₹10 lakh"
+        },
+        {
+          "hi": "25 लाख रुपये",
+          "en": "₹25 lakh"
+        },
+        {
+          "hi": "40 लाख रुपये",
+          "en": "₹40 lakh"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "विधानसभा चुनाव में अधिकतम खर्च सीमा 10 लाख रुपये (पाठ्यपुस्तक पृष्ठ 69) है।",
+        "en": "The spending limit for Vidhan Sabha is ₹10 lakh (textbook p. 69)."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा कार्य 'आदर्श आचार संहिता' (Model Code of Conduct) के विरुद्ध है?",
+        "en": "Which of the following violates the Model Code of Conduct?"
+      },
+      "o": [
+        {
+          "hi": "घर-घर जाकर वोट माँगना",
+          "en": "Door-to-door campaigning"
+        },
+        {
+          "hi": "प्रचार के लिए धर्मस्थल या सरकारी वाहन का उपयोग करना",
+          "en": "Using places of worship or govt vehicles for campaigning"
+        },
+        {
+          "hi": "घोषणा-पत्र जारी करना",
+          "en": "Releasing a manifesto"
+        },
+        {
+          "hi": "सार्वजनिक सभा करना",
+          "en": "Holding public rallies"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आचार संहिता के अनुसार धर्मस्थल, सरकारी वाहन-विमान-कर्मियों का उपयोग और अधिसूचना बाद शिलान्यास वर्जित है।",
+        "en": "Using places of worship, govt vehicles/staff, or new schemes after notification violates the Code."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-034",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मतदान केंद्र पर चुनाव संपन्न कराने वाले प्रमुख अधिकारी को क्या कहा जाता है?",
+        "en": "Who is the main official in charge of conducting voting at a polling station?"
+      },
+      "o": [
+        {
+          "hi": "जिलाधिकारी",
+          "en": "District Magistrate"
+        },
+        {
+          "hi": "पीठासीन पदाधिकारी (Presiding Officer)",
+          "en": "Presiding Officer"
+        },
+        {
+          "hi": "थानाध्यक्ष",
+          "en": "SHO"
+        },
+        {
+          "hi": "राज्यपाल",
+          "en": "Governor"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मतदान केंद्र पर एक पीठासीन पदाधिकारी व अन्य मतदान पदाधिकारी नियुक्त होते हैं।",
+        "en": "A Presiding Officer and polling officials manage each polling station."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मतदान के समय मतदाता की उंगली पर अमिट स्याही क्यों लगाई जाती है?",
+        "en": "Why is indelible ink put on a voter's finger during polling?"
+      },
+      "o": [
+        {
+          "hi": "सुंदरता के लिए",
+          "en": "For decoration"
+        },
+        {
+          "hi": "ताकि वह व्यक्ति दोबारा वोट न दे सके",
+          "en": "So the person cannot vote again"
+        },
+        {
+          "hi": "उम्र जानने के लिए",
+          "en": "To check age"
+        },
+        {
+          "hi": "पार्टी पहचानने के लिए",
+          "en": "To identify party"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अमिट स्याही से फर्जी और दोबारा मतदान को रोका जाता है।",
+        "en": "Indelible ink prevents double or bogus voting."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आजकल मतपत्र (Ballot Paper) के स्थान पर मतदान के लिए किसका प्रयोग किया जाता है?",
+        "en": "What is used today for voting instead of paper ballots?"
+      },
+      "o": [
+        {
+          "hi": "टाइपराइटर",
+          "en": "Typewriter"
+        },
+        {
+          "hi": "इलेक्ट्रॉनिक वोटिंग मशीन (EVM)",
+          "en": "Electronic Voting Machine (EVM)"
+        },
+        {
+          "hi": "कैलकुलेटर",
+          "en": "Calculator"
+        },
+        {
+          "hi": "टेलीग्राफ",
+          "en": "Telegraph"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ईवीएम (EVM) पर उम्मीदवार का नाम व चुनाव चिह्न होता है और बटन दबाकर वोट दिया जाता है।",
+        "en": "EVMs display candidate names and symbols, allowing voters to press a button."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-037",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मतगणना (Counting of votes) की निष्पक्षता बनाए रखने के लिए वहाँ कौन मौजूद रहते हैं?",
+        "en": "Who remains present during vote counting to ensure fairness?"
+      },
+      "o": [
+        {
+          "hi": "केवल सत्तारूढ़ दल के मंत्री",
+          "en": "Only ruling party ministers"
+        },
+        {
+          "hi": "सभी दलों के एजेंट",
+          "en": "Agents of all candidates/parties"
+        },
+        {
+          "hi": "विदेशी राजदूत",
+          "en": "Foreign ambassadors"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "No one"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मतगणना के समय सभी दलों के एजेंट मौजूद रहते हैं।",
+        "en": "Agents of all candidates remain present to ensure fair counting."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-038",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में चुनाव की निष्पक्षता की जाँच और संचालन के लिए कौन-सी स्वतंत्र संस्था है?",
+        "en": "Which independent body conducts and supervises fair elections in India?"
+      },
+      "o": [
+        {
+          "hi": "वित्त आयोग",
+          "en": "Finance Commission"
+        },
+        {
+          "hi": "भारत निर्वाचन आयोग",
+          "en": "Election Commission of India"
+        },
+        {
+          "hi": "योजना आयोग",
+          "en": "Planning Commission"
+        },
+        {
+          "hi": "नीति आयोग",
+          "en": "NITI Aayog"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारतीय संविधान ने स्वतंत्र 'भारत निर्वाचन आयोग' का गठन किया है।",
+        "en": "The Constitution established an independent Election Commission of India."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत के मुख्य चुनाव आयुक्त (CEC) की नियुक्ति कौन करता है?",
+        "en": "Who appoints the Chief Election Commissioner (CEC) of India?"
+      },
+      "o": [
+        {
+          "hi": "प्रधानमंत्री",
+          "en": "Prime Minister"
+        },
+        {
+          "hi": "भारत के राष्ट्रपति",
+          "en": "President of India"
+        },
+        {
+          "hi": "लोकसभा अध्यक्ष",
+          "en": "Lok Sabha Speaker"
+        },
+        {
+          "hi": "मुख्य न्यायाधीश",
+          "en": "Chief Justice"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मुख्य चुनाव आयुक्त की नियुक्ति राष्ट्रपति करते हैं, पर वे राष्ट्रपति या सरकार के प्रति जवाबदेह नहीं होते।",
+        "en": "The President appoints the CEC, who is not answerable to the President or government afterward."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-040",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "चुनाव के दौरान तैनात सभी सरकारी अधिकारी किसके अधीन कार्य करते हैं?",
+        "en": "Under whose control do all government officers on election duty work?"
+      },
+      "o": [
+        {
+          "hi": "मुख्यमंत्री के",
+          "en": "Chief Minister"
+        },
+        {
+          "hi": "निर्वाचन आयोग के",
+          "en": "Election Commission"
+        },
+        {
+          "hi": "सत्तारूढ़ दल के",
+          "en": "Ruling party"
+        },
+        {
+          "hi": "पुलिस अधीक्षक के",
+          "en": "SP"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "चुनाव में तैनात सभी अधिकारी सरकार के नहीं, बल्कि निर्वाचन आयोग के अधीन कार्य करते हैं।",
+        "en": "Officers on election duty work under the Election Commission, not the government."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस राज्य के सन् 2005 के आम चुनावों में निर्वाचन आयोग की सक्रिय भूमिका का उल्लेख पाठ में है?",
+        "en": "In which state's 2005 elections does the textbook highlight the Election Commission's active role?"
+      },
+      "o": [
+        {
+          "hi": "बिहार",
+          "en": "Bihar"
+        },
+        {
+          "hi": "पंजाब",
+          "en": "Punjab"
+        },
+        {
+          "hi": "गुजरात",
+          "en": "Gujarat"
+        },
+        {
+          "hi": "असम",
+          "en": "Assam"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "बिहार के सन् 2005 के आम चुनावों में चुनाव आयोग काफी सक्रिय था।",
+        "en": "The Election Commission played a very active role in Bihar's 2005 elections."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "यदि किसी मतदान केंद्र पर मतदान ठीक से न होने का पुख्ता प्रमाण मिले, तो चुनाव आयोग क्या कराता है?",
+        "en": "What does the Election Commission order if malpractice at a polling booth is proven?"
+      },
+      "o": [
+        {
+          "hi": "चुनाव रद्द कर 5 साल टाल देता है",
+          "en": "Cancels election for 5 years"
+        },
+        {
+          "hi": "पुनर्मतदान (री-पोलिंग)",
+          "en": "Re-polling"
+        },
+        {
+          "hi": "उम्मीदवार को विजेता घोषित करता है",
+          "en": "Declares winner"
+        },
+        {
+          "hi": "वोटिंग मशीन जला देता है",
+          "en": "Burns EVMs"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पुख्ता प्रमाण मिलने पर चुनाव आयोग पुनर्मतदान (री-पोलिंग) का आदेश देता है।",
+        "en": "On solid proof of malpractice, the EC orders Re-polling."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "चुनाव में लोगों की भागीदारी का प्रमुख पैमाना क्या होता है?",
+        "en": "What is the primary measure of people's participation in elections?"
+      },
+      "o": [
+        {
+          "hi": "रैलियों की संख्या",
+          "en": "Number of rallies"
+        },
+        {
+          "hi": "मतदान करने वालों के आँकड़े (मतदान प्रतिशत)",
+          "en": "Voter turnout figures"
+        },
+        {
+          "hi": "पोस्टरों की संख्या",
+          "en": "Number of posters"
+        },
+        {
+          "hi": "पार्टियों की संख्या",
+          "en": "Number of parties"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मतदान करने वालों का प्रतिशत (Turnout) जनभागीदारी का वास्तविक पैमाना है।",
+        "en": "Voter turnout percentage measures actual public participation."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-044",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पिछले 50 वर्षों में यूरोप-उत्तरी अमेरिका की तुलना में भारत में मतदान प्रतिशत कैसा रहा है?",
+        "en": "Compared to Europe and North America over the last 50 years, how has India's voter turnout behaved?"
+      },
+      "o": [
+        {
+          "hi": "लगातार गिरा है",
+          "en": "Steadily declined"
+        },
+        {
+          "hi": "या तो स्थिर रहा है या ऊपर गया है",
+          "en": "Stayed stable or gone up"
+        },
+        {
+          "hi": "शून्य हो गया है",
+          "en": "Dropped to zero"
+        },
+        {
+          "hi": "आधा रह गया है",
+          "en": "Halved"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जहाँ यूरोप-अमेरिका में मतदान गिरा, वहीं भारत में यह स्थिर रहा या बढ़ा है।",
+        "en": "While turnout fell in Europe/North America, in India it stayed stable or increased."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-045",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में किन वर्गों के लोग अमीर और बड़े लोगों की तुलना में अधिक मतदान करते हैं?",
+        "en": "Which groups vote in larger proportion than the rich and privileged in India?"
+      },
+      "o": [
+        {
+          "hi": "गरीब, निरक्षर और कमजोर वर्ग के लोग",
+          "en": "Poor, illiterate, and underprivileged people"
+        },
+        {
+          "hi": "केवल विदेशी नागरिक",
+          "en": "Only foreigners"
+        },
+        {
+          "hi": "केवल उद्योगपति",
+          "en": "Only industrialists"
+        },
+        {
+          "hi": "केवल सरकारी अफसर",
+          "en": "Only govt officers"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भारत में गरीब, निरक्षर व कमजोर वर्ग अधिक मतदान करते हैं, जो अमेरिका की स्थिति के ठीक विपरीत है।",
+        "en": "In India, poor, illiterate, and weaker sections vote more—opposite to the USA."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-046",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाठ्यपुस्तक में किस वर्ष के 'राष्ट्रीय चुनाव अध्ययन' का उल्लेख है जिसमें मतदाताओं से पूछा गया कि उनके वोट से कितना फर्क पड़ता है?",
+        "en": "Which year's 'National Election Study' is cited in the textbook asking voters if their vote makes a difference?"
+      },
+      "o": [
+        {
+          "hi": "1999",
+          "en": "1999"
+        },
+        {
+          "hi": "2004",
+          "en": "2004"
+        },
+        {
+          "hi": "2009",
+          "en": "2009"
+        },
+        {
+          "hi": "2014",
+          "en": "2014"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "राष्ट्रीय चुनाव अध्ययन 2004 के निष्कर्षों का उल्लेख पृष्ठ 74 पर है।",
+        "en": "The National Election Study 2004 is cited on textbook page 74."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत के चुनाव स्वतंत्र और निष्पक्ष होने का आखिरी व सबसे मजबूत पैमाना क्या है?",
+        "en": "What is the final and strongest test of free and fair elections in India?"
+      },
+      "o": [
+        {
+          "hi": "सत्तारूढ़ दल का हर बार जीतना",
+          "en": "Ruling party winning every time"
+        },
+        {
+          "hi": "चुनावी नतीजे—सत्ताधारी दल व मौजूदा सांसद-विधायक अक्सर हारते भी हैं",
+          "en": "Election outcomes—ruling parties and sitting MPs/MLAs routinely lose"
+        },
+        {
+          "hi": "केवल एक दल का होना",
+          "en": "Having only one party"
+        },
+        {
+          "hi": "विदेशी पर्यवेक्षक",
+          "en": "Foreign observers"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत में सत्ता में रही सरकारें व निवर्तमान सांसद-विधायक अक्सर हारते हैं और नतीजे स्वीकार करना संवैधानिक बाध्यता है।",
+        "en": "Sitting governments and MPs/MLAs routinely lose in India, and outcomes are accepted constitutionally."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-048",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विभिन्न राजनीतिक दलों में अपने रिश्तेदारों को ही टिकट देने की प्रवृत्ति क्या कहलाती है?",
+        "en": "What is the tendency of political parties to give tickets to their own relatives called?"
+      },
+      "o": [
+        {
+          "hi": "लोकतंत्र",
+          "en": "Democracy"
+        },
+        {
+          "hi": "परिवारवाद (Dynastic politics)",
+          "en": "Dynastic politics / Familyism"
+        },
+        {
+          "hi": "समाजवाद",
+          "en": "Socialism"
+        },
+        {
+          "hi": "संघवाद",
+          "en": "Federalism"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पार्टियों में परिवारवाद हावी होना स्वतंत्र व निष्पक्ष चुनाव की एक प्रमुख चुनौती है।",
+        "en": "Dominance of familyism/dynastic politics in ticket distribution is a major electoral challenge."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-049",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बड़ी पार्टियों की तुलना में किन लोगों को चुनाव में अधिक कठिनाइयाँ उठानी पड़ती हैं?",
+        "en": "Who faces greater disadvantages in elections compared to big political parties?"
+      },
+      "o": [
+        {
+          "hi": "छोटे दलों और निर्दलीय उम्मीदवारों को",
+          "en": "Small parties and independent candidates"
+        },
+        {
+          "hi": "केवल मंत्रियों को",
+          "en": "Only ministers"
+        },
+        {
+          "hi": "केवल चुनाव आयोग को",
+          "en": "Only Election Commission"
+        },
+        {
+          "hi": "केवल राज्यपाल को",
+          "en": "Only Governors"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "संसाधनों की कमी से छोटे दलों व निर्दलीय उम्मीदवारों को कई परेशानियाँ उठानी पड़ती हैं।",
+        "en": "Small parties and independent candidates suffer huge disadvantages compared to major parties."
+      }
+    },
+    {
+      "id": "B9-SST-25-MCQ-050",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निर्वाचन क्षेत्र के परिसीमन (सीमा निर्धारण) के दो मुख्य आधार क्या होते हैं?",
+        "en": "What are the two main bases for delimitation of constituencies?"
+      },
+      "o": [
+        {
+          "hi": "धर्म और जाति",
+          "en": "Religion and caste"
+        },
+        {
+          "hi": "जनसंख्या एवं क्षेत्रफल",
+          "en": "Population and area"
+        },
+        {
+          "hi": "आय और शिक्षा",
+          "en": "Income and education"
+        },
+        {
+          "hi": "भाषा और जलवायु",
+          "en": "Language and climate"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "निर्वाचन क्षेत्र के परिसीमन में जनसंख्या एवं क्षेत्रफल को आधार बनाया जाता है (पृष्ठ 62)।",
+        "en": "Population and geographical area form the basis of constituency delimitation (p. 62)."
+      }
+    },
+    {
+      "id": "B9-SST-25-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "लोकतांत्रिक चुनाव के लिए किन्हीं दो न्यूनतम शर्तों को लिखिए।",
+        "en": "Write any two minimum conditions for a democratic election."
+      },
+      "m": {
+        "hi": "1. हर किसी को मत देने का अधिकार हो और हर मत का समान मूल्य हो।\n2. चुनाव नियमित अंतराल पर स्वतंत्र एवं निष्पक्ष ढंग से हों तथा मतदाताओं के पास दलों व उम्मीदवारों का वास्तविक विकल्प हो।",
+        "en": "1. Everyone should have the right to vote and every vote must have equal value.\n2. Elections must be held regularly in a free and fair manner with real choice among parties and candidates."
+      },
+      "pts": [
+        {
+          "hi": "समान मताधिकार व समान मूल्य (1 अंक)",
+          "en": "Equal voting right & equal value (1 mark)"
+        },
+        {
+          "hi": "नियमित, स्वतंत्र-निष्पक्ष चुनाव व वास्तविक विकल्प (1 अंक)",
+          "en": "Regular, free-fair elections & real choice (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "आम चुनाव, उपचुनाव और मध्यावधि चुनाव में अंतर स्पष्ट कीजिए।",
+        "en": "Distinguish between General Election, By-election, and Mid-term Election."
+      },
+      "m": {
+        "hi": "प्रत्येक 5 वर्ष बाद सभी निर्वाचन क्षेत्रों में होने वाला चुनाव 'आम चुनाव' कहलाता है। किसी सदस्य की मृत्यु या इस्तीफे से खाली हुई एक सीट का चुनाव 'उपचुनाव' तथा 5 वर्ष से पहले सदन भंग होने पर होने वाला चुनाव 'मध्यावधि चुनाव' कहलाता है।",
+        "en": "Elections held across all constituencies every 5 years are General Elections. An election for one seat vacated by death/resignation is a By-election, while elections after premature dissolution before 5 years are Mid-term Elections."
+      },
+      "pts": [
+        {
+          "hi": "आम चुनाव व उपचुनाव की परिभाषा (1 अंक)",
+          "en": "Definition of General & By-election (1 mark)"
+        },
+        {
+          "hi": "मध्यावधि चुनाव की परिभाषा (1 अंक)",
+          "en": "Definition of Mid-term election (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "आरक्षित निर्वाचन क्षेत्र की व्यवस्था क्यों की गई है? बिहार में महिला आरक्षण का उल्लेख कीजिए।",
+        "en": "Why were reserved constituencies created? Mention women's reservation in Bihar."
+      },
+      "m": {
+        "hi": "संसाधन, शिक्षा और संपर्क की कमी के कारण कमजोर वर्ग (SC/ST) खुले मुकाबले में संसद व विधानसभा तक नहीं पहुँच पाते; इसलिए आरक्षित क्षेत्र बनाए गए (लोकसभा में 79 SC, 41 ST; बिहार विधानसभा में 37 SC)। बिहार पंचायतों व नगर निकायों में महिलाओं को 50% (आधी) सीटें आरक्षित करने वाला भारत का पहला राज्य है।",
+        "en": "Weaker sections (SC/ST) might lack resources and education to win open contests, so reserved seats were created (79 SC, 41 ST in Lok Sabha; 37 SC in Bihar Assembly). Bihar is India's first state to reserve 50% seats for women in Panchayats and urban local bodies."
+      },
+      "pts": [
+        {
+          "hi": "कमजोर वर्गों के प्रतिनिधित्व हेतु आरक्षण का उद्देश्य (1 अंक)",
+          "en": "Purpose of reservation for weaker sections (1 mark)"
+        },
+        {
+          "hi": "बिहार में महिलाओं को 50% स्थानीय निकाय आरक्षण (1 अंक)",
+          "en": "50% reservation for women in Bihar local bodies (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मतदाता सूची (वोटर लिस्ट) और फोटो पहचान पत्र (EPIC) का क्या महत्व है?",
+        "en": "What is the importance of Voters' List and Election Photo Identity Card (EPIC)?"
+      },
+      "m": {
+        "hi": "मतदाता सूची मतदान के योग्य 18+ नागरिकों की आधिकारिक सूची है जिसका हर 5 वर्ष पर पुनरीक्षण होता है। फोटो पहचान पत्र (EPIC) इसलिए लागू किया गया ताकि कोई व्यक्ति दूसरे का वोट न डाल सके और सही मतदाता ही मतदान कर सके।",
+        "en": "The Voters' List is the official roll of eligible 18+ citizens, revised every 5 years. EPIC was introduced to prevent impersonation so only the genuine voter casts their vote."
+      },
+      "pts": [
+        {
+          "hi": "मतदाता सूची की परिभाषा व 5-वर्षीय पुनरीक्षण (1 अंक)",
+          "en": "Definition & 5-year revision of Voters' List (1 mark)"
+        },
+        {
+          "hi": "EPIC का उद्देश्य: फर्जी मतदान रोकना (1 अंक)",
+          "en": "Purpose of EPIC: preventing bogus voting (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "नामांकन के समय प्रत्येक उम्मीदवार को सर्वोच्च न्यायालय के निर्देश पर कौन-से तीन ब्यौरे देने होते हैं?",
+        "en": "Which three details must every candidate declare during nomination per Supreme Court directive?"
+      },
+      "m": {
+        "hi": "1. उम्मीदवार के खिलाफ चल रहे गंभीर आपराधिक मामले।\n2. उम्मीदवार और उसके परिवार की संपत्ति एवं सभी देनदारियों का ब्यौरा।\n3. उम्मीदवार की शैक्षिक योग्यता।",
+        "en": "1. Serious pending criminal cases against the candidate.\n2. Details of assets and liabilities of the candidate and family.\n3. Educational qualifications of the candidate."
+      },
+      "pts": [
+        {
+          "hi": "आपराधिक मामले व संपत्ति-देनदारियों का ब्यौरा (1 अंक)",
+          "en": "Criminal cases & assets/liabilities details (1 mark)"
+        },
+        {
+          "hi": "शैक्षिक योग्यता का विवरण (1 अंक)",
+          "en": "Educational qualification details (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "आदर्श आचार संहिता (Model Code of Conduct) क्या है? इसकी कोई दो प्रमुख बातें लिखिए।",
+        "en": "What is the Model Code of Conduct? Write any two of its key provisions."
+      },
+      "m": {
+        "hi": "चुनाव के दौरान राजनीतिक दलों और उम्मीदवारों के आचरण हेतु निर्वाचन आयोग द्वारा लागू मार्गदर्शक नियमों को आदर्श आचार संहिता कहते हैं। इसके अनुसार: (1) प्रचार के लिए किसी धर्म या धर्मस्थल का उपयोग वर्जित है, (2) सरकारी वाहन, विमान या कर्मियों का उपयोग तथा अधिसूचना बाद बड़ी योजना का शिलान्यास नहीं किया जा सकता।",
+        "en": "It is a set of norms enforced by the Election Commission for parties and candidates during elections. Under it: (1) no religion or place of worship can be used for campaigning, (2) govt vehicles, aircraft, officials cannot be used, nor can foundation stones/big schemes be announced after notification."
+      },
+      "pts": [
+        {
+          "hi": "आदर्श आचार संहिता की परिभाषा (1 अंक)",
+          "en": "Definition of Model Code of Conduct (1 mark)"
+        },
+        {
+          "hi": "कोई दो प्रमुख प्रतिबंध (1 अंक)",
+          "en": "Any two key prohibitions (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-SHT-007",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारत के चुनाव इतिहास के किन्हीं चार प्रसिद्ध नारों का उल्लेख कीजिए।",
+        "en": "Mention any four famous slogans from India's electoral history."
+      },
+      "m": {
+        "hi": "1. 1971 कांग्रेस पार्टी — 'गरीबी हटाओ'।\n2. 1977 जनता पार्टी — 'लोकतंत्र बचाओ'।\n3. पश्चिम बंगाल विधानसभा — 'जमीन जोतने वाले के हक का'।\n4. आंध्र प्रदेश — 'तेलगू स्वाभिमान' (तथा 2000 में 'झारखंड बनाओ')।",
+        "en": "1. 1971 Congress Party — 'Garibi Hatao'.\n2. 1977 Janata Party — 'Save Democracy'.\n3. West Bengal Assembly — 'Land to the Tiller'.\n4. Andhra Pradesh — 'Telugu Self-Respect' (and 'Create Jharkhand' in 2000)."
+      },
+      "pts": [
+        {
+          "hi": "1971 व 1977 के राष्ट्रीय नारे (1 अंक)",
+          "en": "1971 & 1977 national slogans (1 mark)"
+        },
+        {
+          "hi": "पश्चिम बंगाल व आंध्र प्रदेश के क्षेत्रीय नारे (1 अंक)",
+          "en": "West Bengal & Andhra Pradesh slogans (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-SHT-008",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "ईवीएम (EVM) क्या है और मतदान में इसका क्या लाभ है?",
+        "en": "What is an EVM and what is its advantage in voting?"
+      },
+      "m": {
+        "hi": "ईवीएम का पूरा नाम इलेक्ट्रॉनिक वोटिंग मशीन है, जिस पर उम्मीदवारों के नाम व चुनाव चिह्न अंकित होते हैं और मतदाता बटन दबाकर वोट देता है। इससे मतदान अधिक पारदर्शी व तेज होता है तथा मतगणना के परिणाम कुछ ही घंटों में तत्काल उपलब्ध हो जाते हैं।",
+        "en": "EVM stands for Electronic Voting Machine, displaying candidate names and symbols where voters press a button. It makes voting faster and more transparent, enabling quick declaration of counting results."
+      },
+      "pts": [
+        {
+          "hi": "EVM का पूरा नाम व कार्यप्रणाली (1 अंक)",
+          "en": "Full form & functioning of EVM (1 mark)"
+        },
+        {
+          "hi": "लाभ: पारदर्शिता व त्वरित मतगणना (1 अंक)",
+          "en": "Benefits: transparency & fast counting (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-SHT-009",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारत में निर्वाचन आयोग को स्वतंत्र एवं शक्तिशाली क्यों माना जाता है?",
+        "en": "Why is the Election Commission of India considered independent and powerful?"
+      },
+      "m": {
+        "hi": "मुख्य चुनाव आयुक्त की नियुक्ति राष्ट्रपति करते हैं, पर नियुक्ति के बाद वे सरकार या राष्ट्रपति के प्रति जवाबदेह नहीं होते और कार्यकाल से पहले हटाना लगभग असंभव है। चुनाव के समय सभी सरकारी अधिकारी आयोग के अधीन कार्य करते हैं और आयोग आचार संहिता लागू कर री-पोलिंग तक का आदेश दे सकता है।",
+        "en": "The CEC is appointed by the President but is not answerable to the President or government afterward and cannot easily be removed. During elections all govt officers work under the EC, which enforces the Code of Conduct and can even order re-polling."
+      },
+      "pts": [
+        {
+          "hi": "न्यायपालिका जैसी स्वतंत्रता व हटाने की कठिनाई (1 अंक)",
+          "en": "Judiciary-like independence & security of tenure (1 mark)"
+        },
+        {
+          "hi": "आचार संहिता, अधिकारियों पर नियंत्रण व री-पोलिंग का अधिकार (1 अंक)",
+          "en": "Code enforcement, control over officers & re-polling power (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-SHT-010",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारत में स्वतंत्र एवं निष्पक्ष चुनाव के समक्ष किन्हीं दो चुनौतियों का उल्लेख कीजिए।",
+        "en": "Mention any two challenges before free and fair elections in India."
+      },
+      "m": {
+        "hi": "1. धनबल और आपराधिक पृष्ठभूमि के उम्मीदवारों का बड़ी पार्टियों से टिकट पा जाना।\n2. राजनीतिक दलों में परिवारवाद का हावी होना तथा बड़ी पार्टियों की तुलना में छोटे दलों व निर्दलीय उम्मीदवारों को होने वाली कठिनाइयाँ।",
+        "en": "1. Money power and candidates with criminal backgrounds securing tickets from major parties.\n2. Dominance of dynastic politics (familyism) and disadvantages faced by small parties and independent candidates."
+      },
+      "pts": [
+        {
+          "hi": "धनबल व आपराधिक उम्मीदवारों की समस्या (1 अंक)",
+          "en": "Money power & criminal candidates (1 mark)"
+        },
+        {
+          "hi": "परिवारवाद व छोटे दलों/निर्दलीयों की कठिनाई (1 अंक)",
+          "en": "Familyism & hurdles for small parties/independents (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत में चुनाव प्रक्रिया के प्रमुख चरणों का क्रमानुसार विस्तार से वर्णन कीजिए।",
+        "en": "Describe the major stages of the election process in India sequentially in detail."
+      },
+      "m": {
+        "hi": "भारत में लोकतांत्रिक चुनाव प्रक्रिया निम्नलिखित प्रमुख चरणों में संपन्न होती है:\n1. निर्वाचन क्षेत्रों का परिसीमन व आरक्षण: जनसंख्या व क्षेत्रफल के आधार पर देश को 543 लोकसभा व बिहार को 243 विधानसभा क्षेत्रों में बाँटा जाता है और SC/ST (तथा स्थानीय निकायों में महिलाओं) के लिए सीटें आरक्षित होती हैं।\n2. मतदाता सूची (वोटर लिस्ट) तैयार करना: 18 वर्ष+ सभी योग्य नागरिकों का नाम दर्ज होता है और हर 5 वर्ष में पुनरीक्षण होता है; फोटो पहचान पत्र (EPIC) जारी किए जाते हैं।\n3. उम्मीदवारों का नामांकन: 25 वर्ष+ आयु का कोई भी मतदाता नामांकन पत्र, जमानत राशि तथा अपराध, संपत्ति-देनदारी व शिक्षा के घोषणा-पत्र के साथ पर्चा भरता है।\n4. चुनाव अभियान व आचार संहिता: लगभग 2 सप्ताह प्रचार चलता है; खर्च सीमा (₹25 लाख लोकसभा, ₹10 लाख विधानसभा) व आदर्श आचार संहिता लागू रहती है।\n5. मतदान एवं मतगणना: पीठासीन पदाधिकारी की देखरेख में अमिट स्याही लगाकर EVM से मतदान होता है, फिर एजेंटों के समक्ष मतगणना होकर परिणाम घोषित होता है।",
+        "en": "The electoral process in India progresses through these stages:\n1. Constituencies & Reservation: Based on population and area, India has 543 Lok Sabha and Bihar 243 Vidhan Sabha constituencies, with reserved seats for SC/ST (and 50% for women in Bihar local bodies).\n2. Voters' List: All eligible 18+ citizens are enrolled, revised every 5 years, with EPIC issued.\n3. Nomination: Citizens aged 25+ file nomination papers with security deposit and mandatory legal declaration (criminal cases, assets-liabilities, education).\n4. Campaign & Code of Conduct: Roughly 2 weeks of campaigning governed by spending caps (₹25 lakh LS, ₹10 lakh Assembly) and the Model Code of Conduct.\n5. Polling & Counting: Presiding Officer conducts polling with indelible ink and EVMs; votes are counted before candidate agents and results declared."
+      },
+      "pts": [
+        {
+          "hi": "निर्वाचन क्षेत्र, आरक्षण व मतदाता सूची (1 अंक)",
+          "en": "Constituencies, reservation & voters' list (1 mark)"
+        },
+        {
+          "hi": "नामांकन व सर्वोच्च न्यायालय के तीन अनिवार्य ब्यौरे (1 अंक)",
+          "en": "Nomination & 3 mandatory declarations (1 mark)"
+        },
+        {
+          "hi": "चुनाव अभियान, खर्च सीमा व आदर्श आचार संहिता (1 अंक)",
+          "en": "Campaign, spending cap & Model Code of Conduct (1 mark)"
+        },
+        {
+          "hi": "मतदान (अमिट स्याही, EVM) व मतगणना (1 अंक)",
+          "en": "Polling (indelible ink, EVM) & counting (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत में स्वतंत्र एवं निष्पक्ष चुनाव कराने में 'भारत निर्वाचन आयोग' के अधिकारों और भूमिका की विवेचना कीजिए।",
+        "en": "Discuss the powers and role of the Election Commission of India in conducting free and fair elections."
+      },
+      "m": {
+        "hi": "भारतीय संविधान ने चुनावों की निष्पक्षता सुनिश्चित करने के लिए एक अत्यंत स्वतंत्र व शक्तिशाली 'भारत निर्वाचन आयोग' का गठन किया है:\n1. संवैधानिक स्वतंत्रता: मुख्य चुनाव आयुक्त की नियुक्ति राष्ट्रपति करते हैं, किंतु नियुक्ति के बाद वे राष्ट्रपति या सरकार के प्रति जवाबदेह नहीं होते और कार्यकाल से पहले उन्हें हटाया नहीं जा सकता।\n2. संपूर्ण प्रक्रिया पर नियंत्रण: चुनाव की अधिसूचना जारी होने से लेकर परिणाम घोषित होने तक हर पहलू पर निर्वाचन आयोग का निर्णय अंतिम होता है।\n3. आदर्श आचार संहिता का पालन: आयोग आचार संहिता लागू करता है और उल्लंघन करने वाले दल, मंत्री या उम्मीदवार को दंडित कर सकता है।\n4. प्रशासनिक नियंत्रण व री-पोलिंग: चुनाव में तैनात सभी सरकारी अधिकारी (कलेक्टर, एसपी सहित) आयोग के अधीन काम करते हैं; आयोग अधिकारियों का तबादला कर सकता है और गड़बड़ी प्रमाणित होने पर पुनर्मतदान (री-पोलिंग) करा सकता है (जैसे 2005 बिहार चुनाव में)।\n5. निरंतर चुनाव सुधार: फोटो पहचान पत्र, फोटोयुक्त मतदाता सूची और खर्च पर निगरानी जैसे सुधार आयोग लगातार लागू कर रहा है।",
+        "en": "The Indian Constitution created an independent and powerful Election Commission of India:\n1. Constitutional Independence: Appointed by the President, the CEC is not answerable to the President or government afterward and enjoys security of tenure.\n2. Total Control: From election notification to result declaration, the EC's decision on every aspect is final.\n3. Enforcing Model Code of Conduct: It implements the Code and can punish any party, minister, or candidate violating it.\n4. Control over Officials & Re-polling: All govt officers (including DM/SP) on election duty work under the EC; it can transfer officials and order Re-polling where malpractice is proven (e.g., 2005 Bihar elections).\n5. Continuous Electoral Reforms: Enforcing EPIC, photo electoral rolls, and strict monitoring of hidden campaign expenditure."
+      },
+      "pts": [
+        {
+          "hi": "संवैधानिक स्वतंत्रता व नियुक्ति (1 अंक)",
+          "en": "Constitutional independence & appointment (1 mark)"
+        },
+        {
+          "hi": "अधिसूचना से परिणाम तक अंतिम निर्णय व आचार संहिता (1 अंक)",
+          "en": "Final authority & Model Code enforcement (1 mark)"
+        },
+        {
+          "hi": "अधिकारियों पर नियंत्रण, तबादला व री-पोलिंग (1 अंक)",
+          "en": "Control over officials, transfers & re-polling (1 mark)"
+        },
+        {
+          "hi": "चुनाव सुधार व 2005 बिहार चुनाव का उदाहरण (1 अंक)",
+          "en": "Electoral reforms & 2005 Bihar example (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "वे कौन-से आधार हैं जिनसे सिद्ध होता है कि भारत के चुनाव लोकतांत्रिक हैं? साथ ही इनके समक्ष प्रमुख चुनौतियाँ बताइए।",
+        "en": "What factors prove that Indian elections are democratic? Also discuss the major challenges before them."
+      },
+      "m": {
+        "hi": "भारत के चुनावों को लोकतांत्रिक सिद्ध करने वाले तीन प्रमुख आधार हैं:\n1. स्वतंत्र निर्वाचन आयोग: दुनिया के कुछ सबसे शक्तिशाली चुनाव आयोगों में से एक, जो बिना सरकारी दबाव के निष्पक्ष चुनाव कराता है।\n2. लोगों की बढ़ती भागीदारी: पिछले 50 वर्षों में यूरोप-अमेरिका में मतदान घटा है, जबकि भारत में स्थिर रहा या बढ़ा है; यहाँ गरीब, निरक्षर व कमजोर वर्ग अमीरों से अधिक मतदान करते हैं।\n3. चुनावी नतीजों की स्वीकार्यता: भारत में सत्तारूढ़ दल व मौजूदा सांसद-विधायक अक्सर हारते हैं और नतीजों को स्वीकार करना संवैधानिक बाध्यता है।\nप्रमुख चुनौतियाँ:\n1. धनबल व आपराधिक पृष्ठभूमि के उम्मीदवारों का बड़ी पार्टियों से टिकट पाना।\n2. राजनीतिक दलों में परिवारवाद का वर्चस्व।\n3. मतदाताओं के सामने स्वस्थ व स्पष्ट विकल्पों की कमी।\n4. बड़ी पार्टियों की तुलना में छोटे दलों व निर्दलीय उम्मीदवारों की कठिनाइयाँ।",
+        "en": "Three pillars prove Indian elections are democratic:\n1. Independent Election Commission: Among the world's most powerful, ensuring free and fair polls.\n2. Popular Participation: Unlike Europe/North America where turnout declined over 50 years, India's turnout stayed stable or rose, with poor and underprivileged voting more than the rich.\n3. Acceptance of Outcomes: Sitting governments and MPs/MLAs routinely lose, and accepting verdicts is a constitutional duty.\nMajor Challenges:\n1. Money power and criminal-background candidates getting major party tickets.\n2. Dynastic politics (familyism) within parties.\n3. Lack of genuinely distinct, healthy choices for voters.\n4. Disadvantages faced by small parties and independent candidates."
+      },
+      "pts": [
+        {
+          "hi": "स्वतंत्र निर्वाचन आयोग की भूमिका (1 अंक)",
+          "en": "Role of independent Election Commission (1 mark)"
+        },
+        {
+          "hi": "जनभागीदारी (भारत vs अमेरिका/यूरोप) व नतीजों की स्वीकार्यता (1 अंक)",
+          "en": "Popular participation & acceptance of outcomes (1 mark)"
+        },
+        {
+          "hi": "चुनौतियाँ: धनबल, अपराधीकरण व परिवारवाद (1 अंक)",
+          "en": "Challenges: money power, criminalization & familyism (1 mark)"
+        },
+        {
+          "hi": "चुनौतियाँ: विकल्पों की कमी व छोटे दलों की कठिनाई (1 अंक)",
+          "en": "Challenges: lack of choice & small parties' hurdles (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "चुनाव में राजनीतिक प्रतिस्पर्धा (प्रतियोगिता) क्या है? इसके गुणों और दोषों की विवेचना कीजिए।",
+        "en": "What is political competition in elections? Discuss its merits and demerits."
+      },
+      "m": {
+        "hi": "चुनाव का अर्थ ही राजनीतिक दलों और उम्मीदवारों के बीच सत्ता के लिए प्रतिस्पर्धा है। यदि प्रतिस्पर्धा न हो तो चुनाव बेमानी हो जाएँगे।\nदोष (नुकसान):\n1. सामाजिक विभाजन: हर गाँव-मुहल्ले में 'पार्टी-पॉलिटिक्स' से बंटवारे और तनाव का माहौल बनता है।\n2. आरोप-प्रत्यारोप व गंदे हथकंडे: दल चुनाव जीतने के लिए एक-दूसरे पर झूठे आरोप लगाते हैं और धन-बल का प्रयोग करते हैं।\n3. अच्छे लोगों की निराशा: सेवा भावना से राजनीति में आने वाले अच्छे लोग इस गंदगी से दूर रह जाते हैं।\nगुण (लाभ):\n1. नेताओं की जवाबदेही: नियमित चुनावी मुकाबले में नेताओं को पता होता है कि जनता की समस्याएँ न सुलझाने पर वे अगली बार हार जाएँगे।\n2. जनसेवा की मजबूरी: सत्ता में आने की इच्छा के कारण ही सही, राजनीतिक दलों को जनता की सेवा करनी ही पड़ती है। अतः राजनीतिक प्रतिस्पर्धा लोकतंत्र के लिए हितकर है।",
+        "en": "Elections inherently involve competition among political parties and candidates; without competition, elections become meaningless.\nDemerits:\n1. Disunity: Creates factionalism and 'party-politics' in every village and locality.\n2. Dirty tricks & allegations: Parties level allegations and adopt unfair methods to win.\n3. Good people stay away: Honest citizens wishing to serve often avoid unhealthy electoral competition.\nMerits:\n1. Accountability: Regular competition makes leaders aware that failing to solve public issues will lead to defeat.\n2. Compulsion to serve: Even if motivated by power, parties are forced to serve people to win votes. Thus, political competition ultimately benefits democracy."
+      },
+      "pts": [
+        {
+          "hi": "राजनीतिक प्रतिस्पर्धा का अर्थ (1 अंक)",
+          "en": "Meaning of political competition (1 mark)"
+        },
+        {
+          "hi": "दोष: पार्टी-पॉलिटिक्स, गंदे हथकंडे, अच्छे लोगों की निराशा (1.5 अंक)",
+          "en": "Demerits: factionalism, dirty tricks, good people discouraged (1.5 marks)"
+        },
+        {
+          "hi": "गुण: जवाबदेही व जनसेवा के लिए पुरस्कार-दंड प्रणाली (1.5 अंक)",
+          "en": "Merits: accountability & reward-punishment for public service (1.5 marks)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-25-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "चुनाव अभियान (प्रचार) का क्या उद्देश्य है? चुनाव कानूनों और आदर्श आचार संहिता द्वारा इस पर क्या प्रतिबंध लगाए गए हैं?",
+        "en": "What is the purpose of election campaigning? What restrictions are imposed on it by election laws and the Model Code of Conduct?"
+      },
+      "m": {
+        "hi": "चुनाव अभियान का मुख्य उद्देश्य मतदाताओं को यह जानने का अवसर देना है कि कौन-सा प्रतिनिधि और कौन-सा दल बेहतर नीतियाँ व अच्छी सरकार दे सकता है। भारत में प्रचार के लिए आमतौर पर दो सप्ताह का समय मिलता है।\nचुनाव कानून द्वारा प्रतिबंध:\n1. मतदाताओं को प्रलोभन देना, घूस देना या धमकी देना वर्जित है।\n2. चुनाव अभियान में सरकारी संसाधनों का इस्तेमाल नहीं किया जा सकता।\n3. लोकसभा क्षेत्र में ₹25 लाख और विधानसभा क्षेत्र में ₹10 लाख (पाठ्यपुस्तक) से अधिक खर्च करना अपराध है—दोषी पाए जाने पर चुनाव रद्द हो सकता है।\nआदर्श आचार संहिता के प्रतिबंध:\n1. प्रचार के लिए किसी धर्म या धर्मस्थल का उपयोग नहीं किया जा सकता।\n2. सरकारी वाहन, विमान अथवा सरकारी कर्मियों का चुनाव में उपयोग वर्जित है।\n3. चुनाव की अधिसूचना जारी होने के बाद सरकार किसी बड़ी योजना का शिलान्यास या नीतिगत घोषणा नहीं कर सकती।",
+        "en": "Election campaigning enables voters to judge which candidate and party offer better policies and governance; it normally lasts two weeks in India.\nElection Law Restrictions:\n1. No bribing, alluring, or threatening voters.\n2. No use of government resources in campaigning.\n3. Spending beyond ₹25 lakh (Lok Sabha) or ₹10 lakh (Assembly, per textbook) is illegal and can invalidate election.\nModel Code of Conduct Restrictions:\n1. No use of religion or places of worship for campaigning.\n2. No use of government vehicles, aircraft, or officials.\n3. After election notification, government cannot lay foundation stones or announce major schemes/policy decisions."
+      },
+      "pts": [
+        {
+          "hi": "चुनाव अभियान का उद्देश्य व 2 सप्ताह की अवधि (1 अंक)",
+          "en": "Purpose of campaign & 2-week duration (1 mark)"
+        },
+        {
+          "hi": "चुनाव कानून: घूस/धमकी, सरकारी संसाधन व खर्च सीमा (1.5 अंक)",
+          "en": "Election laws: bribery, govt resources & spending limits (1.5 marks)"
+        },
+        {
+          "hi": "आदर्श आचार संहिता के तीन प्रमुख नियम (1.5 अंक)",
+          "en": "Three core rules of Model Code of Conduct (1.5 marks)"
+        }
+      ]
+    }
+  ]
+}

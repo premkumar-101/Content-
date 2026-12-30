@@ -1,0 +1,704 @@
+{
+  "schema": 1,
+  "id": "9-SST-14",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "14",
+  "v": 1,
+  "lang": "both",
+  "icon": "👥",
+  "title": {
+    "hi": "जनसंख्या",
+    "en": "Population"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "जनगणना, जनसंख्या आकार एवं वितरण (2001)",
+        "en": "Census, Population Size & Distribution (2001)"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "जनसंख्या घनत्व एवं जनसंख्या वृद्धि (1951–2001)",
+        "en": "Population Density & Growth (1951–2001)"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "जनसंख्या परिवर्तन के घटक (जन्म दर, मृत्यु दर, प्रवास)",
+        "en": "Components of Population Change (Birth, Death, Migration)"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "जनसंख्या की विशेषताएँ (आयु, लिंग अनुपात, साक्षरता, व्यवसाय, स्वास्थ्य)",
+        "en": "Population Characteristics (Age, Sex Ratio, Literacy, Occupation, Health)"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "जनसंख्या वृद्धि के दुष्प्रभाव एवं राष्ट्रीय जनसंख्या नीति",
+        "en": "Impacts of Population Growth & National Population Policy"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "एक नजर में: भारत की जनसंख्या (2001 जनगणना)",
+          "en": "At a Glance: Population of India (2001 Census)"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "जनसंख्या आर्थिक विकास का सबसे महत्वपूर्ण मानव संसाधन है। भारत में पहली जनगणना ==1872== में और पहली संपूर्ण जनगणना ==1881== में हुई (प्रति 10 वर्ष)। ==1 मार्च 2001== को भारत की जनसंख्या ==102.8 करोड़== (विश्व का 16.7%) थी, जबकि भूमि मात्र 2.4% है।",
+          "en": "Population is the most vital human resource. India's first census occurred in ==1872== and first complete census in ==1881== (every 10 years). On ==1 March 2001==, India's population was ==102.8 crore== (16.7% of world) on just 2.4% of world land."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "सर्वाधिक आबादी वाले राज्य (2001): ==उत्तर प्रदेश (16.60 करोड़)==, महाराष्ट्र (9.68 करोड़), ==बिहार (8.29 करोड़, तीसरा स्थान)==। देश की आधी आबादी 5 राज्यों में है।",
+            "en": "Most populous states (2001): ==Uttar Pradesh (16.60 cr)==, Maharashtra (9.68 cr), ==Bihar (8.29 cr, 3rd)==. Half of India lives in 5 states."
+          },
+          {
+            "hi": "भारत का औसत जनसंख्या घनत्व (2001): ==325 व्यक्ति/वर्ग किमी==। राज्यों में सर्वाधिक: प. बंगाल (904), ==बिहार (881)==, केरल (819); न्यूनतम: ==अरुणाचल प्रदेश (13)==; दिल्ली सर्वाधिक (9,340)।",
+            "en": "India's average density (2001): ==325 persons/sq km==. Highest states: WB (904), ==Bihar (881)==, Kerala (819); lowest: ==Arunachal Pradesh (13)==; Delhi highest (9,340)."
+          },
+          {
+            "hi": "जनसंख्या वृद्धि: 1951 में ==36.1 करोड़== से 2001 में 102.8 करोड़ (केवल ==1921== में ऋणात्मक वृद्धि)। नगरीय आबादी 1951 में 17.29% से बढ़कर 2001 में ==27.78%== हुई।",
+            "en": "Growth: from ==36.1 crore== (1951) to 102.8 crore (2001); negative growth only in ==1921==. Urban share rose from 17.29% (1951) to ==27.78%== (2001)."
+          },
+          {
+            "hi": "प्रमुख सूचक (2001): ==लिंग अनुपात 933== (केरल सर्वाधिक ==1,058==), ==साक्षरता 64.84%== (केरल शीर्ष), ==औसत आयु 64.6 वर्ष==, मृत्यु दर 8.1 प्रति हजार। 1976 जनसंख्या नीति में विवाह आयु 21/18 वर्ष व 2002 नीति में 2045 तक स्थिरीकरण लक्ष्य।",
+            "en": "Key 2001 indicators: ==Sex ratio 933== (Kerala highest ==1,058==), ==Literacy 64.84%== (Kerala top), ==Life expectancy 64.6 yrs==, death rate 8.1/1000. 1976 policy set marriage age 21/18 yrs; 2002 policy targets stabilization by 2045."
+          }
+        ]
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. भारत की जनसंख्या 2001 — प्रमुख आंकड़े एक नजर में",
+          "en": "1. India's 2001 Census — Key Figures at a Glance"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "सूचक (Indicator)",
+            "en": "Indicator"
+          },
+          {
+            "hi": "2001 का मान",
+            "en": "2001 Value"
+          },
+          {
+            "hi": "शीर्ष / न्यूनतम राज्य",
+            "en": "Highest / Lowest"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "कुल जनसंख्या",
+              "en": "Total Population"
+            },
+            {
+              "hi": "102.8 करोड़ (16.7% विश्व)",
+              "en": "102.8 crore (16.7% of world)"
+            },
+            {
+              "hi": "शीर्ष: उ.प्र. (16.60 cr), महाराष्ट्र, बिहार (8.29 cr) | न्यूनतम: सिक्किम (5 लाख)",
+              "en": "Top: UP (16.60 cr), Maharashtra, Bihar (8.29 cr) | Lowest: Sikkim (5 lakh)"
+            }
+          ],
+          [
+            {
+              "hi": "जनसंख्या घनत्व",
+              "en": "Population Density"
+            },
+            {
+              "hi": "325 व्यक्ति/वर्ग किमी",
+              "en": "325 persons/sq km"
+            },
+            {
+              "hi": "राज्य: प. बंगाल (904), बिहार (881) | न्यूनतम: अरुणाचल (13); दिल्ली (9,340)",
+              "en": "States: WB (904), Bihar (881) | Lowest: Arunachal (13); Delhi (9,340)"
+            }
+          ],
+          [
+            {
+              "hi": "लिंग अनुपात",
+              "en": "Sex Ratio"
+            },
+            {
+              "hi": "933 महिलाएँ / 1,000 पुरुष",
+              "en": "933 females / 1,000 males"
+            },
+            {
+              "hi": "शीर्ष: केरल (1,058), पुडुचेरी (1,001) | कम: दिल्ली (821), हरियाणा (861)",
+              "en": "Top: Kerala (1,058), Puducherry (1,001) | Low: Delhi (821), Haryana (861)"
+            }
+          ],
+          [
+            {
+              "hi": "साक्षरता दर (7+ वर्ष)",
+              "en": "Literacy Rate (7+ yrs)"
+            },
+            {
+              "hi": "64.84% (पुरुष 73%, महिला 53.67%)",
+              "en": "64.84% (Male 73%, Female 53.67%)"
+            },
+            {
+              "hi": "सर्वाधिक साक्षर राज्य: केरल",
+              "en": "Highest literacy state: Kerala"
+            }
+          ],
+          [
+            {
+              "hi": "आयु, नगरीय व स्वास्थ्य",
+              "en": "Age, Urban & Health"
+            },
+            {
+              "hi": "औसत आयु: 64.6 वर्ष | नगरीय: 27.78%",
+              "en": "Life expectancy: 64.6 yrs | Urban: 27.78%"
+            },
+            {
+              "hi": "आयु: किशोर 36.5%, प्रौढ़ 56.7%, वृद्ध 6.8% | मृत्यु दर: 8.1/1000",
+              "en": "Age: <15 (36.5%), 15–59 (56.7%), 60+ (6.8%) | Death rate: 8.1/1000"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. जनसंख्या वृद्धि एवं व्यावसायिक संरचना",
+          "en": "2. Population Growth & Occupational Structure"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "दशकीय जनसंख्या (लाख में): 1951 (==3,610==), 1961 (4,392), 1971 (5,482), 1981 (6,833), 1991 (8,464), 2001 (==10,287== — सर्वाधिक 182.32 लाख/वर्ष नहीं, 18.23 करोड़ दशकीय वृद्धि)।",
+            "en": "Decadal population (in lakhs): 1951 (==3,610==), 1961 (4,392), 1971 (5,482), 1981 (6,833), 1991 (8,464), 2001 (==10,287== — record 18.23 crore decadal addition)."
+          },
+          {
+            "hi": "व्यावसायिक संरचना: ==प्राथमिक== (कृषि, पशुपालन, खनन — ==64%==), ==द्वितीयक== (उद्योग, निर्माण — ==13%==), तृतीयक (परिवहन, संचार, सेवाएँ — 20%)।",
+            "en": "Occupational structure: ==Primary== (farming, mining — ==64%==), ==Secondary== (industry, construction — ==13%==), Tertiary (transport, services — 20%)."
+          }
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. जनगणना, जनसंख्या का आकार एवं वितरण (2001)",
+          "en": "1. Census, Population Size & Distribution (2001)"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "किसी निश्चित समयांतराल पर जनसंख्या की आधिकारिक गणना को ==जनगणना (Census)== कहते हैं। भारत में पहली जनगणना ==1872== में और पहली संपूर्ण जनगणना ==1881== में हुई; तब से प्रत्येक 10 वर्ष पर जनगणना होती है। ==1 मार्च 2001== को भारत की जनसंख्या 102.8 करोड़ थी (विश्व की आबादी का 16.7%, जबकि भूमि केवल 2.4%)।",
+          "en": "An official enumeration of population done periodically is called a ==Census==. India's first census was in ==1872== and first complete census in ==1881==; since then it occurs every 10 years. On ==1 March 2001==, India's population was 102.8 crore (16.7% of world population on 2.4% of land)."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "राज्यों में वितरण: सर्वाधिक जनसंख्या ==उत्तर प्रदेश== (16.60 करोड़, 16.16%), दूसरा ==महाराष्ट्र== (9.68 करोड़, 9.42%) और तीसरा ==बिहार== (8.29 करोड़, 8.06%)। भारत की आधी आबादी केवल 5 राज्यों (उ.प्र., महाराष्ट्र, बिहार, प. बंगाल, आंध्र प्रदेश) में रहती है। क्षेत्रफल में सबसे बड़ा ==राजस्थान== केवल 5.5% आबादी रखता है; सिक्किम में 5 लाख और लक्षद्वीप में 60 हजार लोग हैं।",
+            "en": "State distribution: ==UP== (16.60 cr, 16.16%), ==Maharashtra== (9.68 cr, 9.42%), and ==Bihar== (8.29 cr, 8.06%) rank top three. Half of India lives in 5 states (UP, Maharashtra, Bihar, WB, Andhra Pradesh). Largest state ==Rajasthan== holds only 5.5% population; Sikkim has 5 lakh and Lakshadweep 60,000."
+          },
+          {
+            "hi": "==जनसंख्या घनत्व== (प्रति वर्ग किमी व्यक्ति): 1901 में 37 से बढ़कर 2001 में ==325 व्यक्ति/वर्ग किमी== हो गया। राज्यों में सर्वाधिक: ==पश्चिम बंगाल (904)==, ==बिहार (881)==, केरल (819); सबसे कम: अरुणाचल प्रदेश (13)। केंद्र शासित प्रदेशों में दिल्ली सर्वाधिक (9,340) और अंडमान-निकोबार सबसे कम (34)।",
+            "en": "==Population Density== (persons/sq km): rose from 37 (1901) to ==325== (2001). Highest states: ==West Bengal (904)==, ==Bihar (881)==, Kerala (819); lowest: Arunachal Pradesh (13). Among UTs, Delhi is highest (9,340) and Andaman-Nicobar lowest (34)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. जनसंख्या वृद्धि एवं परिवर्तन के तीन घटक",
+          "en": "2. Population Growth & Three Components of Change"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==निरपेक्ष व वार्षिक वृद्धि==: 1951 (36.1 करोड़) से 2001 (102.8 करोड़) तक तीव्र वृद्धि हुई; केवल ==1921== में ऋणात्मक वृद्धि हुई। 1981 से वार्षिक वृद्धि दर घटने लगी (2.22% → 1.93%), पर विशाल आधार के कारण 1991–2001 में 18.23 करोड़ की सर्वाधिक वृद्धि हुई। विश्व में प्रत्येक 6 में 1 भारतीय है और प्रति मिनट 29 व्यक्तियों की वृद्धि होती है।",
+            "en": "==Absolute & Annual Growth==: Rapid growth from 36.1 crore (1951) to 102.8 crore (2001); negative growth only in ==1921==. Growth rate declined after 1981 (2.22% → 1.93%), yet 1991–2001 added a record 18.23 crore. 1 in every 6 people globally is Indian, with 29 persons added every minute."
+          },
+          {
+            "hi": "==तीन घटक==: (1) ==जन्म दर== (प्रति हजार जीवित जन्म), (2) ==मृत्यु दर== (प्रति हजार मृत्यु — 1951 में 25 से घटकर 2001 में ==8.1== रह गई, जो तेज जनसंख्या वृद्धि का मुख्य कारण है), (3) प्रवास (आंतरिक व अंतर्राष्ट्रीय; ग्रामीण 'अपकर्षण/Push' व नगरीय 'कर्षण/Pull' कारक)। 1951–2001 में नगरीय आबादी 17.29% से 27.78% और 10 लाख+ नगर 23 से 35 हो गए।",
+            "en": "==Three Components==: (1) ==Birth rate== (live births/1000), (2) ==Death rate== (dropped from 25 in 1951 to ==8.1== in 2001 — primary driver of rapid growth), (3) Migration (rural Push & urban Pull factors). Urban population rose from 17.29% (1951) to 27.78% (2001), and million-plus cities from 23 to 35."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. जनसंख्या की विशेषताएँ (आयु, लिंग अनुपात, साक्षरता, व्यवसाय, स्वास्थ्य)",
+          "en": "3. Population Characteristics (Age, Sex Ratio, Literacy, Occupation, Health)"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==आयु संरचना==: किशोर (<15 वर्ष: ==36.5%==, आश्रित), प्रौढ़/कार्यरत (15–59 वर्ष: ==56.7%==, श्रमजीवी वर्ग), वृद्ध (60+ वर्ष: ==6.8%==, आश्रित)।",
+            "en": "==Age Structure==: Children (<15 yrs: ==36.5%==, dependent), Working age (15–59 yrs: ==56.7%==), Aged (60+ yrs: ==6.8%==, dependent)."
+          },
+          {
+            "hi": "==लिंग अनुपात== (प्रति 1,000 पुरुषों पर महिलाएँ): 1951 में 946 से घटकर 2001 में ==933==। सर्वाधिक ==केरल (1,058)== व पुडुचेरी (1,001); सबसे कम दिल्ली (821) व हरियाणा (861)।",
+            "en": "==Sex Ratio== (females per 1,000 males): 946 in 1951 to ==933== in 2001. Highest in ==Kerala (1,058)== & Puducherry (1,001); lowest in Delhi (821) & Haryana (861)."
+          },
+          {
+            "hi": "==साक्षरता दर== (7+ वर्ष, 2001): भारत ==64.84%== (पुरुष 73%, महिला 53.67%); सर्वाधिक साक्षर राज्य ==केरल==। ==औसत आयु (स्वास्थ्य)==: 1951 में 36.7 वर्ष से बढ़कर 2001 में 64.6 वर्ष।",
+            "en": "==Literacy Rate== (age 7+, 2001): India ==64.84%== (male 73%, female 53.67%); ==Kerala== leads. ==Life Expectancy== rose from 36.7 yrs (1951) to 64.6 yrs (2001)."
+          },
+          {
+            "hi": "==व्यावसायिक संरचना==: प्राथमिक (कृषि आदि — ==64%==), द्वितीयक (उद्योग/निर्माण — ==13%==), तृतीयक (परिवहन, संचार, सेवाएँ — ==20%==)।",
+            "en": "==Occupational Structure==: Primary (agriculture etc. — ==64%==), Secondary (industry/construction — ==13%==), Tertiary (transport, services — ==20%==)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. जनसंख्या वृद्धि के दुष्प्रभाव एवं राष्ट्रीय जनसंख्या नीति",
+          "en": "4. Adverse Effects & National Population Policy"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==दुष्प्रभाव==: गरीबी, बेरोजगारी, निरक्षरता और कुपोषण (आधे से अधिक बच्चे कुपोषित, प्रति व्यक्ति खाद्य उपलब्धता <450 ग्राम/दिन), वन व कृषि भूमि पर दबाव (हिमालयी राज्यों में 60% के बजाय <40% वन), तथा शहरों में मलिन बस्तियाँ (मुंबई विश्व का दूसरा बड़ा नगर बना)।",
+            "en": "==Adverse Effects==: Poverty, unemployment, illiteracy, malnutrition (over half of children malnourished, <450 g/day food availability), forest depletion (<40% vs 60% needed in Himalayan states), and urban slums."
+          },
+          {
+            "hi": "==राष्ट्रीय जनसंख्या नीति==: प्रथम पंचवर्षीय योजना में परिवार नियोजन को सरकारी कार्यक्रम बनाने वाला ==भारत विश्व का पहला देश== है। ==1976== की राष्ट्रीय जनसंख्या नीति में विवाह की न्यूनतम आयु लड़के ==21 वर्ष== व लड़कियाँ 18 वर्ष तय की गई। 2002 की नीति में 2045 तक जनसंख्या स्थिरीकरण ('छोटा परिवार, सुखी परिवार') व 2026 तक लोकसभा/विधानसभा सीटें स्थिर रखने का प्रावधान है।",
+            "en": "==National Population Policy==: ==India was the first country== to launch an official family planning programme in the First Five-Year Plan. The ==1976== policy fixed minimum marriage age at ==21 yrs (boys)== & 18 yrs (girls). The 2002 policy targets stabilization by 2045 ('Small Family, Happy Family') and froze Parliament/Assembly seats till 2026."
+          }
+        ]
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: पाठ्यपुस्तक के चारों अभ्यास ऑब्जेक्टिव — ==केरल (सर्वाधिक साक्षरता)==, ==64.6 वर्ष (औसत आयु)==, ==933 (2001 लिंग अनुपात)== और ==325 व्यक्ति/वर्ग किमी (घनत्व)== — सीधे याद कर लें।",
+          "en": "Exam Tip: Memorize all four textbook exercise MCQs directly — ==Kerala (highest literacy)==, ==64.6 years (life expectancy)==, ==933 (2001 sex ratio)==, and ==325 persons/sq km (density)==."
+        }
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: !!2001 के पाठ्यपुस्तक आंकड़ों को बाद की जनगणना से न मिलाएँ!! — इस अध्याय के सभी BSEB प्रश्न 2001 जनगणना (आबादी ==102.8 करोड़==, घनत्व ==325==, लिंग अनुपात ==933==, साक्षरता ==64.84%==) पर आधारित हैं।",
+          "en": "Common Mistake: !!Do not mix 2001 textbook figures with later census data!! — BSEB questions for this chapter are strictly based on the 2001 Census (population ==102.8 cr==, density ==325==, sex ratio ==933==, literacy ==64.84%==)."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "महत्वपूर्ण शब्द",
+            "en": "Key Term"
+          },
+          {
+            "hi": "अर्थ / विवरण",
+            "en": "Meaning / Explanation"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "जनगणना (Census)",
+              "en": "Census"
+            },
+            {
+              "hi": "निश्चित समयांतराल (10 वर्ष) पर जनसंख्या की आधिकारिक गणना (भारत में पहली 1872, संपूर्ण 1881)।",
+              "en": "Official enumeration of population every 10 years (first in India 1872, first complete 1881)."
+            }
+          ],
+          [
+            {
+              "hi": "जनसंख्या घनत्व",
+              "en": "Population Density"
+            },
+            {
+              "hi": "प्रति वर्ग किलोमीटर क्षेत्रफल में निवास करने वाले व्यक्तियों की औसत संख्या (भारत 2001: 325)।",
+              "en": "Average number of persons living per square kilometre (India 2001: 325)."
+            }
+          ],
+          [
+            {
+              "hi": "निरपेक्ष एवं वार्षिक वृद्धि",
+              "en": "Absolute & Annual Growth"
+            },
+            {
+              "hi": "कुल संख्या में वृद्धि = निरपेक्ष वृद्धि; प्रति 100 व्यक्ति प्रतिवर्ष प्रतिशत वृद्धि = वार्षिक वृद्धि दर।",
+              "en": "Total numerical increase = Absolute growth; percentage increase per year = Annual growth rate."
+            }
+          ],
+          [
+            {
+              "hi": "जन्म दर एवं मृत्यु दर",
+              "en": "Birth & Death Rate"
+            },
+            {
+              "hi": "एक वर्ष में प्रति हजार व्यक्तियों पर जीवित जन्म (जन्म दर) तथा मृत्यु संख्या (मृत्यु दर)।",
+              "en": "Live births per 1,000 persons/year (birth rate) and deaths per 1,000/year (death rate)."
+            }
+          ],
+          [
+            {
+              "hi": "अपकर्षण व कर्षण कारक",
+              "en": "Push & Pull Factors"
+            },
+            {
+              "hi": "गाँव की गरीबी/बेरोजगारी = अपकर्षण (Push); शहर का रोजगार व बेहतर जीवन = कर्षण (Pull)।",
+              "en": "Rural poverty/unemployment = Push factors; urban jobs & better life = Pull factors."
+            }
+          ],
+          [
+            {
+              "hi": "आधारित जनसंख्या",
+              "en": "Dependent Population"
+            },
+            {
+              "hi": "किशोर (<15 वर्ष) और वृद्ध (60+ वर्ष) वर्ग जो कार्यरत प्रौढ़ वर्ग पर आश्रित होते हैं।",
+              "en": "Children (<15 yrs) and aged (60+ yrs) dependent on the working-age population."
+            }
+          ],
+          [
+            {
+              "hi": "लिंग अनुपात (Sex Ratio)",
+              "en": "Sex Ratio"
+            },
+            {
+              "hi": "प्रति 1,000 पुरुषों पर महिलाओं की संख्या (भारत 2001: 933; केरल: 1,058)।",
+              "en": "Number of females per 1,000 males (India 2001: 933; Kerala: 1,058)."
+            }
+          ],
+          [
+            {
+              "hi": "साक्षर (Literate)",
+              "en": "Literate"
+            },
+            {
+              "hi": "2001 के अनुसार 7 वर्ष या अधिक आयु का व्यक्ति जो किसी भाषा को समझकर लिख-पढ़ सके।",
+              "en": "Per 2001 Census, a person aged 7+ who can read and write any language with understanding."
+            }
+          ],
+          [
+            {
+              "hi": "व्यावसायिक संरचना",
+              "en": "Occupational Structure"
+            },
+            {
+              "hi": "प्राथमिक (कृषि), द्वितीयक (उद्योग) व तृतीयक (सेवाएँ) क्षेत्रों में कार्यशील जनसंख्या का वितरण।",
+              "en": "Distribution of working population across Primary (farming), Secondary (industry), and Tertiary (services)."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-14-FC-001",
+      "f": {
+        "hi": "जनगणना किसे कहते हैं? भारत में पहली और पहली संपूर्ण जनगणना कब हुई?",
+        "en": "What is a Census? When were India's first and first complete censuses held?"
+      },
+      "b": {
+        "hi": "निश्चित समय (10 वर्ष) पर जनसंख्या की आधिकारिक गणना; पहली 1872 में और पहली संपूर्ण जनगणना 1881 में।",
+        "en": "Official periodic count (every 10 years); first in 1872 and first complete census in 1881."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-002",
+      "f": {
+        "hi": "1 मार्च 2001 को भारत की कुल जनसंख्या कितनी थी और यह विश्व का कितना प्रतिशत थी?",
+        "en": "What was India's population on 1 March 2001 and its share of world population?"
+      },
+      "b": {
+        "hi": "102.8 करोड़ (विश्व का 16.7%, जबकि भूमि केवल 2.4%)।",
+        "en": "102.8 crore (16.7% of world population on 2.4% of land)."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-003",
+      "f": {
+        "hi": "2001 में भारत के तीन सर्वाधिक जनसंख्या वाले राज्य कौन-से थे?",
+        "en": "Which were India's three most populous states in 2001?"
+      },
+      "b": {
+        "hi": "(1) उत्तर प्रदेश (16.60 करोड़), (2) महाराष्ट्र (9.68 करोड़), (3) बिहार (8.29 करोड़)।",
+        "en": "(1) Uttar Pradesh (16.60 cr), (2) Maharashtra (9.68 cr), (3) Bihar (8.29 cr)."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-004",
+      "f": {
+        "hi": "भारत की लगभग आधी आबादी किन 5 राज्यों में निवास करती है?",
+        "en": "In which 5 states does nearly half of India's population live?"
+      },
+      "b": {
+        "hi": "उत्तर प्रदेश, महाराष्ट्र, बिहार, पश्चिम बंगाल और आंध्र प्रदेश।",
+        "en": "Uttar Pradesh, Maharashtra, Bihar, West Bengal, and Andhra Pradesh."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-005",
+      "f": {
+        "hi": "2001 में भारत का औसत जनसंख्या घनत्व कितना था?",
+        "en": "What was India's average population density in 2001?"
+      },
+      "b": {
+        "hi": "325 व्यक्ति प्रति वर्ग किमी (1901 में यह मात्र 37 था)।",
+        "en": "325 persons per sq km (it was only 37 in 1901)."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-006",
+      "f": {
+        "hi": "2001 में सर्वाधिक और न्यूनतम जनसंख्या घनत्व वाले राज्य कौन-से थे?",
+        "en": "Which states had the highest and lowest population density in 2001?"
+      },
+      "b": {
+        "hi": "सर्वाधिक: पश्चिम बंगाल (904), बिहार (881), केरल (819); न्यूनतम: अरुणाचल प्रदेश (13)।",
+        "en": "Highest: West Bengal (904), Bihar (881), Kerala (819); lowest: Arunachal Pradesh (13)."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-007",
+      "f": {
+        "hi": "केंद्र शासित प्रदेशों में सर्वाधिक और न्यूनतम जनसंख्या घनत्व (2001) कहाँ था?",
+        "en": "Which UTs had the highest and lowest density in 2001?"
+      },
+      "b": {
+        "hi": "सर्वाधिक: दिल्ली (9,340 व्यक्ति/वर्ग किमी); न्यूनतम: अंडमान-निकोबार (34)।",
+        "en": "Highest: Delhi (9,340 persons/sq km); lowest: Andaman & Nicobar (34)."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-008",
+      "f": {
+        "hi": "1951 ई० में भारत की जनसंख्या कितनी थी?",
+        "en": "What was India's population in 1951?"
+      },
+      "b": {
+        "hi": "36.1 करोड़ (3,610 लाख)।",
+        "en": "36.1 crore (3,610 lakh)."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-009",
+      "f": {
+        "hi": "भारत के इतिहास में किस जनगणना वर्ष में ऋणात्मक जनसंख्या वृद्धि हुई थी?",
+        "en": "In which census year did India record negative population growth?"
+      },
+      "b": {
+        "hi": "1921 ई० में।",
+        "en": "In 1921."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-010",
+      "f": {
+        "hi": "किस दशक में भारत की जनसंख्या में सर्वाधिक निरपेक्ष वृद्धि हुई?",
+        "en": "Which decade saw the largest absolute increase in India's population?"
+      },
+      "b": {
+        "hi": "1991–2001 के दशक में (18.23 करोड़ की वृद्धि, वार्षिक दर 1.93%)।",
+        "en": "1991–2001 decade (18.23 crore added, annual growth rate 1.93%)."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-011",
+      "f": {
+        "hi": "जनसंख्या परिवर्तन के तीन मुख्य घटक कौन-से हैं?",
+        "en": "What are the three main components of population change?"
+      },
+      "b": {
+        "hi": "जन्म दर, मृत्यु दर और प्रवास (Migration)।",
+        "en": "Birth rate, death rate, and migration."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-012",
+      "f": {
+        "hi": "भारत में 2001 में नगरीय जनसंख्या का प्रतिशत और 10 लाख+ नगरों की संख्या क्या थी?",
+        "en": "What was India's urban population % and count of million-plus cities in 2001?"
+      },
+      "b": {
+        "hi": "नगरीय जनसंख्या 27.78% (1951 में 17.29%) और 10 लाख+ नगर 35 (1991 में 23)।",
+        "en": "Urban population 27.78% (17.29% in 1951) and 35 million-plus cities (23 in 1991)."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-013",
+      "f": {
+        "hi": "आयु संरचना के अनुसार भारत की जनसंख्या के तीन वर्ग और उनका प्रतिशत लिखें।",
+        "en": "Name the three age-structure groups of India and their shares."
+      },
+      "b": {
+        "hi": "किशोर (<15 वर्ष: 36.5%), प्रौढ़/कार्यरत (15–59 वर्ष: 56.7%), वृद्ध (60+ वर्ष: 6.8%)।",
+        "en": "Children (<15 yrs: 36.5%), Working (15–59 yrs: 56.7%), Aged (60+ yrs: 6.8%)."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-014",
+      "f": {
+        "hi": "लिंग अनुपात किसे कहते हैं? 2001 में भारत का लिंग अनुपात क्या था?",
+        "en": "What is Sex Ratio? What was India's sex ratio in 2001?"
+      },
+      "b": {
+        "hi": "प्रति 1,000 पुरुषों पर महिलाओं की संख्या; 2001 में भारत का लिंग अनुपात 933 था।",
+        "en": "Number of females per 1,000 males; India's sex ratio in 2001 was 933."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-015",
+      "f": {
+        "hi": "केरल, पुडुचेरी, दिल्ली और हरियाणा का लिंग अनुपात (2001) कितना था?",
+        "en": "What was the 2001 sex ratio in Kerala, Puducherry, Delhi, and Haryana?"
+      },
+      "b": {
+        "hi": "केरल: 1,058; पुडुचेरी: 1,001; दिल्ली: 821; हरियाणा: 861।",
+        "en": "Kerala: 1,058; Puducherry: 1,001; Delhi: 821; Haryana: 861."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-016",
+      "f": {
+        "hi": "2001 की जनगणना के अनुसार किसे 'साक्षर' माना जाता है?",
+        "en": "Who is considered 'literate' per the 2001 Census?"
+      },
+      "b": {
+        "hi": "7 वर्ष या उससे अधिक आयु का व्यक्ति जो किसी भाषा को समझकर लिख या पढ़ सकता हो।",
+        "en": "A person aged 7 years or above who can read and write any language with understanding."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-017",
+      "f": {
+        "hi": "2001 में भारत की साक्षरता दर कितनी थी और कौन-सा राज्य शीर्ष पर था?",
+        "en": "What was India's literacy rate in 2001 and which state topped?"
+      },
+      "b": {
+        "hi": "कुल 64.84% (पुरुष 73%, महिला 53.67%); सर्वाधिक साक्षर राज्य केरल।",
+        "en": "Total 64.84% (male 73%, female 53.67%); Kerala topped."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-018",
+      "f": {
+        "hi": "भारत में प्राथमिक, द्वितीयक व तृतीयक व्यवसाय में कार्यरत जनसंख्या का प्रतिशत क्या है?",
+        "en": "What is the share of India's workforce in Primary, Secondary, and Tertiary sectors?"
+      },
+      "b": {
+        "hi": "प्राथमिक (कृषि आदि): 64%, द्वितीयक (उद्योग): 13%, तृतीयक (सेवाएँ): 20%।",
+        "en": "Primary (farming): 64%, Secondary (industry): 13%, Tertiary (services): 20%."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-019",
+      "f": {
+        "hi": "भारत में मृत्यु दर और औसत आयु (जीवन प्रत्याशा) में 1951 से 2001 के बीच क्या सुधार हुआ?",
+        "en": "How did India's death rate and life expectancy improve from 1951 to 2001?"
+      },
+      "b": {
+        "hi": "मृत्यु दर 25 से घटकर 8.1 (प्रति हजार) हुई; औसत आयु 36.7 वर्ष से बढ़कर 64.6 वर्ष हो गई।",
+        "en": "Death rate fell from 25 to 8.1 per 1,000; life expectancy rose from 36.7 to 64.6 years."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-020",
+      "f": {
+        "hi": "परिवार नियोजन कार्यक्रम को सरकारी कार्यक्रम घोषित करने वाला विश्व का पहला देश कौन है?",
+        "en": "Which was the first country in the world to adopt an official family planning programme?"
+      },
+      "b": {
+        "hi": "भारत (प्रथम पंचवर्षीय योजना के दौरान)।",
+        "en": "India (during the First Five-Year Plan)."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-021",
+      "f": {
+        "hi": "1976 की राष्ट्रीय जनसंख्या नीति में लड़के व लड़कियों के विवाह की न्यूनतम आयु क्या रखी गई?",
+        "en": "What minimum marriage ages were set in the 1976 National Population Policy?"
+      },
+      "b": {
+        "hi": "लड़कों के लिए 21 वर्ष और लड़कियों के लिए 18 वर्ष।",
+        "en": "21 years for boys and 18 years for girls."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-022",
+      "f": {
+        "hi": "2002 की जनसंख्या नीति में किस वर्ष तक भारत की जनसंख्या स्थिर होने का लक्ष्य रखा गया है?",
+        "en": "By which year does the 2002 population policy aim to stabilize India's population?"
+      },
+      "b": {
+        "hi": "2045 ई० तक (और 2026 तक लोकसभा/विधानसभा सीटें स्थिर रखने का निर्णय)।",
+        "en": "By 2045 (with Parliament/Assembly seats frozen until 2026)."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-023",
+      "f": {
+        "hi": "विश्व में प्रत्येक कितने व्यक्तियों में एक भारतीय है और प्रति मिनट कितनी वृद्धि होती है?",
+        "en": "Every how many people globally is one Indian, and how many are added per minute?"
+      },
+      "b": {
+        "hi": "प्रत्येक 6 व्यक्तियों में एक भारतीय है; भारत में प्रति मिनट 29 व्यक्तियों की वृद्धि हो रही है।",
+        "en": "1 in every 6 people globally is Indian; India adds 29 persons every minute."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-024",
+      "f": {
+        "hi": "भारत के किस महानगर की जनसंख्या ऑस्ट्रेलिया की कुल जनसंख्या से अधिक है?",
+        "en": "Which Indian metropolis has a larger population than all of Australia?"
+      },
+      "b": {
+        "hi": "मुंबई महानगर की।",
+        "en": "Mumbai metropolis."
+      }
+    },
+    {
+      "id": "B9-SST-14-FC-025",
+      "f": {
+        "hi": "विकासशील भारत के सामने चार सबसे बड़ी चुनौतियाँ (स्तंभ) कौन-सी हैं?",
+        "en": "What are the four biggest challenges facing developing India (per textbook)?"
+      },
+      "b": {
+        "hi": "गरीबी, बेरोजगारी, निरक्षरता और कुपोषण — जिनकी जड़ जनसंख्या विस्फोट है।",
+        "en": "Poverty, unemployment, illiteracy, and malnutrition — rooted in population explosion."
+      }
+    }
+  ]
+}

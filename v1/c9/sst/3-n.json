@@ -1,0 +1,932 @@
+{
+  "schema": 1,
+  "id": "9-SST-03",
+  "cls": "9",
+  "sub": "sst",
+  "part": "history",
+  "ch": "03",
+  "v": 1,
+  "lang": "both",
+  "icon": "⚔️",
+  "title": {
+    "hi": "फ्रांस की क्रांति",
+    "en": "French Revolution"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "क्रांति के राजनैतिक, सामाजिक व आर्थिक कारण",
+        "en": "Political, Social & Economic Causes"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "बौद्धिक, सैनिक, धार्मिक व विदेशी कारण",
+        "en": "Intellectual, Military, Religious & Foreign Influences"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "क्रांति का घटनाक्रम (1789–1792)",
+        "en": "Course of the Revolution (1789–1792)"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "आतंक का राज्य और कन्वेंशन (1792–1795)",
+        "en": "Reign of Terror & the Convention (1792–1795)"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "क्रांति के परिणाम व अन्य देशों पर प्रभाव",
+        "en": "Results & Impact on Other Countries"
+      }
+    },
+    {
+      "id": "t6",
+      "title": {
+        "hi": "फ्रांसीसी क्रांति का स्वरूप",
+        "en": "Nature of the French Revolution"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार (Quick Summary)",
+          "en": "Chapter Summary"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "सन् ==1789== की फ्रांसीसी क्रांति यूरोप के इतिहास की एक युगांतकारी घटना थी, जिसने फ्रांस में निरंकुश राजतंत्र और सामंतवाद (पुरातन व्यवस्था) का अंत कर विश्व को =='स्वतंत्रता, समानता एवं बन्धुत्व'== का आदर्श दिया। बूर्बो वंश के अयोग्य शासक ==लुई XVI== की फिजुलखर्ची, 175 वर्षों तक स्टेट्स जेनरल की बैठक न बुलाना, तीन एस्टेट्स में बँटा असमान समाज, भारी कर (टैले और टीथे), तथा मांटेस्क्यू, वाल्टेयर व रूसो के विचारों ने जनता को विद्रोह के लिए तैयार किया।",
+          "en": "The ==French Revolution of 1789== was a landmark event in European history that ended absolute monarchy and feudalism (Ancien Régime) and gave the world the ideals of =='Liberty, Equality, and Fraternity'==. Extravagance under Bourbon king ==Louis XVI==, 175 years without calling the States General, an unequal three-Estate society, crushing taxes (Taille and Tithe), and the ideas of Montesquieu, Voltaire, and Rousseau ignited the revolution."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==5 मई 1789== को स्टेट्स जेनरल की बैठक में मतभेद के बाद तृतीय एस्टेट ने ==20 जून 1789== को टेनिस कोर्ट में शपथ ली और स्वयं को नेशनल एसेम्बली घोषित किया। ==14 जुलाई 1789== को ==बैस्टिल का पतन== हुआ (जिसे फ्रांस स्वतंत्रता दिवस के रूप में मनाता है) और 27 अगस्त 1789 को 'मानव और नागरिकों के अधिकार' घोषित किए गए। आगे कन्वेंशन व रॉब्सपियर के 'आतंक के राज्य' (1793–94) और नेपोलियन के उदय ने यूरोप (इटली, जर्मनी, पोलैंड, इंग्लैंड) में राष्ट्रवाद और लोकतांत्रिक सुधारों की नींव रखी।",
+          "en": "After deadlock at the States General on ==5 May 1789==, the Third Estate took the ==Tennis Court Oath (20 June 1789)== and formed the National Assembly. On ==14 July 1789==, the ==Fall of the Bastille== occurred (celebrated as France's Independence Day), followed by the Declaration of the Rights of Man and Citizen (27 August 1789). Later, the Convention, Robespierre's Reign of Terror (1793–94), and Napoleon's rise spread nationalism and democratic reform across Italy, Germany, Poland, and England."
+        }
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: चार प्रमुख तिथियाँ पक्की याद रखें — 5 मई 1789 (स्टेट्स जेनरल), 20 जून 1789 (टेनिस कोर्ट शपथ), 14 जुलाई 1789 (बैस्टिल का पतन), और 27 अगस्त 1789 (मानवाधिकार घोषणा)।",
+          "en": "Exam Tip: Memorize the four anchor dates of 1789 — 5 May (States General), 20 June (Tennis Court Oath), 14 July (Fall of Bastille), and 27 August (Declaration of Rights of Man)."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. प्रमुख घटनाओं की समय-रेखा (Timeline)",
+          "en": "1. Key Events Timeline"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "वर्ष / तिथि",
+            "en": "Year / Date"
+          },
+          {
+            "hi": "प्रमुख ऐतिहासिक घटना",
+            "en": "Major Historical Event"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "1614 ई०",
+              "en": "1614 CE"
+            },
+            {
+              "hi": "स्टेट्स जेनरल की अंतिम बैठक (इसके बाद 175 वर्षों तक बैठक नहीं हुई)",
+              "en": "Last meeting of States General (not summoned for 175 years)"
+            }
+          ],
+          [
+            {
+              "hi": "1688 ई०",
+              "en": "1688 CE"
+            },
+            {
+              "hi": "इंग्लैंड की गौरवपूर्ण क्रांति — वैधानिक शासन की प्रेरणा",
+              "en": "Glorious Revolution of England — inspired constitutional rule"
+            }
+          ],
+          [
+            {
+              "hi": "1774 ई०",
+              "en": "1774 CE"
+            },
+            {
+              "hi": "बूर्बो वंश का लुई XVI फ्रांस की गद्दी पर बैठा",
+              "en": "Louis XVI of the Bourbon dynasty ascended the French throne"
+            }
+          ],
+          [
+            {
+              "hi": "5 मई 1789",
+              "en": "5 May 1789"
+            },
+            {
+              "hi": "लुई XVI ने स्टेट्स जेनरल की बैठक बुलाई (300 + 300 + 600 प्रतिनिधि)",
+              "en": "Louis XVI summoned the States General (300 + 300 + 600 deputies)"
+            }
+          ],
+          [
+            {
+              "hi": "20 जून 1789",
+              "en": "20 June 1789"
+            },
+            {
+              "hi": "टेनिस कोर्ट शपथ — तृतीय एस्टेट ने नेशनल एसेम्बली घोषित की",
+              "en": "Tennis Court Oath — Third Estate declared the National Assembly"
+            }
+          ],
+          [
+            {
+              "hi": "14 जुलाई 1789",
+              "en": "14 July 1789"
+            },
+            {
+              "hi": "बैस्टिल का पतन — फ्रांस की क्रांति का प्रारंभ व स्वतंत्रता दिवस",
+              "en": "Fall of the Bastille — start of revolution & French Independence Day"
+            }
+          ],
+          [
+            {
+              "hi": "4 अगस्त 1789",
+              "en": "4 August 1789"
+            },
+            {
+              "hi": "नेशनल एसेम्बली द्वारा सामंतवाद की समाप्ति",
+              "en": "National Assembly abolished feudalism"
+            }
+          ],
+          [
+            {
+              "hi": "27 अगस्त 1789",
+              "en": "27 August 1789"
+            },
+            {
+              "hi": "'मानव और नागरिकों के अधिकार' की घोषणा स्वीकार की गई",
+              "en": "Declaration of the Rights of Man and Citizen adopted"
+            }
+          ],
+          [
+            {
+              "hi": "1791 ई०",
+              "en": "1791 CE"
+            },
+            {
+              "hi": "प्रथम संविधान तैयार — फ्रांस में संवैधानिक राजतंत्र की स्थापना",
+              "en": "First Constitution drafted — constitutional monarchy established"
+            }
+          ],
+          [
+            {
+              "hi": "21 सितम्बर 1792",
+              "en": "21 Sept 1792"
+            },
+            {
+              "hi": "कन्वेंशन की स्थापना और राजतंत्र की समाप्ति (22 सितम्बर को नया कैलेंडर)",
+              "en": "Convention formed, monarchy abolished (new calendar on 22 Sept)"
+            }
+          ],
+          [
+            {
+              "hi": "21 जनवरी 1793",
+              "en": "21 Jan 1793"
+            },
+            {
+              "hi": "देशद्रोह के अपराध में लुई XVI को फाँसी",
+              "en": "Execution of Louis XVI for treason"
+            }
+          ],
+          [
+            {
+              "hi": "1793–जुलाई 1794",
+              "en": "1793–July 1794"
+            },
+            {
+              "hi": "रॉब्सपियर का 'आतंक का राज्य' और जुलाई 1794 में रॉब्सपियर को मृत्युदंड",
+              "en": "Robespierre's Reign of Terror; Robespierre executed in July 1794"
+            }
+          ],
+          [
+            {
+              "hi": "1794 / 1848 ई०",
+              "en": "1794 / 1848 CE"
+            },
+            {
+              "hi": "1794 में दास मुक्ति कानून पारित; 1848 में उपनिवेशों से दास प्रथा का अंतिम उन्मूलन",
+              "en": "Slavery abolition law passed in 1794; final abolition in colonies in 1848"
+            }
+          ],
+          [
+            {
+              "hi": "1832 ई०",
+              "en": "1832 CE"
+            },
+            {
+              "hi": "फ्रांसीसी क्रांति के प्रभाव से इंग्लैंड में संसदीय सुधार अधिनियम पारित",
+              "en": "Parliamentary Reform Act passed in England under French influence"
+            }
+          ],
+          [
+            {
+              "hi": "1946 ई०",
+              "en": "1946 CE"
+            },
+            {
+              "hi": "फ्रांसीसी महिलाओं को मतदान का अधिकार प्राप्त हुआ",
+              "en": "French women won the right to vote"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. फ्रांसीसी समाज के तीन एस्टेट्स (Three Estates)",
+          "en": "2. Three Estates of French Society"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "एस्टेट",
+            "en": "Estate"
+          },
+          {
+            "hi": "शामिल वर्ग व संख्या",
+            "en": "Groups & Population"
+          },
+          {
+            "hi": "विशेषाधिकार व कर स्थिति",
+            "en": "Privileges & Tax Status"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "प्रथम एस्टेट",
+              "en": "First Estate"
+            },
+            {
+              "hi": "पादरी वर्ग (Clergy) — लगभग 1,30,000",
+              "en": "Clergy — approx. 1,30,000"
+            },
+            {
+              "hi": "करों से मुक्त; चर्च के धार्मिक कर 'टीथे' की वसूली",
+              "en": "Exempt from taxes; collected religious tax 'Tithe'"
+            }
+          ],
+          [
+            {
+              "hi": "द्वितीय एस्टेट",
+              "en": "Second Estate"
+            },
+            {
+              "hi": "कुलीन/अभिजात वर्ग (Nobility) — 80,000 परिवार (~40 लाख)",
+              "en": "Nobility — 80,000 families (~4 million)"
+            },
+            {
+              "hi": "करों से मुक्त; सेना व पार्लमा के उच्च पद सुरक्षित (प्रथम व द्वितीय के पास 40% भूमि)",
+              "en": "Exempt from taxes; reserved high army & Parlement posts (owned 40% land with Clergy)"
+            }
+          ],
+          [
+            {
+              "hi": "तृतीय एस्टेट",
+              "en": "Third Estate"
+            },
+            {
+              "hi": "90% जनसंख्या — मध्यम वर्ग (बुर्जुआ), किसान, शिल्पी, मजदूर",
+              "en": "90% population — Bourgeoisie (middle class), peasants, artisans, workers"
+            },
+            {
+              "hi": "कोई विशेषाधिकार नहीं; टैले, टीथे व सभी अप्रत्यक्ष/सामंती कर चुकाने को बाध्य",
+              "en": "No privileges; paid Taille, Tithe, and all indirect & feudal taxes"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. प्रमुख दार्शनिक एवं उनकी रचनाएँ",
+          "en": "3. Key Philosophers & Their Works"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "विचारक",
+            "en": "Thinker"
+          },
+          {
+            "hi": "प्रसिद्ध कृति / योगदान",
+            "en": "Famous Work / Contribution"
+          },
+          {
+            "hi": "मुख्य सिद्धांत",
+            "en": "Core Idea"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "मांटेस्क्यू (Montesquieu)",
+              "en": "Montesquieu"
+            },
+            {
+              "hi": "विधि की आत्मा (The Spirit of Laws)",
+              "en": "The Spirit of Laws"
+            },
+            {
+              "hi": "शक्ति पृथक्करण (कार्यपालिका, विधायिका, न्यायपालिका अलग)",
+              "en": "Separation of Powers (Executive, Legislature, Judiciary)"
+            }
+          ],
+          [
+            {
+              "hi": "रूसो (Rousseau)",
+              "en": "Rousseau"
+            },
+            {
+              "hi": "सामाजिक संविदा (Social Contract)",
+              "en": "The Social Contract"
+            },
+            {
+              "hi": "सामान्य इच्छा (General Will) व पूर्ण जनतंत्र",
+              "en": "General Will & full democracy"
+            }
+          ],
+          [
+            {
+              "hi": "वाल्टेयर (Voltaire)",
+              "en": "Voltaire"
+            },
+            {
+              "hi": "लेखक व व्यंग्यकार",
+              "en": "Writer & Satirist"
+            },
+            {
+              "hi": "चर्च, समाज व निरंकुश राजतंत्र के दोषों का पर्दाफाश",
+              "en": "Exposed flaws of Church, society & autocracy"
+            }
+          ],
+          [
+            {
+              "hi": "दिदरो (Diderot)",
+              "en": "Diderot"
+            },
+            {
+              "hi": "वृहत ज्ञानकोष (Encyclopaedia)",
+              "en": "Encyclopaedia"
+            },
+            {
+              "hi": "क्रांतिकारी विचारों का प्रचार",
+              "en": "Spread revolutionary ideas"
+            }
+          ],
+          [
+            {
+              "hi": "क्वेजनो व तुर्गो",
+              "en": "Quesney & Turgot"
+            },
+            {
+              "hi": "अर्थशास्त्री",
+              "en": "Economists"
+            },
+            {
+              "hi": "आर्थिक शोषण का विरोध व मुक्त व्यापार (Laissez-faire)",
+              "en": "Opposed economic exploitation; supported Laissez-faire"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. फ्रांस की क्रांति के प्रमुख कारण",
+          "en": "1. Major Causes of the French Revolution"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**राजनैतिक कारण**: बूर्बो राजवंश का निरंकुश शासन। लुई XIV कहता था =='मैं ही राज्य हूँ'==। 1774 में अयोग्य व फिजुलखर्च लुई XVI राजा बना और आस्ट्रिया की राजकुमारी मेरी अन्तोयनेत का राजकार्य में दखल था। वर्साय महल के 15,000 बिना काम के अधिकारियों पर राजस्व का 9% खर्च होता था। अमेरिकी युद्ध से 10 अरब लिव्रे का कर्ज बढ़ा। 1614 के बाद 175 वर्षों तक स्टेट्स जेनरल नहीं बुलाई गई और 17 पार्लमा (न्यायालय) भी कुलीनों के पास थे।",
+            "en": "**Political Causes**: Absolute Bourbon monarchy—Louis XIV famously declared =='I am the state'==. In 1774, incompetent and extravagant Louis XVI took the throne while Queen Marie Antoinette interfered in governance. 15,000 idle officials at Versailles consumed 9% of revenue. Funding the American War added over 10 billion Livres in debt. The States General had not met for 175 years since 1614, and all 17 Parlements (courts) were reserved for nobles."
+          },
+          {
+            "hi": "**सामाजिक कारण**: ढाई करोड़ (2.5 करोड़) की जनसंख्या तीन एस्टेट्स में बँटी थी। प्रथम (पादरी — 1.3 लाख) व द्वितीय एस्टेट (कुलीन — 80,000 परिवार/40 लाख) के पास 40% भूमि थी और वे करमुक्त थे। 90% जनता तृतीय एस्टेट में थी। कहा जाता था — 'कुलीन लड़ते थे, पुजारी पूजा करते थे और जनसाधारण उनका खर्च जुटाते थे'। शिक्षित मध्यम वर्ग (बुर्जुआ) ने 'समानता' का नारा दिया।",
+            "en": "**Social Causes**: France's ~25 million people were split into three Estates. The First (Clergy, ~130,000) and Second Estates (Nobility, ~80,000 families/4 million) held 40% of the land tax-free. 90% belonged to the unprivileged Third Estate. As the saying went: 'The Nobles fight, the clergy pray, and the people pay.' The educated Bourgeoisie raised the slogan of 'Equality'."
+          },
+          {
+            "hi": "**आर्थिक कारण**: कर प्रणाली असमान थी। हर 5–6 वर्ष बाद पूँजीपतियों को कर वसूली का ठेका दिया जाता था जिन्हें =='टैक्स-फार्मर'== कहते थे। किसानों पर भूमि कर =='टैले' (Taille)==, धार्मिक कर =='टीथे' (Tithe)==, नमक-तम्बाकू पर अप्रत्यक्ष कर और सामंती कर का बोझ था। औद्योगिक मशीनों से बेरोजगारी बढ़ी तथा गिल्ड व प्रांतीय आयात करों से व्यापार पंगु हो गया।",
+            "en": "**Economic Causes**: Tax collection was contracted every 5–6 years to capitalists called =='Tax-Farmers'==. Peasants paid land tax =='Taille'==, religious tax =='Tithe'==, indirect taxes on salt/tobacco, and feudal dues. Industrial machines caused unemployment, while guild restrictions and provincial tolls crippled trade."
+          },
+          {
+            "hi": "**सैनिक, व्यक्तिगत एवं धार्मिक कारण**: सेना के निम्न पदों पर किसानों को कम वेतन व खराब भोजन मिलता था, उच्च पद कुलीनों के थे। राजधर्म कैथोलिक था और प्रोटेस्टेंटों को सजा मिलती थी। भाषण-लेखन की स्वतंत्रता नहीं थी; बिना अभियोग गिरफ्तारी वारंट =='लेटर्स-द-कैचेट'== था और देश में लगभग 400 असमान कानून लागू थे।",
+            "en": "**Military, Personal & Religious Causes**: Peasant soldiers faced low pay, bad food, and noble monopoly on officer ranks. Catholicism was the state religion while Protestants were persecuted. There was no freedom of speech/press; arbitrary arrest warrants called =='Letters-de-cachet'== existed, alongside ~400 inconsistent regional laws."
+          },
+          {
+            "hi": "**बौद्धिक एवं विदेशी कारण**: मांटेस्क्यू ('विधि की आत्मा' — शक्ति पृथक्करण), वाल्टेयर, रूसो ('सामाजिक संविदा' — सामान्य इच्छा), दिदरो ('वृहत ज्ञानकोष') और क्वेजनो-तुर्गो (मुक्त व्यापार) ने जनचेतना जगाई। 1688 की इंग्लैंड की गौरवपूर्ण क्रांति और लफायते के नेतृत्व में अमेरिकी स्वतंत्रता संग्राम में फ्रांस की भागीदारी ने तात्कालिक प्रेरणा व आर्थिक संकट दोनों दिए।",
+            "en": "**Intellectual & Foreign Influences**: Montesquieu ('The Spirit of Laws' — Separation of Powers), Voltaire, Rousseau ('Social Contract' — General Will), Diderot ('Encyclopaedia'), and Quesney-Turgot (Laissez-faire) awakened the public. England's Glorious Revolution (1688) and French soldiers fighting under Lafayette in America inspired freedom while bankrupting France."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. क्रांति का घटनाक्रम और आतंक का राज्य",
+          "en": "2. Course of Revolution & Reign of Terror"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**स्टेट्स जेनरल व टेनिस कोर्ट शपथ (1789)**: 5 मई 1789 को बैठक में प्रथम (300), द्वितीय (300) और तृतीय एस्टेट (600) के प्रतिनिधि आए। प्रति व्यक्ति एक मत की माँग खारिज होने पर 20 जून 1789 को तृतीय एस्टेट ने टेनिस कोर्ट में शपथ ली और स्वयं को **नेशनल एसेम्बली** घोषित किया (नेतृत्व: मिराब्यो व ओबेसियो)।",
+            "en": "**States General & Tennis Court Oath (1789)**: On 5 May 1789, deputies met (300 First, 300 Second, 600 Third Estate). When 'one person, one vote' was rejected, the Third Estate took the Tennis Court Oath on 20 June 1789, declaring the **National Assembly** led by Mirabeau and Abbé Sieyès."
+          },
+          {
+            "hi": "**बैस्टिल का पतन व मानवाधिकार घोषणा**: ==14 जुलाई 1789== को क्रांतिकारियों ने 4 घंटे के घेराव के बाद पेरिस का राज्य कारागृह बैस्टिल तोड़ दिया। 4 अगस्त 1789 को सामंतवाद समाप्त हुआ। 27 अगस्त 1789 को 'मानव और नागरिकों के अधिकार' घोषित किए गए और 1791 में संवैधानिक राजतंत्र का संविधान बना।",
+            "en": "**Fall of Bastille & Rights of Man**: On ==14 July 1789==, revolutionaries stormed the Bastille prison in Paris after a 4-hour siege. Feudalism ended on 4 August 1789. On 27 August 1789, the Declaration of the Rights of Man and Citizen was adopted, followed by the 1791 constitutional monarchy."
+          },
+          {
+            "hi": "**जैकोबिन क्लब व आतंक का राज्य (1792–94)**: पेरिस के कॉन्वेंट ऑफ सेंट जेकब के नाम पर बने जैकोबिन क्लब (छोटे दुकानदार, कारीगर, मजदूर) का नेता ==मैक्समिलियन रॉब्सपियर== था। 21 सितम्बर 1792 को कन्वेंशन बनी और राजतंत्र समाप्त हुआ। 21 जनवरी 1793 को लुई XVI (और बाद में मेरी अन्तोयनेत) को फाँसी हुई। 14 महीनों में लगभग 17,000 लोगों को फाँसी दी गई; जुलाई 1794 में रॉब्सपियर को भी मृत्युदंड मिला। 1795 में नया गणतांत्रिक संविधान बना और आगे नेपोलियन बोनापार्ट प्रधान बना।",
+            "en": "**Jacobin Club & Reign of Terror (1792–94)**: Named after Paris's Convent of St. Jacob, the Jacobin Club (shopkeepers, artisans, workers) was led by ==Maximilien Robespierre==. On 21 September 1792, the Convention abolished monarchy. Louis XVI was executed on 21 January 1793 (and later Marie Antoinette). About 17,000 people were executed in 14 months before Robespierre himself was executed in July 1794. A 1795 republican constitution followed, leading later to Napoleon Bonaparte."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. क्रांति के परिणाम, यूरोप पर प्रभाव और स्वरूप",
+          "en": "3. Results, European Impact & Nature"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**प्रमुख परिणाम**: पुरातन व्यवस्था व सामंतवाद का अंत; धर्मनिरपेक्ष राज्य व जनतंत्र की स्थापना; व्यक्ति के मौलिक अधिकार; समाजवाद का आरंभ; गिल्ड व प्रांतीय कर समाप्ति से व्यापार में फ्रांस 19वीं सदी में इंग्लैंड के बाद दूसरे स्थान पर; चर्च से शिक्षा सरकार के पास (पेरिस विश्वविद्यालय); नया राष्ट्रीय कैलेंडर (ब्रूमेयर, थर्मिडार); 1794 में दास मुक्ति कानून व 1848 में अंतिम उन्मूलन; ==ओलम्प दे गूज== के नेतृत्व में महिला आंदोलन ('द सोसायटी ऑफ रिवोल्यूशनरी एण्ड रिपब्लिकन वीमेन') और 1946 में महिलाओं को मताधिकार।",
+            "en": "**Major Results**: End of Ancien Régime & feudalism; secular & democratic state; fundamental rights; rise of socialism; removal of guild/provincial tolls made France second only to England in 19th-century trade; state-run education (Paris University); new seasonal calendar (Brumaire, Thermidor); 1794 slavery law & final 1848 abolition; women's movement under ==Olympe de Gouges== ('The Society of Revolutionary and Republican Women') culminating in women's suffrage in 1946."
+          },
+          {
+            "hi": "**अन्य देशों पर प्रभाव**: नेपोलियन को 'क्रांति का अग्रदूत' कहा गया। **इटली** में 'इटली राज्य' से एकीकरण की राह खुली; **जर्मनी** के 300 राज्य घटकर 38 हुए; रूस-प्रशा-आस्ट्रिया में बँटे **पोलैंड** में राष्ट्रवाद जागा (प्रथम विश्वयुद्ध के बाद स्वतंत्रता); **इंग्लैंड** में सामंतवाद विरोधी आवाज से 1832 का संसदीय सुधार अधिनियम पारित हुआ।",
+            "en": "**Impact on Other Countries**: Napoleon was hailed as the 'Harbinger of Revolution'. In **Italy**, the Kingdom of Italy sparked unification; **Germany's** 300 states were consolidated into 38; partitioned **Poland** gained nationalism (independence after WWI); in **England**, anti-feudal pressure led to the 1832 Parliamentary Reform Act."
+          },
+          {
+            "hi": "**क्रांति का स्वरूप (मध्यम वर्गीय / बुर्जुआई क्रांति)**: क्रांति के दार्शनिक, नेता और मुख्य लाभार्थी मध्यम वर्ग (बुर्जुआ) थे। 1789 से 1815 तक सत्ता मध्यम वर्ग के हाथ रही, जबकि मजदूर संगठनों पर प्रतिबंध लगा और साधारण जनता को प्रारंभ में मताधिकार नहीं मिला।",
+            "en": "**Nature (Bourgeois / Middle-Class Revolution)**: Its philosophers, leaders, and primary beneficiaries were the Bourgeoisie (middle class). From 1789 to 1815, power remained with the middle class while workers' unions were banned and commoners initially lacked voting rights."
+          }
+        ]
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: !!टैले (Taille)!! और !!टीथे (Tithe)!! को आपस में न मिलाएँ — टैले सरकार को दिया जाने वाला भूमि कर था, जबकि टीथे चर्च को दिया जाने वाला धार्मिक कर था। इसी तरह 1794 में दास मुक्ति कानून पारित हुआ, पर अंतिम रूप से दास प्रथा 1848 में समाप्त हुई।",
+          "en": "Common Mistake: Do not confuse !!Taille!! and !!Tithe!! — Taille was the land tax paid to the state, whereas Tithe was the religious tax paid to the Church. Similarly, slavery was first abolished by law in 1794, but finally abolished across French colonies in 1848."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "प्रमुख शब्द / संस्था",
+            "en": "Key Term / Institution"
+          },
+          {
+            "hi": "अर्थ एवं महत्व",
+            "en": "Meaning & Significance"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "लिव्रे (Livre)",
+              "en": "Livre"
+            },
+            {
+              "hi": "क्रांति के समय फ्रांस की तत्कालीन मुद्रा।",
+              "en": "The currency of France during the revolution."
+            }
+          ],
+          [
+            {
+              "hi": "स्टेट्स जेनरल (States General)",
+              "en": "States General"
+            },
+            {
+              "hi": "फ्रांस की प्राचीन संसदीय संस्था, जिसकी बैठक 1614 के बाद 175 वर्षों तक नहीं हुई थी।",
+              "en": "France's old parliamentary body, not summoned for 175 years after 1614."
+            }
+          ],
+          [
+            {
+              "hi": "पार्लमा (Parlement)",
+              "en": "Parlement"
+            },
+            {
+              "hi": "फ्रांस में न्यायालय के रूप में गठित 17 संस्थाएँ, जिनके पद कुलीनों के लिए वंशानुगत थे।",
+              "en": "17 judicial courts in France whose posts were hereditary for the nobility."
+            }
+          ],
+          [
+            {
+              "hi": "टैक्स-फार्मर (Tax-Farmer)",
+              "en": "Tax-Farmer"
+            },
+            {
+              "hi": "वे पूँजीपति जिन्हें सरकार 5–6 वर्ष के लिए टैक्स वसूलने का ठेका देती थी।",
+              "en": "Capitalists contracted by the French government every 5–6 years to collect taxes."
+            }
+          ],
+          [
+            {
+              "hi": "टैले (Taille)",
+              "en": "Taille"
+            },
+            {
+              "hi": "किसानों द्वारा सरकार को चुकाया जाने वाला भूमि कर।",
+              "en": "Direct land tax paid by French peasants to the state."
+            }
+          ],
+          [
+            {
+              "hi": "टीथे (Tithe)",
+              "en": "Tithe"
+            },
+            {
+              "hi": "किसानों द्वारा चर्च को दिया जाने वाला धार्मिक कर।",
+              "en": "Religious tax collected by the Church from peasants."
+            }
+          ],
+          [
+            {
+              "hi": "लेटर्स-द-कैचेट (Letters-de-cachet)",
+              "en": "Letters-de-cachet"
+            },
+            {
+              "hi": "फ्रांस में बिना किसी अभियोग के व्यक्ति को गिरफ्तार करने का शाही वारंट।",
+              "en": "Arbitrary royal arrest warrant issued without any formal charge or trial."
+            }
+          ],
+          [
+            {
+              "hi": "सामान्य इच्छा (General Will)",
+              "en": "General Will"
+            },
+            {
+              "hi": "रूसो द्वारा 'सामाजिक संविदा' में दिया गया जन-संप्रभुता का सिद्धांत।",
+              "en": "Rousseau's principle of popular sovereignty in 'The Social Contract'."
+            }
+          ],
+          [
+            {
+              "hi": "शक्ति पृथक्करण",
+              "en": "Separation of Powers"
+            },
+            {
+              "hi": "मांटेस्क्यू ('विधि की आत्मा') द्वारा कार्यपालिका, विधायिका व न्यायपालिका को अलग रखने का सिद्धांत।",
+              "en": "Montesquieu's doctrine ('The Spirit of Laws') dividing executive, legislative, and judicial powers."
+            }
+          ],
+          [
+            {
+              "hi": "जैकोबिन क्लब",
+              "en": "Jacobin Club"
+            },
+            {
+              "hi": "पेरिस के कॉन्वेंट ऑफ सेंट जेकब के नाम पर बना क्रांतिकारी दल, जिसका नेता रॉब्सपियर था।",
+              "en": "Revolutionary club named after Paris's Convent of St. Jacob, led by Robespierre."
+            }
+          ],
+          [
+            {
+              "hi": "कन्वेंशन (Convention)",
+              "en": "Convention"
+            },
+            {
+              "hi": "21 सितम्बर 1792 को गठित नवनिर्वाचित एसेम्बली जिसने राजतंत्र समाप्त कर गणतंत्र स्थापित किया।",
+              "en": "Newly elected assembly (21 Sept 1792) that abolished monarchy and established the republic."
+            }
+          ],
+          [
+            {
+              "hi": "पुरातन व्यवस्था (Ancien Régime)",
+              "en": "Ancien Régime"
+            },
+            {
+              "hi": "1789 की क्रांति से पूर्व की फ्रांसीसी सामंती और निरंकुश राजतंत्रीय व्यवस्था।",
+              "en": "The pre-1789 feudal and absolutist monarchical order of France."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-03-FC-001",
+      "f": {
+        "hi": "फ्रांस की क्रांति किस वर्ष हुई?",
+        "en": "In which year did the French Revolution occur?"
+      },
+      "b": {
+        "hi": "1789 ई०",
+        "en": "1789 CE"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-002",
+      "f": {
+        "hi": "फ्रांसीसी क्रांति के तीन मुख्य आदर्श क्या थे?",
+        "en": "What were the three core ideals of the French Revolution?"
+      },
+      "b": {
+        "hi": "स्वतंत्रता, समानता और बन्धुत्व (Liberty, Equality, Fraternity)",
+        "en": "Liberty, Equality, and Fraternity"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-003",
+      "f": {
+        "hi": "फ्रांस की क्रांति के समय राजा कौन था और किस वंश का था?",
+        "en": "Who was the King of France during the revolution and of which dynasty?"
+      },
+      "b": {
+        "hi": "लुई XVI (बूर्बो राजवंश), 1774 में गद्दी पर बैठा",
+        "en": "Louis XVI (Bourbon Dynasty), crowned in 1774"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-004",
+      "f": {
+        "hi": "'मैं ही राज्य हूँ' (I am the state) किसका कथन था?",
+        "en": "Who declared 'I am the state'?"
+      },
+      "b": {
+        "hi": "लुई XIV (बूर्बो वंश)",
+        "en": "Louis XIV (Bourbon dynasty)"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-005",
+      "f": {
+        "hi": "लुई XVI की पत्नी मेरी अन्तोयनेत कहाँ की राजकुमारी थी?",
+        "en": "Where was Louis XVI's wife Marie Antoinette a princess from?"
+      },
+      "b": {
+        "hi": "आस्ट्रिया की राजकुमारी",
+        "en": "Princess of Austria"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-006",
+      "f": {
+        "hi": "तत्कालीन फ्रांस की मुद्रा क्या थी?",
+        "en": "What was the currency of France at that time?"
+      },
+      "b": {
+        "hi": "लिव्रे (Livre)",
+        "en": "Livre"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-007",
+      "f": {
+        "hi": "फ्रांस की संसदीय संस्था का क्या नाम था?",
+        "en": "What was France's parliamentary institution called?"
+      },
+      "b": {
+        "hi": "स्टेट्स जेनरल (1614 के बाद 175 वर्षों तक बैठक नहीं हुई)",
+        "en": "States General (not called for 175 years after 1614)"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-008",
+      "f": {
+        "hi": "फ्रांस में 'पार्लमा' क्या थी और इनकी संख्या कितनी थी?",
+        "en": "What were 'Parlements' in France and how many were there?"
+      },
+      "b": {
+        "hi": "न्यायालय के रूप में गठित संस्था; कुल संख्या 17",
+        "en": "Judicial court bodies; 17 in total"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-009",
+      "f": {
+        "hi": "फ्रांसीसी समाज के तीनों एस्टेट्स में कौन-कौन शामिल थे?",
+        "en": "Who belonged to the three Estates of French society?"
+      },
+      "b": {
+        "hi": "प्रथम: पादरी; द्वितीय: कुलीन; तृतीय: मध्यम वर्ग, किसान, शिल्पी व मजदूर (90%)",
+        "en": "First: Clergy; Second: Nobility; Third: Middle class, peasants, artisans & workers (90%)"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-010",
+      "f": {
+        "hi": "ठेका पर टैक्स वसूलने वाले पूँजीपति क्या कहलाते थे?",
+        "en": "What were the capitalists who collected taxes on contract called?"
+      },
+      "b": {
+        "hi": "टैक्स-फार्मर (Tax-Farmers)",
+        "en": "Tax-Farmers"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-011",
+      "f": {
+        "hi": "'टैले' (Taille) और 'टीथे' (Tithe) में क्या अंतर है?",
+        "en": "What is the difference between Taille and Tithe?"
+      },
+      "b": {
+        "hi": "टैले = भूमि कर (सरकार को); टीथे = धार्मिक कर (चर्च को)",
+        "en": "Taille = land tax (to state); Tithe = religious tax (to Church)"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-012",
+      "f": {
+        "hi": "'लेटर्स-द-कैचेट' (Letters-de-cachet) क्या था?",
+        "en": "What was 'Letters-de-cachet'?"
+      },
+      "b": {
+        "hi": "बिना किसी अभियोग के गिरफ्तारी का वारंट",
+        "en": "Arrest warrant without any formal charge or trial"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-013",
+      "f": {
+        "hi": "मांटेस्क्यू की पुस्तक व मुख्य सिद्धांत क्या था?",
+        "en": "What was Montesquieu's book and key principle?"
+      },
+      "b": {
+        "hi": "'विधि की आत्मा' (The Spirit of Laws) — शक्ति पृथक्करण का सिद्धांत",
+        "en": "'The Spirit of Laws' — Separation of Powers"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-014",
+      "f": {
+        "hi": "रूसो की प्रसिद्ध पुस्तक व मुख्य सिद्धांत क्या था?",
+        "en": "What was Rousseau's famous book and key principle?"
+      },
+      "b": {
+        "hi": "'सामाजिक संविदा' (Social Contract) — सामान्य इच्छा (General Will)",
+        "en": "'The Social Contract' — General Will"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-015",
+      "f": {
+        "hi": "'वृहत ज्ञानकोष' (Encyclopaedia) किससे संबंधित था?",
+        "en": "Who was associated with the 'Encyclopaedia'?"
+      },
+      "b": {
+        "hi": "दिदरो (Diderot)",
+        "en": "Diderot"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-016",
+      "f": {
+        "hi": "टेनिस कोर्ट शपथ कब हुई थी?",
+        "en": "When did the Tennis Court Oath take place?"
+      },
+      "b": {
+        "hi": "20 जून 1789 (तृतीय एस्टेट ने नेशनल एसेम्बली घोषित की)",
+        "en": "20 June 1789 (Third Estate declared the National Assembly)"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-017",
+      "f": {
+        "hi": "बैस्टिल का पतन कब हुआ और इसका क्या महत्व है?",
+        "en": "When did the Fall of the Bastille happen and why is it important?"
+      },
+      "b": {
+        "hi": "14 जुलाई 1789 — निरंकुश शासन के पतन का प्रतीक व फ्रांस का स्वतंत्रता दिवस",
+        "en": "14 July 1789 — symbol of end of absolutism & French Independence Day"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-018",
+      "f": {
+        "hi": "नेशनल एसेम्बली ने 'मानव और नागरिकों के अधिकार' कब स्वीकार किए?",
+        "en": "When did the National Assembly adopt the Declaration of the Rights of Man and Citizen?"
+      },
+      "b": {
+        "hi": "27 अगस्त 1789",
+        "en": "27 August 1789"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-019",
+      "f": {
+        "hi": "जैकोबिन क्लब का प्रमुख नेता कौन था?",
+        "en": "Who was the prominent leader of the Jacobin Club?"
+      },
+      "b": {
+        "hi": "मैक्समिलियन रॉब्सपियर (Maximilien Robespierre)",
+        "en": "Maximilien Robespierre"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-020",
+      "f": {
+        "hi": "कन्वेंशन की स्थापना और लुई XVI को फाँसी कब हुई?",
+        "en": "When was the Convention formed and Louis XVI executed?"
+      },
+      "b": {
+        "hi": "कन्वेंशन: 21 सितम्बर 1792; लुई XVI को फाँसी: 21 जनवरी 1793",
+        "en": "Convention: 21 Sept 1792; Louis XVI executed: 21 Jan 1793"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-021",
+      "f": {
+        "hi": "रॉब्सपियर के 'आतंक का राज्य' का अंत कब हुआ?",
+        "en": "When did Robespierre's Reign of Terror end?"
+      },
+      "b": {
+        "hi": "जुलाई 1794 में विशेष न्यायालय द्वारा मृत्युदंड मिलने पर",
+        "en": "July 1794 when a special court sentenced him to death"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-022",
+      "f": {
+        "hi": "फ्रांसीसी उपनिवेशों से दास प्रथा का अंतिम उन्मूलन कब हुआ?",
+        "en": "When was slavery finally abolished in French colonies?"
+      },
+      "b": {
+        "hi": "1848 ई० (पहला दास मुक्ति कानून 1794 में कन्वेंशन ने पारित किया था)",
+        "en": "1848 CE (first abolition law passed by Convention in 1794)"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-023",
+      "f": {
+        "hi": "फ्रांसीसी महिला आंदोलन की प्रमुख नेत्री कौन थी और महिलाओं को मताधिकार कब मिला?",
+        "en": "Who led the French women's movement and when did women get voting rights?"
+      },
+      "b": {
+        "hi": "ओलम्प दे गूज (Olympe de Gouges); मताधिकार सन् 1946 ई० में मिला",
+        "en": "Olympe de Gouges; voting rights won in 1946 CE"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-024",
+      "f": {
+        "hi": "नेपोलियन के प्रयास से जर्मनी के 300 राज्य कितने राज्यों में सिमट गए?",
+        "en": "Into how many states did Napoleon consolidate Germany's 300 states?"
+      },
+      "b": {
+        "hi": "38 राज्यों में",
+        "en": "38 states"
+      }
+    },
+    {
+      "id": "B9-SST-03-FC-025",
+      "f": {
+        "hi": "फ्रांसीसी क्रांति के प्रभाव से इंग्लैंड में संसदीय सुधार अधिनियम कब पारित हुआ?",
+        "en": "When was the Parliamentary Reform Act passed in England under French influence?"
+      },
+      "b": {
+        "hi": "1832 ई०",
+        "en": "1832 CE"
+      }
+    }
+  ]
+}

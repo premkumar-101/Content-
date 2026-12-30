@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-32",
+  "cls": "9",
+  "sub": "sst",
+  "part": "economics",
+  "ch": "32",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-32-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिहार के लोगों के जीवन निर्वाह का मुख्य साधन क्या है?",
+        "en": "What is the main means of livelihood for people in Bihar?"
+      },
+      "o": [
+        {
+          "hi": "उद्योग",
+          "en": "Industry"
+        },
+        {
+          "hi": "व्यापार",
+          "en": "Trade"
+        },
+        {
+          "hi": "कृषि",
+          "en": "Agriculture"
+        },
+        {
+          "hi": "खनन",
+          "en": "Mining"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अभ्यास प्रश्न के अनुसार बिहार में जीवन निर्वाह का मुख्य साधन कृषि है।",
+        "en": "Per the textbook exercise, agriculture is the primary means of livelihood in Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिहार में सिंचाई का सर्वाधिक महत्वपूर्ण साधन क्या है?",
+        "en": "What is the most important source of irrigation in Bihar?"
+      },
+      "o": [
+        {
+          "hi": "तालाब",
+          "en": "Ponds"
+        },
+        {
+          "hi": "कुएँ एवं नलकूप",
+          "en": "Wells and tubewells"
+        },
+        {
+          "hi": "झील",
+          "en": "Lakes"
+        },
+        {
+          "hi": "वर्षा जल संचयन",
+          "en": "Rainwater harvesting"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बिहार में सर्वाधिक सिंचाई कुओं और नलकूपों द्वारा की जाती है।",
+        "en": "Wells and tubewells are the most important irrigation source in Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बाढ़ से किसकी बर्बादी होती है?",
+        "en": "What is destroyed by floods?"
+      },
+      "o": [
+        {
+          "hi": "फसलों की",
+          "en": "Crops"
+        },
+        {
+          "hi": "पशुओं की",
+          "en": "Livestock"
+        },
+        {
+          "hi": "भवनों की",
+          "en": "Buildings"
+        },
+        {
+          "hi": "इन सभी की",
+          "en": "All of these"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "बाढ़ से फसल, पशु और भवन इन सभी की भारी क्षति होती है।",
+        "en": "Floods destroy crops, livestock, and buildings—all of these."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अकाल से मुख्यतः किसकी बर्बादी होती है?",
+        "en": "What is mainly destroyed by famine?"
+      },
+      "o": [
+        {
+          "hi": "खाद्यान्न फसल",
+          "en": "Foodgrain crops"
+        },
+        {
+          "hi": "कारखाने",
+          "en": "Factories"
+        },
+        {
+          "hi": "रेलवे लाइन",
+          "en": "Railway lines"
+        },
+        {
+          "hi": "बंदरगाह",
+          "en": "Ports"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अकाल से मुख्यतः खाद्यान्न फसलों की बर्बादी होती है जिससे भुखमरी फैलती है।",
+        "en": "Famine primarily destroys foodgrain crops, triggering starvation."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ग्रीष्मकालीन कृषि को बिहार में क्या कहा जाता है?",
+        "en": "What is summer-season agriculture called in Bihar?"
+      },
+      "o": [
+        {
+          "hi": "खरीफ",
+          "en": "Kharif"
+        },
+        {
+          "hi": "रबी",
+          "en": "Rabi"
+        },
+        {
+          "hi": "गरमा",
+          "en": "Garma"
+        },
+        {
+          "hi": "भदई",
+          "en": "Bhadai"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "गर्मी के मौसम में की जाने वाली खेती को गरमा फसल कहते हैं।",
+        "en": "Summer-season cultivation in Bihar is called Garma crop."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1943 का सबसे भयानक अकाल भारत के किस प्रांत में पड़ा था?",
+        "en": "In which province of India did the devastating 1943 famine occur?"
+      },
+      "o": [
+        {
+          "hi": "बिहार",
+          "en": "Bihar"
+        },
+        {
+          "hi": "बंगाल",
+          "en": "Bengal"
+        },
+        {
+          "hi": "पंजाब",
+          "en": "Punjab"
+        },
+        {
+          "hi": "गुजरात",
+          "en": "Gujarat"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1943 में बंगाल में पड़े भयानक अकाल में लगभग 30 लाख लोग मारे गए थे।",
+        "en": "The terrible 1943 famine struck Bengal, killing around 30 lakh people."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राष्ट्रीय आय में कृषि का योगदान समय के साथ कैसा रहा है?",
+        "en": "How has agriculture's contribution to national income changed over time?"
+      },
+      "o": [
+        {
+          "hi": "बढ़ा है",
+          "en": "Increased"
+        },
+        {
+          "hi": "घटा है",
+          "en": "Decreased"
+        },
+        {
+          "hi": "स्थिर रहा है",
+          "en": "Remained constant"
+        },
+        {
+          "hi": "शून्य हो गया है",
+          "en": "Become zero"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "राष्ट्रीय आय में कृषि का प्रतिशत योगदान लगातार घटा है (लगभग 20%)।",
+        "en": "Agriculture's share in national income has steadily declined (to ~20%)."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निर्धनों में भी सबसे निर्धन लोगों के लिए कौन-सा राशन कार्ड होता है?",
+        "en": "Which ration card is issued for the poorest of the poor?"
+      },
+      "o": [
+        {
+          "hi": "APL कार्ड",
+          "en": "APL card"
+        },
+        {
+          "hi": "BPL कार्ड",
+          "en": "BPL card"
+        },
+        {
+          "hi": "अंत्योदय कार्ड",
+          "en": "Antyodaya card"
+        },
+        {
+          "hi": "ग्रीन कार्ड",
+          "en": "Green card"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "निर्धनों में निर्धन परिवारों के लिए अंत्योदय कार्ड जारी किया जाता है।",
+        "en": "Antyodaya card is issued to the poorest of the poor families."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "खाद्यान्न के प्रमुख स्रोत इनमें से कौन-से हैं?",
+        "en": "Which of the following are sources of foodgrains?"
+      },
+      "o": [
+        {
+          "hi": "गहन खेती",
+          "en": "Intensive farming"
+        },
+        {
+          "hi": "आयात नीति",
+          "en": "Import policy"
+        },
+        {
+          "hi": "भंडारण नीति",
+          "en": "Storage policy"
+        },
+        {
+          "hi": "इनमें सभी",
+          "en": "All of these"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "गहन खेती, कृषि नीति, आयात नीति, भंडारण नीति और अधिशेष उपज सभी खाद्यान्न के स्रोत हैं।",
+        "en": "Intensive farming, import policy, and storage policy are all sources of foodgrains."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिहार का प्रसिद्ध डेयरी प्रोजेक्ट कौन-सा है?",
+        "en": "Which is the famous dairy project of Bihar?"
+      },
+      "o": [
+        {
+          "hi": "अमूल डेयरी",
+          "en": "Amul Dairy"
+        },
+        {
+          "hi": "मदर डेयरी",
+          "en": "Mother Dairy"
+        },
+        {
+          "hi": "पटना डेयरी",
+          "en": "Patna Dairy"
+        },
+        {
+          "hi": "विजया डेयरी",
+          "en": "Vijaya Dairy"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पटना डेयरी प्रोजेक्ट बिहार की प्रमुख सहकारी संस्था है जिसका ब्रांड 'सुधा' है।",
+        "en": "Patna Dairy Project is Bihar's flagship dairy cooperative with the 'Sudha' brand."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-011",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "किसने कहा—'कृषि भारत एवं बिहार के आर्थिक विकास का इंजन है'?",
+        "en": "Who said—'Agriculture is the engine of economic growth of India and Bihar'?"
+      },
+      "o": [
+        {
+          "hi": "अमर्त्य सेन",
+          "en": "Amartya Sen"
+        },
+        {
+          "hi": "प्रो. एम. एस. स्वामीनाथन",
+          "en": "Prof. M. S. Swaminathan"
+        },
+        {
+          "hi": "डॉ. क्लाउस्टन",
+          "en": "Dr. Clouston"
+        },
+        {
+          "hi": "दादाभाई नौरोजी",
+          "en": "Dadabhai Naoroji"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "राष्ट्रीय किसान आयोग के अध्यक्ष प्रो. एम. एस. स्वामीनाथन ने यह कथन कहा था।",
+        "en": "Prof. M. S. Swaminathan, Chairman of the National Commission on Farmers, stated this."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-012",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "किसने कहा कि भारत में पिछड़ी जातियों व उद्योगों में कृषि सबसे पिछड़ी है?",
+        "en": "Who remarked that agriculture is the most backward among India's industries?"
+      },
+      "o": [
+        {
+          "hi": "प्रो. स्वामीनाथन",
+          "en": "Prof. Swaminathan"
+        },
+        {
+          "hi": "डॉ. क्लाउस्टन",
+          "en": "Dr. Clouston"
+        },
+        {
+          "hi": "एडम स्मिथ",
+          "en": "Adam Smith"
+        },
+        {
+          "hi": "क्वेसने",
+          "en": "Quesnay"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "डॉ. क्लाउस्टन ने भारतीय कृषि के पिछड़ेपन पर यह टिप्पणी की थी।",
+        "en": "Dr. Clouston made this remark on the backwardness of Indian agriculture."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-013",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत की लगभग कितनी प्रतिशत जनसंख्या कृषि पर निर्भर है?",
+        "en": "Roughly what percentage of India's population depends on agriculture?"
+      },
+      "o": [
+        {
+          "hi": "30% से अधिक",
+          "en": "Over 30%"
+        },
+        {
+          "hi": "45% से अधिक",
+          "en": "Over 45%"
+        },
+        {
+          "hi": "64% से अधिक",
+          "en": "Over 64%"
+        },
+        {
+          "hi": "90% से अधिक",
+          "en": "Over 90%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार भारत की 64% से अधिक आबादी कृषि पर आश्रित है।",
+        "en": "According to the textbook, over 64% of India's population depends on agriculture."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-014",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बिहार की कितनी प्रतिशत से अधिक जनसंख्या गाँवों में निवास करती है?",
+        "en": "More than what percentage of Bihar's population lives in villages?"
+      },
+      "o": [
+        {
+          "hi": "50%",
+          "en": "50%"
+        },
+        {
+          "hi": "65%",
+          "en": "65%"
+        },
+        {
+          "hi": "80%",
+          "en": "80%"
+        },
+        {
+          "hi": "95%",
+          "en": "95%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "बिहार की 80% से अधिक आबादी ग्रामीण क्षेत्रों में रहती है।",
+        "en": "Over 80% of Bihar's population resides in rural areas."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-015",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "इनमें से कौन-सी फसल नकदी फसल (Cash Crop) है?",
+        "en": "Which of the following is a cash crop?"
+      },
+      "o": [
+        {
+          "hi": "धान",
+          "en": "Paddy"
+        },
+        {
+          "hi": "गेहूँ",
+          "en": "Wheat"
+        },
+        {
+          "hi": "ईख (गन्ना) एवं जूट",
+          "en": "Sugarcane and jute"
+        },
+        {
+          "hi": "मडुआ",
+          "en": "Ragi"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "ईख, जूट, तिलहन, आलू, प्याज आदि नकदी फसलें हैं जबकि धान-गेहूँ खाद्य फसलें हैं।",
+        "en": "Sugarcane, jute, oilseeds, potato, and onion are cash crops."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-016",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भदई फसल की बुआई और कटाई कब होती है?",
+        "en": "When is the Bhadai crop sown and harvested?"
+      },
+      "o": [
+        {
+          "hi": "मई–जून से अगस्त–सितम्बर",
+          "en": "May–June to Aug–Sep"
+        },
+        {
+          "hi": "अक्टूबर से मार्च",
+          "en": "Oct to March"
+        },
+        {
+          "hi": "मार्च से जून",
+          "en": "March to June"
+        },
+        {
+          "hi": "दिसम्बर से अप्रैल",
+          "en": "Dec to April"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भदई फसल मई–जून में बोई जाती है और भादो (अगस्त–सितम्बर) में काटी जाती है।",
+        "en": "Bhadai crop is sown in May–June and harvested in Aug–Sep (Bhado)."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-017",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बिहार की चार खाद्य फसलों में सर्वोच्च स्थान किसका है?",
+        "en": "Which of Bihar's four food crop seasons holds the highest place?"
+      },
+      "o": [
+        {
+          "hi": "भदई",
+          "en": "Bhadai"
+        },
+        {
+          "hi": "खरीफ / अगहनी",
+          "en": "Kharif / Aghani"
+        },
+        {
+          "hi": "रबी",
+          "en": "Rabi"
+        },
+        {
+          "hi": "गरमा",
+          "en": "Garma"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "खरीफ (अगहनी) फसल (जून से दिसम्बर) बिहार में सर्वोच्च स्थान रखती है।",
+        "en": "Kharif (Aghani) crop holds the top rank in Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रबी फसल बिहार की कुल कृषि भूमि के कितने भाग पर उगाई जाती है?",
+        "en": "Rabi crop is grown on what fraction of Bihar's agricultural land?"
+      },
+      "o": [
+        {
+          "hi": "1/2 भाग",
+          "en": "1/2 part"
+        },
+        {
+          "hi": "1/3 भाग",
+          "en": "1/3 part"
+        },
+        {
+          "hi": "1/4 भाग",
+          "en": "1/4 part"
+        },
+        {
+          "hi": "3/4 भाग",
+          "en": "3/4 part"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रबी फसल (अक्टूबर–नवम्बर से मार्च) लगभग एक-तिहाई (1/3) भूमि पर उगाई जाती है।",
+        "en": "Rabi crop covers roughly one-third (1/3) of arable land."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-019",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बिहार के किन जिलों में गंगा तट पर गरमा सब्जियों की खेती प्रसिद्ध है?",
+        "en": "In which Bihar districts is Garma vegetable cultivation famous along the Ganga banks?"
+      },
+      "o": [
+        {
+          "hi": "नालंदा, वैशाली और सारण",
+          "en": "Nalanda, Vaishali, and Saran"
+        },
+        {
+          "hi": "रोहतास, कैमूर और गया",
+          "en": "Rohtas, Kaimur, and Gaya"
+        },
+        {
+          "hi": "पूर्णिया, अररिया और किशनगंज",
+          "en": "Purnia, Araria, and Kishanganj"
+        },
+        {
+          "hi": "जमुई, बाँका और नवादा",
+          "en": "Jamui, Banka, and Nawada"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "नालंदा, वैशाली और सारण के गंगा तट गरमा सब्जियों के लिए प्रसिद्ध हैं।",
+        "en": "Ganga banks in Nalanda, Vaishali, and Saran are famous for Garma vegetables."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार एक औद्योगिक श्रमिक को प्रतिदिन कितनी कैलोरी ऊर्जा चाहिए?",
+        "en": "According to the textbook, how many daily calories does an industrial worker need?"
+      },
+      "o": [
+        {
+          "hi": "2600 कैलोरी",
+          "en": "2600 calories"
+        },
+        {
+          "hi": "3000 कैलोरी",
+          "en": "3000 calories"
+        },
+        {
+          "hi": "3100 कैलोरी",
+          "en": "3100 calories"
+        },
+        {
+          "hi": "3600 कैलोरी",
+          "en": "3600 calories"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "औद्योगिक श्रमिक को 3600 कैलोरी प्रतिदिन की आवश्यकता होती है।",
+        "en": "An industrial worker requires 3600 calories per day."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "घर में काम करने वाली स्त्री के लिए दैनिक कैलोरी आवश्यकता कितनी बताई गई है?",
+        "en": "What daily calorie requirement is listed for a woman working at home?"
+      },
+      "o": [
+        {
+          "hi": "2400 कैलोरी",
+          "en": "2400 calories"
+        },
+        {
+          "hi": "2600 कैलोरी",
+          "en": "2600 calories"
+        },
+        {
+          "hi": "3000 कैलोरी",
+          "en": "3000 calories"
+        },
+        {
+          "hi": "3100 कैलोरी",
+          "en": "3100 calories"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "पाठ्यपुस्तक (पृ. 103) के अनुसार घर में काम करने वाली स्त्री को 3100 कैलोरी चाहिए।",
+        "en": "Per textbook p. 103, a woman working at home needs 3100 calories."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ऑफिस कर्मी या अध्यापक के लिए प्रतिदिन कितनी कैलोरी आवश्यक है?",
+        "en": "How many daily calories are needed for an office worker or teacher?"
+      },
+      "o": [
+        {
+          "hi": "2100 कैलोरी",
+          "en": "2100 calories"
+        },
+        {
+          "hi": "2600 कैलोरी",
+          "en": "2600 calories"
+        },
+        {
+          "hi": "3000 कैलोरी",
+          "en": "3000 calories"
+        },
+        {
+          "hi": "3600 कैलोरी",
+          "en": "3600 calories"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ऑफिस कर्मी या अध्यापक को 2600 कैलोरी प्रतिदिन चाहिए।",
+        "en": "An office worker or teacher requires 2600 calories per day."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "डॉक्टर, इंजीनियर या दर्जी के लिए प्रतिदिन कितनी कैलोरी बताई गई है?",
+        "en": "How many daily calories are listed for a doctor, engineer, or tailor?"
+      },
+      "o": [
+        {
+          "hi": "2600 कैलोरी",
+          "en": "2600 calories"
+        },
+        {
+          "hi": "3000 कैलोरी",
+          "en": "3000 calories"
+        },
+        {
+          "hi": "3100 कैलोरी",
+          "en": "3100 calories"
+        },
+        {
+          "hi": "3600 कैलोरी",
+          "en": "3600 calories"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "डॉक्टर, इंजीनियर या दर्जी के लिए 3000 कैलोरी प्रतिदिन आवश्यक है।",
+        "en": "A doctor, engineer, or tailor needs 3000 calories per day."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "खाद्य सुरक्षा के तीन आयाम कौन-से हैं?",
+        "en": "Which are the three dimensions of food security?"
+      },
+      "o": [
+        {
+          "hi": "उत्पादन, निर्यात, कर",
+          "en": "Production, export, tax"
+        },
+        {
+          "hi": "उपलब्धता, पहुँच, सामर्थ्य",
+          "en": "Availability, accessibility, affordability"
+        },
+        {
+          "hi": "सिंचाई, बीज, खाद",
+          "en": "Irrigation, seed, fertiliser"
+        },
+        {
+          "hi": "बैंक, बाजार, सड़क",
+          "en": "Bank, market, road"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "खाद्य सुरक्षा के तीन आयाम उपलब्धता, पहुँच और सामर्थ्य हैं।",
+        "en": "Availability, accessibility, and affordability are the three dimensions of food security."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "विश्व खाद्य शिखर सम्मेलन कब हुआ था?",
+        "en": "When was the World Food Summit held?"
+      },
+      "o": [
+        {
+          "hi": "1985 में",
+          "en": "In 1985"
+        },
+        {
+          "hi": "1991 में",
+          "en": "In 1991"
+        },
+        {
+          "hi": "1995 में",
+          "en": "In 1995"
+        },
+        {
+          "hi": "2000 में",
+          "en": "In 2000"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1995 के विश्व खाद्य शिखर सम्मेलन ने खाद्य सुरक्षा की सर्वमान्य परिभाषा दी।",
+        "en": "The 1995 World Food Summit gave the standard definition of food security."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "खाद्य सुरक्षा में 'हकदारी' (Entitlement) की अवधारणा किसने दी?",
+        "en": "Who introduced the concept of 'Entitlement' in food security?"
+      },
+      "o": [
+        {
+          "hi": "एडम स्मिथ",
+          "en": "Adam Smith"
+        },
+        {
+          "hi": "अमर्त्य सेन",
+          "en": "Amartya Sen"
+        },
+        {
+          "hi": "कार्ल मार्क्स",
+          "en": "Karl Marx"
+        },
+        {
+          "hi": "कीन्स",
+          "en": "Keynes"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अर्थशास्त्री अमर्त्य सेन ने खाद्य सुरक्षा में हकदारी का आयाम जोड़ा।",
+        "en": "Economist Amartya Sen added the concept of entitlement to food security."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "राष्ट्रीय खाद्य सुरक्षा मिशन (2011–12 लक्ष्य) में चावल, गेहूँ और दाल का अतिरिक्त उत्पादन लक्ष्य क्या था?",
+        "en": "What were the extra output targets for rice, wheat, and pulses under the National Food Security Mission (2011–12)?"
+      },
+      "o": [
+        {
+          "hi": "10M टन चावल, 8M टन गेहूँ, 2M टन दाल",
+          "en": "10M tonnes rice, 8M tonnes wheat, 2M tonnes pulses"
+        },
+        {
+          "hi": "5M टन चावल, 5M टन गेहूँ, 5M टन दाल",
+          "en": "5M tonnes each"
+        },
+        {
+          "hi": "20M टन चावल, 10M टन गेहूँ, 5M टन दाल",
+          "en": "20M rice, 10M wheat, 5M pulses"
+        },
+        {
+          "hi": "15M टन चावल, 12M टन गेहूँ, 3M टन दाल",
+          "en": "15M rice, 12M wheat, 3M pulses"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मिशन ने 10 मिलियन टन चावल, 8 मिलियन टन गेहूँ और 2 मिलियन टन दाल अतिरिक्त उत्पादन का लक्ष्य रखा।",
+        "en": "The mission targeted 10M tonnes rice, 8M tonnes wheat, and 2M tonnes pulses."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-028",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "राष्ट्रीय खाद्य सुरक्षा मिशन कितने राज्यों के कितने जिलों में लागू किया गया था?",
+        "en": "In how many states and districts was the National Food Security Mission implemented?"
+      },
+      "o": [
+        {
+          "hi": "10 राज्यों के 150 जिले",
+          "en": "150 districts of 10 states"
+        },
+        {
+          "hi": "16 राज्यों के 305 जिले",
+          "en": "305 districts of 16 states"
+        },
+        {
+          "hi": "27 राज्यों के 200 जिले",
+          "en": "200 districts of 27 states"
+        },
+        {
+          "hi": "28 राज्यों के 500 जिले",
+          "en": "500 districts of 28 states"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "यह मिशन 16 राज्यों के 305 जिलों में 250 लाख किसानों के बीच चलाया गया।",
+        "en": "It covered 305 districts across 16 states involving 250 lakh farmers."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रामू की कहानी में रामू किस गाँव का रहने वाला था?",
+        "en": "In Ramu's story, which village did Ramu belong to?"
+      },
+      "o": [
+        {
+          "hi": "गोबिन्दपुर",
+          "en": "Gobindpur"
+        },
+        {
+          "hi": "माधोपुर",
+          "en": "Madhopur"
+        },
+        {
+          "hi": "फतेहपुर",
+          "en": "Fatehpur"
+        },
+        {
+          "hi": "रामपुर",
+          "en": "Rampur"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रामू माधोपुर गाँव का एक अनियमित कृषि मजदूर था।",
+        "en": "Ramu was a casual agricultural labourer in Madhopur village."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रामू का बेटा सोमू सरपंच सतपाल सिंह के यहाँ कितने रुपये सालाना पर काम करता था?",
+        "en": "For how much annual pay did Ramu's son Somu work for Sarpanch Satpal Singh?"
+      },
+      "o": [
+        {
+          "hi": "₹500 प्रतिवर्ष",
+          "en": "Rs 500/year"
+        },
+        {
+          "hi": "₹1000 प्रतिवर्ष",
+          "en": "Rs 1000/year"
+        },
+        {
+          "hi": "₹2000 प्रतिवर्ष",
+          "en": "Rs 2000/year"
+        },
+        {
+          "hi": "₹5000 प्रतिवर्ष",
+          "en": "Rs 5000/year"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सोमू सरपंच सतपाल सिंह के पशुओं की देखभाल ₹1000 प्रतिवर्ष पर करता था।",
+        "en": "Somu tended Sarpanch Satpal Singh's cattle for Rs 1000 per year."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1943 के बंगाल अकाल में लगभग कितने लोगों की मृत्यु हुई थी?",
+        "en": "Roughly how many people died in the 1943 Bengal famine?"
+      },
+      "o": [
+        {
+          "hi": "5 लाख",
+          "en": "5 lakh"
+        },
+        {
+          "hi": "10 लाख",
+          "en": "10 lakh"
+        },
+        {
+          "hi": "30 लाख",
+          "en": "30 lakh"
+        },
+        {
+          "hi": "1 करोड़",
+          "en": "1 crore"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1943 के बंगाल अकाल में लगभग 30 लाख लोगों की जान गई थी।",
+        "en": "About 30 lakh people died in the 1943 Bengal famine."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-032",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "उड़ीसा के कौन-से स्थान अकाल जैसी भुखमरी के लिए चर्चित रहे हैं?",
+        "en": "Which places in Odisha have been noted for famine-like starvation?"
+      },
+      "o": [
+        {
+          "hi": "कटक और पुरी",
+          "en": "Cuttack and Puri"
+        },
+        {
+          "hi": "कालाहांडी और काशीपुर",
+          "en": "Kalahandi and Kashipur"
+        },
+        {
+          "hi": "भुवनेश्वर और राउरकेला",
+          "en": "Bhubaneswar and Rourkela"
+        },
+        {
+          "hi": "संबलपुर और बालासोर",
+          "en": "Sambalpur and Balasore"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उड़ीसा के कालाहांडी व काशीपुर तथा झारखंड के पलामू में अकाल जैसी स्थिति देखी गई है।",
+        "en": "Kalahandi and Kashipur in Odisha and Palamu in Jharkhand have faced starvation conditions."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'जय जवान-जय किसान' का नारा किसने दिया था?",
+        "en": "Who gave the slogan 'Jai Jawan, Jai Kisan'?"
+      },
+      "o": [
+        {
+          "hi": "जवाहरलाल नेहरू",
+          "en": "Jawaharlal Nehru"
+        },
+        {
+          "hi": "लाल बहादुर शास्त्री",
+          "en": "Lal Bahadur Shastri"
+        },
+        {
+          "hi": "महात्मा गांधी",
+          "en": "Mahatma Gandhi"
+        },
+        {
+          "hi": "इंदिरा गांधी",
+          "en": "Indira Gandhi"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लाल बहादुर शास्त्री ने किसानों का मनोबल बढ़ाने हेतु 'जय जवान-जय किसान' का नारा दिया।",
+        "en": "Lal Bahadur Shastri gave the slogan 'Jai Jawan, Jai Kisan'."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बफर स्टॉक (Buffer Stock) के लिए अनाज की खरीद कौन-सी संस्था करती है?",
+        "en": "Which agency procures foodgrains for the Buffer Stock?"
+      },
+      "o": [
+        {
+          "hi": "RBI",
+          "en": "RBI"
+        },
+        {
+          "hi": "भारतीय खाद्य निगम (FCI)",
+          "en": "Food Corporation of India (FCI)"
+        },
+        {
+          "hi": "SEBI",
+          "en": "SEBI"
+        },
+        {
+          "hi": "NABARD",
+          "en": "NABARD"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारतीय खाद्य निगम (FCI) किसानों से MSP पर गेहूँ और चावल खरीदकर बफर स्टॉक बनाता है।",
+        "en": "FCI procures wheat and rice from farmers at MSP to build the Buffer Stock."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किसानों को फसल बुआई से पहले सरकार द्वारा घोषित खरीद मूल्य क्या कहलाता है?",
+        "en": "What is the purchase price announced by the government before sowing called?"
+      },
+      "o": [
+        {
+          "hi": "बाजार कीमत",
+          "en": "Market price"
+        },
+        {
+          "hi": "निर्गत कीमत",
+          "en": "Issue price"
+        },
+        {
+          "hi": "न्यूनतम समर्थित कीमत (MSP)",
+          "en": "Minimum Support Price (MSP)"
+        },
+        {
+          "hi": "खुदरा कीमत",
+          "en": "Retail price"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "इसे न्यूनतम समर्थित कीमत (MSP) कहते हैं।",
+        "en": "It is called Minimum Support Price (MSP)."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-036",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "PDS के अंतर्गत गरीबों को बाजार भाव से कम कीमत पर अनाज देने की दर क्या कहलाती है?",
+        "en": "What is the subsidised price at which grain is distributed to the poor under PDS called?"
+      },
+      "o": [
+        {
+          "hi": "निर्गत कीमत (Issue Price)",
+          "en": "Issue Price"
+        },
+        {
+          "hi": "अधिकतम कीमत",
+          "en": "Maximum Price"
+        },
+        {
+          "hi": "थोक कीमत",
+          "en": "Wholesale Price"
+        },
+        {
+          "hi": "लागत कीमत",
+          "en": "Cost Price"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "बफर स्टॉक से कम कीमत पर गरीबों को अनाज देना निर्गत कीमत (Issue Price) कहलाता है।",
+        "en": "Distributing grain at below-market rates via PDS is called Issue Price."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार देश में लगभग कितनी राशन दुकानें (PDS) कार्यरत हैं?",
+        "en": "According to the textbook, roughly how many ration shops operate in India?"
+      },
+      "o": [
+        {
+          "hi": "1.5 लाख",
+          "en": "1.5 lakh"
+        },
+        {
+          "hi": "2.5 लाख",
+          "en": "2.5 lakh"
+        },
+        {
+          "hi": "4.6 लाख",
+          "en": "4.6 lakh"
+        },
+        {
+          "hi": "10 लाख",
+          "en": "10 lakh"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "देश में लगभग 4.6 लाख राशन दुकानें सार्वजनिक वितरण प्रणाली के तहत काम करती हैं।",
+        "en": "About 4.6 lakh ration shops operate under PDS in India."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "राशन कार्ड पर एक परिवार को प्रति माह कितनी मात्रा में अनाज, मिट्टी तेल और चीनी मिलती है?",
+        "en": "How much grain, kerosene, and sugar can a family buy per month on a ration card?"
+      },
+      "o": [
+        {
+          "hi": "35 kg अनाज, 5L मिट्टी तेल, 5 kg चीनी",
+          "en": "35 kg grain, 5L kerosene, 5 kg sugar"
+        },
+        {
+          "hi": "20 kg अनाज, 2L मिट्टी तेल, 2 kg चीनी",
+          "en": "20 kg grain, 2L kerosene, 2 kg sugar"
+        },
+        {
+          "hi": "50 kg अनाज, 10L मिट्टी तेल, 10 kg चीनी",
+          "en": "50 kg grain, 10L kerosene, 10 kg sugar"
+        },
+        {
+          "hi": "10 kg अनाज, 1L मिट्टी तेल, 1 kg चीनी",
+          "en": "10 kg grain, 1L kerosene, 1 kg sugar"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "राशन कार्ड धारक प्रति माह 35 kg अनाज, 5 लीटर मिट्टी तेल और 5 kg चीनी खरीद सकता है।",
+        "en": "A ration card allows 35 kg grain, 5L kerosene, and 5 kg sugar per month."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राशन कार्ड के तीन प्रमुख प्रकार कौन-से हैं?",
+        "en": "What are the three main types of ration cards?"
+      },
+      "o": [
+        {
+          "hi": "अंत्योदय, BPL और APL",
+          "en": "Antyodaya, BPL, and APL"
+        },
+        {
+          "hi": "आधार, पैन और वोटर",
+          "en": "Aadhaar, PAN, and Voter"
+        },
+        {
+          "hi": "लाल, हरा और नीला",
+          "en": "Red, Green, and Blue"
+        },
+        {
+          "hi": "ग्रामीण, शहरी और कस्बाई",
+          "en": "Rural, Urban, and Town"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भारत में अंत्योदय, BPL और APL तीन प्रकार के राशन कार्ड होते हैं।",
+        "en": "Antyodaya, BPL, and APL are the three types of ration cards."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत में राशन व्यवस्था की शुरुआत किस दशक में हुई थी?",
+        "en": "In which decade was the rationing system started in India?"
+      },
+      "o": [
+        {
+          "hi": "1920 के दशक में",
+          "en": "In the 1920s"
+        },
+        {
+          "hi": "1940 के दशक में",
+          "en": "In the 1940s"
+        },
+        {
+          "hi": "1960 के दशक में",
+          "en": "In the 1960s"
+        },
+        {
+          "hi": "1980 के दशक में",
+          "en": "In the 1980s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1943 के बंगाल अकाल के बाद 1940 के दशक में राशन व्यवस्था प्रारंभ हुई।",
+        "en": "Rationing began in the 1940s following the 1943 Bengal famine."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अंत्योदय अन्न योजना (AAY) कब प्रारंभ की गई थी?",
+        "en": "When was the Antyodaya Anna Yojana (AAY) launched?"
+      },
+      "o": [
+        {
+          "hi": "दिसम्बर 1995",
+          "en": "December 1995"
+        },
+        {
+          "hi": "दिसम्बर 2000",
+          "en": "December 2000"
+        },
+        {
+          "hi": "अप्रैल 2002",
+          "en": "April 2002"
+        },
+        {
+          "hi": "नवम्बर 2004",
+          "en": "November 2004"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अंत्योदय अन्न योजना दिसम्बर 2000 में शुरू की गई थी।",
+        "en": "Antyodaya Anna Yojana was launched in December 2000."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अंत्योदय अन्न योजना के तहत गेहूँ और चावल किस दर पर दिया जाता है?",
+        "en": "At what rates are wheat and rice supplied under Antyodaya Anna Yojana?"
+      },
+      "o": [
+        {
+          "hi": "₹1/kg गेहूँ व ₹2/kg चावल",
+          "en": "Rs 1/kg wheat & Rs 2/kg rice"
+        },
+        {
+          "hi": "₹2/kg गेहूँ व ₹3/kg चावल",
+          "en": "Rs 2/kg wheat & Rs 3/kg rice"
+        },
+        {
+          "hi": "₹5/kg गेहूँ व ₹6/kg चावल",
+          "en": "Rs 5/kg wheat & Rs 6/kg rice"
+        },
+        {
+          "hi": "₹10/kg गेहूँ व ₹12/kg चावल",
+          "en": "Rs 10/kg wheat & Rs 12/kg rice"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अंत्योदय योजना में ₹2/kg गेहूँ और ₹3/kg चावल उपलब्ध कराया जाता है।",
+        "en": "Wheat is supplied at Rs 2/kg and rice at Rs 3/kg under AAY."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अंत्योदय अन्न योजना में अप्रैल 2002 में प्रति परिवार अनाज की मात्रा 25 kg से बढ़ाकर कितनी की गई?",
+        "en": "In April 2002, AAY grain allocation was increased from 25 kg to how much?"
+      },
+      "o": [
+        {
+          "hi": "30 किलोग्राम",
+          "en": "30 kg"
+        },
+        {
+          "hi": "35 किलोग्राम",
+          "en": "35 kg"
+        },
+        {
+          "hi": "40 किलोग्राम",
+          "en": "40 kg"
+        },
+        {
+          "hi": "50 किलोग्राम",
+          "en": "50 kg"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अप्रैल 2002 में मात्रा 25 kg से बढ़ाकर 35 kg कर दी गई।",
+        "en": "In April 2002, the quota was raised from 25 kg to 35 kg."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "राष्ट्रीय काम के बदले अनाज कार्यक्रम कब शुरू किया गया?",
+        "en": "When was the National Food for Work programme launched?"
+      },
+      "o": [
+        {
+          "hi": "14 नवम्बर 2000",
+          "en": "14 November 2000"
+        },
+        {
+          "hi": "14 नवम्बर 2004",
+          "en": "14 November 2004"
+        },
+        {
+          "hi": "2 फरवरी 2006",
+          "en": "2 February 2006"
+        },
+        {
+          "hi": "15 अगस्त 2006",
+          "en": "15 August 2006"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "राष्ट्रीय काम के बदले अनाज 14 नवम्बर 2004 को देश के 150 सबसे पिछड़े जिलों में शुरू हुआ।",
+        "en": "National Food for Work was launched on 14 November 2004 in 150 most backward districts."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-045",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "राष्ट्रीय काम के बदले अनाज (14 नवम्बर 2004) के लिए कितना बजट व अनाज आवंटित किया गया?",
+        "en": "What budget and grain were allocated for National Food for Work (14 Nov 2004)?"
+      },
+      "o": [
+        {
+          "hi": "₹1,000 करोड़ व 10 लाख टन",
+          "en": "Rs 1,000 crore & 10 lakh tonnes"
+        },
+        {
+          "hi": "₹2,020 करोड़ व 20 लाख टन",
+          "en": "Rs 2,020 crore & 20 lakh tonnes"
+        },
+        {
+          "hi": "₹5,000 करोड़ व 50 लाख टन",
+          "en": "Rs 5,000 crore & 50 lakh tonnes"
+        },
+        {
+          "hi": "₹500 करोड़ व 5 लाख टन",
+          "en": "Rs 500 crore & 5 lakh tonnes"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इसके लिए ₹2,020 करोड़ रुपये तथा 20 लाख टन अनाज आवंटित किया गया था।",
+        "en": "Rs 2,020 crore and 20 lakh tonnes of foodgrains were allocated."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "काम के बदले अनाज योजना सबसे पहले कब शुरू हुई थी?",
+        "en": "When was the Food for Work programme first started?"
+      },
+      "o": [
+        {
+          "hi": "1965–66 में",
+          "en": "In 1965–66"
+        },
+        {
+          "hi": "1977–78 में",
+          "en": "In 1977–78"
+        },
+        {
+          "hi": "1990–91 में",
+          "en": "In 1990–91"
+        },
+        {
+          "hi": "2000–01 में",
+          "en": "In 2000–01"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "काम के बदले अनाज योजना सबसे पहले 1977–78 में प्रारंभ हुई थी।",
+        "en": "Food for Work was first launched in 1977–78."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिहार के पटना डेयरी प्रोजेक्ट के दूध व उत्पादों का लोकप्रिय ब्रांड नाम क्या है?",
+        "en": "What is the popular brand name of Bihar's Patna Dairy Project?"
+      },
+      "o": [
+        {
+          "hi": "अमूल",
+          "en": "Amul"
+        },
+        {
+          "hi": "मदर डेयरी",
+          "en": "Mother Dairy"
+        },
+        {
+          "hi": "सुधा",
+          "en": "Sudha"
+        },
+        {
+          "hi": "पराग",
+          "en": "Parag"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पटना डेयरी प्रोजेक्ट 'सुधा' ब्रांड नाम से दूध और डेयरी उत्पाद बेचता है।",
+        "en": "Patna Dairy Project sells milk and dairy products under the 'Sudha' brand."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-048",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गुजरात में श्वेत क्रांति (दुग्ध उत्पादन) किस सहकारी संस्था की देन है?",
+        "en": "Which cooperative in Gujarat brought about the White Revolution?"
+      },
+      "o": [
+        {
+          "hi": "मदर डेयरी",
+          "en": "Mother Dairy"
+        },
+        {
+          "hi": "अमूल (Amul)",
+          "en": "Amul"
+        },
+        {
+          "hi": "सुधा",
+          "en": "Sudha"
+        },
+        {
+          "hi": "ADS",
+          "en": "ADS"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गुजरात के अमूल ने भारत में श्वेत क्रांति लाने में ऐतिहासिक भूमिका निभाई।",
+        "en": "Amul of Gujarat played a historic role in India's White Revolution."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "महाराष्ट्र में अनाज बैंकों की स्थापना किस संस्था ने की है?",
+        "en": "Which organisation has set up Grain Banks in Maharashtra?"
+      },
+      "o": [
+        {
+          "hi": "अमूल",
+          "en": "Amul"
+        },
+        {
+          "hi": "एकेडमी ऑफ डेवलपमेंट साइंस (ADS)",
+          "en": "Academy of Development Science (ADS)"
+        },
+        {
+          "hi": "मदर डेयरी",
+          "en": "Mother Dairy"
+        },
+        {
+          "hi": "पटना डेयरी",
+          "en": "Patna Dairy"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "महाराष्ट्र में ADS (एकेडमी ऑफ डेवलपमेंट साइंस) ने विभिन्न क्षेत्रों में अनाज बैंक खोले हैं।",
+        "en": "Academy of Development Science (ADS) set up Grain Banks in Maharashtra."
+      }
+    },
+    {
+      "id": "B9-SST-32-MCQ-050",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दिल्ली में नियंत्रित दर पर दूध और सब्जियाँ कौन-सी सहकारी संस्था उपलब्ध कराती है?",
+        "en": "Which cooperative supplies milk and vegetables at controlled rates in Delhi?"
+      },
+      "o": [
+        {
+          "hi": "मदर डेयरी",
+          "en": "Mother Dairy"
+        },
+        {
+          "hi": "सुधा डेयरी",
+          "en": "Sudha Dairy"
+        },
+        {
+          "hi": "ADS",
+          "en": "ADS"
+        },
+        {
+          "hi": "FCI",
+          "en": "FCI"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "दिल्ली में मदर डेयरी उपभोक्ताओं को नियंत्रित कीमत पर दूध व सब्जियाँ उपलब्ध कराती है।",
+        "en": "Mother Dairy supplies milk and vegetables at controlled rates in Delhi."
+      }
+    },
+    {
+      "id": "B9-SST-32-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "खाद्य सुरक्षा से आप क्या समझते हैं?",
+        "en": "What do you understand by food security?"
+      },
+      "m": {
+        "hi": "खाद्य सुरक्षा का अर्थ सभी लोगों के लिए सदैव भोजन की उपलब्धता, पहुँच और उसे खरीदने का सामर्थ्य है। 1995 के विश्व खाद्य शिखर सम्मेलन में इसे सक्रिय व स्वस्थ जीवन हेतु आवश्यक माना गया।",
+        "en": "Food security means availability, accessibility, and affordability of food to all people at all times. The 1995 World Food Summit recognised it as essential for an active and healthy life."
+      },
+      "pts": [
+        {
+          "hi": "उपलब्धता, पहुँच और सामर्थ्य तीनों आयाम",
+          "en": "All three dimensions: availability, accessibility, affordability"
+        },
+        {
+          "hi": "सभी लोगों के लिए सदैव पौष्टिक भोजन",
+          "en": "Nutritious food for all at all times"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "बफर स्टॉक (Buffer Stock) क्या है? सरकार इसका निर्माण क्यों करती है?",
+        "en": "What is Buffer Stock? Why does the government create it?"
+      },
+      "m": {
+        "hi": "बफर स्टॉक भारतीय खाद्य निगम (FCI) के माध्यम से सरकार द्वारा किसानों से न्यूनतम समर्थित कीमत (MSP) पर खरीदे गए गेहूँ और चावल का भंडार है। इसका उपयोग कमी वाले क्षेत्रों, गरीबों (PDS) और आपदा काल में अनाज वितरण हेतु किया जाता है।",
+        "en": "Buffer Stock is the stock of wheat and rice procured by the government through FCI at MSP. It is used to distribute foodgrains in deficit areas, to poorer sections via PDS, and during calamities."
+      },
+      "pts": [
+        {
+          "hi": "FCI द्वारा MSP पर खरीदकर भंडारण",
+          "en": "Procurement by FCI at MSP and storage"
+        },
+        {
+          "hi": "PDS व आपदा काल में सस्ते वितरण हेतु उपयोग",
+          "en": "Use for PDS and calamity relief"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "न्यूनतम समर्थित कीमत (MSP) क्या है?",
+        "en": "What is Minimum Support Price (MSP)?"
+      },
+      "m": {
+        "hi": "सरकार हर वर्ष फसल बुआई से पहले गेहूँ, चावल आदि फसलों का एक न्यूनतम खरीद मूल्य घोषित करती है, जिसे न्यूनतम समर्थित कीमत (MSP) कहते हैं। इससे किसानों को उचित दाम और उत्पादन बढ़ाने का प्रोत्साहन मिलता है।",
+        "en": "Every year before sowing, the government announces a minimum purchase price for crops like wheat and rice, called MSP. It assures fair returns to farmers and incentivises higher production."
+      },
+      "pts": [
+        {
+          "hi": "बुआई से पहले सरकार द्वारा घोषित मूल्य",
+          "en": "Price announced by government before sowing"
+        },
+        {
+          "hi": "किसानों को प्रोत्साहन व सुरक्षित आय",
+          "en": "Incentive and assured income to farmers"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "निर्गत कीमत (Issue Price) किसे कहते हैं?",
+        "en": "What is Issue Price?"
+      },
+      "m": {
+        "hi": "बफर स्टॉक में जमा अनाज को जब सरकार समाज के गरीब वर्गों में सार्वजनिक वितरण प्रणाली (राशन दुकानों) के माध्यम से बाजार भाव से काफी कम कीमत पर बाँटती है, तो इस कम कीमत को निर्गत कीमत कहते हैं।",
+        "en": "When the government distributes grain from the Buffer Stock to poorer sections through PDS ration shops at a price much lower than the market price, that price is called Issue Price."
+      },
+      "pts": [
+        {
+          "hi": "बाजार कीमत से कम रियायती दर",
+          "en": "Subsidised rate below market price"
+        },
+        {
+          "hi": "PDS के माध्यम से गरीबों को वितरण",
+          "en": "Distribution to the poor via PDS"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "बिहार की चार प्रमुख खाद्य फसलों के नाम व समय लिखिए।",
+        "en": "Name the four main food crop seasons of Bihar with their timing."
+      },
+      "m": {
+        "hi": "बिहार की चार खाद्य फसलें हैं: 1. भदई (मई–जून से अगस्त–सितम्बर), 2. खरीफ/अगहनी (जून से दिसम्बर — सर्वोच्च स्थान), 3. रबी (अक्टूबर–नवम्बर से मार्च — 1/3 भूमि), और 4. गरमा (ग्रीष्मकालीन — मार्च से जून)।",
+        "en": "Bihar's four food crop seasons are: 1. Bhadai (May–June to Aug–Sep), 2. Kharif/Aghani (June to Dec — highest rank), 3. Rabi (Oct–Nov to March — 1/3 land), and 4. Garma (summer — March to June)."
+      },
+      "pts": [
+        {
+          "hi": "चारों फसलों के सही नाम",
+          "en": "Correct names of all four crops"
+        },
+        {
+          "hi": "बुआई-कटाई का समय",
+          "en": "Sowing and harvesting periods"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "खाद्य फसल और नकदी फसल में क्या अंतर है? उदाहरण दें।",
+        "en": "What is the difference between food crops and cash crops? Give examples."
+      },
+      "m": {
+        "hi": "जो फसलें मुख्यतः भोजन के रूप में उपभोग की जाती हैं उन्हें खाद्य फसल कहते हैं (जैसे धान, गेहूँ, मक्का, चना)। जो फसलें मुख्यतः बाजार में बेचकर मुद्रा कमाने के लिए उगाई जाती हैं वे नकदी फसल कहलाती हैं (जैसे ईख, जूट, तिलहन, आलू, प्याज)।",
+        "en": "Crops grown mainly for food consumption are food crops (e.g., paddy, wheat, maize, gram). Crops grown primarily for sale in the market to earn cash are cash crops (e.g., sugarcane, jute, oilseeds, potato, onion)."
+      },
+      "pts": [
+        {
+          "hi": "खाद्य फसल की परिभाषा व उदाहरण",
+          "en": "Definition and examples of food crops"
+        },
+        {
+          "hi": "नकदी फसल की परिभाषा व उदाहरण",
+          "en": "Definition and examples of cash crops"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "सार्वजनिक वितरण प्रणाली (PDS) क्या है? इसके तीन राशन कार्ड बताइए।",
+        "en": "What is Public Distribution System (PDS)? Name its three ration cards."
+      },
+      "m": {
+        "hi": "FCI द्वारा खरीदे गए अनाज को लगभग 4.6 लाख राशन दुकानों के जरिए गरीबों तक सस्ते दामों में पहुँचाने की व्यवस्था PDS कहलाती है। इसमें तीन राशन कार्ड होते हैं: (1) अंत्योदय कार्ड (निर्धनों में निर्धन), (2) BPL कार्ड, और (3) APL कार्ड।",
+        "en": "The system of distributing FCI-procured grain to the poor at subsidised rates through ~4.6 lakh ration shops is called PDS. It has three ration cards: (1) Antyodaya (poorest of poor), (2) BPL, and (3) APL."
+      },
+      "pts": [
+        {
+          "hi": "राशन दुकानों से सस्ते अनाज का वितरण",
+          "en": "Subsidised grain distribution via ration shops"
+        },
+        {
+          "hi": "अंत्योदय, BPL व APL कार्डों का उल्लेख",
+          "en": "Mention of Antyodaya, BPL, and APL cards"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "अंत्योदय अन्न योजना (AAY) पर संक्षिप्त टिप्पणी लिखिए।",
+        "en": "Write a short note on Antyodaya Anna Yojana (AAY)."
+      },
+      "m": {
+        "hi": "यह योजना दिसम्बर 2000 में निर्धनों में भी सबसे निर्धन परिवारों के लिए शुरू की गई। इसमें ₹2/kg गेहूँ और ₹3/kg चावल दिया जाता है। अप्रैल 2002 में अनाज की मात्रा 25 kg से बढ़ाकर 35 kg प्रति माह कर दी गई।",
+        "en": "Launched in December 2000 for the poorest of the poor families, it provides wheat at Rs 2/kg and rice at Rs 3/kg. In April 2002, the monthly quota was raised from 25 kg to 35 kg."
+      },
+      "pts": [
+        {
+          "hi": "दिसम्बर 2000 शुरुआत व ₹2 गेहूँ / ₹3 चावल",
+          "en": "Dec 2000 launch & Rs 2 wheat / Rs 3 rice"
+        },
+        {
+          "hi": "अप्रैल 2002 में 25 kg से 35 kg विस्तार",
+          "en": "April 2002 increase from 25 kg to 35 kg"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "प्रो. एम. एस. स्वामीनाथन ने कृषि के बारे में क्या कहा है?",
+        "en": "What did Prof. M. S. Swaminathan say about agriculture?"
+      },
+      "m": {
+        "hi": "राष्ट्रीय किसान आयोग के अध्यक्ष प्रो. एम. एस. स्वामीनाथन ने कहा कि 'कृषि भारत एवं बिहार के आर्थिक विकास का इंजन है।' देश की 64% से अधिक आबादी और बिहार की 80% से अधिक ग्रामीण जनता इसी पर निर्भर है।",
+        "en": "National Commission on Farmers Chairman Prof. M. S. Swaminathan stated that 'agriculture is the engine of economic growth of India and Bihar.' Over 64% of India's people and 80%+ of Bihar's rural population rely on it."
+      },
+      "pts": [
+        {
+          "hi": "'आर्थिक विकास का इंजन' कथन",
+          "en": "'Engine of economic growth' statement"
+        },
+        {
+          "hi": "64% भारतीय व 80%+ बिहार ग्रामीण निर्भरता",
+          "en": "64% Indian & 80%+ Bihar rural dependence"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "खाद्य सुरक्षा में सहकारी समितियों के दो उदाहरण दीजिए।",
+        "en": "Give two examples of cooperatives in food security."
+      },
+      "m": {
+        "hi": "1. बिहार में पटना डेयरी प्रोजेक्ट ('सुधा' ब्रांड) तथा गुजरात में अमूल (श्वेत क्रांति) दूध व डेयरी उत्पाद उपलब्ध कराते हैं। 2. दिल्ली में मदर डेयरी नियंत्रित दर पर दूध-सब्जियाँ तथा महाराष्ट्र में ADS अनाज बैंक चलाती है।",
+        "en": "1. Patna Dairy Project ('Sudha') in Bihar and Amul (White Revolution) in Gujarat supply milk and dairy products. 2. Mother Dairy in Delhi sells milk/vegetables at controlled prices and ADS runs Grain Banks in Maharashtra."
+      },
+      "pts": [
+        {
+          "hi": "पटना डेयरी 'सुधा' या अमूल का उदाहरण",
+          "en": "Example of Patna Dairy 'Sudha' or Amul"
+        },
+        {
+          "hi": "मदर डेयरी या महाराष्ट्र ADS का उदाहरण",
+          "en": "Example of Mother Dairy or Maharashtra ADS"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "बिहार के आर्थिक विकास में कृषि के महत्व तथा बिहार की चारों प्रमुख फसलों का वर्णन करें।",
+        "en": "Describe the importance of agriculture in Bihar's economic development and its four main crop seasons."
+      },
+      "m": {
+        "hi": "बिहार एक कृषि-प्रधान राज्य है जहाँ 80% से अधिक आबादी गाँवों में रहती है। प्रो. एम. एस. स्वामीनाथन के अनुसार कृषि भारत व बिहार के आर्थिक विकास का इंजन है। भारत की 64% से अधिक जनसंख्या व 80% ग्रामीण श्रम-शक्ति कृषि से जुड़ी है, जबकि राष्ट्रीय आय में इसका हिस्सा लगभग 20% है। बिहार में सिंचाई का सबसे प्रमुख साधन कुएँ एवं नलकूप हैं। बिहार में चार खाद्य फसलें उगाई जाती हैं: (1) भदई — मई–जून में बुआई और अगस्त–सितम्बर (भादो) में कटाई; (2) खरीफ या अगहनी — जून से दिसम्बर तक, बिहार में सर्वोच्च स्थान; (3) रबी — अक्टूबर–नवम्बर से मार्च तक, लगभग 1/3 कृषि भूमि पर (गेहूँ, चना); (4) गरमा — ग्रीष्मकालीन फसल, विशेषकर नालंदा, वैशाली व सारण के गंगा तट पर सब्जियाँ।",
+        "en": "Bihar is an agrarian state where over 80% of people live in villages. Prof. M. S. Swaminathan termed agriculture the engine of economic growth for India and Bihar. Over 64% of India's people and 80% of rural labour depend on farming, though its share in national income is ~20%. Wells and tubewells are Bihar's top irrigation source. Bihar grows four food crop seasons: (1) Bhadai — May–June to Aug–Sep; (2) Kharif/Aghani — June to Dec, ranking highest; (3) Rabi — Oct–Nov to March on ~1/3 arable land (wheat, gram); (4) Garma — summer crops, especially vegetables along Ganga banks in Nalanda, Vaishali, and Saran."
+      },
+      "pts": [
+        {
+          "hi": "कृषि का महत्व (स्वामीनाथन कथन, 80%+ ग्रामीण बिहार)",
+          "en": "Importance of agriculture (Swaminathan quote, 80%+ rural Bihar)"
+        },
+        {
+          "hi": "भदई व खरीफ/अगहनी फसलों का विवरण",
+          "en": "Details of Bhadai and Kharif/Aghani crops"
+        },
+        {
+          "hi": "रबी (1/3 भूमि) व गरमा (नालंदा, वैशाली, सारण) फसलें",
+          "en": "Rabi (1/3 land) and Garma (Nalanda, Vaishali, Saran) crops"
+        },
+        {
+          "hi": "सिंचाई (कुएँ-नलकूप) व खाद्य/नकदी फसलों का उल्लेख",
+          "en": "Irrigation (wells-tubewells) and food/cash crops"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "खाद्य सुरक्षा क्या है? भारत में खाद्य सुरक्षा के दोनों प्रमुख घटकों (बफर स्टॉक व PDS) की व्याख्या करें।",
+        "en": "What is food security? Explain the two major components (Buffer Stock and PDS) of food security in India."
+      },
+      "m": {
+        "hi": "खाद्य सुरक्षा का अर्थ सभी लोगों को सदैव पर्याप्त व पौष्टिक भोजन की उपलब्धता, पहुँच और खरीदने का सामर्थ्य सुनिश्चित करना है। 1943 के बंगाल अकाल (30 लाख मौतें) के बाद भारत ने आत्मनिर्भरता हेतु 1970 के दशक में हरित क्रांति अपनाई। भारत की खाद्य सुरक्षा व्यवस्था दो घटकों पर टिकी है: (क) बफर स्टॉक — भारतीय खाद्य निगम (FCI) अधिशेष उत्पादक राज्यों के किसानों से न्यूनतम समर्थित कीमत (MSP) पर गेहूँ व चावल खरीदकर भंडारित करता है, ताकि आपदा या कमी के समय अनाज उपलब्ध रहे। (ख) सार्वजनिक वितरण प्रणाली (PDS) — FCI के अनाज को देश की 4.6 लाख राशन दुकानों के माध्यम से कम निर्गत कीमत पर गरीबों को बाँटा जाता है। इसमें तीन राशन कार्ड (अंत्योदय, BPL, APL) होते हैं और प्रति परिवार 35 kg अनाज, 5L मिट्टी तेल व 5 kg चीनी मिलती है।",
+        "en": "Food security ensures availability, accessibility, and affordability of nutritious food for all at all times. After the 1943 Bengal famine (30 lakh deaths), India achieved self-sufficiency through the 1970s Green Revolution. India's food security rests on two pillars: (a) Buffer Stock — FCI procures wheat and rice from surplus-state farmers at MSP and stores them for deficit areas and calamities. (b) Public Distribution System (PDS) — FCI grain is distributed to poorer sections at a lower Issue Price via 4.6 lakh ration shops using three ration cards (Antyodaya, BPL, APL), offering 35 kg grain, 5L kerosene, and 5 kg sugar per family."
+      },
+      "pts": [
+        {
+          "hi": "खाद्य सुरक्षा की परिभाषा व 3 आयाम",
+          "en": "Definition and 3 dimensions of food security"
+        },
+        {
+          "hi": "बफर स्टॉक: FCI व MSP की प्रक्रिया",
+          "en": "Buffer Stock: FCI and MSP mechanism"
+        },
+        {
+          "hi": "PDS: 4.6 लाख दुकानें, निर्गत कीमत, मात्रा",
+          "en": "PDS: 4.6 lakh shops, Issue Price, quota"
+        },
+        {
+          "hi": "तीनों राशन कार्ड: अंत्योदय, BPL, APL",
+          "en": "Three ration cards: Antyodaya, BPL, APL"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत में खाद्यान्न सुरक्षा सुनिश्चित करने हेतु चलाई गई प्रमुख सरकारी योजनाओं का वर्णन करें।",
+        "en": "Describe the major government schemes launched to ensure food security in India."
+      },
+      "m": {
+        "hi": "सरकार ने खाद्य सुरक्षा हेतु कई महत्वपूर्ण योजनाएँ चलाई हैं: (1) राशन व्यवस्था — 1940 के दशक में बंगाल अकाल की पृष्ठभूमि में शुरू हुई। (2) काम के बदले अनाज — 1977–78 में प्रारंभ; और राष्ट्रीय काम के बदले अनाज 14 नवम्बर 2004 को देश के 150 सबसे पिछड़े जिलों में ₹2,020 करोड़ तथा 20 लाख टन अनाज के साथ लागू हुआ। (3) अंत्योदय अन्न योजना (दिसम्बर 2000) — निर्धनों में निर्धन 1 करोड़ (बाद में 2 करोड़) परिवारों को ₹2/kg गेहूँ व ₹3/kg चावल; अप्रैल 2002 में मात्रा 25 kg से बढ़ाकर 35 kg की गई। (4) राष्ट्रीय खाद्य सुरक्षा मिशन — 16 राज्यों के 305 जिलों (250 लाख किसानों) में 2011–12 तक 10M टन चावल, 8M टन गेहूँ व 2M टन दाल अतिरिक्त उत्पादन का लक्ष्य।",
+        "en": "The government launched key schemes for food security: (1) Rationing system — started in the 1940s after the Bengal famine. (2) Food for Work (1977–78) and National Food for Work (14 November 2004) in 150 backward districts with Rs 2,020 crore and 20 lakh tonnes of grain. (3) Antyodaya Anna Yojana (Dec 2000) — Rs 2/kg wheat and Rs 3/kg rice for 1 crore (later 2 crore) poorest families, raised from 25 kg to 35 kg in April 2002. (4) National Food Security Mission — targeting 10M tonnes rice, 8M tonnes wheat, and 2M tonnes pulses across 305 districts in 16 states (250 lakh farmers) by 2011–12."
+      },
+      "pts": [
+        {
+          "hi": "राशन व्यवस्था (1940 का दशक)",
+          "en": "Rationing system (1940s)"
+        },
+        {
+          "hi": "काम के बदले अनाज (1977–78) व राष्ट्रीय कार्यक्रम (14 नवम्बर 2004)",
+          "en": "Food for Work (1977–78) & National programme (14 Nov 2004)"
+        },
+        {
+          "hi": "अंत्योदय अन्न योजना (दिसम्बर 2000, ₹2/₹3, 35 kg)",
+          "en": "Antyodaya Anna Yojana (Dec 2000, Rs 2/3, 35 kg)"
+        },
+        {
+          "hi": "राष्ट्रीय खाद्य सुरक्षा मिशन के लक्ष्य",
+          "en": "Targets of National Food Security Mission"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-LNG-004",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "खाद्य सुरक्षा में सहकारी समितियों की भूमिका की व्याख्या उदाहरण सहित कीजिए।",
+        "en": "Explain the role of cooperatives in food security with examples."
+      },
+      "m": {
+        "hi": "भारत में विशेषकर पश्चिमी व दक्षिणी राज्यों के साथ बिहार में भी सहकारी समितियाँ खाद्य सुरक्षा में अहम योगदान दे रही हैं: (1) दिल्ली में मदर डेयरी उपभोक्ताओं को दिल्ली सरकार द्वारा तय नियंत्रित दरों पर दूध व सब्जियाँ उपलब्ध कराती है। (2) गुजरात में अमूल (Amul) दूध और दुग्ध उत्पादों के क्षेत्र में एक सफल सहकारी संस्था है, जिसने देश में श्वेत क्रांति लाई। (3) बिहार में पटना डेयरी प्रोजेक्ट ('सुधा' ब्रांड) किसानों से दूध एकत्र कर उचित मूल्य देता है और उपभोक्ताओं को गुणवत्तापूर्ण दुग्ध उत्पाद पहुँचाता है। (4) महाराष्ट्र में एकेडमी ऑफ डेवलपमेंट साइंस (ADS) ने विभिन्न क्षेत्रों में अनाज बैंकों की स्थापना हेतु गैर-सरकारी संगठनों को प्रशिक्षित किया है, जो खाद्य सुरक्षा का सफल मॉडल है।",
+        "en": "Cooperatives play a vital role in food security across India including Bihar: (1) Mother Dairy in Delhi supplies milk and vegetables to consumers at rates controlled by the Delhi Government. (2) Amul in Gujarat is a hugely successful dairy cooperative that ushered in the White Revolution. (3) Patna Dairy Project ('Sudha' brand) in Bihar procures milk from farmers at fair prices and supplies quality dairy products to consumers. (4) Academy of Development Science (ADS) in Maharashtra has facilitated NGOs to set up Grain Banks in different regions, creating a strong food-security model."
+      },
+      "pts": [
+        {
+          "hi": "दिल्ली: मदर डेयरी (नियंत्रित दर पर दूध-सब्जी)",
+          "en": "Delhi: Mother Dairy (controlled-rate milk & veg)"
+        },
+        {
+          "hi": "गुजरात: अमूल (श्वेत क्रांति)",
+          "en": "Gujarat: Amul (White Revolution)"
+        },
+        {
+          "hi": "बिहार: पटना डेयरी प्रोजेक्ट ('सुधा')",
+          "en": "Bihar: Patna Dairy Project ('Sudha')"
+        },
+        {
+          "hi": "महाराष्ट्र: ADS के अनाज बैंक",
+          "en": "Maharashtra: ADS Grain Banks"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-32-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "खाद्य असुरक्षा से सर्वाधिक प्रभावित वर्ग कौन हैं? रामू की कहानी और अकाल के उदाहरण से स्पष्ट करें।",
+        "en": "Who are the groups most vulnerable to food insecurity? Explain using Ramu's story and examples of famines."
+      },
+      "m": {
+        "hi": "खाद्य असुरक्षा से सबसे अधिक प्रभावित वर्ग भूमिहीन किसान, पारंपरिक दस्तकार, निराश्रित, अनियमित मजदूर और प्राकृतिक आपदाओं (बाढ़/सूखा) से पीड़ित लोग हैं। माधोपुर गाँव का रामू इसका जीवंत उदाहरण है — कृषि मजदूर होने के कारण फसल के मौसम के बाहर उसे लगभग 4 महीने बेरोजगारी और भूख झेलनी पड़ती है, उसका बेटा सोमू सरपंच सतपाल सिंह के यहाँ ₹1000/वर्ष पर पशु चराता है और पत्नी सुनहरी भी मजदूरी करती है। ऐतिहासिक रूप से 1943 का बंगाल अकाल सबसे भयानक था जिसमें 30 लाख लोग मारे गए। वर्तमान में भी उड़ीसा के कालाहांडी व काशीपुर, झारखंड के पलामू तथा बिहार के नवादा, गया व मुंगेर में खाद्य असुरक्षा की समस्या देखी जाती है।",
+        "en": "The groups most vulnerable to food insecurity are landless labourers, traditional artisans, destitutes, casual workers, and disaster-affected people. Ramu of Madhopur village illustrates this: as a casual farm labourer, he faces 4 months of seasonal unemployment and hunger; his son Somu tends cattle for Sarpanch Satpal Singh for Rs 1000/year, and his wife Sunhari also works in fields. Historically, the 1943 Bengal famine killed 30 lakh people. Even today, pockets like Kalahandi and Kashipur (Odisha), Palamu (Jharkhand), and Nawada, Gaya, and Munger (Bihar) remain vulnerable."
+      },
+      "pts": [
+        {
+          "hi": "खाद्य असुरक्षित वर्गों की पहचान",
+          "en": "Identification of food-insecure groups"
+        },
+        {
+          "hi": "माधोपुर के रामू, सोमू व सुनहरी की कहानी",
+          "en": "Story of Ramu, Somu, and Sunhari of Madhopur"
+        },
+        {
+          "hi": "1943 बंगाल अकाल (30 लाख मौतें)",
+          "en": "1943 Bengal famine (30 lakh deaths)"
+        },
+        {
+          "hi": "कालाहांडी, काशीपुर, पलामू तथा बिहार के नवादा-गया-मुंगेर",
+          "en": "Kalahandi, Kashipur, Palamu & Bihar's Nawada-Gaya-Munger"
+        }
+      ]
+    }
+  ]
+}

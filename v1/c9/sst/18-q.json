@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-18",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "18",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-18-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आपदा प्रबंधन के प्रमुख घटक हैं (पाठ्यपुस्तक अभ्यास):",
+        "en": "Which is a key component of disaster management (textbook exercise)?"
+      },
+      "o": [
+        {
+          "hi": "आपदा के पूर्व वैयक्तिक व सामुदायिक स्तर पर तैयारी करना",
+          "en": "Preparing at individual & community levels before a disaster"
+        },
+        {
+          "hi": "रोकथाम के लिए दूसरों पर निर्भर रहना",
+          "en": "Depending on others for prevention"
+        },
+        {
+          "hi": "आपदा के संबंध में जानकारी नहीं रखना",
+          "en": "Not keeping information about disasters"
+        },
+        {
+          "hi": "खतरे के समय घबराकर भागना",
+          "en": "Panicking during danger"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आपदा के पूर्व वैयक्तिक एवं सामुदायिक स्तर पर तैयारी करना आपदा प्रबंधन का प्रमुख घटक है।",
+        "en": "Preparing at individual and community levels before a disaster is a core component of disaster management."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मानवजनित आपदा के प्रभाव को कम करने के कौन-से उपाय हैं?",
+        "en": "Which measure reduces the impact of man-made disasters?"
+      },
+      "o": [
+        {
+          "hi": "भूमि उपयोग की जानकारी नहीं रखना",
+          "en": "Ignoring land-use information"
+        },
+        {
+          "hi": "जोखिम क्षेत्रों में बसाव को बढ़ाना",
+          "en": "Increasing settlement in risky areas"
+        },
+        {
+          "hi": "सामुदायिक जागरूकता पर ध्यान देना",
+          "en": "Focusing on community awareness"
+        },
+        {
+          "hi": "चेतावनी की अनदेखी करना",
+          "en": "Ignoring warnings"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "सामुदायिक जागरूकता पर ध्यान देना मानवजनित आपदा के प्रभाव को कम करने का सबसे प्रभावी उपाय है।",
+        "en": "Focusing on community awareness is the key measure to reduce man-made disaster impacts."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आपदा मुख्य रूप से कितने प्रकार की होती है?",
+        "en": "Disasters are broadly of how many types?"
+      },
+      "o": [
+        {
+          "hi": "एक",
+          "en": "One"
+        },
+        {
+          "hi": "दो (प्राकृतिक एवं मानवजनित)",
+          "en": "Two (Natural & Man-made)"
+        },
+        {
+          "hi": "चार",
+          "en": "Four"
+        },
+        {
+          "hi": "पाँच",
+          "en": "Five"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आपदा दो प्रकार की होती है: प्राकृतिक और मानवजनित।",
+        "en": "Disasters are broadly of two types: natural and man-made."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आपदा प्रबंधन के कुल कितने प्रमुख घटक बताए गए हैं?",
+        "en": "How many core components of disaster management are listed in the textbook?"
+      },
+      "o": [
+        {
+          "hi": "दो",
+          "en": "Two"
+        },
+        {
+          "hi": "तीन",
+          "en": "Three"
+        },
+        {
+          "hi": "चार",
+          "en": "Four"
+        },
+        {
+          "hi": "छह",
+          "en": "Six"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "चार घटक: पूर्व तैयारी, जवाबी कार्रवाई/राहत, पुनर्वास और रोकथाम/न्यूनीकरण।",
+        "en": "Four components: preparedness, response/relief, rehabilitation, and prevention/mitigation."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मानवजनित आपदा के सर्वाधिक विनाशकारी संघटक कौन-से हैं?",
+        "en": "Which are the most destructive forms of man-made disasters?"
+      },
+      "o": [
+        {
+          "hi": "रासायनिक, जैविक और नाभिकीय",
+          "en": "Chemical, biological, and nuclear"
+        },
+        {
+          "hi": "केवल वर्षा",
+          "en": "Only rainfall"
+        },
+        {
+          "hi": "केवल कोहरा",
+          "en": "Only fog"
+        },
+        {
+          "hi": "केवल हवा",
+          "en": "Only wind"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "रासायनिक, जैविक और नाभिकीय कारकों से उत्पन्न आपदा सर्वाधिक विनाशकारी होती है।",
+        "en": "Chemical, biological, and nuclear disasters are the most devastating man-made hazards."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गुजरात का विनाशकारी भुज भूकंप किस वर्ष आया था?",
+        "en": "In which year did the devastating Bhuj earthquake in Gujarat occur?"
+      },
+      "o": [
+        {
+          "hi": "1999",
+          "en": "1999"
+        },
+        {
+          "hi": "2001",
+          "en": "2001"
+        },
+        {
+          "hi": "2004",
+          "en": "2004"
+        },
+        {
+          "hi": "2008",
+          "en": "2008"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गुजरात का भुज भूकंप वर्ष 2001 में आया था।",
+        "en": "The Gujarat Bhuj earthquake occurred in 2001."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हिंद महासागर में भयानक सुनामी किस वर्ष आई थी?",
+        "en": "In which year did the Indian Ocean tsunami strike?"
+      },
+      "o": [
+        {
+          "hi": "2001",
+          "en": "2001"
+        },
+        {
+          "hi": "2004",
+          "en": "2004"
+        },
+        {
+          "hi": "2006",
+          "en": "2006"
+        },
+        {
+          "hi": "2010",
+          "en": "2010"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "हिंद महासागर की विनाशकारी सुनामी 2004 में आई थी।",
+        "en": "The Indian Ocean tsunami occurred in 2004."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सात वर्षीय बहादुर बालक 'गुड्डू' बिहार के किस जिले का था?",
+        "en": "Seven-year-old brave boy 'Guddu' belonged to which district of Bihar?"
+      },
+      "o": [
+        {
+          "hi": "पटना",
+          "en": "Patna"
+        },
+        {
+          "hi": "बाँका",
+          "en": "Banka"
+        },
+        {
+          "hi": "गया",
+          "en": "Gaya"
+        },
+        {
+          "hi": "मुजफ्फरपुर",
+          "en": "Muzaffarpur"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गुड्डू बिहार के बाँका जिले के एक गाँव का था जिसने तालाब में डूबते दोस्त की जान बचाई।",
+        "en": "Guddu was from a village in Banka district, Bihar, and saved his drowning friend."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वर्तमान समय में प्राकृतिक एवं मानवजनित आपदाओं की पूर्व सूचना किसकी मदद से मिलती है?",
+        "en": "Today, early warnings of disasters are obtained with the help of:"
+      },
+      "o": [
+        {
+          "hi": "उपग्रह (Satellite)",
+          "en": "Satellite"
+        },
+        {
+          "hi": "बैलगाड़ी",
+          "en": "Bullock cart"
+        },
+        {
+          "hi": "केवल पोस्टकार्ड",
+          "en": "Only postcards"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "उपग्रह (Satellite) की मदद से आपदाओं के पूर्वानुमान की संभावना बढ़ती है।",
+        "en": "Satellites improve forecasting of both natural and man-made disasters."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन मानवजनित आपदा है?",
+        "en": "Which of the following is a man-made disaster?"
+      },
+      "o": [
+        {
+          "hi": "भूकंप",
+          "en": "Earthquake"
+        },
+        {
+          "hi": "सुनामी",
+          "en": "Tsunami"
+        },
+        {
+          "hi": "सांप्रदायिक दंगे व कारखाना दुर्घटना",
+          "en": "Communal riots & factory accidents"
+        },
+        {
+          "hi": "ज्वालामुखी",
+          "en": "Volcano"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "कारखानों में दुर्घटना, गैस रिसाव, बाँध टूटना व सांप्रदायिक दंगे मानवजनित आपदाएँ हैं।",
+        "en": "Factory accidents, gas leaks, dam failures, and communal riots are man-made disasters."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-011",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "संकट के समय धनराशि की कमी न हो, इसके लिए प्रति वर्ष बजट में क्या प्रावधान किया गया है?",
+        "en": "What annual budget provision prevents shortage of funds during disasters?"
+      },
+      "o": [
+        {
+          "hi": "आकस्मिक निधि (Contingency Fund)",
+          "en": "Contingency Fund"
+        },
+        {
+          "hi": "बचत खाता",
+          "en": "Savings account"
+        },
+        {
+          "hi": "कर्ज खाता",
+          "en": "Loan account"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आपदा प्रबंधन हेतु प्रति वर्ष बजट में आकस्मिक निधि का प्रबंधन किया गया है।",
+        "en": "An annual Contingency Fund is allocated in the budget for disaster management."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राष्ट्रीय स्तर पर आपदा पीड़ितों की सहायता हेतु किस कोष का गठन किया गया है?",
+        "en": "Which national fund has been set up for disaster relief?"
+      },
+      "o": [
+        {
+          "hi": "प्रधानमंत्री राहत कोष",
+          "en": "Prime Minister's Relief Fund"
+        },
+        {
+          "hi": "खेल कोष",
+          "en": "Sports Fund"
+        },
+        {
+          "hi": "फिल्म कोष",
+          "en": "Film Fund"
+        },
+        {
+          "hi": "पर्यटन कोष",
+          "en": "Tourism Fund"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आपदा प्रबंधन हेतु प्रधानमंत्री राहत कोष का गठन किया गया है।",
+        "en": "The Prime Minister's Relief Fund supports disaster management and relief."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-013",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आतंकवाद और सांप्रदायिक दंगों को कम करने के लिए किसका गठन किया गया है?",
+        "en": "What has been formed to curb terrorism and communal riots?"
+      },
+      "o": [
+        {
+          "hi": "आतंकवाद विरोधी दस्ता",
+          "en": "Anti-Terrorist Squad"
+        },
+        {
+          "hi": "कृषि दस्ता",
+          "en": "Agriculture Squad"
+        },
+        {
+          "hi": "व्यापार दस्ता",
+          "en": "Trade Squad"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आतंकवाद और सांप्रदायिक दंगों को रोकने हेतु आतंकवाद विरोधी दस्ते का गठन किया गया है।",
+        "en": "Anti-terrorist squads have been formed to counter terrorism and riots."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आपदा प्रबंधन में स्वयंसेवी संस्थाएँ (NGO) किस रूप में महत्वपूर्ण कार्य करती हैं?",
+        "en": "In what role do NGOs make a vital contribution to disaster management?"
+      },
+      "o": [
+        {
+          "hi": "परामर्शदात्री एवं सहयोगी",
+          "en": "Advisory and supportive"
+        },
+        {
+          "hi": "केवल कर संग्रह",
+          "en": "Only tax collection"
+        },
+        {
+          "hi": "केवल पुलिस जांच",
+          "en": "Only police inquiry"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "स्वयंसेवी संस्थाएँ परामर्शदात्री के रूप में महत्वपूर्ण योगदान देती हैं।",
+        "en": "NGOs serve as important advisory and support partners."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किसकी साझेदारी के बिना ग्रामीण आपदा प्रबंधन का कार्य अपूर्ण है?",
+        "en": "Rural disaster management is incomplete without the partnership of:"
+      },
+      "o": [
+        {
+          "hi": "ग्राम सभा",
+          "en": "Gram Sabha"
+        },
+        {
+          "hi": "विदेशी कंपनी",
+          "en": "Foreign company"
+        },
+        {
+          "hi": "केवल अदालत",
+          "en": "Only courts"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आपदा प्रबंधन का कार्य ग्राम सभा की साझेदारी के बिना अपूर्ण है।",
+        "en": "Disaster management is incomplete without Gram Sabha participation."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-016",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "राहत कार्य चलाने हेतु किन भवनों की पहचान आपदा से पहले की जाती है?",
+        "en": "Which places are pre-identified before a disaster to run relief work?"
+      },
+      "o": [
+        {
+          "hi": "विद्यालय, धर्मशाला, पंचायत भवन एवं धार्मिक स्थल",
+          "en": "Schools, dharmashalas, Panchayat bhawans & religious sites"
+        },
+        {
+          "hi": "केवल कारखाने",
+          "en": "Only factories"
+        },
+        {
+          "hi": "केवल पेट्रोल पंप",
+          "en": "Only petrol pumps"
+        },
+        {
+          "hi": "केवल नदी का तट",
+          "en": "Only riverbanks"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "विद्यालय, धर्मशाला, पंचायत भवन और धार्मिक स्थलों की पहचान राहत केंद्र के रूप में की जाती है।",
+        "en": "Schools, dharmashalas, Panchayat bhawans, and religious sites serve as relief shelters."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-017",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मॉक ड्रिल (Mock Drill) चेतावनी प्रणाली का प्रशिक्षण किस चरण का कार्य है?",
+        "en": "Mock drill warning training belongs to which phase of disaster management?"
+      },
+      "o": [
+        {
+          "hi": "आपदा के पूर्व की तैयारी",
+          "en": "Pre-disaster preparedness"
+        },
+        {
+          "hi": "पुनर्वास",
+          "en": "Rehabilitation"
+        },
+        {
+          "hi": "मुआवजा वितरण",
+          "en": "Compensation"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मॉक ड्रिल और चेतावनी प्रणाली का प्रशिक्षण आपदा आने से पहले की तैयारी है।",
+        "en": "Mock drills and warning training are part of pre-disaster preparedness."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "स्थानीय समूहों की सहायता से सामुदायिक रसोई कब स्थापित की जाती है?",
+        "en": "When is a community kitchen set up with local groups?"
+      },
+      "o": [
+        {
+          "hi": "आपदा आते ही जवाबी कार्रवाई व राहत चरण में",
+          "en": "Immediately during disaster response & relief"
+        },
+        {
+          "hi": "10 साल बाद",
+          "en": "After 10 years"
+        },
+        {
+          "hi": "केवल चुनाव में",
+          "en": "Only during elections"
+        },
+        {
+          "hi": "कभी नहीं",
+          "en": "Never"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आपदा आते ही तुरंत भोजन हेतु सामुदायिक रसोई स्थापित की जाती है।",
+        "en": "Community kitchens are opened immediately during the response and relief phase."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-019",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपातकालीन क्रिया-केन्द्र (नियंत्रण कक्ष) कब चालू किया जाता है?",
+        "en": "When is the Emergency Operations Centre (Control Room) activated?"
+      },
+      "o": [
+        {
+          "hi": "आपदा आते ही",
+          "en": "As soon as a disaster strikes"
+        },
+        {
+          "hi": "आपदा के एक वर्ष बाद",
+          "en": "One year after disaster"
+        },
+        {
+          "hi": "कभी नहीं",
+          "en": "Never"
+        },
+        {
+          "hi": "केवल गर्मी में",
+          "en": "Only in summer"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आपदा आते ही जवाबी कार्रवाई के अंतर्गत नियंत्रण कक्ष चालू किया जाता है।",
+        "en": "Control rooms are activated immediately when a disaster strikes."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बिछड़े परिजनों से मिलाना और सड़क-संचार सेवाएँ बहाल करना किस चरण के कार्य हैं?",
+        "en": "Reuniting separated families and restoring roads/communications belong to which phase?"
+      },
+      "o": [
+        {
+          "hi": "पुनर्स्थापना एवं पुनर्वास",
+          "en": "Recovery and rehabilitation"
+        },
+        {
+          "hi": "पूर्व चेतावनी",
+          "en": "Early warning"
+        },
+        {
+          "hi": "मॉक ड्रिल",
+          "en": "Mock drill"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "ये सामान्य जीवन स्तर पर पुनः स्थापित होने और पुनर्वास के कार्य हैं।",
+        "en": "These are tasks of the recovery and rehabilitation phase."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जोखिम क्षेत्रों में बसाव को रोकना और आपदा-रोधी भवन बनाना किस उद्देश्य से किया जाता है?",
+        "en": "Restricting settlements in hazard zones and building disaster-resistant structures aim to:"
+      },
+      "o": [
+        {
+          "hi": "आपदा के प्रभाव को कम करना",
+          "en": "Reduce the impact of disasters"
+        },
+        {
+          "hi": "आपदा को बढ़ाना",
+          "en": "Increase disasters"
+        },
+        {
+          "hi": "केवल सुंदरता बढ़ाना",
+          "en": "Only improve beauty"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "इन कार्यों से आपदा के दुष्प्रभाव और जन-धन हानि को कम किया जाता है।",
+        "en": "These mitigation actions reduce disaster damage and casualties."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वर्तमान समय में आपदा प्रबंधन में सर्वाधिक महत्व किसकी भूमिका का है?",
+        "en": "Whose role holds the greatest importance in disaster management today?"
+      },
+      "o": [
+        {
+          "hi": "समुदाय की भूमिका",
+          "en": "Role of the community"
+        },
+        {
+          "hi": "केवल विदेशियों की",
+          "en": "Only foreigners"
+        },
+        {
+          "hi": "केवल ठेकेदारों की",
+          "en": "Only contractors"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "समुदाय सबसे पहले आपदा का सामना करता है, अतः समुदाय की भूमिका सर्वाधिक महत्वपूर्ण है।",
+        "en": "The community faces disasters first, making its role most crucial."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सामुदायिक आपदा प्रबंधन का पहला लाभ किसे अनुभव होता है?",
+        "en": "Who experiences the first benefit of disaster management?"
+      },
+      "o": [
+        {
+          "hi": "व्यक्ति को",
+          "en": "The individual"
+        },
+        {
+          "hi": "केवल बैंक को",
+          "en": "Only banks"
+        },
+        {
+          "hi": "केवल बाजार को",
+          "en": "Only markets"
+        },
+        {
+          "hi": "किसी को नहीं",
+          "en": "No one"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्रबंधन का पहला लाभ व्यक्ति अनुभव करता है और दूसरा लाभ सामुदायिक संतुष्टि के रूप में होता है।",
+        "en": "The individual feels the first benefit, and the community feels the second as collective satisfaction."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन मानवजनित सामान्य आपदा का कारण है?",
+        "en": "Which of the following causes common man-made disasters?"
+      },
+      "o": [
+        {
+          "hi": "बाँध का टूटना और मानवीय भूल से आग लगना",
+          "en": "Dam failure and fire due to human error"
+        },
+        {
+          "hi": "पृथ्वी का घूर्णन",
+          "en": "Earth's rotation"
+        },
+        {
+          "hi": "सूर्य ग्रहण",
+          "en": "Solar eclipse"
+        },
+        {
+          "hi": "ज्वार-भाटा",
+          "en": "Tides"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "बाँध टूटना, मानवीय भूल से आग, प्रदूषण व कारखाना दुर्घटनाएँ मानवजनित आपदाएँ हैं।",
+        "en": "Dam failures, human-caused fires, pollution, and factory accidents are man-made disasters."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा आने से पूर्व किन दो संसाधनों की सूची बनानी चाहिए?",
+        "en": "Inventories of which two resources should be prepared before a disaster?"
+      },
+      "o": [
+        {
+          "hi": "सामग्री और मानवीय कौशल संसाधन",
+          "en": "Material and human skill resources"
+        },
+        {
+          "hi": "केवल पुस्तकों की",
+          "en": "Only books"
+        },
+        {
+          "hi": "केवल वाहनों की",
+          "en": "Only vehicles"
+        },
+        {
+          "hi": "केवल खिलौनों की",
+          "en": "Only toys"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सामग्री और मानवीय कौशल दोनों संसाधनों की सूची पहले से तैयार होनी चाहिए।",
+        "en": "Both material resources and human skills must be listed beforehand."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सार्वजनिक जगहों जैसे धार्मिक स्थलों से पूर्वानुमान की घोषणा कब करना उपयोगी है?",
+        "en": "When is it effective to announce disaster forecasts from religious places?"
+      },
+      "o": [
+        {
+          "hi": "मुख्य पूजा एवं प्रार्थना के बाद",
+          "en": "After main prayers/worship"
+        },
+        {
+          "hi": "आधी रात को",
+          "en": "At midnight"
+        },
+        {
+          "hi": "जब कोई न हो",
+          "en": "When empty"
+        },
+        {
+          "hi": "कभी नहीं",
+          "en": "Never"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मुख्य पूजा और प्रार्थना के बाद अधिक लोग एकत्र होते हैं, जिससे सूचना सबको मिलती है।",
+        "en": "Large gatherings after main prayers ensure warnings reach maximum people."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा के समय प्रभावित लोगों को ढूँढ़ने व बचाने के लिए किसकी तैनाती की जाती है?",
+        "en": "Who is deployed to locate and rescue affected people during a disaster?"
+      },
+      "o": [
+        {
+          "hi": "खोज एवं बचाव दल",
+          "en": "Search and rescue team"
+        },
+        {
+          "hi": "केवल डाकिया",
+          "en": "Only postman"
+        },
+        {
+          "hi": "केवल कलाकार",
+          "en": "Only artists"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "खोज एवं बचाव दल (Search & Rescue Team) प्रभावितों को सुरक्षित निकालता है।",
+        "en": "Search and rescue teams locate and save trapped victims."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-028",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा के बाद निर्माण के मलबे से क्या करना चाहिए?",
+        "en": "What should be done with debris after a disaster?"
+      },
+      "o": [
+        {
+          "hi": "प्रयोग के लायक सामग्री इकट्ठा करना",
+          "en": "Salvage usable materials"
+        },
+        {
+          "hi": "उसे सड़क पर छोड़ देना",
+          "en": "Leave it on roads"
+        },
+        {
+          "hi": "उसे नदी में फेंकना",
+          "en": "Dump it in rivers"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मलबे से पुनः प्रयोग योग्य सामग्री एकत्र कर पुनर्निर्माण में सहायता मिलती है।",
+        "en": "Salvaging usable materials from debris helps in reconstruction."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आपदा की सूचना मिलने पर बच्चों को सबसे पहले क्या करना चाहिए?",
+        "en": "What should children do first upon hearing a disaster warning?"
+      },
+      "o": [
+        {
+          "hi": "घबराए बिना परिवार और पड़ोसियों को सूचित करना",
+          "en": "Inform family and neighbours without panicking"
+        },
+        {
+          "hi": "छिपकर रोना",
+          "en": "Hide and cry"
+        },
+        {
+          "hi": "अफवाह फैलाना",
+          "en": "Spread rumours"
+        },
+        {
+          "hi": "किसी को न बताना",
+          "en": "Tell no one"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "घबराने के बजाय तुरंत परिवार और पड़ोसियों को सूचित कर बचाव में जुटना चाहिए।",
+        "en": "Without panicking, immediately inform family and neighbours to begin safety measures."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "विद्यालय के विद्यार्थी आपदा प्रभावित लोगों की मदद कैसे कर सकते हैं?",
+        "en": "How can school students help disaster-affected people?"
+      },
+      "o": [
+        {
+          "hi": "शिक्षकों संग विद्यालय में अस्थायी आश्रय, भोजन व चिकित्सा सहयोग देकर",
+          "en": "Assisting teachers with school shelter, food & medical help"
+        },
+        {
+          "hi": "विद्यालय बंद कर भागकर",
+          "en": "Running away"
+        },
+        {
+          "hi": "केवल देखकर",
+          "en": "Just watching"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मित्रों और शिक्षकों की मदद से विद्यालय में राहत, भोजन व चिकित्सा व्यवस्था में सहयोग दिया जा सकता है।",
+        "en": "Students can help teachers organize temporary shelter, food, and first aid at school."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बाँका के गुड्डू के मित्र की जान कैसे बची?",
+        "en": "How was the life of Banka boy Guddu's friend saved?"
+      },
+      "o": [
+        {
+          "hi": "ग्रामीणों द्वारा तालाब से निकालने और प्राथमिक उपचार से",
+          "en": "Villagers pulled him out and gave first aid"
+        },
+        {
+          "hi": "अपने आप बाहर आकर",
+          "en": "He came out alone"
+        },
+        {
+          "hi": "हेलिकॉप्टर से",
+          "en": "By helicopter"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "गुड्डू के शोर मचाने पर ग्रामीणों ने डूबते बच्चे को निकाला और प्राथमिक उपचार से जान बचाई।",
+        "en": "Guddu's alarm brought villagers who pulled the boy out and saved him with first aid."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-032",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदाओं की बारंबारता का मानचित्रीकरण राष्ट्रीय स्तर पर क्यों किया जा रहा है?",
+        "en": "Why is hazard frequency mapping done at the national level?"
+      },
+      "o": [
+        {
+          "hi": "प्रभावित क्षेत्र की पूर्व जानकारी प्राप्त करने हेतु",
+          "en": "To gain advance knowledge of disaster-prone regions"
+        },
+        {
+          "hi": "केवल सजावट हेतु",
+          "en": "Only for decoration"
+        },
+        {
+          "hi": "केवल पर्यटन हेतु",
+          "en": "Only for tourism"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मानचित्रीकरण से संभावित जोखिम वाले क्षेत्रों की स्पष्ट जानकारी मिलती है।",
+        "en": "Mapping reveals which regions face repeated disaster risks."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा प्रबंधन में लगे लोगों की दक्षता बढ़ाने हेतु राष्ट्रीय स्तर पर क्या किया जा रहा है?",
+        "en": "What is being done nationally to improve skills of disaster managers?"
+      },
+      "o": [
+        {
+          "hi": "प्रशिक्षण केंद्रों की स्थापना व विश्वविद्यालय में पढ़ाई",
+          "en": "Setting up training centers & university courses"
+        },
+        {
+          "hi": "केवल भाषण देना",
+          "en": "Only giving speeches"
+        },
+        {
+          "hi": "कुछ नहीं",
+          "en": "Nothing"
+        },
+        {
+          "hi": "केवल जुर्माना",
+          "en": "Only fines"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अनेक प्रशिक्षण केंद्र खोले गए हैं और विश्वविद्यालयों में आपदा प्रबंधन की पढ़ाई शुरू की गई है।",
+        "en": "Training institutes and university courses in disaster management have been started."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ग्राम सभा की सक्रियता से आपदा प्रबंधन पर क्या प्रभाव पड़ता है?",
+        "en": "How does an active Gram Sabha affect disaster management?"
+      },
+      "o": [
+        {
+          "hi": "आम लोगों की सक्रियता बढ़ती है और वे स्वयं प्राथमिकता तय करते हैं",
+          "en": "Public participation grows and people set their own priorities"
+        },
+        {
+          "hi": "काम रुक जाता है",
+          "en": "Work stops"
+        },
+        {
+          "hi": "खर्च बढ़ता है",
+          "en": "Costs only rise"
+        },
+        {
+          "hi": "कोई प्रभाव नहीं",
+          "en": "No effect"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "ग्राम सभा की भागीदारी से स्थानीय लोग स्वयं कार्यों की प्राथमिकता तय कर प्रभाव न्यूनतम करते हैं।",
+        "en": "Gram Sabha participation mobilizes villagers to prioritize tasks and minimize impact."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आपदा से मनुष्य के अतिरिक्त किन संसाधनों का विनाश होता है?",
+        "en": "Besides human lives, which resources are destroyed by disasters?"
+      },
+      "o": [
+        {
+          "hi": "निर्मित क्षेत्र, फसल एवं पशु संसाधन",
+          "en": "Infrastructure, crops, and livestock"
+        },
+        {
+          "hi": "केवल कागज",
+          "en": "Only paper"
+        },
+        {
+          "hi": "केवल पत्थर",
+          "en": "Only stones"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आपदा से निर्मित भवन, फसल और पशु संसाधन भी भारी क्षतिग्रस्त होते हैं।",
+        "en": "Disasters also destroy built areas, crops, and livestock."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-036",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा के समय समुचित आश्रय के साथ और किस बुनियादी सुविधा की व्यवस्था जरूरी है?",
+        "en": "Along with temporary shelter, what basic facility is vital during a disaster?"
+      },
+      "o": [
+        {
+          "hi": "शौचालय एवं स्वच्छ पेयजल",
+          "en": "Toilets and clean drinking water"
+        },
+        {
+          "hi": "सिनेमा हॉल",
+          "en": "Cinema hall"
+        },
+        {
+          "hi": "शॉपिंग मॉल",
+          "en": "Shopping mall"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आश्रय के साथ समुचित शौचालय, भोजन व स्वच्छ जल की व्यवस्था महामारी रोकती है।",
+        "en": "Toilets, food, and clean water alongside shelter prevent post-disaster epidemics."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा से पहले असुरक्षित समूहों (बुजुर्ग, बच्चे, विकलांग) और कमजोर भवनों की पहचान क्यों जरूरी है?",
+        "en": "Why must vulnerable groups and weak buildings be identified before a disaster?"
+      },
+      "o": [
+        {
+          "hi": "ताकि संकट के समय उन्हें प्राथमिकता से सुरक्षित बचाया जा सके",
+          "en": "So they can be rescued and protected on priority"
+        },
+        {
+          "hi": "उन्हें अकेला छोड़ने के लिए",
+          "en": "To leave them behind"
+        },
+        {
+          "hi": "केवल गिनती के लिए",
+          "en": "Only for counting"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पूर्व पहचान से आपदा के समय त्वरित और लक्षित बचाव संभव होता है।",
+        "en": "Prior identification ensures swift, targeted rescue during emergencies."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा प्रबंधन में 'भूमि उपयोग की योजना' तैयार करने का क्या लाभ है?",
+        "en": "What is the benefit of preparing a 'land-use plan' in disaster management?"
+      },
+      "o": [
+        {
+          "hi": "खतरनाक क्षेत्रों में निर्माण व बसाव रोका जा सकता है",
+          "en": "Construction & settlement in hazard zones can be avoided"
+        },
+        {
+          "hi": "जमीन कम हो जाती है",
+          "en": "Land shrinks"
+        },
+        {
+          "hi": "वर्षा रुक जाती है",
+          "en": "Rain stops"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सही भूमि उपयोग योजना से जोखिम क्षेत्रों में जान-माल की क्षति रोकी जा सकती है।",
+        "en": "Proper land-use planning prevents heavy losses in high-risk zones."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन प्राकृतिक आपदा है?",
+        "en": "Which of the following is a natural disaster?"
+      },
+      "o": [
+        {
+          "hi": "बम विस्फोट",
+          "en": "Bomb blast"
+        },
+        {
+          "hi": "भूकंप एवं सुनामी",
+          "en": "Earthquake and tsunami"
+        },
+        {
+          "hi": "दंगे",
+          "en": "Riots"
+        },
+        {
+          "hi": "गैस रिसाव",
+          "en": "Gas leak"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भूकंप और सुनामी प्राकृतिक आपदाएँ हैं।",
+        "en": "Earthquakes and tsunamis are natural disasters."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पुनर्वास के दौरान प्रभावित समुदाय को किस प्रकार की जानकारी देना आवश्यक है?",
+        "en": "What guidance should be given to the affected community during recovery?"
+      },
+      "o": [
+        {
+          "hi": "स्वस्थ रहने तथा सुरक्षा उपायों की जानकारी",
+          "en": "Information on staying healthy and safety measures"
+        },
+        {
+          "hi": "केवल खेल की",
+          "en": "Only sports"
+        },
+        {
+          "hi": "केवल मनोरंजन की",
+          "en": "Only entertainment"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पुनर्वास में स्वच्छता, स्वास्थ्य व सुरक्षा उपायों की जानकारी महामारी से बचाती है।",
+        "en": "Health and safety guidance during recovery prevents secondary outbreaks."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा के समय चिकित्सा शिविर की स्थापना क्यों आवश्यक है?",
+        "en": "Why are medical camps essential during a disaster?"
+      },
+      "o": [
+        {
+          "hi": "घायलों के तत्काल उपचार व दवाई-डॉक्टर की उपलब्धता हेतु",
+          "en": "For immediate treatment of injured with medicines & doctors"
+        },
+        {
+          "hi": "केवल औपचारिकता हेतु",
+          "en": "Only for formality"
+        },
+        {
+          "hi": "केवल जांच रिपोर्ट हेतु",
+          "en": "Only for reports"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "चिकित्सा शिविर से घायलों को तुरंत प्राथमिक उपचार और दवाइयाँ मिल जाती हैं।",
+        "en": "Medical camps provide urgent first aid, doctors, and medicines to victims."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-042",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ताजा स्थिति के अनुसार आपदा की चेतावनी देते रहना किस चरण का कार्य है?",
+        "en": "Issuing live disaster warnings according to evolving conditions belongs to which phase?"
+      },
+      "o": [
+        {
+          "hi": "जवाबी कार्रवाई एवं राहत कार्य",
+          "en": "Response and relief"
+        },
+        {
+          "hi": "पुनर्निर्माण",
+          "en": "Reconstruction"
+        },
+        {
+          "hi": "केवल शिक्षा",
+          "en": "Only education"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आपदा के दौरान ताजा स्थिति की चेतावनी देना लोगों को सुरक्षित रखता है।",
+        "en": "Continuous live warnings during response keep people out of harm's way."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "क्या केवल सरकारी प्रयासों से आपदा प्रबंधन पूर्णतः सफल हो सकता है?",
+        "en": "Can government efforts alone make disaster management fully successful?"
+      },
+      "o": [
+        {
+          "hi": "हाँ",
+          "en": "Yes"
+        },
+        {
+          "hi": "नहीं, समुदाय व ग्राम सभा की भागीदारी अनिवार्य है",
+          "en": "No, community & Gram Sabha participation is essential"
+        },
+        {
+          "hi": "केवल पुलिस से",
+          "en": "Only police"
+        },
+        {
+          "hi": "केवल सेना से",
+          "en": "Only army"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बिना समुदाय और ग्राम सभा की सक्रिय भागीदारी के आपदा प्रबंधन अधूरा रहता है।",
+        "en": "Without active community and Gram Sabha involvement, disaster management remains incomplete."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बम ब्लास्ट और आतंकवादी घटनाएँ किस प्रकार की आपदा हैं?",
+        "en": "Bomb blasts and terrorist incidents are what type of disaster?"
+      },
+      "o": [
+        {
+          "hi": "प्राकृतिक आपदा",
+          "en": "Natural disaster"
+        },
+        {
+          "hi": "मानवजनित आपदा",
+          "en": "Man-made disaster"
+        },
+        {
+          "hi": "मौसमी आपदा",
+          "en": "Seasonal disaster"
+        },
+        {
+          "hi": "भूगर्भीय आपदा",
+          "en": "Geological disaster"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बम ब्लास्ट और आतंकवाद मानवजनित आपदाएँ हैं।",
+        "en": "Bomb blasts and terrorism are man-made disasters."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा के बाद प्रभावितों को रोजगार के अवसर ढूँढ़ना किस चरण में आता है?",
+        "en": "Helping victims find livelihood/jobs after a disaster belongs to which phase?"
+      },
+      "o": [
+        {
+          "hi": "पुनर्स्थापना एवं पुनर्वास",
+          "en": "Recovery and rehabilitation"
+        },
+        {
+          "hi": "पूर्व तैयारी",
+          "en": "Preparedness"
+        },
+        {
+          "hi": "मॉक ड्रिल",
+          "en": "Mock drill"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "रोजगार के अवसर ढूँढ़ना सामान्य जीवन स्तर पर पुनः स्थापित करने का हिस्सा है।",
+        "en": "Restoring livelihoods is a vital part of recovery and rehabilitation."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पारस्परिक सहायता व्यवस्था (Mutual Aid System) कब विकसित की जाती है?",
+        "en": "When is a Mutual Aid System developed?"
+      },
+      "o": [
+        {
+          "hi": "आपदा आने के पूर्व की तैयारी में",
+          "en": "During pre-disaster preparedness"
+        },
+        {
+          "hi": "आपदा समाप्त होने के बाद",
+          "en": "After disaster ends"
+        },
+        {
+          "hi": "कभी नहीं",
+          "en": "Never"
+        },
+        {
+          "hi": "केवल शहरों में",
+          "en": "Only in cities"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आपदा से पहले ही समुदाय में पारस्परिक सहायता व्यवस्था विकसित करनी चाहिए।",
+        "en": "Mutual aid networks are built during pre-disaster preparedness."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पंचायत तथा ग्रामीण स्तर पर आपदा प्रबंधन के लिए क्या कदम उठाए जा रहे हैं?",
+        "en": "What steps are being taken at Panchayat and village levels for disaster management?"
+      },
+      "o": [
+        {
+          "hi": "प्रशिक्षण और निपटने की पूर्ण जानकारी देना",
+          "en": "Providing training and full awareness to handle disasters"
+        },
+        {
+          "hi": "गाँव खाली कराना",
+          "en": "Evacuating villages permanently"
+        },
+        {
+          "hi": "कुछ नहीं",
+          "en": "Nothing"
+        },
+        {
+          "hi": "केवल कर लगाना",
+          "en": "Only taxing"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पंचायत व ग्रामीण स्तर पर प्रशिक्षण और आपदा से निपटने की जानकारी दी जा रही है।",
+        "en": "Training and disaster-handling awareness are being delivered at Panchayat and village levels."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा-रोधी भवन निर्माण से क्या लाभ होता है?",
+        "en": "What is the benefit of constructing disaster-resistant buildings?"
+      },
+      "o": [
+        {
+          "hi": "भूकंप या तूफान में भवन गिरने व जनहानि का खतरा घटता है",
+          "en": "Reduces risk of collapse and casualties in quakes/storms"
+        },
+        {
+          "hi": "भवन बहुत छोटा बनता है",
+          "en": "Building is tiny"
+        },
+        {
+          "hi": "कोई लाभ नहीं",
+          "en": "No benefit"
+        },
+        {
+          "hi": "केवल खर्च बढ़ता है",
+          "en": "Only adds cost"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आपदा-रोधी भवन आपदा के दुष्प्रभाव को कम करते हैं।",
+        "en": "Disaster-resistant structures greatly reduce structural collapse and fatalities."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-049",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आपदा प्रबंधन का मुख्य उद्देश्य क्या है?",
+        "en": "What is the primary objective of disaster management?"
+      },
+      "o": [
+        {
+          "hi": "आपदा के प्रभाव और मरने वालों की संख्या को कम करना",
+          "en": "To reduce disaster impact and casualties"
+        },
+        {
+          "hi": "आपदा को रोकना मात्र",
+          "en": "Only stopping rain"
+        },
+        {
+          "hi": "केवल समाचार बनाना",
+          "en": "Only making news"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्रबंधन से त्रासदी का प्रभाव कम होता है और मरने वालों की संख्या घटती है।",
+        "en": "Disaster management lowers tragedy impact and reduces loss of life."
+      }
+    },
+    {
+      "id": "B9-SST-18-MCQ-050",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्रदूषण और जहरीले उत्पाद का रिसाव किस वर्ग की आपदा है?",
+        "en": "Pollution and toxic product leakage belong to which category of disaster?"
+      },
+      "o": [
+        {
+          "hi": "प्राकृतिक आपदा",
+          "en": "Natural disaster"
+        },
+        {
+          "hi": "मानवजनित आपदा",
+          "en": "Man-made disaster"
+        },
+        {
+          "hi": "खगोलीय आपदा",
+          "en": "Astronomical disaster"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रदूषण, जहरीले पदार्थों का रिसाव व कारखाना दुर्घटनाएँ मानवजनित आपदाएँ हैं।",
+        "en": "Pollution, toxic leaks, and factory accidents are man-made disasters."
+      }
+    },
+    {
+      "id": "B9-SST-18-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "आपदा प्रबंधन क्या है?",
+        "en": "What is Disaster Management?"
+      },
+      "m": {
+        "hi": "प्राकृतिक या मानवजनित आपदा को पूर्णतः रोकना असंभव है, किंतु आपदा पूर्व तैयारी, त्वरित राहत कार्य, पुनर्वास और रोकथाम योजनाओं द्वारा जन-धन की हानि को न्यूनतम करने की व्यवस्थित प्रक्रिया को आपदा प्रबंधन कहते हैं।",
+        "en": "While natural or man-made disasters cannot be fully prevented, the organized process of pre-disaster preparedness, prompt relief, rehabilitation, and mitigation planning to minimize loss of life and property is called Disaster Management."
+      },
+      "pts": [
+        {
+          "hi": "आपदा के दुष्प्रभाव व जन-धन हानि को कम करने की व्यवस्थित प्रक्रिया।",
+          "en": "Organized process to minimize disaster damage and casualties."
+        },
+        {
+          "hi": "चार घटक: पूर्व तैयारी, राहत, पुनर्वास और रोकथाम।",
+          "en": "Four components: preparedness, relief, rehabilitation, and prevention."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "आपदा को कम करने के लिए कौन-कौन से उपाय किए जाने चाहिए?",
+        "en": "What measures should be taken to reduce the impact of disasters?"
+      },
+      "m": {
+        "hi": "आपदा के प्रभाव को कम करने के प्रमुख उपाय हैं: (1) जोखिम क्षेत्रों में बसाव रोकना, (2) सही भूमि उपयोग योजना बनाना, (3) आपदा-रोधी भवनों का निर्माण करना, (4) आपदा से पहले जोखिम घटाने के उपाय करना, और (5) सामुदायिक जागरूकता व शिक्षा फैलाना।",
+        "en": "Key measures to reduce disaster impact: (1) Restricting settlements in hazard zones, (2) Land-use planning, (3) Constructing disaster-resistant buildings, (4) Pre-disaster risk reduction, and (5) Community awareness and education."
+      },
+      "pts": [
+        {
+          "hi": "जोखिम क्षेत्रों में बसाव रोकना व आपदा-रोधी भवन निर्माण।",
+          "en": "Stopping risky settlements & disaster-resistant construction."
+        },
+        {
+          "hi": "भूमि उपयोग योजना तथा सामुदायिक जागरूकता व शिक्षा।",
+          "en": "Land-use planning & community awareness/education."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "तुम आपदा प्रभावित क्षेत्र में लोगों की किस प्रकार मदद करोगे?",
+        "en": "How would you help people in a disaster-affected area?"
+      },
+      "m": {
+        "hi": "आपदा की सूचना मिलते ही घबराए बिना परिवार व पड़ोसियों को सचेत करूँगा। प्रभावित लोगों को सुरक्षित स्थान (विद्यालय/पंचायत भवन) पहुँचाने, स्वच्छ जल व भोजन (सामुदायिक रसोई) की व्यवस्था करने, प्राथमिक उपचार दिलाने और अफवाहें रोकने में मदद करूँगा।",
+        "en": "Upon receiving a warning, I would calmly alert family and neighbours, help move victims to safe shelters (school/Panchayat bhawan), assist with clean water, food (community kitchen), first aid, and stop rumours."
+      },
+      "pts": [
+        {
+          "hi": "परिवार व पड़ोसियों को त्वरित सूचना व सुरक्षित आश्रय में मदद।",
+          "en": "Prompt alerting and helping people reach safe shelters."
+        },
+        {
+          "hi": "भोजन, स्वच्छ जल, प्राथमिक उपचार व मानसिक संबल प्रदान करना।",
+          "en": "Assisting with food, clean water, first aid & emotional support."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "विद्यालय द्वारा किस प्रकार आपदा प्रभावित लोगों को मदद पहुँचाया जा सकता है?",
+        "en": "How can a school help disaster-affected people?"
+      },
+      "m": {
+        "hi": "विद्यालय भवन को अस्थायी राहत शिविर के रूप में उपयोग किया जा सकता है। शिक्षक और विद्यार्थी मिलकर गाँव से सहयोग जुटाकर प्रभावितों के लिए भोजन, स्वच्छ जल, प्राथमिक उपचार और बच्चों की देखभाल की व्यवस्था कर सकते हैं।",
+        "en": "School buildings can serve as temporary relief shelters. Teachers and students together can mobilize village support to arrange food, clean water, first aid, and care for affected families."
+      },
+      "pts": [
+        {
+          "hi": "विद्यालय भवन को अस्थायी राहत शिविर के रूप में उपलब्ध कराना।",
+          "en": "Providing school building as a temporary relief camp."
+        },
+        {
+          "hi": "शिक्षकों व छात्रों द्वारा भोजन, चिकित्सा व जागरूकता में सहयोग।",
+          "en": "Teachers & students organizing food, medical aid & awareness."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "प्राकृतिक आपदा और मानवजनित आपदा में दो अंतर उदाहरण सहित लिखें।",
+        "en": "Write two differences between natural and man-made disasters with examples."
+      },
+      "m": {
+        "hi": "1. प्राकृतिक आपदाएँ प्रकृति के कारकों से उत्पन्न होती हैं (जैसे भूकंप, सुनामी, बाढ़), जबकि मानवजनित आपदाएँ मानवीय भूल या संघर्ष से होती हैं (जैसे गैस रिसाव, बम विस्फोट, दंगे)।\n2. प्राकृतिक आपदाओं को रोका नहीं जा सकता, पर मानवजनित आपदाओं को सावधानी व जागरूकता से काफी हद तक रोका जा सकता है।",
+        "en": "1. Natural disasters arise from natural forces (earthquakes, tsunamis, floods), whereas man-made disasters stem from human error or conflict (gas leaks, blasts, riots).\n2. Natural disasters cannot be prevented, whereas man-made ones can largely be prevented through caution and awareness."
+      },
+      "pts": [
+        {
+          "hi": "उत्पत्ति व उदाहरण: प्राकृतिक (भूकंप, सुनामी) बनाम मानवजनित (गैस रिसाव, दंगे)।",
+          "en": "Origin & examples: Natural (quake, tsunami) vs Man-made (gas leak, riots)."
+        },
+        {
+          "hi": "नियंत्रण: मानवजनित आपदाएँ सावधानी व जागरूकता से काफी रोकी जा सकती हैं।",
+          "en": "Control: Man-made disasters are largely preventable via caution."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "आपदा प्रबंधन के चार प्रमुख घटकों के नाम लिखें।",
+        "en": "Name the four main components of disaster management."
+      },
+      "m": {
+        "hi": "आपदा प्रबंधन के चार प्रमुख घटक हैं: (1) आपदा के पूर्व की तैयारी, (2) जवाबी कार्रवाई तथा राहत कार्य, (3) सामान्य जीवन स्तर पर पुनः स्थापित होना और पुनर्वास, और (4) रोकथाम एवं दुष्प्रभाव को कम करने की योजना।",
+        "en": "The four core components are: (1) Pre-disaster preparedness, (2) Response and relief, (3) Recovery and rehabilitation, and (4) Prevention and mitigation planning."
+      },
+      "pts": [
+        {
+          "hi": "पूर्व तैयारी एवं जवाबी कार्रवाई/राहत कार्य।",
+          "en": "Pre-disaster preparedness and response/relief."
+        },
+        {
+          "hi": "पुनर्स्थापना/पुनर्वास एवं रोकथाम/न्यूनीकरण योजना।",
+          "en": "Recovery/rehabilitation and prevention/mitigation."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "आपदा आने के पूर्व याद रखी जाने वाली किन्हीं चार बातों को लिखें।",
+        "en": "Write any four things to remember before a disaster strikes."
+      },
+      "m": {
+        "hi": "1. विद्यालय व समुदाय की आपदा प्रबंधन योजना तैयार करना।\n2. मॉक ड्रिल और चेतावनी प्रणाली का प्रशिक्षण लेना।\n3. सामग्री व मानवीय कौशल संसाधनों की सूची बनाना।\n4. राहत कार्य हेतु विद्यालय, धर्मशाला व पंचायत भवन की पहचान करना।",
+        "en": "1. Preparing school/community disaster plans.\n2. Training in mock drills and warning systems.\n3. Listing material and human skill resources.\n4. Pre-identifying schools, dharmashalas, and Panchayat bhawans as shelters."
+      },
+      "pts": [
+        {
+          "hi": "योजना निर्माण व मॉक ड्रिल/चेतावनी प्रशिक्षण।",
+          "en": "Planning and mock-drill/warning training."
+        },
+        {
+          "hi": "संसाधन सूची व राहत भवनों (विद्यालय/पंचायत भवन) की पूर्व पहचान।",
+          "en": "Resource inventory & pre-identifying relief shelters."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "आपदा आते ही किए जाने वाले किन्हीं चार आवश्यक राहत कार्यों को लिखें।",
+        "en": "Write any four essential relief actions taken immediately when a disaster strikes."
+      },
+      "m": {
+        "hi": "1. स्थानीय समूहों की सहायता से सामुदायिक रसोई स्थापित करना।\n2. आपातकालीन नियंत्रण कक्ष चालू करना।\n3. चिकित्सा शिविर, डॉक्टर व दवाइयों की व्यवस्था करना।\n4. खोज एवं बचाव दल की तैनाती तथा अस्थायी आवास व शौचालय की व्यवस्था करना।",
+        "en": "1. Setting up community kitchens with local groups.\n2. Activating emergency control rooms.\n3. Arranging medical camps, doctors, and medicines.\n4. Deploying search & rescue teams and providing temporary shelter & toilets."
+      },
+      "pts": [
+        {
+          "hi": "सामुदायिक रसोई व आपातकालीन नियंत्रण कक्ष चालू करना।",
+          "en": "Community kitchen & activating emergency control room."
+        },
+        {
+          "hi": "चिकित्सा शिविर, खोज-बचाव दल व अस्थायी आवास-शौचालय।",
+          "en": "Medical camp, search-rescue team & temporary shelter/toilets."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "बाँका जिले के बालक गुड्डू की कहानी से हमें क्या शिक्षा मिलती है?",
+        "en": "What lesson do we learn from the story of Guddu from Banka district?"
+      },
+      "m": {
+        "hi": "बाँका के 7 वर्षीय गुड्डू ने तालाब में डूबते दोस्त को देखकर घबराने के बजाय शोर मचाकर गाँव वालों को बुलाया और प्राथमिक उपचार से उसकी जान बचाई। इससे शिक्षा मिलती है कि सूझबूझ, साहस और समय पर समुदाय को जोड़ने से बच्चे भी श्रेष्ठ आपदा प्रबंधक बन सकते हैं।",
+        "en": "7-year-old Guddu of Banka did not panic when his friend drowned in a pond; he alerted villagers who rescued the boy with first aid. This teaches that with presence of mind and community mobilization, even children can be great disaster managers."
+      },
+      "pts": [
+        {
+          "hi": "संकट में घबराए बिना तुरंत सूझबूझ से समुदाय को सूचित करना।",
+          "en": "Staying calm and immediately mobilizing the community."
+        },
+        {
+          "hi": "साहस व समय पर प्राथमिक उपचार से अमूल्य जीवन बचाया जा सकता है।",
+          "en": "Courage and timely first aid save precious lives."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "आपदा प्रबंधन में उपग्रह (Satellite) और स्वयंसेवी संस्थाओं (NGO) की क्या भूमिका है?",
+        "en": "What is the role of Satellites and NGOs in disaster management?"
+      },
+      "m": {
+        "hi": "उपग्रहों की मदद से प्राकृतिक व मानवजनित आपदाओं के सटीक पूर्वानुमान व त्वरित सूचना की संभावना बढ़ती है। स्वयंसेवी संस्थाएँ (NGO) परामर्शदात्री के रूप में प्रशिक्षण, जागरूकता और राहत कार्यों में महत्वपूर्ण योगदान देती हैं।",
+        "en": "Satellites enhance early forecasting and rapid warning of natural and man-made disasters. NGOs play a vital advisory role by supporting training, awareness, and relief operations."
+      },
+      "pts": [
+        {
+          "hi": "उपग्रह: आपदाओं का सटीक पूर्वानुमान व समय पर चेतावनी।",
+          "en": "Satellites: Accurate forecasting and timely warnings."
+        },
+        {
+          "hi": "NGO: परामर्शदात्री, प्रशिक्षण व राहत कार्य में सहयोग।",
+          "en": "NGOs: Advisory, training, and relief support."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "आपदा प्रबंधन में ग्राम पंचायत एवं ग्राम सभा की भूमिका का वर्णन करें।",
+        "en": "Describe the role of Gram Panchayat and Gram Sabha in disaster management."
+      },
+      "m": {
+        "hi": "ग्रामीण भारत में आपदा प्रबंधन की सफलता ग्राम पंचायत और ग्राम सभा की सक्रिय भागीदारी पर निर्भर करती है:\n1. पूर्व तैयारी व प्रशिक्षण: पंचायत स्तर पर ग्रामीणों को आपदा से निपटने का प्रशिक्षण व पूरी जानकारी दी जाती है। असुरक्षित परिवारों व संसाधनों की सूची तैयार की जाती है।\n2. राहत शिविर व स्थानीय समन्वय: पंचायत भवन, विद्यालय और धर्मशालाओं को राहत केंद्र बनाकर सामुदायिक रसोई, पेयजल, शौचालय व चिकित्सा सहायता उपलब्ध कराई जाती है।\n3. ग्राम सभा की साझेदारी: ग्राम सभा की सक्रियता से आम ग्रामीणों की भागीदारी बढ़ती है और वे स्वयं कार्यों की प्राथमिकता तय करते हैं।\n4. पुनर्वास व जागरूकता: आपदा के बाद सड़क, संचार, रोजगार व स्वच्छता बहाल करने तथा अफवाहें रोकने में पंचायत मुख्य भूमिका निभाती है।",
+        "en": "In rural India, effective disaster management relies heavily on Gram Panchayat and Gram Sabha:\n1. Preparedness & Training: Panchayats deliver disaster training, awareness, and maintain lists of vulnerable families and local resources.\n2. Relief Camps & Coordination: Panchayat bhawans, schools, and dharmashalas serve as relief camps providing community kitchens, water, toilets, and medical aid.\n3. Gram Sabha Partnership: An active Gram Sabha boosts public participation so villagers themselves prioritize relief tasks.\n4. Rehabilitation & Awareness: Panchayats restore roads, livelihoods, and hygiene while curbing rumours."
+      },
+      "pts": [
+        {
+          "hi": "पंचायत स्तर पर प्रशिक्षण, जागरूकता व संसाधन/असुरक्षित समूह की सूची।",
+          "en": "Panchayat training, awareness & resource/vulnerability lists."
+        },
+        {
+          "hi": "पंचायत भवन व विद्यालय में राहत शिविर, रसोई व चिकित्सा व्यवस्था।",
+          "en": "Relief camps, kitchens & medical care in Panchayat bhawans/schools."
+        },
+        {
+          "hi": "ग्राम सभा की सक्रियता से जन-भागीदारी व कार्यों की प्राथमिकता।",
+          "en": "Active Gram Sabha driving public participation & prioritization."
+        },
+        {
+          "hi": "पुनर्वास, स्वच्छता व सामुदायिक एकता बनाए रखना।",
+          "en": "Rehabilitation, sanitation & community unity."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "आपदा प्रबंधन में राष्ट्रीय स्तर पर किए जा रहे कार्यों की समीक्षा करें।",
+        "en": "Review the disaster management initiatives being undertaken at the national level."
+      },
+      "m": {
+        "hi": "भुज भूकंप (2001), हिंद महासागर सुनामी (2004) और आतंकी घटनाओं के बाद राष्ट्रीय स्तर पर कई प्रभावी कदम उठाए गए हैं:\n1. वित्तीय व्यवस्था: प्रति वर्ष बजट में आकस्मिक निधि का प्रावधान तथा प्रधानमंत्री राहत कोष का गठन, जिससे संकट में धन की कमी न हो।\n2. मानचित्रीकरण व उपग्रह चेतावनी: आपदाओं की बारंबारता का मानचित्रीकरण तथा उपग्रहों के माध्यम से पूर्वानुमान प्रणाली मजबूत की गई है।\n3. प्रशिक्षण व शिक्षा: अनेक प्रशिक्षण केंद्र स्थापित किए गए हैं और विश्वविद्यालयों में आपदा प्रबंधन की पढ़ाई प्रारंभ की गई है।\n4. पंचायत, सुरक्षा व NGO: पंचायत स्तर पर प्रशिक्षण, आतंकवाद व दंगों से निपटने हेतु आतंकवाद विरोधी दस्ता, स्वयंसेवी संस्थाओं (NGO) की परामर्शदात्री भूमिका तथा ग्राम सभा की साझेदारी सुनिश्चित की गई है।",
+        "en": "After the 2001 Bhuj earthquake, 2004 tsunami, and terror attacks, major national initiatives were launched:\n1. Financial Provision: Annual Contingency Fund in the budget and Prime Minister's Relief Fund ensure timely funding.\n2. Mapping & Satellites: Hazard frequency mapping and satellite-based early warning systems.\n3. Training & Education: Training centers and university courses in disaster management.\n4. Panchayat, Security & NGOs: Village-level training, Anti-Terrorist Squads, advisory role of NGOs, and Gram Sabha partnership."
+      },
+      "pts": [
+        {
+          "hi": "बजट में आकस्मिक निधि एवं प्रधानमंत्री राहत कोष।",
+          "en": "Annual Contingency Fund and PM Relief Fund."
+        },
+        {
+          "hi": "आपदा बारंबारता मानचित्रीकरण एवं उपग्रह आधारित पूर्वानुमान।",
+          "en": "Hazard frequency mapping and satellite warnings."
+        },
+        {
+          "hi": "प्रशिक्षण केंद्र, विश्वविद्यालय पाठ्यक्रम व पंचायत स्तरीय प्रशिक्षण।",
+          "en": "Training centers, university courses & Panchayat training."
+        },
+        {
+          "hi": "आतंकवाद विरोधी दस्ता, NGOs एवं ग्राम सभा की भागीदारी।",
+          "en": "Anti-Terrorist Squad, NGOs, and Gram Sabha participation."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "आपदा प्रबंधन के चारों प्रमुख घटकों की विस्तृत व्याख्या कीजिए।",
+        "en": "Explain all four core components of disaster management in detail."
+      },
+      "m": {
+        "hi": "आपदा प्रबंधन के चार प्रमुख घटक हैं:\n1. आपदा पूर्व तैयारी: योजना निर्माण, मॉक ड्रिल, चेतावनी प्रणाली, सामग्री व कौशल सूची, असुरक्षित समूहों की पहचान और विद्यालय/पंचायत भवन को राहत केंद्र के रूप में चिह्नित करना।\n2. जवाबी कार्रवाई एवं राहत कार्य: आपदा आते ही सामुदायिक रसोई, आपातकालीन नियंत्रण कक्ष, चिकित्सा शिविर, ताजा चेतावनी, अस्थायी आवास-शौचालय व खोज-बचाव दल की तैनाती।\n3. पुनर्स्थापना एवं पुनर्वास: बिछड़े परिजनों को मिलाना, सड़क व संचार बहाली, मलबे से उपयोगी सामग्री निकालना, रोजगार के अवसर ढूँढ़ना और नए भवनों का निर्माण।\n4. रोकथाम एवं न्यूनीकरण: जोखिम क्षेत्रों में बसाव रोकना, भूमि उपयोग योजना, आपदा-रोधी भवन निर्माण और सामुदायिक शिक्षा।",
+        "en": "The four core components of disaster management are:\n1. Pre-Disaster Preparedness: Planning, mock drills, warning systems, resource/skill lists, vulnerable-group identification, and pre-selecting shelters.\n2. Response & Relief: Community kitchens, control rooms, medical camps, live warnings, temporary shelters/toilets, and search & rescue teams.\n3. Recovery & Rehabilitation: Reuniting families, restoring roads/communications, salvaging debris, restoring livelihoods, and rebuilding homes.\n4. Prevention & Mitigation: Restricting risky settlements, land-use planning, disaster-resistant construction, and public education."
+      },
+      "pts": [
+        {
+          "hi": "1. आपदा पूर्व तैयारी (योजना, मॉक ड्रिल, संसाधन सूची)।",
+          "en": "1. Preparedness (planning, mock drills, resource lists)."
+        },
+        {
+          "hi": "2. जवाबी कार्रवाई व राहत (रसोई, नियंत्रण कक्ष, चिकित्सा, बचाव दल)।",
+          "en": "2. Response & relief (kitchen, control room, medical, rescue)."
+        },
+        {
+          "hi": "3. पुनर्स्थापना व पुनर्वास (सड़क-संचार, रोजगार, पुनर्निर्माण)।",
+          "en": "3. Recovery & rehabilitation (roads/comms, jobs, rebuilding)."
+        },
+        {
+          "hi": "4. रोकथाम व न्यूनीकरण (भूमि उपयोग, आपदा-रोधी भवन, शिक्षा)।",
+          "en": "4. Prevention & mitigation (land-use, safe buildings, education)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "एक विद्यार्थी स्वयं 'आपदा प्रबंधक' के रूप में किस प्रकार समाज की सहायता कर सकता है? बाँका के गुड्डू के उदाहरण सहित लिखें।",
+        "en": "How can a student act as a 'Disaster Manager' to help society? Explain with the example of Guddu from Banka."
+      },
+      "m": {
+        "hi": "विद्यार्थी आपदा के समय एक प्रभावी 'आपदा प्रबंधक' की भूमिका निभा सकते हैं:\n1. त्वरित सूचना व शांति: चेतावनी सुनकर घबराने के बजाय परिवार व पड़ोसियों को सचेत करना और अफवाहें रोकना।\n2. विद्यालय में राहत सहयोग: मित्रों और शिक्षकों के साथ मिलकर विद्यालय में अस्थायी आश्रय, गाँव से भोजन संग्रह व चिकित्सा सहायता में सहयोग देना।\n3. बाँका के गुड्डू की मिसाल: बाँका जिले के 7 वर्षीय गुड्डू ने तालाब में डूबते साथी को देखकर डरने के बजाय गाँव की ओर दौड़कर शोर मचाया; ग्रामीणों ने बच्चे को निकाला और प्राथमिक उपचार से उसकी जान बच गई।\n4. जागरूकता: स्कूल में मॉक ड्रिल सीखकर परिवार व समुदाय को सुरक्षित व्यवहार सिखाना।",
+        "en": "Students can act as effective 'Disaster Managers':\n1. Calm Alerting: Without panicking at warnings, alert family and neighbours and stop rumours.\n2. School Relief Support: Work with teachers and peers to arrange temporary school shelter, village food collection, and first aid.\n3. Example of Guddu (Banka): When his friend drowned in a pond, 7-year-old Guddu ran to alert villagers who rescued the boy with first aid.\n4. Awareness: Learn mock drills at school and educate family and neighbours."
+      },
+      "pts": [
+        {
+          "hi": "चेतावनी मिलने पर घबराए बिना परिवार व पड़ोसियों को सूचित करना।",
+          "en": "Calmly alerting family and neighbours upon warnings."
+        },
+        {
+          "hi": "शिक्षकों व मित्रों संग विद्यालय में राहत, भोजन व चिकित्सा सहयोग।",
+          "en": "Coordinating shelter, food & medical aid at school with teachers."
+        },
+        {
+          "hi": "बाँका के 7 वर्षीय गुड्डू की बहादुरी का सटीक उदाहरण।",
+          "en": "Accurate example of 7-year-old Guddu of Banka."
+        },
+        {
+          "hi": "मॉक ड्रिल व जागरूकता से समुदाय को तैयार करना।",
+          "en": "Preparing the community via mock drills & awareness."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-18-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "आपदा के बाद पुनर्स्थापना एवं पुनर्वास (Recovery & Rehabilitation) स्तर पर कौन-कौन से आवश्यक कार्य किए जाते हैं?",
+        "en": "What essential actions are undertaken during the Recovery and Rehabilitation phase after a disaster?"
+      },
+      "m": {
+        "hi": "आपदा गुजर जाने के बाद सामान्य जीवन बहाल करने के लिए निम्नलिखित आवश्यक कार्य किए जाते हैं:\n1. मानसिक संबल व मिलन: जिनके परिजन बिछड़ गए हैं उन्हें दिलासा देना और परिजनों से मिलाने का प्रयास करना।\n2. अनिवार्य सेवाओं की बहाली: क्षतिग्रस्त सड़कों, बिजली, पेयजल व संचार सुविधाओं की पुनः शुरुआत करना।\n3. आवास व मलबा प्रबंधन: अस्थायी आश्रय सुलभ कराना, मलबे से उपयोगी सामग्री निकालना और आपदा-रोधी नए भवनों का पुनर्निर्माण करना।\n4. आजीविका व स्वास्थ्य: प्रभावितों के लिए रोजगार के अवसर ढूँढ़ना तथा महामारी रोकने हेतु समुदाय को स्वास्थ्य व सुरक्षा उपायों की जानकारी देना।",
+        "en": "After a disaster passes, these essential recovery actions restore normal life:\n1. Reunification & Support: Consoling victims and reuniting separated family members.\n2. Restoring Essential Services: Re-establishing roads, power, water, and communication networks.\n3. Shelter & Debris Management: Providing temporary housing, salvaging usable materials from debris, and building safe new houses.\n4. Livelihood & Health: Creating job opportunities and educating the community on hygiene and safety."
+      },
+      "pts": [
+        {
+          "hi": "बिछड़े परिजनों को मिलाना व मानसिक दिलासा देना।",
+          "en": "Reuniting separated families and providing emotional support."
+        },
+        {
+          "hi": "सड़क व संचार जैसी अनिवार्य सेवाओं की पुनः शुरुआत।",
+          "en": "Restoring essential services like roads & communications."
+        },
+        {
+          "hi": "मलबे से उपयोगी सामग्री एकत्र करना व नए भवनों का पुनर्निर्माण।",
+          "en": "Salvaging usable debris materials & rebuilding homes."
+        },
+        {
+          "hi": "रोजगार के अवसर व स्वास्थ्य-सुरक्षा की जानकारी देना।",
+          "en": "Restoring livelihoods and sharing health/safety guidance."
+        }
+      ]
+    }
+  ]
+}

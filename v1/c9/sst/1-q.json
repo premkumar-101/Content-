@@ -1,0 +1,2012 @@
+{
+  "id": "9-SST-01",
+  "cls": "9",
+  "sub": "sst",
+  "part": "history",
+  "ch": "01",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-01-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वास्कोडिगामा कहाँ का यात्री था?",
+        "en": "Which country did Vasco da Gama belong to?"
+      },
+      "o": [
+        {
+          "hi": "स्पेन",
+          "en": "Spain"
+        },
+        {
+          "hi": "पुर्तगाल",
+          "en": "Portugal"
+        },
+        {
+          "hi": "इंग्लैंड",
+          "en": "England"
+        },
+        {
+          "hi": "अमेरिका",
+          "en": "America"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वास्कोडिगामा पुर्तगाल का साहसी नाविक था जो 1498 ई० में भारत पहुँचा।",
+        "en": "Vasco da Gama was a Portuguese navigator who reached India in 1498 CE."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "यूरोपवासियों ने दिशासूचक यंत्र (कम्पास) का प्रयोग किनसे सीखा?",
+        "en": "From whom did Europeans learn the use of the compass?"
+      },
+      "o": [
+        {
+          "hi": "भारत से",
+          "en": "From India"
+        },
+        {
+          "hi": "रोम से",
+          "en": "From Rome"
+        },
+        {
+          "hi": "अरबों से",
+          "en": "From Arabs"
+        },
+        {
+          "hi": "चीन से",
+          "en": "From China"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "यूरोपवासियों ने दिशासूचक यंत्र (कम्पास) का ज्ञान अरबों से सीखा था।",
+        "en": "Europeans learned the use of the magnetic compass from the Arabs."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "उत्तमाशा अंतरीप (Cape of Good Hope) की खोज किसने की?",
+        "en": "Who discovered the Cape of Good Hope?"
+      },
+      "o": [
+        {
+          "hi": "कोलंबस",
+          "en": "Columbus"
+        },
+        {
+          "hi": "वास्कोडिगामा",
+          "en": "Vasco da Gama"
+        },
+        {
+          "hi": "मैगलन",
+          "en": "Magellan"
+        },
+        {
+          "hi": "बार्थोलोमियो डियाज",
+          "en": "Bartholomew Diaz"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "पुर्तगाली व्यापारी बार्थोलोमियो डियाज ने 1488 ई० में अफ्रीका के दक्षिणतम बिंदु उत्तमाशा अंतरीप की खोज की।",
+        "en": "Portuguese trader Bartholomew Diaz discovered the Cape of Good Hope in 1488 CE."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिका की खोज किस वर्ष की गई?",
+        "en": "In which year was America discovered?"
+      },
+      "o": [
+        {
+          "hi": "1453 ई०",
+          "en": "1453 CE"
+        },
+        {
+          "hi": "1492 ई०",
+          "en": "1492 CE"
+        },
+        {
+          "hi": "1498 ई०",
+          "en": "1498 CE"
+        },
+        {
+          "hi": "1519 ई०",
+          "en": "1519 CE"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "क्रिस्टोफर कोलंबस ने 1492 ई० में अमेरिका (नई दुनिया) की खोज की।",
+        "en": "Christopher Columbus discovered America (the New World) in 1492 CE."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कुस्तुनतुनिया का पतन किस वर्ष हुआ?",
+        "en": "In which year did the fall of Constantinople take place?"
+      },
+      "o": [
+        {
+          "hi": "1420 ई०",
+          "en": "1420 CE"
+        },
+        {
+          "hi": "1453 ई०",
+          "en": "1453 CE"
+        },
+        {
+          "hi": "1510 ई०",
+          "en": "1510 CE"
+        },
+        {
+          "hi": "1498 ई०",
+          "en": "1498 CE"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1453 ई० में तुर्कों ने कुस्तुनतुनिया पर अधिकार कर लिया, जिससे यूरोप–एशिया व्यापार मार्ग बाधित हुआ।",
+        "en": "In 1453 CE, Ottoman Turks captured Constantinople, disrupting Europe–Asia trade."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विश्व का चक्कर जहाज से किस यात्री ने सर्वप्रथम लगाया?",
+        "en": "Which explorer was the first to circumnavigate the world by ship?"
+      },
+      "o": [
+        {
+          "hi": "मैगलन",
+          "en": "Magellan"
+        },
+        {
+          "hi": "कैप्टन कुक",
+          "en": "Captain Cook"
+        },
+        {
+          "hi": "वास्कोडिगामा",
+          "en": "Vasco da Gama"
+        },
+        {
+          "hi": "मार्कोपोलो",
+          "en": "Marco Polo"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मैगलन ने 1519 ई० में जहाज से पूरी दुनिया का चक्कर लगाया और सिद्ध किया कि सभी समुद्र जुड़े हैं।",
+        "en": "Magellan circumnavigated the globe in 1519 CE, proving all oceans are connected."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वास्कोडिगामा भारत के किस तट पर और किस वर्ष पहुँचा?",
+        "en": "At which Indian port and in which year did Vasco da Gama arrive?"
+      },
+      "o": [
+        {
+          "hi": "सूरत, 1492 ई०",
+          "en": "Surat, 1492 CE"
+        },
+        {
+          "hi": "कालीकट, 1498 ई०",
+          "en": "Calicut, 1498 CE"
+        },
+        {
+          "hi": "गोवा, 1510 ई०",
+          "en": "Goa, 1510 CE"
+        },
+        {
+          "hi": "कोच्चि, 1488 ई०",
+          "en": "Kochi, 1488 CE"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वास्कोडिगामा 1498 ई० में उत्तमाशा अंतरीप होते हुए केरल के मालाबार तट स्थित कालीकट पहुँचा।",
+        "en": "Vasco da Gama arrived at Calicut on Kerala's Malabar Coast in 1498 CE via the Cape of Good Hope."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कालीकट में वास्कोडिगामा का स्वागत किस शासक ने किया था?",
+        "en": "Which ruler welcomed Vasco da Gama at Calicut?"
+      },
+      "o": [
+        {
+          "hi": "कृष्णदेव राय",
+          "en": "Krishnadevaraya"
+        },
+        {
+          "hi": "जमोरिन",
+          "en": "Zamorin"
+        },
+        {
+          "hi": "अकबर",
+          "en": "Akbar"
+        },
+        {
+          "hi": "टीपू सुल्तान",
+          "en": "Tipu Sultan"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कालीकट के स्थानीय शासक जमोरिन ने वास्कोडिगामा का स्वागत किया था।",
+        "en": "Zamorin, the local ruler of Calicut, welcomed Vasco da Gama."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-009",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "दक्षिण अफ्रीका में किस भारतीय व्यापारी की सहायता से वास्कोडिगामा को भारत का सीधा मार्ग मिला?",
+        "en": "Which Indian merchant met Vasco da Gama in South Africa and guided him to India?"
+      },
+      "o": [
+        {
+          "hi": "इब्न बतूता",
+          "en": "Ibn Battuta"
+        },
+        {
+          "hi": "अब्दुल मजीद",
+          "en": "Abdul Majid"
+        },
+        {
+          "hi": "अलबरूनी",
+          "en": "Al-Biruni"
+        },
+        {
+          "hi": "अमीर खुसरो",
+          "en": "Amir Khusrau"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दक्षिण अफ्रीका में भारतीय व्यापारी अब्दुल मजीद की भेंट वास्कोडिगामा से हुई और उनके सहयोग से उसे भारत का मार्ग मिला।",
+        "en": "Indian merchant Abdul Majid met Vasco da Gama in South Africa and guided him directly to India."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-010",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "वास्कोडिगामा द्वारा भारत से ले जाई गई वस्तुओं को यूरोपीय बाजारों में कितने गुणा मुनाफे पर बेचा गया?",
+        "en": "At how many times profit were the goods brought from India by Vasco da Gama sold in Europe?"
+      },
+      "o": [
+        {
+          "hi": "10 गुणा",
+          "en": "10 times"
+        },
+        {
+          "hi": "15 गुणा",
+          "en": "15 times"
+        },
+        {
+          "hi": "26 गुणा",
+          "en": "26 times"
+        },
+        {
+          "hi": "50 गुणा",
+          "en": "50 times"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भारत से ले जाई गई वस्तुओं (विशेषकर मसालों) को यूरोप में 26 गुणा मुनाफे पर बेचा गया।",
+        "en": "Goods brought from India were sold at 26 times profit in European markets."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बार्थोलोमियो डियाज उत्तमाशा अंतरीप किस वर्ष पहुँचा?",
+        "en": "In which year did Bartholomew Diaz reach the Cape of Good Hope?"
+      },
+      "o": [
+        {
+          "hi": "1453 ई०",
+          "en": "1453 CE"
+        },
+        {
+          "hi": "1488 ई०",
+          "en": "1488 CE"
+        },
+        {
+          "hi": "1492 ई०",
+          "en": "1492 CE"
+        },
+        {
+          "hi": "1498 ई०",
+          "en": "1498 CE"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1488 ई० में पुर्तगाली व्यापारी बार्थोलोमियो डियाज अफ्रीका के पश्चिमी तट से होते हुए उत्तमाशा अंतरीप पहुँचा।",
+        "en": "In 1488 CE, Bartholomew Diaz sailed down Africa's west coast to reach the Cape of Good Hope."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिका महाद्वीप का नाम किस नाविक के नाम पर पड़ा?",
+        "en": "After which navigator was the continent of America named?"
+      },
+      "o": [
+        {
+          "hi": "क्रिस्टोफर कोलंबस",
+          "en": "Christopher Columbus"
+        },
+        {
+          "hi": "अमेरिगु वेस्पुची",
+          "en": "Amerigo Vespucci"
+        },
+        {
+          "hi": "मैगलन",
+          "en": "Magellan"
+        },
+        {
+          "hi": "कैप्टन कुक",
+          "en": "Captain Cook"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्पेन के नाविक अमेरिगु वेस्पुची ने नई दुनिया को विस्तार से खोजकर इसे नया महाद्वीप बताया; उसी के नाम पर अमेरिका नाम पड़ा।",
+        "en": "Navigator Amerigo Vespucci explored the New World and identified it as a separate continent; America was named after him."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कोलंबस ने अमेरिका के मूल निवासियों को क्या कहा?",
+        "en": "What did Columbus call the native inhabitants of America?"
+      },
+      "o": [
+        {
+          "hi": "एस्किमो",
+          "en": "Eskimos"
+        },
+        {
+          "hi": "रेड इंडियन",
+          "en": "Red Indians"
+        },
+        {
+          "hi": "माओरी",
+          "en": "Maori"
+        },
+        {
+          "hi": "बंटू",
+          "en": "Bantu"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कोलंबस ने अमेरिका को भारतीय उपमहाद्वीप का हिस्सा समझ लिया और वहाँ के निवासियों को रेड इंडियन कहा।",
+        "en": "Mistaking America for part of the Indian subcontinent, Columbus called its natives Red Indians."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "यूरोपियों द्वारा किस महाद्वीप को 'नई दुनिया' (New World) कहा गया?",
+        "en": "Which continent was called the 'New World' by Europeans?"
+      },
+      "o": [
+        {
+          "hi": "अफ्रीका",
+          "en": "Africa"
+        },
+        {
+          "hi": "एशिया",
+          "en": "Asia"
+        },
+        {
+          "hi": "अमेरिका",
+          "en": "America"
+        },
+        {
+          "hi": "ऑस्ट्रेलिया",
+          "en": "Australia"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "कोलंबस की यात्रा से पूर्व यूरोप को अमेरिका की जानकारी नहीं थी, इसलिए इसे 'नई दुनिया' कहा गया।",
+        "en": "Because America was unknown to Europe before Columbus's voyage, it was called the 'New World'."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ऑस्ट्रेलिया और न्यूजीलैंड के द्वीपों की खोज किसने की?",
+        "en": "Who discovered the islands of Australia and New Zealand?"
+      },
+      "o": [
+        {
+          "hi": "कैप्टन कुक",
+          "en": "Captain Cook"
+        },
+        {
+          "hi": "मैगलन",
+          "en": "Magellan"
+        },
+        {
+          "hi": "जॉन कैबोट",
+          "en": "John Cabot"
+        },
+        {
+          "hi": "डियाज",
+          "en": "Diaz"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "कैप्टन कुक ने ऑस्ट्रेलिया और न्यूजीलैंड के द्वीपों की खोज की थी।",
+        "en": "Captain Cook discovered the islands of Australia and New Zealand."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-016",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "न्यूफाउंडलैंड के द्वीपों का पता किसने लगाया?",
+        "en": "Who discovered the islands of Newfoundland?"
+      },
+      "o": [
+        {
+          "hi": "वास्कोडिगामा",
+          "en": "Vasco da Gama"
+        },
+        {
+          "hi": "सर जॉन और सेबास्टिन कैबोट",
+          "en": "Sir John and Sebastian Cabot"
+        },
+        {
+          "hi": "कोलंबस",
+          "en": "Columbus"
+        },
+        {
+          "hi": "मार्कोपोलो",
+          "en": "Marco Polo"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सर जॉन और सेबास्टिन कैबोट ने न्यूफाउंडलैंड के द्वीपों का पता लगाया।",
+        "en": "Sir John and Sebastian Cabot discovered the islands of Newfoundland."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मैगलन ने पूरी दुनिया का चक्कर किस वर्ष लगाया?",
+        "en": "In which year did Magellan begin his circumnavigation of the world?"
+      },
+      "o": [
+        {
+          "hi": "1492 ई०",
+          "en": "1492 CE"
+        },
+        {
+          "hi": "1498 ई०",
+          "en": "1498 CE"
+        },
+        {
+          "hi": "1519 ई०",
+          "en": "1519 CE"
+        },
+        {
+          "hi": "1600 ई०",
+          "en": "1600 CE"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1519 ई० में मैगलन ने जहाज से पूरी दुनिया का चक्कर लगाया।",
+        "en": "In 1519 CE, Magellan circumnavigated the world by ship."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "एस्ट्रोलोब (Astrolabe) का उपयोग किस कार्य के लिए किया जाता था?",
+        "en": "What was the Astrolabe used for?"
+      },
+      "o": [
+        {
+          "hi": "हवा की गति मापने के लिए",
+          "en": "Measuring wind speed"
+        },
+        {
+          "hi": "अक्षांश (Latitude) जानने के लिए",
+          "en": "Determining latitude"
+        },
+        {
+          "hi": "समुद्र की गहराई मापने के लिए",
+          "en": "Measuring sea depth"
+        },
+        {
+          "hi": "समय मापने के लिए",
+          "en": "Measuring time"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एस्ट्रोलोब समुद्र में अक्षांश (latitude) जानने का महत्वपूर्ण वैज्ञानिक उपकरण था।",
+        "en": "The Astrolabe was an important instrument for determining latitude at sea."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पुर्तगालियों द्वारा बनाए गए हल्के और तेज़ चाल से चलने वाले नए जहाज का क्या नाम था?",
+        "en": "What was the name of the light, fast ship built by the Portuguese?"
+      },
+      "o": [
+        {
+          "hi": "गैलियन",
+          "en": "Galleon"
+        },
+        {
+          "hi": "कैरावल",
+          "en": "Caravel"
+        },
+        {
+          "hi": "टाइटैनिक",
+          "en": "Titanic"
+        },
+        {
+          "hi": "विक्टोरिया",
+          "en": "Victoria"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पुर्तगालियों ने 'कैरावल' नामक नए किस्म के हल्के और तेज़ चलने वाले जहाज बनाए थे।",
+        "en": "The Portuguese developed a new type of light, fast-moving ship called the 'Caravel'."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भौगोलिक खोजों को प्रोत्साहन देने वाले 'हेनरी-द-नेवीगेटर' किस देश के राजकुमार थे?",
+        "en": "Prince 'Henry the Navigator', who patronized voyages, belonged to which country?"
+      },
+      "o": [
+        {
+          "hi": "स्पेन",
+          "en": "Spain"
+        },
+        {
+          "hi": "पुर्तगाल",
+          "en": "Portugal"
+        },
+        {
+          "hi": "फ्रांस",
+          "en": "France"
+        },
+        {
+          "hi": "इंग्लैंड",
+          "en": "England"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पुर्तगाल के राजकुमार हेनरी-द-नेवीगेटर ने समुद्री अभियानों को बड़ा प्रोत्साहन दिया।",
+        "en": "Prince Henry the Navigator of Portugal played a leading role in encouraging sea voyages."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भौगोलिक खोजों में किस देश की महारानी ईसाबेला ने प्रमुख प्रोत्साहन दिया?",
+        "en": "Queen Isabella, who sponsored geographical voyages, belonged to which country?"
+      },
+      "o": [
+        {
+          "hi": "इंग्लैंड",
+          "en": "England"
+        },
+        {
+          "hi": "स्पेन",
+          "en": "Spain"
+        },
+        {
+          "hi": "पुर्तगाल",
+          "en": "Portugal"
+        },
+        {
+          "hi": "हॉलैंड",
+          "en": "Holland"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्पेन की महारानी ईसाबेला ने कोलंबस सहित समुद्री खोजकर्ताओं को आर्थिक सहायता दी।",
+        "en": "Queen Isabella of Spain funded and encouraged explorers including Columbus."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भौगोलिक खोजों का प्रारंभ किन दो देशों ने किया था?",
+        "en": "Which two countries pioneered the geographical discoveries?"
+      },
+      "o": [
+        {
+          "hi": "इंग्लैंड और फ्रांस",
+          "en": "England and France"
+        },
+        {
+          "hi": "स्पेन और पुर्तगाल",
+          "en": "Spain and Portugal"
+        },
+        {
+          "hi": "जर्मनी और इटली",
+          "en": "Germany and Italy"
+        },
+        {
+          "hi": "हॉलैंड और स्वीडन",
+          "en": "Holland and Sweden"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भौगोलिक खोजों की शुरुआत स्पेन और पुर्तगाल ने की थी, हालांकि बाद में इंग्लैंड, हॉलैंड व फ्रांस आगे निकल गए।",
+        "en": "Spain and Portugal initiated geographical discoveries, though England, Holland, and France later surpassed them."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मार्कोपोलो ने अपने यात्रा-वृत्तांत में भारत के किस साम्राज्य की समृद्धि का वर्णन किया?",
+        "en": "Which Indian empire's prosperity did Marco Polo describe in his travelogue?"
+      },
+      "o": [
+        {
+          "hi": "मगध साम्राज्य",
+          "en": "Magadha Empire"
+        },
+        {
+          "hi": "विजयनगर साम्राज्य",
+          "en": "Vijayanagar Empire"
+        },
+        {
+          "hi": "मराठा साम्राज्य",
+          "en": "Maratha Empire"
+        },
+        {
+          "hi": "चोल साम्राज्य",
+          "en": "Chola Empire"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मार्कोपोलो ने अपने यात्रा-वृत्तांत में विजयनगर साम्राज्य की समृद्धि और चीन के शासक कुबलय खाँ के दरबार का वर्णन किया।",
+        "en": "Marco Polo described the prosperity of the Vijayanagar Empire and Kublai Khan's court in China."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मार्कोपोलो ने चीन के किस शासक के दरबार के वैभव का वर्णन किया था?",
+        "en": "Which Chinese ruler's court did Marco Polo describe?"
+      },
+      "o": [
+        {
+          "hi": "शी हुआंग टी",
+          "en": "Shi Huang Ti"
+        },
+        {
+          "hi": "कुबलय खाँ",
+          "en": "Kublai Khan"
+        },
+        {
+          "hi": "चंगेज खाँ",
+          "en": "Genghis Khan"
+        },
+        {
+          "hi": "माओ त्से तुंग",
+          "en": "Mao Zedong"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मार्कोपोलो ने चीन के शासक कुबलय खाँ के दरबार के वैभव का वर्णन अपने यात्रा-वृत्तांत में किया था।",
+        "en": "Marco Polo described the splendour of Chinese ruler Kublai Khan's court."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मध्ययुग में यूरोपवासियों द्वारा किस महासागर को 'अंधमहासागर' कहा जाता था?",
+        "en": "Which ocean was called the 'Dark Ocean' (अंधमहासागर) in medieval Europe?"
+      },
+      "o": [
+        {
+          "hi": "हिंद महासागर",
+          "en": "Indian Ocean"
+        },
+        {
+          "hi": "प्रशांत महासागर",
+          "en": "Pacific Ocean"
+        },
+        {
+          "hi": "अटलांटिक महासागर",
+          "en": "Atlantic Ocean"
+        },
+        {
+          "hi": "आर्कटिक महासागर",
+          "en": "Arctic Ocean"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "मध्ययुग में अज्ञानता और भय के कारण अटलांटिक महासागर को 'अंधमहासागर' कहा जाता था।",
+        "en": "Due to fear and limited knowledge in the Middle Ages, the Atlantic Ocean was called the 'Dark Ocean'."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "11वीं–12वीं शताब्दी में यूरोपीय सामंतों और अरबों के बीच धर्मयुद्ध किस नगर पर अधिकार के लिए हुआ?",
+        "en": "In the 11th–12th centuries, the Crusades were fought over control of which city?"
+      },
+      "o": [
+        {
+          "hi": "रोम",
+          "en": "Rome"
+        },
+        {
+          "hi": "जेरुसलम",
+          "en": "Jerusalem"
+        },
+        {
+          "hi": "पेरिस",
+          "en": "Paris"
+        },
+        {
+          "hi": "बगदाद",
+          "en": "Baghdad"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "11वीं–12वीं सदी में जेरुसलम (आधुनिक इजरायल) पर अधिकार को लेकर धर्मयुद्ध हुए थे।",
+        "en": "The Crusades in the 11th–12th centuries were fought over control of Jerusalem (in modern Israel)."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जहाज निर्माण कला में परंपरागत पद्धति की जगह कौन-सी नई पद्धति विकसित हुई?",
+        "en": "Which new shipbuilding method replaced the traditional method in Europe?"
+      },
+      "o": [
+        {
+          "hi": "भाप पद्धति",
+          "en": "Steam method"
+        },
+        {
+          "hi": "खाँचा पद्धति",
+          "en": "Frame-based method (खाँचा पद्धति)"
+        },
+        {
+          "hi": "लोहा पद्धति",
+          "en": "Iron method"
+        },
+        {
+          "hi": "बाँस पद्धति",
+          "en": "Bamboo method"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इटली, स्पेन और पुर्तगाल के तटीय क्षेत्रों में खाँचा पद्धति विकसित हुई, जिससे बड़े और मजबूत जहाज बने।",
+        "en": "Frame-based shipbuilding replaced traditional methods in Italy, Spain, and Portugal, creating stronger ships."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कुस्तुनतुनिया पर किस शक्ति के अधिकार से यूरोपीय व्यापारियों का मार्ग अवरुद्ध हुआ?",
+        "en": "Capture of Constantinople by which power blocked the European trade route?"
+      },
+      "o": [
+        {
+          "hi": "रोमन साम्राज्य",
+          "en": "Roman Empire"
+        },
+        {
+          "hi": "तुर्कों के आधिपत्य",
+          "en": "Turks"
+        },
+        {
+          "hi": "मंगोलों",
+          "en": "Mongols"
+        },
+        {
+          "hi": "फ्रांसीसियों",
+          "en": "French"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1453 ई० में तुर्कों ने कुस्तुनतुनिया पर अधिकार कर भारी कर वसूलना शुरू कर दिया।",
+        "en": "In 1453 CE, the Turks captured Constantinople and began levying heavy taxes on European merchants."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अंग्रेजी ईस्ट इंडिया कंपनी की स्थापना किस वर्ष हुई?",
+        "en": "In which year was the English East India Company established?"
+      },
+      "o": [
+        {
+          "hi": "1498 ई०",
+          "en": "1498 CE"
+        },
+        {
+          "hi": "1600 ई०",
+          "en": "1600 CE"
+        },
+        {
+          "hi": "1602 ई०",
+          "en": "1602 CE"
+        },
+        {
+          "hi": "1664 ई०",
+          "en": "1664 CE"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अंग्रेजी ईस्ट इंडिया कंपनी की स्थापना 1600 ई० में हुई थी।",
+        "en": "The English East India Company was established in 1600 CE."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत में डच ईस्ट इंडिया कंपनी की स्थापना कब हुई?",
+        "en": "When was the Dutch company established for trade in India?"
+      },
+      "o": [
+        {
+          "hi": "1600 ई०",
+          "en": "1600 CE"
+        },
+        {
+          "hi": "1602 ई०",
+          "en": "1602 CE"
+        },
+        {
+          "hi": "1616 ई०",
+          "en": "1616 CE"
+        },
+        {
+          "hi": "1664 ई०",
+          "en": "1664 CE"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक की तालिका के अनुसार डच कंपनी की स्थापना 1602 ई० में हुई।",
+        "en": "According to the textbook table, the Dutch company was established in 1602 CE."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "फ्रांसीसी ईस्ट इंडिया कंपनी की स्थापना किस वर्ष हुई?",
+        "en": "In which year was the French company established?"
+      },
+      "o": [
+        {
+          "hi": "1600 ई०",
+          "en": "1600 CE"
+        },
+        {
+          "hi": "1616 ई०",
+          "en": "1616 CE"
+        },
+        {
+          "hi": "1664 ई०",
+          "en": "1664 CE"
+        },
+        {
+          "hi": "1731 ई०",
+          "en": "1731 CE"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "फ्रांसीसी कंपनी की स्थापना 1664 ई० में हुई थी।",
+        "en": "The French company was established in 1664 CE."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-032",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "डेनिस और स्वीडिश कंपनियों की स्थापना क्रमशः किन वर्षों में हुई?",
+        "en": "In which years were the Danish and Swedish companies established respectively?"
+      },
+      "o": [
+        {
+          "hi": "1602 और 1664",
+          "en": "1602 and 1664"
+        },
+        {
+          "hi": "1616 और 1731",
+          "en": "1616 and 1731"
+        },
+        {
+          "hi": "1498 और 1600",
+          "en": "1498 and 1600"
+        },
+        {
+          "hi": "1664 और 1731",
+          "en": "1664 and 1731"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "डेनिस कंपनी 1616 ई० में तथा स्वीडिश कंपनी 1731 ई० में स्थापित हुई।",
+        "en": "The Danish company was established in 1616 CE and the Swedish company in 1731 CE."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-033",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "भारत में यूरोपीय कंपनियों के आगमन/स्थापना का सही कालानुक्रम क्या है?",
+        "en": "What is the correct chronological order of European companies in India?"
+      },
+      "o": [
+        {
+          "hi": "अंग्रेज → पुर्तगाली → डच → फ्रांसीसी",
+          "en": "English → Portuguese → Dutch → French"
+        },
+        {
+          "hi": "पुर्तगाली → अंग्रेज → डच → डेनिस → फ्रांसीसी → स्वीडिश",
+          "en": "Portuguese → English → Dutch → Danish → French → Swedish"
+        },
+        {
+          "hi": "डच → पुर्तगाली → फ्रांसीसी → अंग्रेज",
+          "en": "Dutch → Portuguese → French → English"
+        },
+        {
+          "hi": "फ्रांसीसी → डच → अंग्रेज → पुर्तगाली",
+          "en": "French → Dutch → English → Portuguese"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सही क्रम है: पुर्तगाली (1498), अंग्रेज (1600), डच (1602), डेनिस (1616), फ्रांसीसी (1664), स्वीडिश (1731)।",
+        "en": "Correct order: Portuguese (1498), English (1600), Dutch (1602), Danish (1616), French (1664), Swedish (1731)."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "वाणिज्यवाद (Mercantilism) की आर्थिक व्यवस्था में 'बुलियन' का क्या अर्थ है?",
+        "en": "In the economic system of Mercantilism, what does 'Bullion' refer to?"
+      },
+      "o": [
+        {
+          "hi": "मसाले और रेशम",
+          "en": "Spices and silk"
+        },
+        {
+          "hi": "सोना और चाँदी",
+          "en": "Gold and silver"
+        },
+        {
+          "hi": "कपास और नील",
+          "en": "Cotton and indigo"
+        },
+        {
+          "hi": "जहाज और हथियार",
+          "en": "Ships and weapons"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वाणिज्यवाद में सोने और चाँदी की बहुमूल्य धातुओं को 'बुलियन' कहा जाता था।",
+        "en": "In mercantilism, precious metals—gold and silver—were referred to as 'bullion'."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बुलियन (सोने और चाँदी) की प्राप्ति एवं भंडारण में कौन-सा यूरोपीय देश सबसे अग्रणी था?",
+        "en": "Which European country led in acquiring and hoarding gold and silver (bullion)?"
+      },
+      "o": [
+        {
+          "hi": "इटली",
+          "en": "Italy"
+        },
+        {
+          "hi": "स्पेन",
+          "en": "Spain"
+        },
+        {
+          "hi": "जर्मनी",
+          "en": "Germany"
+        },
+        {
+          "hi": "स्वीडन",
+          "en": "Sweden"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अमेरिका से सोने और चाँदी की प्राप्ति में स्पेन सबसे अग्रणी देश था।",
+        "en": "Spain was the leading country in acquiring gold and silver from America."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-036",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भौगोलिक खोजों से पहले यूरोपीय व्यापार पर किस देश का एकाधिकार था?",
+        "en": "Before the geographical discoveries, which country held a monopoly over European trade?"
+      },
+      "o": [
+        {
+          "hi": "इंग्लैंड",
+          "en": "England"
+        },
+        {
+          "hi": "इटली",
+          "en": "Italy"
+        },
+        {
+          "hi": "फ्रांस",
+          "en": "France"
+        },
+        {
+          "hi": "जर्मनी",
+          "en": "Germany"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नए मार्गों की खोज से पहले भूमध्यसागरीय व्यापार पर इटली का एकाधिकार था, जो बाद में समाप्त हो गया।",
+        "en": "Before the discoveries, Italy held a monopoly on European Mediterranean trade, which later ended."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भौगोलिक खोजों के बाद यूरोप के कौन-से शहर विश्वव्यापी व्यापार के प्रमुख केंद्र बन गए?",
+        "en": "Which European cities became major hubs of global trade after the discoveries?"
+      },
+      "o": [
+        {
+          "hi": "पेरिस, लंदन, एम्सटरडम और एंटवर्प",
+          "en": "Paris, London, Amsterdam, and Antwerp"
+        },
+        {
+          "hi": "वेनिस और एथेंस केवल",
+          "en": "Only Venice and Athens"
+        },
+        {
+          "hi": "रोम और स्पार्टा",
+          "en": "Rome and Sparta"
+        },
+        {
+          "hi": "मास्को और कीव",
+          "en": "Moscow and Kyiv"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "व्यापार अटलांटिक महासागर की ओर खिसकने से पेरिस, लंदन, एम्सटरडम और एंटवर्प प्रमुख व्यापारिक केंद्र बन गए।",
+        "en": "As trade shifted to the Atlantic, Paris, London, Amsterdam, and Antwerp became major global hubs."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "नए देशों की खोज से पहले यूरोपीय व्यापार मुख्यतः किन सागरों तक सीमित था?",
+        "en": "Before the discovery of new lands, European trade was mainly confined to which seas?"
+      },
+      "o": [
+        {
+          "hi": "प्रशांत और आर्कटिक महासागर",
+          "en": "Pacific and Arctic Oceans"
+        },
+        {
+          "hi": "भूमध्यसागर और बाल्टिक सागर",
+          "en": "Mediterranean and Baltic Seas"
+        },
+        {
+          "hi": "हिंद महासागर और लाल सागर",
+          "en": "Indian Ocean and Red Sea"
+        },
+        {
+          "hi": "काला सागर और कैस्पियन सागर",
+          "en": "Black Sea and Caspian Sea"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पहले व्यापार मुख्य रूप से भूमध्यसागर और बाल्टिक सागर तक सीमित था, जिसका स्थान बाद में अटलांटिक, हिंद और प्रशांत महासागरों ने लिया।",
+        "en": "Trade was earlier limited to the Mediterranean and Baltic Seas, later shifting to the Atlantic, Indian, and Pacific Oceans."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-039",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "अमेरिका से आयातित बहुमूल्य धातुओं के कारण यूरोपीय अर्थव्यवस्था कितने वर्षों तक चाँदी पर निर्भर रही?",
+        "en": "Due to precious metals from America, for how many years did Europe's economy depend on silver?"
+      },
+      "o": [
+        {
+          "hi": "20 वर्ष",
+          "en": "20 years"
+        },
+        {
+          "hi": "50 वर्ष",
+          "en": "50 years"
+        },
+        {
+          "hi": "80 वर्ष",
+          "en": "80 years"
+        },
+        {
+          "hi": "150 वर्ष",
+          "en": "150 years"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अमेरिका से आए चाँदी के कारण लगभग 80 वर्षों तक यूरोपीय अर्थव्यवस्था चाँदी पर निर्भर रही और मुद्रास्फीति बढ़ी।",
+        "en": "The European economy depended on silver for 80 years, leading to inflation."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भौगोलिक खोजों के परिणामस्वरूप समाज में किस वर्ग का प्रभाव सामंती वर्ग के स्थान पर बढ़ा?",
+        "en": "Which social class gained influence over the feudal class due to geographical discoveries?"
+      },
+      "o": [
+        {
+          "hi": "व्यापारी वर्ग",
+          "en": "Merchant class"
+        },
+        {
+          "hi": "कृषक वर्ग",
+          "en": "Peasant class"
+        },
+        {
+          "hi": "पुरोहित वर्ग",
+          "en": "Clergy class"
+        },
+        {
+          "hi": "सैनिक वर्ग",
+          "en": "Soldier class"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "व्यापार की प्रधानता बढ़ने से सामंती वर्ग के बदले व्यापारी वर्ग का प्रभाव बढ़ा।",
+        "en": "With the primacy of trade, the merchant class rose in influence over the feudal nobility."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "व्यापारिक विस्तार के साथ किन वित्तीय साधनों का विकास हुआ?",
+        "en": "Which commercial credit instruments developed along with trade expansion?"
+      },
+      "o": [
+        {
+          "hi": "हुंडी और ऋणपत्र",
+          "en": "Hundi and Bills of Exchange (ऋणपत्र)"
+        },
+        {
+          "hi": "कागज़ी स्टाम्प केवल",
+          "en": "Paper stamps only"
+        },
+        {
+          "hi": "वस्तु-विनिमय",
+          "en": "Barter system"
+        },
+        {
+          "hi": "केवल ताँबे के सिक्के",
+          "en": "Copper coins only"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मुद्रा व्यवस्था के साथ हुंडी, ऋणपत्र आदि व्यापारिक साख के साधनों का विकास हुआ।",
+        "en": "Alongside the money economy, credit instruments like Hundi and bills of exchange developed."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-042",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "स्पेनिश सिक्के पर लिखा कौन-सा संदेश नई भौगोलिक जिज्ञासा और आविष्कारों को दर्शाता है?",
+        "en": "Which message on a Spanish coin reflected the new geographical curiosity?"
+      },
+      "o": [
+        {
+          "hi": "पृथ्वी चपटी है",
+          "en": "The Earth is flat"
+        },
+        {
+          "hi": "सामने और भी है",
+          "en": "There is more ahead (सामने और भी है)"
+        },
+        {
+          "hi": "समुद्र का अंत यहाँ है",
+          "en": "The sea ends here"
+        },
+        {
+          "hi": "केवल यूरोप ही विश्व है",
+          "en": "Europe is the whole world"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्पेनिश सिक्के का संदेश 'सामने और भी है' (Plus Ultra) नई दुनिया और आगे के अन्वेषण की भावना दर्शाता है।",
+        "en": "The Spanish coin motto 'There is more ahead' expressed the spirit of endless exploration."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भौगोलिक खोजों से धर्म के क्षेत्र में किस बड़े आंदोलन की पृष्ठभूमि तैयार हुई?",
+        "en": "In the religious sphere, geographical discoveries laid the background for which major movement?"
+      },
+      "o": [
+        {
+          "hi": "भक्ति आंदोलन",
+          "en": "Bhakti Movement"
+        },
+        {
+          "hi": "धर्म सुधार आंदोलन",
+          "en": "Reformation Movement"
+        },
+        {
+          "hi": "असहयोग आंदोलन",
+          "en": "Non-Cooperation Movement"
+        },
+        {
+          "hi": "खिलाफत आंदोलन",
+          "en": "Khilafat Movement"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बढ़े हुए भौगोलिक ज्ञान से चर्च की पुरानी मान्यताओं को तर्क की कसौटी पर कसा गया, जिससे धर्म सुधार आंदोलन की पृष्ठभूमि बनी।",
+        "en": "Expanded geographical knowledge led people to question Church dogmas rationally, paving the way for the Reformation."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "दास व्यापार (Slave Trade) ने किस शताब्दी के अंत तक बकायदा संगठित व्यापार का रूप धारण कर लिया?",
+        "en": "By the end of which century did the Slave Trade become a systematic organized commerce?"
+      },
+      "o": [
+        {
+          "hi": "14वीं शताब्दी",
+          "en": "14th century"
+        },
+        {
+          "hi": "15वीं शताब्दी",
+          "en": "15th century"
+        },
+        {
+          "hi": "16वीं शताब्दी",
+          "en": "16th century"
+        },
+        {
+          "hi": "19वीं शताब्दी",
+          "en": "19th century"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "आरंभ में गुलामों का व्यापार व्यक्तिगत स्तर पर था, किंतु 16वीं शताब्दी के अंत तक इसने संगठित व्यापार का रूप ले लिया।",
+        "en": "Initially individual, the slave trade became a systematic organized commerce by the end of the 16th century."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भौगोलिक खोजों के कारण यूरोप के माध्यम से कौन-सी फसलें भारत में आईं?",
+        "en": "Which crops arrived in India via Europe as a result of geographical discoveries?"
+      },
+      "o": [
+        {
+          "hi": "आम और गन्ना",
+          "en": "Mango and sugarcane"
+        },
+        {
+          "hi": "चाय, कॉफी, तम्बाकू और आलू",
+          "en": "Tea, coffee, tobacco, and potato"
+        },
+        {
+          "hi": "गेहूँ और जौ",
+          "en": "Wheat and barley"
+        },
+        {
+          "hi": "धान और बाजरा",
+          "en": "Paddy and millet"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "यूरोप के माध्यम से चाय, कॉफी, तम्बाकू, आलू आदि फसलें भारत आईं, जबकि भारत से आम व गन्ना अन्य क्षेत्रों में गया।",
+        "en": "Tea, coffee, tobacco, and potato came to India via Europe, while Indian crops like mango and sugarcane spread abroad."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत की कौन-सी फसलें भौगोलिक खोजों के बाद दूसरे महाद्वीपों में पहुँचीं?",
+        "en": "Which Indian crops spread to other regions after the geographical discoveries?"
+      },
+      "o": [
+        {
+          "hi": "तम्बाकू और मक्का",
+          "en": "Tobacco and maize"
+        },
+        {
+          "hi": "आम और गन्ना",
+          "en": "Mango and sugarcane"
+        },
+        {
+          "hi": "आलू और टमाटर",
+          "en": "Potato and tomato"
+        },
+        {
+          "hi": "कॉफी और कोको",
+          "en": "Coffee and cocoa"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार भारतीय फसल आम, गन्ना आदि दूसरे क्षेत्रों में गईं।",
+        "en": "According to the textbook, Indian crops like mango and sugarcane spread to other regions."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा कथन असत्य (गलत) है?",
+        "en": "Which of the following statements is FALSE?"
+      },
+      "o": [
+        {
+          "hi": "उत्तमाशा अंतरीप की खोज ने भारत तक पहुँचने का मार्ग प्रशस्त किया",
+          "en": "Discovery of Cape of Good Hope paved the way to India"
+        },
+        {
+          "hi": "भारत के मूल निवासियों को रेड इंडियन कहा जाता है",
+          "en": "Native inhabitants of India are called Red Indians"
+        },
+        {
+          "hi": "कुस्तुनतुनिया का पतन 1453 ई० में हुआ",
+          "en": "Constantinople fell in 1453 CE"
+        },
+        {
+          "hi": "मैगलन ने 1519 ई० में विश्व का चक्कर लगाया",
+          "en": "Magellan circumnavigated the world in 1519 CE"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रेड इंडियन भारत के नहीं, बल्कि अमेरिका के मूल निवासियों को कोलंबस द्वारा कहा गया था।",
+        "en": "Red Indians were the native people of America (named by Columbus), not India."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-048",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत किस महासागर के तट पर स्थित है (पाठ्यपुस्तक अभ्यास के संदर्भ में)?",
+        "en": "India is located on the coast of which ocean?"
+      },
+      "o": [
+        {
+          "hi": "अटलांटिक महासागर",
+          "en": "Atlantic Ocean"
+        },
+        {
+          "hi": "हिंद महासागर",
+          "en": "Indian Ocean"
+        },
+        {
+          "hi": "आर्कटिक महासागर",
+          "en": "Arctic Ocean"
+        },
+        {
+          "hi": "अंटार्कटिक महासागर",
+          "en": "Antarctic Ocean"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत हिंद महासागर के शीर्ष पर स्थित है, अटलांटिक महासागर के पूर्वी तट पर नहीं।",
+        "en": "India is situated at the head of the Indian Ocean, not on the eastern coast of the Atlantic Ocean."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-049",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "समुद्री अभियानों और नई भौगोलिक खोजों से यूरोप में किस सांस्कृतिक व बौद्धिक युग को बल मिला?",
+        "en": "Sea voyages and geographical discoveries strengthened which intellectual movement in Europe?"
+      },
+      "o": [
+        {
+          "hi": "सामंतवाद",
+          "en": "Feudalism"
+        },
+        {
+          "hi": "पुनर्जागरण (Renaissance)",
+          "en": "Renaissance"
+        },
+        {
+          "hi": "अंधकार युग",
+          "en": "Dark Ages"
+        },
+        {
+          "hi": "जाति व्यवस्था",
+          "en": "Caste system"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नक्शा, कम्पास व नक्षत्र प्रणाली के अध्ययन से विद्वानों व वैज्ञानिकों का वर्ग उभरा, जिसने पुनर्जागरण में महत्वपूर्ण भूमिका निभाई।",
+        "en": "Growth in cartography, navigation, and science produced scholars who played a key role in the Renaissance."
+      }
+    },
+    {
+      "id": "B9-SST-01-MCQ-050",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "कैरोलिंजियन साम्राज्य का प्रसिद्ध सम्राट कौन था?",
+        "en": "Who was the famous emperor of the Carolingian Empire?"
+      },
+      "o": [
+        {
+          "hi": "नेपोलियन",
+          "en": "Napoleon"
+        },
+        {
+          "hi": "शार्लमां (Charlemagne)",
+          "en": "Charlemagne"
+        },
+        {
+          "hi": "जूलियस सीजर",
+          "en": "Julius Caesar"
+        },
+        {
+          "hi": "अलेक्जेंडर",
+          "en": "Alexander"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कैरोलिंजियन साम्राज्य का प्रसिद्ध सम्राट शार्लमां (Charlemagne) था।",
+        "en": "Charlemagne was the famous emperor of the Carolingian Empire."
+      }
+    },
+    {
+      "id": "B9-SST-01-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भौगोलिक खोजों में कुस्तुनतुनिया के पतन (1453 ई०) की क्या भूमिका थी?",
+        "en": "What was the role of the Fall of Constantinople (1453 CE) in geographical discoveries?"
+      },
+      "m": {
+        "hi": "1453 ई० से पहले यूरोप और एशिया के बीच व्यापार कुस्तुनतुनिया मार्ग से होता था। 1453 ई० में तुर्कों ने कुस्तुनतुनिया पर अधिकार कर लिया और यूरोपीय व्यापारियों से भारी कर वसूलना शुरू कर दिया। इससे पारंपरिक स्थलीय मार्ग असुरक्षित हो गया और यूरोपियों को एशिया जाने के लिए नए समुद्री मार्ग खोजने पड़े।",
+        "en": "Before 1453 CE, trade between Europe and Asia passed through Constantinople. In 1453 CE, the Ottoman Turks captured Constantinople and imposed heavy taxes on European merchants. This made the old route unsafe and forced Europeans to search for new sea routes to Asia."
+      },
+      "pts": [
+        {
+          "hi": "1453 ई० में तुर्कों का कुस्तुनतुनिया पर अधिकार",
+          "en": "Turkish capture of Constantinople in 1453 CE"
+        },
+        {
+          "hi": "व्यापारियों पर भारी कर और नए जलमार्ग की आवश्यकता",
+          "en": "Heavy taxes on traders forcing the search for new sea routes"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भौगोलिक खोजों में वैज्ञानिक उपकरणों ने किस प्रकार सहायता की?",
+        "en": "How did scientific instruments assist in geographical discoveries?"
+      },
+      "m": {
+        "hi": "अरबों से सीखे गए दिशासूचक यंत्र (कम्पास) ने समुद्र में दिशा ज्ञान आसान बनाया। एस्ट्रोलोब से अक्षांश मापना संभव हुआ, दूरबीन और उन्नत मानचित्रों ने यात्रा सुरक्षित की तथा पुर्तगाल के हल्के व तेज़ जहाज 'कैरावल' ने लंबी समुद्री यात्राओं को संभव बनाया।",
+        "en": "The compass (learned from Arabs) made navigation accurate, the astrolabe helped determine latitude, telescopes and improved maps made voyages safer, and Portugal's light, fast ship 'Caravel' enabled long ocean expeditions."
+      },
+      "pts": [
+        {
+          "hi": "कम्पास व एस्ट्रोलोब का उपयोग",
+          "en": "Use of compass and astrolabe"
+        },
+        {
+          "hi": "दूरबीन, उन्नत मानचित्र और कैरावल जहाज",
+          "en": "Telescope, improved maps, and Caravel ship"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अमेरिका को 'नई दुनिया' क्यों कहा गया? इसका नाम अमेरिका कैसे पड़ा?",
+        "en": "Why was America called the 'New World'? How did it get the name America?"
+      },
+      "m": {
+        "hi": "1492 ई० में कोलंबस की यात्रा से पूर्व यूरोपवासियों को अमेरिकी महाद्वीप की कोई जानकारी नहीं थी, इसलिए इसे 'नई दुनिया' कहा गया। बाद में नाविक अमेरिगु वेस्पुची ने इसे विस्तार से खोजा और अलग महाद्वीप घोषित किया; उन्हीं के नाम पर इसका नाम अमेरिका पड़ा।",
+        "en": "Before Columbus's 1492 voyage, Europeans had no knowledge of the American continent, so they called it the 'New World'. Later, navigator Amerigo Vespucci explored it and proved it was a distinct continent, after whom it was named America."
+      },
+      "pts": [
+        {
+          "hi": "कोलंबस से पूर्व अज्ञात होने के कारण 'नई दुनिया'",
+          "en": "Unknown to Europe before Columbus ('New World')"
+        },
+        {
+          "hi": "अमेरिगु वेस्पुची के नाम पर अमेरिका नामकरण",
+          "en": "Named after explorer Amerigo Vespucci"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "वास्कोडिगामा की भारत यात्रा का संक्षिप्त विवरण दीजिए।",
+        "en": "Give a brief account of Vasco da Gama's voyage to India."
+      },
+      "m": {
+        "hi": "1498 ई० में पुर्तगाली नाविक वास्कोडिगामा उत्तमाशा अंतरीप होते हुए भारत के केरल स्थित कालीकट पहुँचा। दक्षिण अफ्रीका में मिले भारतीय व्यापारी अब्दुल मजीद ने उसे मार्ग दिखाया। कालीकट के शासक जमोरिन ने उसका स्वागत किया और यूरोप में भारतीय वस्तुओं से उसे 26 गुणा मुनाफा हुआ।",
+        "en": "In 1498 CE, Portuguese sailor Vasco da Gama sailed around the Cape of Good Hope to reach Calicut in Kerala. Guided by Indian trader Abdul Majid from South Africa, he was welcomed by ruler Zamorin and earned 26 times profit in Europe on Indian goods."
+      },
+      "pts": [
+        {
+          "hi": "1498 ई० में कालीकट आगमन व अब्दुल मजीद का सहयोग",
+          "en": "Arrival at Calicut in 1498 CE with Abdul Majid's help"
+        },
+        {
+          "hi": "जमोरिन द्वारा स्वागत व 26 गुणा मुनाफा",
+          "en": "Welcome by Zamorin and 26x profit"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-SHT-005",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "मध्ययुगीन यूरोप में समुद्री यात्राएँ क्यों कठिन और भयावह मानी जाती थीं?",
+        "en": "Why were sea voyages considered difficult and terrifying in medieval Europe?"
+      },
+      "m": {
+        "hi": "मध्ययुग में भौगोलिक ज्ञान सीमित था और अंधविश्वास था कि पृथ्वी चपटी है तथा दूर जाने पर जहाज अनंत में गिर जाएंगे। जहाज छोटे व असुरक्षित थे, कम्पास का ज्ञान नहीं था और राज्य की ओर से कोई सहायता नहीं मिलती थी।",
+        "en": "In medieval Europe, people superstitiously believed the Earth was flat and ships would fall into infinity. Ships were small and unsafe, navigation tools like the compass were unknown, and rulers offered no support."
+      },
+      "pts": [
+        {
+          "hi": "चपटी पृथ्वी का अंधविश्वास और अंधमहासागर का भय",
+          "en": "Flat-earth superstition and fear of the Dark Ocean"
+        },
+        {
+          "hi": "छोटे असुरक्षित जहाज व कम्पास/राजकीय सहायता का अभाव",
+          "en": "Unsafe small ships and lack of compass/state support"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "भौगोलिक खोजों से वाणिज्यवाद (Mercantilism) का विकास कैसे हुआ?",
+        "en": "How did geographical discoveries lead to the rise of Mercantilism?"
+      },
+      "m": {
+        "hi": "नए देशों की खोज और वैश्विक व्यापार के विस्तार से आधुनिक पूँजीवाद व वाणिज्यवाद का जन्म हुआ। इस व्यवस्था में सोना-चाँदी (बुलियन) को राष्ट्र की प्रमुख संपत्ति माना गया और यूरोपीय देशों ने उपनिवेशों से बहुमूल्य धातुओं का बड़े पैमाने पर संचय किया, जिसमें स्पेन अग्रणी रहा।",
+        "en": "Discovery of new lands and expansion of global trade gave birth to modern capitalism and mercantilism. In this system, bullion (gold and silver) became the core measure of wealth, with European powers—led by Spain—accumulating precious metals from colonies."
+      },
+      "pts": [
+        {
+          "hi": "बुलियन (सोना-चाँदी) का महत्व और पूँजीवाद का उदय",
+          "en": "Importance of bullion (gold/silver) and rise of capitalism"
+        },
+        {
+          "hi": "उपनिवेशों से धन-संचय में स्पेन की अग्रणी भूमिका",
+          "en": "Spain's leading role in accumulating colonial wealth"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "भौगोलिक खोजों ने दास व्यापार को कैसे बढ़ावा दिया?",
+        "en": "How did geographical discoveries promote the Slave Trade?"
+      },
+      "m": {
+        "hi": "नए उपनिवेशों में जंगल काटने, खेती करने, सड़क बनाने और जहाजों में काम करने के लिए सस्ते मानव श्रम की मांग बढ़ी। इसके परिणामस्वरूप 16वीं सदी के अंत तक अमेरिका, अफ्रीका और ऑस्ट्रेलिया के मूल निवासियों को पकड़कर यूरोपीय बाजारों में बेचने का संगठित दास व्यापार शुरू हो गया।",
+        "en": "Demand for cheap human labor to clear forests, farm plantations, build roads, and work on ships rose rapidly in new colonies. By the late 16th century, capturing and selling indigenous peoples from America, Africa, and Australia became an organized slave trade."
+      },
+      "pts": [
+        {
+          "hi": "उपनिवेशों में कठोर श्रम की मांग",
+          "en": "Rising demand for hard labor in colonies"
+        },
+        {
+          "hi": "16वीं सदी के अंत तक अफ्रीका/अमेरिका/ऑस्ट्रेलिया के लोगों का संगठित दास व्यापार",
+          "en": "Organized slave trade of native peoples by the late 16th century"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-SHT-008",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारत में स्थापित प्रमुख यूरोपीय व्यापारिक कंपनियों के नाम और वर्ष लिखिए।",
+        "en": "Write the names and establishment years of major European trading companies in India."
+      },
+      "m": {
+        "hi": "भारत के व्यापार के लिए स्थापित प्रमुख यूरोपीय शक्तियाँ/कंपनियाँ थीं: पुर्तगालियों का आगमन (1498), अंग्रेजी ईस्ट इंडिया कंपनी (1600), डच कंपनी (1602), डेनिस कंपनी (1616), फ्रांसीसी कंपनी (1664) और स्वीडिश कंपनी (1731)।",
+        "en": "Major European powers/companies for Indian trade were: Portuguese arrival (1498), English East India Company (1600), Dutch (1602), Danish (1616), French (1664), and Swedish (1731)."
+      },
+      "pts": [
+        {
+          "hi": "पुर्तगाली (1498), अंग्रेज (1600), डच (1602)",
+          "en": "Portuguese (1498), English (1600), Dutch (1602)"
+        },
+        {
+          "hi": "डेनिस (1616), फ्रांसीसी (1664), स्वीडिश (1731)",
+          "en": "Danish (1616), French (1664), Swedish (1731)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "भौगोलिक खोजों से फसलों का अंतरमहाद्वीपीय आदान-प्रदान किस प्रकार हुआ?",
+        "en": "How did geographical discoveries lead to an intercontinental exchange of crops?"
+      },
+      "m": {
+        "hi": "भौगोलिक खोजों के कारण यूरोप में कहवा, चाय, गन्ना, मक्का, आलू, तम्बाकू और नील जैसी नई फसलें पहुँचीं। यूरोप के माध्यम से चाय, कॉफी, तम्बाकू और आलू भारत आए, जबकि भारतीय फसलें आम और गन्ना विश्व के दूसरे हिस्सों में फैलीं।",
+        "en": "Discoveries introduced coffee, tea, sugarcane, maize, potato, tobacco, and indigo to Europe. Through Europe, tea, coffee, tobacco, and potato arrived in India, while Indian crops like mango and sugarcane spread to other continents."
+      },
+      "pts": [
+        {
+          "hi": "यूरोप में कहवा, मक्का, आलू, तम्बाकू व नील का प्रवेश",
+          "en": "Entry of coffee, maize, potato, tobacco, indigo into Europe"
+        },
+        {
+          "hi": "भारत में आलू/तम्बाकू/चाय का आगमन तथा आम/गन्ना का बाहर प्रसार",
+          "en": "Arrival of potato/tobacco/tea in India and spread of mango/sugarcane abroad"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "भौगोलिक खोजों ने धर्म और यूरोपीय मान्यताओं को किस प्रकार प्रभावित किया?",
+        "en": "How did geographical discoveries affect religion and European beliefs?"
+      },
+      "m": {
+        "hi": "एक ओर ईसाई धर्म प्रचारकों ने अफ्रीका, एशिया व अमेरिका में धर्म का प्रसार किया, वहीं दूसरी ओर नए गोलार्द्ध की खोज से चर्च की पुरानी भ्रांतियाँ टूट गईं। धर्म को तर्क की कसौटी पर कसा जाने लगा, जिससे यूरोप में धर्म सुधार आंदोलन की पृष्ठभूमि बनी।",
+        "en": "While Christian missionaries spread Christianity in Africa, Asia, and America, discovering new lands shattered old Church myths. People began testing religious claims with reason, laying the groundwork for the Reformation."
+      },
+      "pts": [
+        {
+          "hi": "नए महाद्वीपों में ईसाई धर्म का प्रसार",
+          "en": "Spread of Christianity to new continents"
+        },
+        {
+          "hi": "चर्च की भ्रांतियों का अंत और धर्म सुधार आंदोलन की पृष्ठभूमि",
+          "en": "End of Church myths and background for the Reformation"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भौगोलिक खोजों के प्रमुख कारणों का वर्णन कीजिए।",
+        "en": "Describe the major causes of the geographical discoveries."
+      },
+      "m": {
+        "hi": "15वीं–16वीं शताब्दी में हुई भौगोलिक खोजों के पीछे कई ऐतिहासिक, आर्थिक और वैज्ञानिक कारण थे:\n1. **धर्मयुद्धों का प्रभाव**: 11वीं–12वीं सदी में जेरुसलम को लेकर हुए धर्मयुद्धों ने यूरोपीय सामंतों का संकीर्ण दृष्टिकोण बदला और पूर्वी देशों के प्रति जिज्ञासा बढ़ाई।\n2. **कुस्तुनतुनिया का पतन (1453 ई०)**: तुर्कों द्वारा कुस्तुनतुनिया पर अधिकार कर भारी कर लगाने से यूरोप–एशिया का पारंपरिक व्यापार मार्ग बंद हो गया, जिससे नए जलमार्ग खोजना आवश्यक हो गया।\n3. **नए वैज्ञानिक आविष्कार**: अरबों से सीखे गए कम्पास, अक्षांश मापने के एस्ट्रोलोब, दूरबीन, उन्नत मानचित्र, खाँचा पद्धति और पुर्तगाली जहाज 'कैरावल' ने समुद्री यात्राओं को सुरक्षित बनाया।\n4. **राजकीय संरक्षण और आर्थिक लालसा**: पुर्तगाल के राजकुमार हेनरी-द-नेवीगेटर और स्पेन की महारानी ईसाबेला ने नाविकों को धन व प्रोत्साहन दिया। मार्कोपोलो के यात्रा-वृत्तांत ने भी पूर्वी देशों के वैभव का आकर्षण बढ़ाया।",
+        "en": "The geographical discoveries of the 15th–16th centuries resulted from several historical, economic, and scientific factors:\n1. **Impact of Crusades**: The 11th–12th century Crusades over Jerusalem broke European feudal insularity and created curiosity about Eastern wealth.\n2. **Fall of Constantinople (1453 CE)**: Capture of Constantinople by the Turks and imposition of heavy taxes disrupted the traditional Europe–Asia route, forcing Europeans to find new sea routes.\n3. **Scientific Inventions**: The compass (from Arabs), astrolabe (for latitude), telescope, better maps, frame-based shipbuilding, and Portugal's fast 'Caravel' ship made ocean voyages viable.\n4. **Royal Patronage & Trade Desire**: Prince Henry the Navigator (Portugal) and Queen Isabella (Spain) funded expeditions, while Marco Polo's travelogue inspired desire for Asian wealth."
+      },
+      "pts": [
+        {
+          "hi": "धर्मयुद्धों से पुनर्जागरण व जिज्ञासा का उदय",
+          "en": "Impact of Crusades and rising curiosity"
+        },
+        {
+          "hi": "1453 ई० में कुस्तुनतुनिया का पतन और भारी कर",
+          "en": "Fall of Constantinople in 1453 CE and heavy taxes"
+        },
+        {
+          "hi": "कम्पास, एस्ट्रोलोब, दूरबीन और कैरावल जहाज",
+          "en": "Compass, astrolabe, telescope, and Caravel ship"
+        },
+        {
+          "hi": "हेनरी-द-नेवीगेटर व महारानी ईसाबेला का प्रोत्साहन",
+          "en": "Patronage by Prince Henry the Navigator and Queen Isabella"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-LNG-002",
+      "t": "lng",
+      "d": 1,
+      "marks": 4,
+      "q": {
+        "hi": "प्रमुख भौगोलिक खोजों एवं उनके खोजकर्ताओं का विस्तृत उल्लेख कीजिए।",
+        "en": "Give a detailed account of the major geographical discoveries and their explorers."
+      },
+      "m": {
+        "hi": "15वीं–16वीं शताब्दी में यूरोपीय नाविकों ने विश्व का नया मानचित्र तैयार किया:\n1. **उत्तमाशा अंतरीप (1488 ई०)**: पुर्तगाली व्यापारी बार्थोलोमियो डियाज अफ्रीका के पश्चिमी तट से होते हुए अफ्रीका के दक्षिणतम बिंदु 'उत्तमाशा अंतरीप' (Cape of Good Hope) पहुँचा।\n2. **अमेरिका की खोज (1492 ई०)**: क्रिस्टोफर कोलंबस ने स्पेन के सहयोग से अमेरिका (नई दुनिया) की खोज की और मूल निवासियों को रेड इंडियन कहा। बाद में अमेरिगु वेस्पुची ने इसे नया महाद्वीप सिद्ध किया।\n3. **भारत का जलमार्ग (1498 ई०)**: पुर्तगाली नाविक वास्कोडिगामा भारतीय व्यापारी अब्दुल मजीद की मदद से केरल के कालीकट पहुँचा, जहाँ शासक जमोरिन ने स्वागत किया। उसे भारतीय वस्तुओं पर 26 गुणा मुनाफा हुआ।\n4. **विश्व भ्रमण व अन्य खोजें**: 1519 ई० में मैगलन ने जहाज से पूरी दुनिया का चक्कर लगाकर सिद्ध किया कि सभी समुद्र जुड़े हैं। कैप्टन कुक ने ऑस्ट्रेलिया व न्यूजीलैंड तथा जॉन व सेबास्टिन कैबोट ने न्यूफाउंडलैंड की खोज की।",
+        "en": "European navigators redrew the world map in the 15th–16th centuries:\n1. **Cape of Good Hope (1488 CE)**: Portuguese trader Bartholomew Diaz sailed down Africa's west coast to its southern tip, opening the route eastward.\n2. **Discovery of America (1492 CE)**: Christopher Columbus reached America ('New World') and called natives Red Indians; later Amerigo Vespucci identified it as a separate continent.\n3. **Sea Route to India (1498 CE)**: Portuguese sailor Vasco da Gama, guided by Indian merchant Abdul Majid, reached Calicut (Kerala), was welcomed by Zamorin, and earned 26x profit.\n4. **Circumnavigation & Other Lands**: Magellan circumnavigated the Earth in 1519 CE, proving all oceans connect. Captain Cook discovered Australia and New Zealand, while John and Sebastian Cabot found Newfoundland."
+      },
+      "pts": [
+        {
+          "hi": "1488 ई० — बार्थोलोमियो डियाज (उत्तमाशा अंतरीप)",
+          "en": "1488 CE — Bartholomew Diaz (Cape of Good Hope)"
+        },
+        {
+          "hi": "1492 ई० — कोलंबस (अमेरिका) व अमेरिगु वेस्पुची",
+          "en": "1492 CE — Columbus (America) & Amerigo Vespucci"
+        },
+        {
+          "hi": "1498 ई० — वास्कोडिगामा (कालीकट, अब्दुल मजीद, जमोरिन)",
+          "en": "1498 CE — Vasco da Gama (Calicut, Abdul Majid, Zamorin)"
+        },
+        {
+          "hi": "1519 ई० — मैगलन (विश्व भ्रमण), कैप्टन कुक व कैबोट",
+          "en": "1519 CE — Magellan (circumnavigation), Captain Cook & Cabots"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भौगोलिक खोजों के आर्थिक परिणामों (व्यापार, उपनिवेशवाद और वाणिज्यवाद) की विवेचना कीजिए।",
+        "en": "Discuss the economic outcomes of geographical discoveries (trade, colonialism, and mercantilism)."
+      },
+      "m": {
+        "hi": "भौगोलिक खोजों ने विश्व की अर्थव्यवस्था को पूरी तरह बदल दिया:\n1. **वैश्विक व्यापार और नए केंद्र**: व्यापार भूमध्यसागर व बाल्टिक सागर से हटकर अटलांटिक, हिंद व प्रशांत महासागर तक फैल गया। इटली का एकाधिकार समाप्त हुआ और पेरिस, लंदन, एम्सटरडम व एंटवर्प प्रमुख केंद्र बने।\n2. **मुद्रा व्यवस्था और मुद्रास्फीति**: हुंडी और ऋणपत्र जैसी साख प्रणाली विकसित हुई। अमेरिका से आए सोने-चाँदी के कारण यूरोप 80 वर्षों तक चाँदी पर निर्भर रहा और मुद्रास्फीति बढ़ी। सामंतों के स्थान पर व्यापारी वर्ग शक्तिशाली हुआ।\n3. **औपनिवेशिक साम्राज्य और कंपनियाँ**: इंग्लैंड (1600), डच (1602), डेनिस (1616), फ्रांस (1664) और स्वीडन (1731) ने संगठित व्यापारिक कंपनियाँ बनाकर एशिया, अफ्रीका और अमेरिका में उपनिवेश स्थापित किए।\n4. **वाणिज्यवाद और पूँजीवाद**: बुलियन (सोना-चाँदी) को प्रमुख पूँजी मानने वाला वाणिज्यवाद और आधुनिक पूँजीवाद उभरा, जिसमें स्पेन अग्रणी रहा।",
+        "en": "Geographical discoveries transformed the global economy:\n1. **Global Trade & New Hubs**: Trade shifted from the Mediterranean and Baltic Seas to the Atlantic, Indian, and Pacific Oceans. Italy lost its monopoly as Paris, London, Amsterdam, and Antwerp rose.\n2. **Money Economy & Inflation**: Credit tools like Hundi and bills of exchange developed. Silver influx from America kept Europe reliant on silver for 80 years, causing inflation and elevating merchants over feudal lords.\n3. **Colonial Empires & Companies**: Organized companies—English (1600), Dutch (1602), Danish (1616), French (1664), Swedish (1731)—established colonies across Asia, Africa, and America.\n4. **Mercantilism & Capitalism**: Modern capitalism and bullion-centered mercantilism emerged, led by Spain."
+      },
+      "pts": [
+        {
+          "hi": "व्यापारिक केंद्रों का स्थानांतरण और इटली के एकाधिकार का अंत",
+          "en": "Shift of trade centers and end of Italy's monopoly"
+        },
+        {
+          "hi": "मुद्रा व्यवस्था, हुंडी-ऋणपत्र, 80 वर्ष चाँदी निर्भरता व मुद्रास्फीति",
+          "en": "Money economy, credit instruments, 80-year silver reliance & inflation"
+        },
+        {
+          "hi": "यूरोपीय व्यापारिक कंपनियों और उपनिवेशों की स्थापना",
+          "en": "Establishment of European trading companies and colonies"
+        },
+        {
+          "hi": "वाणिज्यवाद (बुलियन) और आधुनिक पूँजीवाद का उदय",
+          "en": "Rise of mercantilism (bullion) and modern capitalism"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भौगोलिक खोजों के सामाजिक, धार्मिक और सांस्कृतिक परिणामों का मूल्यांकन कीजिए।",
+        "en": "Evaluate the social, religious, and cultural outcomes of geographical discoveries."
+      },
+      "m": {
+        "hi": "भौगोलिक खोजों के सकारात्मक और नकारात्मक दोनों प्रकार के सामाजिक-सांस्कृतिक प्रभाव पड़े:\n1. **ईसाई धर्म का प्रसार और धर्म सुधार**: मिशनरियों ने एशिया, अफ्रीका व अमेरिका में ईसाई धर्म फैलाया, लेकिन कई स्थानों पर जबरन धर्मांतरण भी हुआ। साथ ही नए ज्ञान से चर्च की पुरानी मान्यताओं पर प्रश्न उठे और धर्म सुधार आंदोलन की नींव पड़ी।\n2. **भ्रांतियों का अंत और पुनर्जागरण**: चपटी पृथ्वी जैसे अंधविश्वास टूटे। नक्शा, कम्पास व नक्षत्र ज्ञान से वैज्ञानिक वर्ग उभरा जिसने पुनर्जागरण को गति दी। स्पेनिश सिक्के का संदेश 'सामने और भी है' नई सोच का प्रतीक था।\n3. **दास व्यापार (नकारात्मक प्रभाव)**: 16वीं सदी के अंत तक अमेरिका, अफ्रीका व ऑस्ट्रेलिया के मूल निवासियों को गुलाम बनाकर बेचने का अमानवीय व्यापार शुरू हुआ।\n4. **फसलों का आदान-प्रदान**: चाय, कॉफी, आलू, तम्बाकू, मक्का, गन्ना और आम जैसी फसलों का अंतरमहाद्वीपीय प्रसार हुआ।",
+        "en": "Geographical discoveries had both positive and negative socio-cultural impacts:\n1. **Christianity & Reformation**: Missionaries spread Christianity across Asia, Africa, and America (sometimes through forced conversions), while expanded knowledge challenged Church dogma and sparked the Reformation.\n2. **End of Myths & Renaissance**: Superstitions like the flat Earth collapsed. Growth in cartography and science nurtured scholars who drove the Renaissance, symbolized by the Spanish motto 'There is more ahead'.\n3. **Slave Trade (Negative Impact)**: By the late 16th century, inhumane slave trading of native peoples from America, Africa, and Australia became institutionalized.\n4. **Intercontinental Crop Exchange**: Crops like tea, coffee, potato, tobacco, maize, sugarcane, and mango were exchanged across continents."
+      },
+      "pts": [
+        {
+          "hi": "ईसाई धर्म का प्रसार और धर्म सुधार आंदोलन की पृष्ठभूमि",
+          "en": "Spread of Christianity and background for the Reformation"
+        },
+        {
+          "hi": "अंधविश्वासों का अंत, वैज्ञानिक सोच व पुनर्जागरण",
+          "en": "End of myths, scientific outlook, and Renaissance"
+        },
+        {
+          "hi": "अमानवीय दास व्यापार का विकास",
+          "en": "Growth of the inhumane slave trade"
+        },
+        {
+          "hi": "अंतरमहाद्वीपीय फसलों का आदान-प्रदान",
+          "en": "Intercontinental exchange of crops"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-01-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "'भौगोलिक खोजों ने दुनिया का यूरोपीयकरण कर दिया और आधुनिक युग का मार्ग प्रशस्त किया।' स्पष्ट कीजिए।",
+        "en": "'Geographical discoveries Europeanized the world and paved the way for the modern era.' Explain."
+      },
+      "m": {
+        "hi": "भौगोलिक खोजों ने मध्ययुगीन अलगाव को समाप्त कर आधुनिक विश्व व्यवस्था की नींव रखी:\n1. **वैश्विक संपर्क की शुरुआत**: एशिया, अफ्रीका, अमेरिका और ऑस्ट्रेलिया पहली बार यूरोप के सीधे समुद्री संपर्क में आए और सभी महासागर व्यापार से जुड़ गए।\n2. **वैज्ञानिक और तार्किक चेतना**: चर्च के अंधविश्वास टूटे, नक्शा-निर्माण, नौवहन और विज्ञान में प्रगति हुई तथा पुनर्जागरण व धर्म सुधार को बल मिला।\n3. **पूंजीवाद और व्यापारी वर्ग का उदय**: सामंती व्यवस्था कमजोर हुई, मुद्रा अर्थव्यवस्था व बैंकिंग/साख (हुंडी, ऋणपत्र) का विकास हुआ और आधुनिक पूँजीवाद जन्मा।\n4. **यूरोपीय वर्चस्व और उपनिवेशवाद**: यूरोपीय देशों ने अपनी भाषा, संस्कृति, धर्म और शासन प्रणाली को उपनिवेशों पर थोपा, जिससे विश्व का यूरोपीयकरण हुआ और औपनिवेशिक शोषण व दास व्यापार जैसी समस्याएँ भी उत्पन्न हुईं।",
+        "en": "Geographical discoveries ended medieval isolation and laid the foundations of the modern world:\n1. **Global Connectivity**: Asia, Africa, America, and Australia came into direct maritime contact with Europe, linking all oceans into a global network.\n2. **Scientific & Rational Spirit**: Church myths collapsed, navigation and cartography advanced, strengthening the Renaissance and Reformation.\n3. **Rise of Capitalism & Merchant Class**: Feudalism weakened as money economy, credit systems (Hundi, bills of exchange), and modern capitalism emerged.\n4. **European Dominance & Colonialism**: European powers imposed their culture, religion, and political rule across colonies—Europeanizing the world while also unleashing colonial exploitation and the slave trade."
+      },
+      "pts": [
+        {
+          "hi": "विश्व के महाद्वीपों व महासागरों का प्रत्यक्ष संपर्क",
+          "en": "Direct global link across continents and oceans"
+        },
+        {
+          "hi": "वैज्ञानिक दृष्टिकोण, पुनर्जागरण और धर्म सुधार",
+          "en": "Scientific outlook, Renaissance, and Reformation"
+        },
+        {
+          "hi": "सामंतवाद का पतन व आधुनिक पूँजीवाद का उदय",
+          "en": "Decline of feudalism and rise of modern capitalism"
+        },
+        {
+          "hi": "उपनिवेशवाद द्वारा संस्कृति/सत्ता का यूरोपीयकरण",
+          "en": "Europeanization through colonial rule and culture"
+        }
+      ]
+    }
+  ],
+  "schema": 1
+}

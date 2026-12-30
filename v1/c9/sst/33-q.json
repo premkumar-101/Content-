@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-33",
+  "cls": "9",
+  "sub": "sst",
+  "part": "economics",
+  "ch": "33",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-33-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 की जनगणना के अनुसार बिहार में कृषक मजदूरों का प्रतिशत कितना था?",
+        "en": "According to the 2001 Census, what was the percentage of agricultural labourers in Bihar?"
+      },
+      "o": [
+        {
+          "hi": "26.5%",
+          "en": "26.5%"
+        },
+        {
+          "hi": "37.1%",
+          "en": "37.1%"
+        },
+        {
+          "hi": "48.0%",
+          "en": "48.0%"
+        },
+        {
+          "hi": "55.0%",
+          "en": "55.0%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "तालिका 6.1 एवं अभ्यास प्रश्न के अनुसार 2001 में बिहार में कृषक मजदूर 48% थे।",
+        "en": "Per Table 6.1 and exercise, agricultural labourers in Bihar were 48% in 2001."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1991 की जनगणना के अनुसार बिहार में कृषक मजदूरों का प्रतिशत कितना था?",
+        "en": "According to the 1991 Census, what was the percentage of agricultural labourers in Bihar?"
+      },
+      "o": [
+        {
+          "hi": "26.1%",
+          "en": "26.1%"
+        },
+        {
+          "hi": "37.1%",
+          "en": "37.1%"
+        },
+        {
+          "hi": "48.0%",
+          "en": "48.0%"
+        },
+        {
+          "hi": "31.5%",
+          "en": "31.5%"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1991 में बिहार में कृषक मजदूरों का प्रतिशत 37.1% था।",
+        "en": "In 1991, agricultural labourers formed 37.1% in Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिहार के अधिकांश कृषक मजदूर कैसे हैं?",
+        "en": "How are most agricultural labourers of Bihar?"
+      },
+      "o": [
+        {
+          "hi": "उच्च शिक्षित",
+          "en": "Highly educated"
+        },
+        {
+          "hi": "अशिक्षित",
+          "en": "Illiterate"
+        },
+        {
+          "hi": "धनी",
+          "en": "Wealthy"
+        },
+        {
+          "hi": "संगठित",
+          "en": "Organised"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अभ्यास प्रश्न के अनुसार बिहार के कृषक मजदूर मुख्यतः अशिक्षित हैं।",
+        "en": "Per the textbook exercise, Bihar's agricultural labourers are mostly illiterate."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सामान्यतः कृषक मजदूरों को कितने भागों में बाँटा जाता है?",
+        "en": "Into how many parts are agricultural labourers generally divided?"
+      },
+      "o": [
+        {
+          "hi": "दो",
+          "en": "Two"
+        },
+        {
+          "hi": "तीन",
+          "en": "Three"
+        },
+        {
+          "hi": "चार",
+          "en": "Four"
+        },
+        {
+          "hi": "पाँच",
+          "en": "Five"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इन्हें तीन भागों (खेत मजदूर, अर्ध-कुशल मजदूर, ग्रामीण कलाकार) में बाँटा जाता है।",
+        "en": "They are divided into three classes: field labourers, semi-skilled, and rural artisans."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जिन कृषक मजदूरों के पास अपनी भूमि नहीं होती, उन्हें क्या कहते हैं?",
+        "en": "Agricultural labourers who do not own land are called:"
+      },
+      "o": [
+        {
+          "hi": "जमींदार",
+          "en": "Zamindars"
+        },
+        {
+          "hi": "भूमिहीन मजदूर",
+          "en": "Landless labourers"
+        },
+        {
+          "hi": "बड़े किसान",
+          "en": "Large farmers"
+        },
+        {
+          "hi": "व्यापारी",
+          "en": "Traders"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जिनकी अपनी भूमि नहीं होती, वे भूमिहीन मजदूर कहलाते हैं।",
+        "en": "Those without their own land are called landless labourers."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-006",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1991 में भारत में कृषक मजदूरों का प्रतिशत कितना था?",
+        "en": "What was the percentage of agricultural labourers in India in 1991?"
+      },
+      "o": [
+        {
+          "hi": "26.1%",
+          "en": "26.1%"
+        },
+        {
+          "hi": "26.5%",
+          "en": "26.5%"
+        },
+        {
+          "hi": "37.1%",
+          "en": "37.1%"
+        },
+        {
+          "hi": "48.0%",
+          "en": "48.0%"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "तालिका 6.1 के अनुसार 1991 में भारत में कृषक मजदूर 26.1% थे।",
+        "en": "Per Table 6.1, agricultural labourers in India were 26.1% in 1991."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-007",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "2001 में भारत में कृषक मजदूरों का प्रतिशत कितना था?",
+        "en": "What was the percentage of agricultural labourers in India in 2001?"
+      },
+      "o": [
+        {
+          "hi": "26.1%",
+          "en": "26.1%"
+        },
+        {
+          "hi": "26.5%",
+          "en": "26.5%"
+        },
+        {
+          "hi": "37.1%",
+          "en": "37.1%"
+        },
+        {
+          "hi": "48.0%",
+          "en": "48.0%"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तालिका 6.1 के अनुसार 2001 में भारत में कृषक मजदूर 26.5% थे।",
+        "en": "Per Table 6.1, agricultural labourers in India were 26.5% in 2001."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-008",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "प्रथम कृषि श्रम-जाँच समिति कब गठित की गई थी?",
+        "en": "When was the First Agricultural Labour Enquiry Committee constituted?"
+      },
+      "o": [
+        {
+          "hi": "1947–48",
+          "en": "1947–48"
+        },
+        {
+          "hi": "1950–51",
+          "en": "1950–51"
+        },
+        {
+          "hi": "1955–56",
+          "en": "1955–56"
+        },
+        {
+          "hi": "1960–61",
+          "en": "1960–61"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रथम कृषि श्रम-जाँच समिति 1950–51 में बनी थी।",
+        "en": "The First Agricultural Labour Enquiry Committee was formed in 1950–51."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-009",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1950–51 की समिति के अनुसार कृषक मजदूर किसे कहा गया है?",
+        "en": "Who is an agricultural labourer according to the 1950–51 committee?"
+      },
+      "o": [
+        {
+          "hi": "जो वर्ष के आधे या अधिक दिन मजदूरी पर कृषि कार्य करे",
+          "en": "One who works on wages in farming for half or more days of the year"
+        },
+        {
+          "hi": "जो केवल व्यापार करे",
+          "en": "One who only trades"
+        },
+        {
+          "hi": "जो कारखाने में काम करे",
+          "en": "One who works in a factory"
+        },
+        {
+          "hi": "जो सरकारी नौकरी करे",
+          "en": "One in a government job"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "वर्ष के आधे या अधिक दिन मजदूरी पर कृषि कार्य करने वाला व्यक्ति कृषक मजदूर है।",
+        "en": "Working on wages in agriculture for half or more days of the year defines an agricultural labourer."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'दरिद्र कृषि, दरिद्र राजा, दरिद्र देश' किसका प्रसिद्ध कथन है?",
+        "en": "Whose famous statement is 'Poor peasants, poor king; poor king, poor country'?"
+      },
+      "o": [
+        {
+          "hi": "एडम स्मिथ",
+          "en": "Adam Smith"
+        },
+        {
+          "hi": "क्वेसने (Quesnay)",
+          "en": "Quesnay"
+        },
+        {
+          "hi": "मार्शल",
+          "en": "Marshall"
+        },
+        {
+          "hi": "कीन्स",
+          "en": "Keynes"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "फ्रांसीसी अर्थशास्त्री क्वेसने ने यह प्रसिद्ध कथन कहा था।",
+        "en": "French economist Quesnay made this famous statement."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-011",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत की कृषि-आश्रित आबादी (64%) में कितने प्रतिशत कृषक मजदूर हैं?",
+        "en": "What percentage of India's farm-dependent population (64%) are agricultural labourers?"
+      },
+      "o": [
+        {
+          "hi": "25%",
+          "en": "25%"
+        },
+        {
+          "hi": "50%",
+          "en": "50%"
+        },
+        {
+          "hi": "75%",
+          "en": "75%"
+        },
+        {
+          "hi": "90%",
+          "en": "90%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार कृषि में लगे लोगों में 75% कृषक मजदूर हैं।",
+        "en": "According to the textbook, 75% of those in agriculture are agricultural labourers."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-012",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "राष्ट्रीय श्रम आयोग (NLC) ने कृषक मजदूरों को कितने वर्गों में बाँटा है?",
+        "en": "Into how many classes did the National Labour Commission (NLC) divide agricultural labourers?"
+      },
+      "o": [
+        {
+          "hi": "दो वर्ग",
+          "en": "Two classes"
+        },
+        {
+          "hi": "तीन वर्ग",
+          "en": "Three classes"
+        },
+        {
+          "hi": "चार वर्ग",
+          "en": "Four classes"
+        },
+        {
+          "hi": "पाँच वर्ग",
+          "en": "Five classes"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "NLC ने इन्हें दो वर्गों—भूमिहीन श्रमिक और बहुत छोटे किसान—में बाँटा है।",
+        "en": "NLC divided them into two classes: landless labourers and very small farmers."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-013",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "हलवाहे (खेत जोतने वाले) किस श्रेणी के कृषक मजदूर हैं?",
+        "en": "Ploughmen belong to which category of agricultural labourers?"
+      },
+      "o": [
+        {
+          "hi": "खेत मजदूर",
+          "en": "Field labourers"
+        },
+        {
+          "hi": "ग्रामीण कलाकार",
+          "en": "Rural artisans"
+        },
+        {
+          "hi": "शहरी श्रमिक",
+          "en": "Urban workers"
+        },
+        {
+          "hi": "उद्योगपति",
+          "en": "Industrialists"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "हलवाहे खेत मजदूर की श्रेणी में आते हैं।",
+        "en": "Ploughmen belong to the field labourers category."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-014",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कुआँ खोदने वाले और गाड़ीवान किस श्रेणी के कृषक मजदूर हैं?",
+        "en": "Well-diggers and cart-drivers belong to which category of agricultural labourers?"
+      },
+      "o": [
+        {
+          "hi": "खेत मजदूर",
+          "en": "Field labourers"
+        },
+        {
+          "hi": "अर्ध-कुशल मजदूर",
+          "en": "Semi-skilled labourers"
+        },
+        {
+          "hi": "ग्रामीण कलाकार",
+          "en": "Rural artisans"
+        },
+        {
+          "hi": "बड़े किसान",
+          "en": "Large farmers"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कुआँ खोदने वाले और गाड़ीवान अर्ध-कुशल मजदूर कहलाते हैं।",
+        "en": "Well-diggers and cart-drivers are semi-skilled labourers."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-015",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बढ़ई और लोहार किस श्रेणी के ग्रामीण मजदूर हैं?",
+        "en": "Carpenters and blacksmiths belong to which category of rural workers?"
+      },
+      "o": [
+        {
+          "hi": "खेत मजदूर",
+          "en": "Field labourers"
+        },
+        {
+          "hi": "अर्ध-कुशल मजदूर",
+          "en": "Semi-skilled labourers"
+        },
+        {
+          "hi": "ग्रामीण कलाकार",
+          "en": "Rural artisans"
+        },
+        {
+          "hi": "व्यापारी",
+          "en": "Traders"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "बढ़ई और लोहार ग्रामीण कलाकार की श्रेणी में आते हैं।",
+        "en": "Carpenters and blacksmiths are categorised as rural artisans."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-016",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कृषक मजदूरों को सामान्यतः प्रतिदिन कितने घंटे काम करना पड़ता है?",
+        "en": "How many hours per day do agricultural labourers generally have to work?"
+      },
+      "o": [
+        {
+          "hi": "4 से 6 घंटे",
+          "en": "4 to 6 hours"
+        },
+        {
+          "hi": "6 से 8 घंटे",
+          "en": "6 to 8 hours"
+        },
+        {
+          "hi": "10 से 14 घंटे",
+          "en": "10 to 14 hours"
+        },
+        {
+          "hi": "18 से 20 घंटे",
+          "en": "18 to 20 hours"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "कृषक मजदूरों को प्रतिदिन 10 से 14 घंटे कठिन परिश्रम करना पड़ता है।",
+        "en": "Agricultural labourers often work 10 to 14 hours daily."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-017",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मौसमी बेरोजगारी के कारण कृषक मजदूर वर्ष में लगभग कितने महीने बेकार रहते हैं?",
+        "en": "Due to seasonal unemployment, agricultural labourers stay idle for about how many months a year?"
+      },
+      "o": [
+        {
+          "hi": "1 माह",
+          "en": "1 month"
+        },
+        {
+          "hi": "2 माह",
+          "en": "2 months"
+        },
+        {
+          "hi": "4 माह",
+          "en": "4 months"
+        },
+        {
+          "hi": "8 माह",
+          "en": "8 months"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "वर्ष में लगभग 4 महीने कृषि कार्य न होने से वे बेकार रहते हैं।",
+        "en": "They remain idle for roughly 4 months a year during off-seasons."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'लागल झुलनिया के धक्का, बलम गईलन कलकत्ता' लोकगीत के रचयिता कौन हैं?",
+        "en": "Who composed the folk song 'Lagal jhulaniya ke dhakka, balam gailan Kalkatta'?"
+      },
+      "o": [
+        {
+          "hi": "विद्यापति",
+          "en": "Vidyapati"
+        },
+        {
+          "hi": "भिखारी ठाकुर",
+          "en": "Bhikhari Thakur"
+        },
+        {
+          "hi": "फणीश्वर नाथ रेणु",
+          "en": "Phanishwar Nath Renu"
+        },
+        {
+          "hi": "रामधारी सिंह दिनकर",
+          "en": "Ramdhari Singh Dinkar"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बिहार के प्रसिद्ध लोकगीतकार भिखारी ठाकुर ने पलायन पर यह गीत लिखा।",
+        "en": "Famous Bihari folk composer Bhikhari Thakur wrote this song on migration."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सर शिवसागर राम गुलाम किस देश के प्रथम प्रधानमंत्री एवं राष्ट्रपिता बने?",
+        "en": "Sir Seewoosagur Ramgoolam became the first Prime Minister and Father of the Nation of which country?"
+      },
+      "o": [
+        {
+          "hi": "फिजी",
+          "en": "Fiji"
+        },
+        {
+          "hi": "मॉरीशस",
+          "en": "Mauritius"
+        },
+        {
+          "hi": "त्रिनिदाद",
+          "en": "Trinidad"
+        },
+        {
+          "hi": "नेपाल",
+          "en": "Nepal"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सर शिवसागर राम गुलाम मॉरीशस के प्रथम प्रधानमंत्री और राष्ट्रपिता बने।",
+        "en": "Sir Seewoosagur Ramgoolam became Mauritius's first Prime Minister and Father of the Nation."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सर शिवसागर राम गुलाम के पिता स्व. मोहित राम गुलाम बिहार के किस जिले के थे?",
+        "en": "Sir Seewoosagur Ramgoolam's father late Mohit Ramgoolam belonged to which district of Bihar?"
+      },
+      "o": [
+        {
+          "hi": "पटना",
+          "en": "Patna"
+        },
+        {
+          "hi": "भोजपुर (शाहाबाद)",
+          "en": "Bhojpur (Shahabad)"
+        },
+        {
+          "hi": "गया",
+          "en": "Gaya"
+        },
+        {
+          "hi": "दरभंगा",
+          "en": "Darbhanga"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्व. मोहित राम गुलाम बिहार के भोजपुर (शाहाबाद) जिले के निवासी थे।",
+        "en": "Late Mohit Ramgoolam hailed from Bhojpur (Shahabad) district in Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सर शिवसागर राम गुलाम का परिवार मॉरीशस के किस गाँव में बसा था?",
+        "en": "In which village of Mauritius did Sir Seewoosagur Ramgoolam's family settle?"
+      },
+      "o": [
+        {
+          "hi": "पोर्ट लुईस",
+          "en": "Port Louis"
+        },
+        {
+          "hi": "बेलेरिभे गाँव",
+          "en": "Belle Rive village"
+        },
+        {
+          "hi": "क्योरपाइप",
+          "en": "Curepipe"
+        },
+        {
+          "hi": "माहेबोर्ग",
+          "en": "Mahebourg"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वे मॉरीशस के बेलेरिभे गाँव में बसे थे।",
+        "en": "They settled in Belle Rive village of Mauritius."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सर शिवसागर राम गुलाम के पुत्र का नाम क्या था जो बाद में मॉरीशस के प्रधानमंत्री बने?",
+        "en": "What was the name of Sir Seewoosagur Ramgoolam's son who also became PM of Mauritius?"
+      },
+      "o": [
+        {
+          "hi": "प्रवीण जगन्नाथ",
+          "en": "Pravind Jugnauth"
+        },
+        {
+          "hi": "नवीन चंद्र राम गुलाम",
+          "en": "Navinchandra Ramgoolam"
+        },
+        {
+          "hi": "अनिरुद्ध जगन्नाथ",
+          "en": "Anerood Jugnauth"
+        },
+        {
+          "hi": "पॉल बेरेंजर",
+          "en": "Paul Berenger"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उनके पुत्र नवीन चंद्र राम गुलाम भी मॉरीशस के प्रधानमंत्री बने।",
+        "en": "His son Navinchandra Ramgoolam also served as Prime Minister of Mauritius."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पटना के गांधी मैदान के दक्षिणी छोर की सड़क का नाम किसके नाम पर रखा गया है?",
+        "en": "After whom is the road on the southern edge of Patna's Gandhi Maidan named?"
+      },
+      "o": [
+        {
+          "hi": "भिखारी ठाकुर पथ",
+          "en": "Bhikhari Thakur Path"
+        },
+        {
+          "hi": "सर शिवसागर राम गुलाम पथ",
+          "en": "Sir Seewoosagur Ramgoolam Path"
+        },
+        {
+          "hi": "विनोबा भावे पथ",
+          "en": "Vinoba Bhave Path"
+        },
+        {
+          "hi": "गांधी पथ",
+          "en": "Gandhi Path"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पटना गांधी मैदान के दक्षिणी छोर की सड़क 'सर शिवसागर राम गुलाम पथ' कहलाती है।",
+        "en": "The road along the southern side of Gandhi Maidan is named 'Sir Seewoosagur Ramgoolam Path'."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "2007 और 2008 में किन स्थानों पर बिहारी मजदूरों के साथ अत्याचार की घटनाएँ हुईं?",
+        "en": "In which places did atrocities against Bihari workers take place in 2007 and 2008?"
+      },
+      "o": [
+        {
+          "hi": "2007 असम व 2008 मुंबई",
+          "en": "2007 Assam & 2008 Mumbai"
+        },
+        {
+          "hi": "2007 दिल्ली व 2008 पंजाब",
+          "en": "2007 Delhi & 2008 Punjab"
+        },
+        {
+          "hi": "2007 गुजरात व 2008 केरल",
+          "en": "2007 Gujarat & 2008 Kerala"
+        },
+        {
+          "hi": "2007 बंगाल व 2008 उड़ीसा",
+          "en": "2007 Bengal & 2008 Odisha"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार 2007 में असम और 2008 में मुंबई में बिहारी मजदूरों पर अत्याचार हुए।",
+        "en": "Per the textbook, atrocities occurred in Assam in 2007 and Mumbai in 2008."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बिहारी मजदूरों के सम्मान व सुरक्षा के लिए उस समय किस मुख्यमंत्री ने वक्तव्य दिया?",
+        "en": "Which Chief Minister issued a statement for the dignity and safety of Bihari workers?"
+      },
+      "o": [
+        {
+          "hi": "श्रीकृष्ण सिंह",
+          "en": "Sri Krishna Sinha"
+        },
+        {
+          "hi": "नीतीश कुमार",
+          "en": "Nitish Kumar"
+        },
+        {
+          "hi": "कर्पूरी ठाकुर",
+          "en": "Karpoori Thakur"
+        },
+        {
+          "hi": "जगन्नाथ मिश्र",
+          "en": "Jagannath Mishra"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मुख्यमंत्री नीतीश कुमार ने बिहारी मजदूरों के सम्मान और रोजगार पर वक्तव्य दिया था।",
+        "en": "Chief Minister Nitish Kumar gave a statement supporting Bihari workers."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भूदान आंदोलन किसने प्रारंभ किया था?",
+        "en": "Who started the Bhoodan Movement?"
+      },
+      "o": [
+        {
+          "hi": "महात्मा गांधी",
+          "en": "Mahatma Gandhi"
+        },
+        {
+          "hi": "आचार्य विनोबा भावे",
+          "en": "Acharya Vinoba Bhave"
+        },
+        {
+          "hi": "जयप्रकाश नारायण",
+          "en": "Jayaprakash Narayan"
+        },
+        {
+          "hi": "सरदार पटेल",
+          "en": "Sardar Patel"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आचार्य विनोबा भावे ने भूमिहीनों को जमीन दिलाने हेतु भूदान आंदोलन चलाया।",
+        "en": "Acharya Vinoba Bhave launched the Bhoodan Movement to obtain land for the landless."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में न्यूनतम मजदूरी अधिनियम कब पारित किया गया?",
+        "en": "When was the Minimum Wages Act passed in India?"
+      },
+      "o": [
+        {
+          "hi": "1947 में",
+          "en": "In 1947"
+        },
+        {
+          "hi": "1948 में",
+          "en": "In 1948"
+        },
+        {
+          "hi": "1951 में",
+          "en": "In 1951"
+        },
+        {
+          "hi": "1976 में",
+          "en": "In 1976"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "न्यूनतम मजदूरी अधिनियम 1948 में पारित किया गया था।",
+        "en": "The Minimum Wages Act was passed in 1948."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बंधुआ मजदूर प्रथा समाप्ति अधिनियम किस वर्ष पारित हुआ?",
+        "en": "In which year was the Bonded Labour System (Abolition) Act enacted?"
+      },
+      "o": [
+        {
+          "hi": "1948 में",
+          "en": "In 1948"
+        },
+        {
+          "hi": "1956 में",
+          "en": "In 1956"
+        },
+        {
+          "hi": "1976 में",
+          "en": "In 1976"
+        },
+        {
+          "hi": "1986 में",
+          "en": "In 1986"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1976 में बंधुआ मजदूर प्रथा समाप्ति अधिनियम लागू किया गया।",
+        "en": "The Bonded Labour System (Abolition) Act was enacted in 1976."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1976 के बंधुआ मजदूर कानून के तहत बिहार के किस जिले में गिरफ्तारियों का उल्लेख है?",
+        "en": "Under the 1976 Bonded Labour Act, arrests in which Bihar district are mentioned?"
+      },
+      "o": [
+        {
+          "hi": "पटना",
+          "en": "Patna"
+        },
+        {
+          "hi": "मुजफ्फरपुर",
+          "en": "Muzaffarpur"
+        },
+        {
+          "hi": "गया",
+          "en": "Gaya"
+        },
+        {
+          "hi": "भागलपुर",
+          "en": "Bhagalpur"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक में मुजफ्फरपुर जिले में बंधुआ मजदूर कानून के तहत गिरफ्तारियों का उल्लेख है।",
+        "en": "The textbook mentions arrests in Muzaffarpur district under the Bonded Labour Act."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-030",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "इनमें से कौन-सी कृषक मजदूरों की समस्या है?",
+        "en": "Which of the following is a problem of agricultural labourers?"
+      },
+      "o": [
+        {
+          "hi": "कम मजदूरी व ऋणग्रस्तता",
+          "en": "Low wages and indebtedness"
+        },
+        {
+          "hi": "मौसमी बेरोजगारी",
+          "en": "Seasonal unemployment"
+        },
+        {
+          "hi": "संगठन का अभाव",
+          "en": "Lack of organisation"
+        },
+        {
+          "hi": "इनमें सभी",
+          "en": "All of these"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "कम मजदूरी, ऋणग्रस्तता, मौसमी बेरोजगारी और संगठन का अभाव सभी कृषक मजदूरों की समस्याएँ हैं।",
+        "en": "Low wages, indebtedness, seasonal unemployment, and lack of unions are all problems."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कृषि का मशीनीकरण कृषक मजदूरों को कैसे प्रभावित करता है?",
+        "en": "How does mechanisation of agriculture affect agricultural labourers?"
+      },
+      "o": [
+        {
+          "hi": "उनके रोजगार के अवसर घटते हैं",
+          "en": "Reduces their employment opportunities"
+        },
+        {
+          "hi": "वे जमींदार बन जाते हैं",
+          "en": "They become landlords"
+        },
+        {
+          "hi": "उनकी आबादी घटती है",
+          "en": "Their population drops"
+        },
+        {
+          "hi": "कोई प्रभाव नहीं पड़ता",
+          "en": "No effect"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "ट्रैक्टर व हार्वेस्टर जैसी मशीनों के प्रयोग से मजदूरों की माँग घटती है।",
+        "en": "Use of tractors and harvesters reduces demand for manual farm labour."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-032",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बिहार में कोसी नदी की बाढ़ का कृषक मजदूरों पर क्या प्रभाव पड़ा?",
+        "en": "How did the Kosi river floods affect Bihar's agricultural labourers?"
+      },
+      "o": [
+        {
+          "hi": "पलायन और बेरोजगारी बढ़ी",
+          "en": "Increased migration and unemployment"
+        },
+        {
+          "hi": "फसल उत्पादन दोगुना हुआ",
+          "en": "Doubled crop output"
+        },
+        {
+          "hi": "मजदूरी बहुत बढ़ गई",
+          "en": "Wages rose sharply"
+        },
+        {
+          "hi": "उद्योग खुल गए",
+          "en": "Industries opened"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "कोसी बाढ़ से फसलें व घर नष्ट होने से मजदूरों का पलायन और बेरोजगारी बढ़ी।",
+        "en": "Kosi floods destroyed crops and homes, accelerating migration and unemployment."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जमींदारी उन्मूलन से कृषक मजदूरों को क्या लाभ हुआ?",
+        "en": "How did zamindari abolition benefit agricultural labourers?"
+      },
+      "o": [
+        {
+          "hi": "सामंतवादी शोषण व बेगार में कमी आई",
+          "en": "Reduced feudal exploitation and forced labour"
+        },
+        {
+          "hi": "कर बढ़ गया",
+          "en": "Taxes increased"
+        },
+        {
+          "hi": "खेती बंद हो गई",
+          "en": "Farming stopped"
+        },
+        {
+          "hi": "विदेश यात्रा अनिवार्य हुई",
+          "en": "Foreign travel became mandatory"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "जमींदारी उन्मूलन से जमींदारों के शोषण और बेगार प्रथा पर अंकुश लगा।",
+        "en": "Zamindari abolition curbed feudal exploitation and forced labour."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जोत सीलिंग (Land Ceiling) का मुख्य उद्देश्य क्या है?",
+        "en": "What is the main objective of Land Ceiling?"
+      },
+      "o": [
+        {
+          "hi": "अतिरिक्त भूमि लेकर भूमिहीनों में बाँटना",
+          "en": "Acquiring surplus land to distribute to the landless"
+        },
+        {
+          "hi": "भूमि पर कर बढ़ाना",
+          "en": "Increasing land tax"
+        },
+        {
+          "hi": "जंगल काटना",
+          "en": "Cutting forests"
+        },
+        {
+          "hi": "शहर बसाना",
+          "en": "Building cities"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "जोत की अधिकतम सीमा तय कर अतिरिक्त भूमि भूमिहीन मजदूरों में बाँटने हेतु जोत सीलिंग लागू की गई।",
+        "en": "Land ceiling fixes maximum landholding to redistribute surplus land to the landless."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भूमिहीन कृषक मजदूरों को आवास हेतु सरकार ने क्या व्यवस्था की है?",
+        "en": "What arrangement has the government made for housing landless labourers?"
+      },
+      "o": [
+        {
+          "hi": "मुफ्त आवासीय प्लॉट (जमीन) देना",
+          "en": "Providing free residential plots"
+        },
+        {
+          "hi": "विदेश भेजना",
+          "en": "Sending them abroad"
+        },
+        {
+          "hi": "किराया बढ़ाना",
+          "en": "Raising rent"
+        },
+        {
+          "hi": "कुछ नहीं",
+          "en": "Nothing"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सरकार ने भूमिहीन मजदूरों को घर बनाने के लिए मुफ्त प्लॉट उपलब्ध कराने की योजना चलाई है।",
+        "en": "The government provides free house plots to landless labourers."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-036",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बाल श्रमिक निरोधक अधिनियम का उद्देश्य क्या है?",
+        "en": "What is the objective of the Child Labour Prohibition Act?"
+      },
+      "o": [
+        {
+          "hi": "बच्चों से मजदूरी रोकना व शिक्षा सुनिश्चित करना",
+          "en": "Preventing child labour and ensuring education"
+        },
+        {
+          "hi": "बच्चों को खेत में लगाना",
+          "en": "Employing children on farms"
+        },
+        {
+          "hi": "मजदूरी घटाना",
+          "en": "Reducing wages"
+        },
+        {
+          "hi": "स्कूल बंद करना",
+          "en": "Closing schools"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "यह कानून बच्चों के शोषण को रोककर उन्हें शिक्षा से जोड़ने के लिए बनाया गया है।",
+        "en": "This Act prohibits child exploitation and promotes their education."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1991 से 2001 के बीच बिहार में कृषक मजदूरों के प्रतिशत में कितनी वृद्धि हुई?",
+        "en": "How much did Bihar's agricultural labourer percentage rise between 1991 and 2001?"
+      },
+      "o": [
+        {
+          "hi": "0.4%",
+          "en": "0.4%"
+        },
+        {
+          "hi": "5.5%",
+          "en": "5.5%"
+        },
+        {
+          "hi": "10.9%",
+          "en": "10.9%"
+        },
+        {
+          "hi": "20.0%",
+          "en": "20.0%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1991 में 37.1% से बढ़कर 2001 में 48.0% होने पर 10.9 प्रतिशत अंक की वृद्धि हुई।",
+        "en": "Rising from 37.1% in 1991 to 48.0% in 2001 is a jump of 10.9 percentage points."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1991 से 2001 के बीच भारत में कृषक मजदूरों का प्रतिशत कितना बढ़ा?",
+        "en": "How much did India's agricultural labourer percentage rise between 1991 and 2001?"
+      },
+      "o": [
+        {
+          "hi": "0.4% (26.1% से 26.5%)",
+          "en": "0.4% (26.1% to 26.5%)"
+        },
+        {
+          "hi": "5.0%",
+          "en": "5.0%"
+        },
+        {
+          "hi": "10.9%",
+          "en": "10.9%"
+        },
+        {
+          "hi": "15.0%",
+          "en": "15.0%"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भारत में यह 26.1% से बढ़कर 26.5% (0.4 प्रतिशत अंक) हुआ।",
+        "en": "In India it rose by 0.4 percentage points from 26.1% to 26.5%."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कृषक मजदूरों की ऋणग्रस्तता का मुख्य कारण क्या है?",
+        "en": "What is the main cause of indebtedness among agricultural labourers?"
+      },
+      "o": [
+        {
+          "hi": "कम आय, महाजनों से ऊँचे ब्याज पर कर्ज और सामाजिक खर्च",
+          "en": "Low income, high-interest moneylender loans, and social expenses"
+        },
+        {
+          "hi": "अधिक वेतन",
+          "en": "High salary"
+        },
+        {
+          "hi": "बैंक में जमा राशि",
+          "en": "Bank savings"
+        },
+        {
+          "hi": "विदेशी व्यापार",
+          "en": "Foreign trade"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "कम मजदूरी व मौसमी बेकारी के कारण उन्हें महाजनों से ऊँचे ब्याज पर कर्ज लेना पड़ता है।",
+        "en": "Low wages and off-season joblessness force them to borrow from moneylenders at high interest."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कृषक मजदूरों की दशा सुधारने में 'कृषि सेवा समिति' की क्या भूमिका है?",
+        "en": "What is the role of Agricultural Service Societies?"
+      },
+      "o": [
+        {
+          "hi": "सस्ता ऋण, बीज, खाद और सहायता उपलब्ध कराना",
+          "en": "Providing cheap credit, seeds, fertiliser, and support"
+        },
+        {
+          "hi": "लगान वसूलना",
+          "en": "Collecting land revenue"
+        },
+        {
+          "hi": "मजदूरी कम करना",
+          "en": "Cutting wages"
+        },
+        {
+          "hi": "विदेश व्यापार करना",
+          "en": "Conducting foreign trade"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "कृषि सेवा समितियाँ किसानों व मजदूरों को सस्ता ऋण व कृषि संसाधन मुहैया कराती हैं।",
+        "en": "Agricultural service societies provide affordable credit and farm inputs."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कृषक मजदूर अपनी माँगों के लिए प्रभावी दबाव क्यों नहीं बना पाते?",
+        "en": "Why are agricultural labourers unable to press effectively for their demands?"
+      },
+      "o": [
+        {
+          "hi": "अशिक्षा और श्रमिक संगठन का अभाव",
+          "en": "Illiteracy and lack of labour unions"
+        },
+        {
+          "hi": "अधिक धन होना",
+          "en": "Excess wealth"
+        },
+        {
+          "hi": "सरकारी पद होना",
+          "en": "Holding govt posts"
+        },
+        {
+          "hi": "शहरों में रहना",
+          "en": "Living in cities"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अशिक्षित, बिखरे हुए और असंगठित होने के कारण उनकी मोल-भाव क्षमता कमजोर रहती है।",
+        "en": "Being illiterate, scattered, and unorganised weakens their bargaining power."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-042",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कृषक मजदूरों को कर्ज से मुक्ति दिलाने का सर्वोत्तम उपाय क्या है?",
+        "en": "What is the best measure to free agricultural labourers from debt?"
+      },
+      "o": [
+        {
+          "hi": "सहकारी व ग्रामीण बैंकों से सस्ता ऋण",
+          "en": "Cheap credit from cooperative and rural banks"
+        },
+        {
+          "hi": "महाजनों को बढ़ावा",
+          "en": "Promoting moneylenders"
+        },
+        {
+          "hi": "मजदूरी रोकना",
+          "en": "Withholding wages"
+        },
+        {
+          "hi": "खेती छोड़ना",
+          "en": "Quitting farming"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "संस्थागत सस्ते ऋण से महाजनों का शोषण समाप्त किया जा सकता है।",
+        "en": "Institutional cheap credit eliminates exploitation by moneylenders."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बंधुआ मजदूरी क्या है?",
+        "en": "What is bonded labour?"
+      },
+      "o": [
+        {
+          "hi": "कर्ज के बदले बेगार या नाममात्र मजदूरी पर काम करने की विवशता",
+          "en": "Forced labour for nil or nominal wages to repay debt"
+        },
+        {
+          "hi": "सरकारी नौकरी",
+          "en": "Government job"
+        },
+        {
+          "hi": "स्वैच्छिक समाज सेवा",
+          "en": "Voluntary social service"
+        },
+        {
+          "hi": "उच्च वेतन वाला काम",
+          "en": "High-paying job"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "कर्ज चुकाने हेतु मालिक के यहाँ बिना उचित मजदूरी काम करने की बाध्यता बंधुआ मजदूरी है।",
+        "en": "Compulsory work for a creditor without fair pay to clear debt is bonded labour."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कृषक मजदूरों के लिए सहायक धंधों (कुटीर उद्योग, पशुपालन) का क्या महत्व है?",
+        "en": "Why are subsidiary occupations (cottage industries, animal husbandry) important for farm labourers?"
+      },
+      "o": [
+        {
+          "hi": "खाली 4 महीनों में अतिरिक्त आय व रोजगार मिलता है",
+          "en": "Provide extra income and jobs during the 4 idle months"
+        },
+        {
+          "hi": "कृषि बंद हो जाती है",
+          "en": "Farming stops"
+        },
+        {
+          "hi": "पलायन बढ़ता है",
+          "en": "Migration increases"
+        },
+        {
+          "hi": "कर्ज बढ़ता है",
+          "en": "Debt increases"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सहायक धंधे मौसमी बेरोजगारी के समय परिवार को आय प्रदान करते हैं।",
+        "en": "Subsidiary occupations provide income during seasonal unemployment."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कृषि सुधार समिति (ARC) ने कृषक मजदूरों के बारे में क्या कहा?",
+        "en": "What did the Agricultural Reforms Committee (ARC) emphasise about farm labourers?"
+      },
+      "o": [
+        {
+          "hi": "उनकी आर्थिक-सामाजिक दशा सुधारे बिना देश की प्रगति असंभव है",
+          "en": "National progress is impossible without improving their socio-economic condition"
+        },
+        {
+          "hi": "उन्हें शहर भेज देना चाहिए",
+          "en": "They should be sent to cities"
+        },
+        {
+          "hi": "कृषि समाप्त कर देनी चाहिए",
+          "en": "Farming should end"
+        },
+        {
+          "hi": "मजदूरी घटानी चाहिए",
+          "en": "Wages should be cut"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "ARC ने कृषक मजदूरों के उत्थान को देश के विकास के लिए अनिवार्य बताया।",
+        "en": "ARC stressed that national progress requires uplifting agricultural labourers."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बिहार में कृषक मजदूरों का प्रतिशत भारत के औसत की तुलना में कैसा है?",
+        "en": "How does Bihar's share of agricultural labourers compare to India's average?"
+      },
+      "o": [
+        {
+          "hi": "काफी अधिक (2001: 48.0% बनाम 26.5%)",
+          "en": "Much higher (2001: 48.0% vs 26.5%)"
+        },
+        {
+          "hi": "कम है",
+          "en": "Lower"
+        },
+        {
+          "hi": "बराबर है",
+          "en": "Equal"
+        },
+        {
+          "hi": "आधा है",
+          "en": "Half"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "2001 में बिहार में 48.0% कृषक मजदूर थे जबकि भारत में मात्र 26.5% थे।",
+        "en": "In 2001, Bihar had 48.0% agricultural labourers versus India's 26.5%."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कृषक मजदूरों का जीवन स्तर निम्न होने का मुख्य कारण क्या है?",
+        "en": "What is the main reason for the low living standard of agricultural labourers?"
+      },
+      "o": [
+        {
+          "hi": "अत्यंत कम मजदूरी और अनियमित रोजगार",
+          "en": "Very low wages and irregular employment"
+        },
+        {
+          "hi": "अधिक भूमि होना",
+          "en": "Excess land"
+        },
+        {
+          "hi": "बड़े कारखाने होना",
+          "en": "Big factories"
+        },
+        {
+          "hi": "उच्च शिक्षा",
+          "en": "Higher education"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "कम मजदूरी व साल भर काम न मिलने से उनका जीवन स्तर बहुत नीचे रहता है।",
+        "en": "Low wages and irregular work keep their living standard very low."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बिहार से मजदूरों का पलायन रोकने के लिए क्या आवश्यक है?",
+        "en": "What is essential to stop the migration of labourers from Bihar?"
+      },
+      "o": [
+        {
+          "hi": "राज्य में उद्योग, सिंचाई, कुटीर उद्योग और न्यूनतम मजदूरी सुनिश्चित करना",
+          "en": "Ensuring industries, irrigation, cottage industries, and minimum wages in the state"
+        },
+        {
+          "hi": "ट्रेनें बंद करना",
+          "en": "Stopping trains"
+        },
+        {
+          "hi": "कृषि बंद करना",
+          "en": "Stopping farming"
+        },
+        {
+          "hi": "शिक्षा बंद करना",
+          "en": "Stopping education"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "स्थानीय स्तर पर सम्मानजनक रोजगार व उद्योग विकसित करने से पलायन रुकेगा।",
+        "en": "Developing local industries and dignified employment will curb migration."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "राष्ट्रीय श्रम आयोग के अनुसार कृषक मजदूर का दूसरा वर्ग कौन-सा है?",
+        "en": "According to the National Labour Commission, what is the second class of agricultural labourers?"
+      },
+      "o": [
+        {
+          "hi": "बहुत छोटा किसान",
+          "en": "Very small farmer"
+        },
+        {
+          "hi": "जमींदार",
+          "en": "Zamindar"
+        },
+        {
+          "hi": "महाजन",
+          "en": "Moneylender"
+        },
+        {
+          "hi": "उद्योगपति",
+          "en": "Industrialist"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "NLC ने भूमिहीन श्रमिक के साथ 'बहुत छोटे किसान' को दूसरा वर्ग माना है।",
+        "en": "NLC listed 'very small farmers' alongside landless labourers."
+      }
+    },
+    {
+      "id": "B9-SST-33-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आचार्य विनोबा भावे का भूदान आंदोलन किस समस्या के समाधान से जुड़ा था?",
+        "en": "Acharya Vinoba Bhave's Bhoodan Movement aimed to solve which problem?"
+      },
+      "o": [
+        {
+          "hi": "भूमिहीन कृषक मजदूरों को भूमि उपलब्ध कराना",
+          "en": "Providing land to landless agricultural labourers"
+        },
+        {
+          "hi": "शहरी आवास बनाना",
+          "en": "Urban housing"
+        },
+        {
+          "hi": "सड़क निर्माण",
+          "en": "Road building"
+        },
+        {
+          "hi": "बिजली उत्पादन",
+          "en": "Power generation"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भूदान आंदोलन का उद्देश्य बड़े भूस्वामियों से स्वेच्छा से भूमि लेकर भूमिहीनों में बाँटना था।",
+        "en": "Bhoodan aimed to collect voluntary land gifts from big landlords for the landless."
+      }
+    },
+    {
+      "id": "B9-SST-33-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "कृषक मजदूर किसे कहते हैं?",
+        "en": "Who is called an agricultural labourer?"
+      },
+      "m": {
+        "hi": "प्रथम कृषि श्रम-जाँच समिति (1950–51) के अनुसार जो व्यक्ति वर्ष के आधे या उससे अधिक दिनों तक मजदूरी पर कृषि कार्य करता है, उसे कृषक मजदूर कहते हैं।",
+        "en": "According to the First Agricultural Labour Enquiry Committee (1950–51), a person who works on wages in agriculture for half or more days of the year is called an agricultural labourer."
+      },
+      "pts": [
+        {
+          "hi": "1950–51 समिति का संदर्भ",
+          "en": "Reference to 1950–51 committee"
+        },
+        {
+          "hi": "वर्ष के आधे या अधिक दिन मजदूरी पर कृषि कार्य",
+          "en": "Wage work in farming for half or more days of the year"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "कृषक मजदूरों के तीन सामान्य वर्ग कौन-से हैं?",
+        "en": "What are the three general classes of agricultural labourers?"
+      },
+      "m": {
+        "hi": "सामान्यतः कृषक मजदूरों को तीन भागों में बाँटा जाता है: 1. खेत मजदूर (हलवाहे), 2. अर्ध-कुशल मजदूर (कुआँ खोदने वाले, गाड़ीवान), और 3. ग्रामीण कलाकार (बढ़ई, लोहार)।",
+        "en": "Agricultural labourers are generally divided into three classes: 1. Field labourers (ploughmen), 2. Semi-skilled workers (well-diggers, cart-drivers), and 3. Rural artisans (carpenters, blacksmiths)."
+      },
+      "pts": [
+        {
+          "hi": "तीनों वर्गों के सही नाम",
+          "en": "Correct names of all three classes"
+        },
+        {
+          "hi": "प्रत्येक का एक उदाहरण",
+          "en": "One example for each"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "राष्ट्रीय श्रम आयोग (NLC) ने कृषक मजदूरों को किन दो वर्गों में बाँटा है?",
+        "en": "Into which two groups did the National Labour Commission classify agricultural labourers?"
+      },
+      "m": {
+        "hi": "राष्ट्रीय श्रम आयोग ने कृषक मजदूरों को दो वर्गों में बाँटा है: (1) भूमिहीन श्रमिक — जिनके पास अपनी कोई कृषि भूमि नहीं होती, और (2) बहुत छोटे किसान — जिनकी भूमि अपर्याप्त होने से वे दूसरों के खेत में भी मजदूरी करते हैं।",
+        "en": "The National Labour Commission classified them into two groups: (1) Landless labourers — owning no farmland, and (2) Very small farmers — whose tiny holdings force them to work on others' farms too."
+      },
+      "pts": [
+        {
+          "hi": "भूमिहीन श्रमिक",
+          "en": "Landless labourers"
+        },
+        {
+          "hi": "बहुत छोटा किसान",
+          "en": "Very small farmers"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "1991 और 2001 में बिहार व भारत में कृषक मजदूरों का प्रतिशत बताइए।",
+        "en": "State the percentage of agricultural labourers in Bihar and India in 1991 and 2001."
+      },
+      "m": {
+        "hi": "तालिका 6.1 के अनुसार 1991 में बिहार में 37.1% और भारत में 26.1% कृषक मजदूर थे। 2001 में बिहार में यह बढ़कर 48.0% तथा भारत में 26.5% हो गया।",
+        "en": "According to Table 6.1, agricultural labourers were 37.1% in Bihar and 26.1% in India in 1991. By 2001, this rose to 48.0% in Bihar and 26.5% in India."
+      },
+      "pts": [
+        {
+          "hi": "1991: बिहार 37.1%, भारत 26.1%",
+          "en": "1991: Bihar 37.1%, India 26.1%"
+        },
+        {
+          "hi": "2001: बिहार 48.0%, भारत 26.5%",
+          "en": "2001: Bihar 48.0%, India 26.5%"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "क्वेसने (Quesnay) का प्रसिद्ध कथन क्या है?",
+        "en": "What is the famous statement of Quesnay?"
+      },
+      "m": {
+        "hi": "प्रसिद्ध अर्थशास्त्री क्वेसने ने कृषि और किसानों के महत्व पर कहा था — 'दरिद्र कृषि, दरिद्र राजा, दरिद्र देश।' इसका अर्थ है कि यदि किसान गरीब रहेगा तो देश भी समृद्ध नहीं हो सकता।",
+        "en": "Famous economist Quesnay remarked — 'Poor peasants, poor king; poor king, poor country.' It means a nation cannot prosper if its farmers remain poor."
+      },
+      "pts": [
+        {
+          "hi": "क्वेसने का सटीक कथन",
+          "en": "Exact quote of Quesnay"
+        },
+        {
+          "hi": "कृषि समृद्धि से देश की समृद्धि का भाव",
+          "en": "Meaning linking farm prosperity to national prosperity"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "कृषक मजदूरों की कोई चार प्रमुख समस्याएँ लिखिए।",
+        "en": "Write any four major problems of agricultural labourers."
+      },
+      "m": {
+        "hi": "कृषक मजदूरों की चार प्रमुख समस्याएँ हैं: 1. अत्यंत कम मजदूरी, 2. लगभग 4 महीने मौसमी बेरोजगारी, 3. प्रतिदिन 10–14 घंटे कठिन काम, और 4. महाजनों से कर्ज के कारण भारी ऋणग्रस्तता।",
+        "en": "Four major problems of agricultural labourers are: 1. Very low wages, 2. About 4 months of seasonal unemployment, 3. 10–14 hours of daily hard work, and 4. Heavy indebtedness to moneylenders."
+      },
+      "pts": [
+        {
+          "hi": "कम मजदूरी व मौसमी बेरोजगारी",
+          "en": "Low wages and seasonal unemployment"
+        },
+        {
+          "hi": "लंबे कार्य घंटे व ऋणग्रस्तता",
+          "en": "Long hours and indebtedness"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "सर शिवसागर राम गुलाम कौन थे? उनका बिहार से क्या संबंध था?",
+        "en": "Who was Sir Seewoosagur Ramgoolam? What was his connection with Bihar?"
+      },
+      "m": {
+        "hi": "सर शिवसागर राम गुलाम बिहार के भोजपुर (शाहाबाद) जिले के स्व. मोहित राम गुलाम के पुत्र थे। मॉरीशस के बेलेरिभे गाँव में बसकर वे मॉरीशस के प्रथम प्रधानमंत्री और राष्ट्रपिता बने। पटना गांधी मैदान के दक्षिण में उनके नाम पर सड़क है।",
+        "en": "Sir Seewoosagur Ramgoolam was the son of late Mohit Ramgoolam of Bhojpur (Shahabad), Bihar. Settling in Belle Rive, Mauritius, he became Mauritius's first Prime Minister and Father of the Nation. A road south of Patna's Gandhi Maidan is named after him."
+      },
+      "pts": [
+        {
+          "hi": "भोजपुर (शाहाबाद) के मोहित राम गुलाम के पुत्र",
+          "en": "Son of Mohit Ramgoolam of Bhojpur (Shahabad)"
+        },
+        {
+          "hi": "मॉरीशस के प्रथम प्रधानमंत्री व राष्ट्रपिता",
+          "en": "First PM and Father of the Nation of Mauritius"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "भिखारी ठाकुर के लोकगीत में बिहार के पलायन का कैसा चित्रण है?",
+        "en": "How does Bhikhari Thakur's folk song depict migration from Bihar?"
+      },
+      "m": {
+        "hi": "लोकगीतकार भिखारी ठाकुर ने अपने प्रसिद्ध गीत 'लागल झुलनिया के धक्का, बलम गईलन कलकत्ता' में रोजगार की तलाश में बिहार के मजदूरों के कलकत्ता पलायन और उनके परिवार की पीड़ा का मार्मिक वर्णन किया है।",
+        "en": "In his famous song 'Lagal jhulaniya ke dhakka, balam gailan Kalkatta', folk poet Bhikhari Thakur poignantly depicted Bihari workers migrating to Kolkata for livelihood and their families' separation."
+      },
+      "pts": [
+        {
+          "hi": "लोकगीत की पंक्ति का उल्लेख",
+          "en": "Mention of the folk song line"
+        },
+        {
+          "hi": "रोजगार हेतु पलायन व पारिवारिक पीड़ा",
+          "en": "Migration for livelihood and family pain"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "बंधुआ मजदूर प्रथा समाप्ति अधिनियम (1976) क्या है?",
+        "en": "What is the Bonded Labour System (Abolition) Act (1976)?"
+      },
+      "m": {
+        "hi": "कर्ज के बदले शोषित होने वाले बंधुआ मजदूरों को मुक्त कराने हेतु भारत सरकार ने 1976 में यह कानून लागू किया। इसके तहत बंधुआ मजदूरी को दंडनीय अपराध बनाया गया और बिहार के मुजफ्फरपुर में गिरफ्तारियाँ भी हुईं।",
+        "en": "Enacted in 1976 to free workers trapped in debt-bondage, this law made bonded labour a punishable offence; arrests were also made under it in Muzaffarpur, Bihar."
+      },
+      "pts": [
+        {
+          "hi": "1976 में पारित व बंधुआ प्रथा अपराध",
+          "en": "Enacted in 1976, made bonded labour a crime"
+        },
+        {
+          "hi": "मुजफ्फरपुर में कार्रवाई का उल्लेख",
+          "en": "Mention of action in Muzaffarpur"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "भूदान आंदोलन और न्यूनतम मजदूरी अधिनियम (1948) का क्या महत्व है?",
+        "en": "What is the significance of the Bhoodan Movement and Minimum Wages Act (1948)?"
+      },
+      "m": {
+        "hi": "आचार्य विनोबा भावे के भूदान आंदोलन से भूमिहीन कृषक मजदूरों को स्वेच्छा से दान की गई भूमि मिली। वहीं 1948 के न्यूनतम मजदूरी अधिनियम ने मजदूरों के लिए कानूनी न्यूनतम पारिश्रमिक तय कर शोषण पर रोक लगाई।",
+        "en": "Acharya Vinoba Bhave's Bhoodan Movement provided voluntarily donated land to landless labourers, while the Minimum Wages Act (1948) fixed legal minimum pay to curb exploitation."
+      },
+      "pts": [
+        {
+          "hi": "आचार्य विनोबा भावे का भूदान आंदोलन",
+          "en": "Acharya Vinoba Bhave's Bhoodan Movement"
+        },
+        {
+          "hi": "1948 न्यूनतम मजदूरी अधिनियम द्वारा शोषण पर रोक",
+          "en": "1948 Minimum Wages Act curbing exploitation"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "कृषक मजदूर किसे कहते हैं? बिहार में कृषक मजदूरों की प्रमुख समस्याओं का विस्तार से वर्णन करें।",
+        "en": "Who are agricultural labourers? Describe the major problems of agricultural labourers in Bihar in detail."
+      },
+      "m": {
+        "hi": "प्रथम कृषि श्रम-जाँच समिति (1950–51) के अनुसार वर्ष के आधे या अधिक दिन मजदूरी पर कृषि कार्य करने वाला व्यक्ति कृषक मजदूर है। 2001 में बिहार में इनका हिस्सा 48.0% (1991: 37.1%) था। बिहार के कृषक मजदूरों की प्रमुख समस्याएँ हैं: (1) कम मजदूरी — जीवन निर्वाह के लिए अपर्याप्त वेतन। (2) मौसमी बेरोजगारी — वर्ष में लगभग 4 माह खाली रहना। (3) कार्य के लंबे घंटे — 10 से 14 घंटे कठोर श्रम। (4) ऋणग्रस्तता — महाजनों से ऊँचे ब्याज पर कर्ज। (5) निम्न जीवन स्तर व आवास की कमी। (6) बंधुआ मजदूरी व निम्न सामाजिक स्तर। (7) अशिक्षा, सहायक धंधों का अभाव, श्रमिक संगठन का अभाव और कृषि मशीनीकरण से रोजगार घटना।",
+        "en": "Per the First Agricultural Labour Enquiry Committee (1950–51), an agricultural labourer works on wages in farming for half or more days of the year. In Bihar, their share reached 48.0% in 2001 (1991: 37.1%). Their major problems are: (1) Low wages insufficient for subsistence. (2) Seasonal unemployment for ~4 months a year. (3) Long working hours of 10–14 hours daily. (4) Heavy indebtedness to moneylenders. (5) Low living standard and poor housing. (6) Bonded labour and low social status. (7) Illiteracy, lack of subsidiary jobs, absence of unions, and farm mechanisation reducing manual work."
+      },
+      "pts": [
+        {
+          "hi": "1950–51 परिभाषा व बिहार आँकड़े (37.1% → 48.0%)",
+          "en": "1950–51 definition & Bihar stats (37.1% → 48.0%)"
+        },
+        {
+          "hi": "कम मजदूरी, 4 माह मौसमी बेकारी व 10–14 घंटे काम",
+          "en": "Low wages, 4 months idle & 10–14 hrs work"
+        },
+        {
+          "hi": "ऋणग्रस्तता, आवास, बंधुआ मजदूरी व सामाजिक स्तर",
+          "en": "Indebtedness, housing, bonded labour & social status"
+        },
+        {
+          "hi": "अशिक्षा, संगठन का अभाव व मशीनीकरण",
+          "en": "Illiteracy, lack of unions & mechanisation"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "बिहार से कृषक मजदूरों के पलायन के कारणों एवं ऐतिहासिक-समकालीन उदाहरणों पर प्रकाश डालिए।",
+        "en": "Throw light on the causes and historical-contemporary examples of migration of agricultural labourers from Bihar."
+      },
+      "m": {
+        "hi": "बिहार में अत्यधिक जनसंख्या, भूमिहीनता (2001 में 48% कृषक मजदूर), कम मजदूरी, औद्योगीकरण के अभाव और कोसी जैसी नदियों की बाढ़ के कारण मजदूर बड़े पैमाने पर पलायन को विवश होते हैं। ऐतिहासिक उदाहरण: (1) प्रसिद्ध लोकगीतकार भिखारी ठाकुर ने 'लागल झुलनिया के धक्का, बलम गईलन कलकत्ता' गीत में पलायन की पीड़ा व्यक्त की। (2) भोजपुर (शाहाबाद) के स्व. मोहित राम गुलाम का परिवार मॉरीशस के बेलेरिभे गाँव में बसा, जहाँ उनके पुत्र सर शिवसागर राम गुलाम मॉरीशस के प्रथम प्रधानमंत्री व राष्ट्रपिता बने। समकालीन उदाहरण: 2007 में असम और 2008 में मुंबई में बिहारी मजदूरों पर अत्याचार हुए तथा कोसी बाढ़ से पलायन बढ़ा, जिस पर सीएम नीतीश कुमार ने सम्मानजनक रोजगार हेतु आवाज उठाई।",
+        "en": "Overpopulation, landlessness (48% agricultural labourers in 2001), low wages, weak industrialisation, and Kosi floods force large-scale migration from Bihar. Historical examples: (1) Folk poet Bhikhari Thakur captured migration pain in 'Lagal jhulaniya ke dhakka, balam gailan Kalkatta'. (2) Late Mohit Ramgoolam's family from Bhojpur (Shahabad) settled in Belle Rive, Mauritius, where his son Sir Seewoosagur Ramgoolam became Mauritius's first PM and Father of the Nation. Contemporary examples: atrocities on Bihari workers in Assam (2007) and Mumbai (2008) plus Kosi floods deepened the crisis, prompting CM Nitish Kumar's statement."
+      },
+      "pts": [
+        {
+          "hi": "पलायन के मुख्य कारण (भूमिहीनता, बाढ़, कम मजदूरी)",
+          "en": "Main causes (landlessness, floods, low wages)"
+        },
+        {
+          "hi": "भिखारी ठाकुर का लोकगीत",
+          "en": "Bhikhari Thakur's folk song"
+        },
+        {
+          "hi": "सर शिवसागर राम गुलाम (भोजपुर से मॉरीशस)",
+          "en": "Sir Seewoosagur Ramgoolam (Bhojpur to Mauritius)"
+        },
+        {
+          "hi": "2007 असम, 2008 मुंबई व कोसी बाढ़ का प्रसंग",
+          "en": "2007 Assam, 2008 Mumbai & Kosi flood context"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "कृषक मजदूरों की दशा सुधारने के लिए सरकार द्वारा किए गए प्रमुख प्रयासों एवं कानूनों का वर्णन करें।",
+        "en": "Describe the major government efforts and laws enacted to improve the condition of agricultural labourers."
+      },
+      "m": {
+        "hi": "स्वतंत्रता के बाद सरकार ने कृषक मजदूरों के उत्थान हेतु अनेक कानूनी व कल्याणकारी कदम उठाए हैं: (1) न्यूनतम मजदूरी अधिनियम (1948) — श्रमिकों को उचित पारिश्रमिक दिलाने हेतु। (2) जमींदारी उन्मूलन एवं जोत सीलिंग — सामंती शोषण समाप्त कर अतिरिक्त भूमि भूमिहीनों में बाँटने हेतु। (3) बंधुआ मजदूर प्रथा समाप्ति अधिनियम (1976) — कर्ज के बदले बेगार समाप्त करने हेतु (मुजफ्फरपुर में गिरफ्तारियाँ हुईं)। (4) मुफ्त आवासीय प्लॉट — भूमिहीन मजदूरों को घर बनाने हेतु जमीन। (5) कृषि सेवा समितियाँ — सस्ता ऋण व कृषि संसाधन देने हेतु। (6) बाल श्रमिक निरोधक अधिनियम — बच्चों को शोषण से बचाने हेतु। इसके अतिरिक्त आचार्य विनोबा भावे के भूदान आंदोलन ने भी भूमिहीनों को जमीन दिलाने में योगदान दिया।",
+        "en": "Post-independence, the government took major legal and welfare steps for agricultural labourers: (1) Minimum Wages Act (1948) — ensuring fair wages. (2) Zamindari abolition and land ceiling — ending feudal exploitation and redistributing surplus land. (3) Bonded Labour System (Abolition) Act (1976) — outlawing debt-bondage (arrests in Muzaffarpur). (4) Free residential plots for landless workers. (5) Agricultural Service Societies for cheap credit and inputs. (6) Child Labour Prohibition Act to protect children. Additionally, Acharya Vinoba Bhave's Bhoodan Movement helped secure land for the landless."
+      },
+      "pts": [
+        {
+          "hi": "न्यूनतम मजदूरी अधिनियम (1948) व जमींदारी उन्मूलन",
+          "en": "Minimum Wages Act (1948) & zamindari abolition"
+        },
+        {
+          "hi": "बंधुआ मजदूर समाप्ति अधिनियम (1976) व मुजफ्फरपुर कार्रवाई",
+          "en": "Bonded Labour Abolition Act (1976) & Muzaffarpur action"
+        },
+        {
+          "hi": "मुफ्त प्लॉट, जोत सीलिंग, कृषि सेवा समिति व बाल श्रम कानून",
+          "en": "Free plots, land ceiling, agri societies & child labour law"
+        },
+        {
+          "hi": "विनोबा भावे का भूदान आंदोलन",
+          "en": "Vinoba Bhave's Bhoodan Movement"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-LNG-004",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "कृषक मजदूरों का वर्गीकरण करते हुए उनकी समस्याओं के निदान के प्रमुख उपाय सुझाइए।",
+        "en": "Classify agricultural labourers and suggest the main remedies to solve their problems."
+      },
+      "m": {
+        "hi": "वर्गीकरण: सामान्यतः कृषक मजदूर तीन वर्गों के होते हैं — (1) खेत मजदूर (हलवाहे), (2) अर्ध-कुशल मजदूर (कुआँ खोदने वाले, गाड़ीवान), और (3) ग्रामीण कलाकार (बढ़ई, लोहार)। राष्ट्रीय श्रम आयोग ने इन्हें भूमिहीन श्रमिक और बहुत छोटे किसान दो वर्गों में बाँटा है। निदान के प्रमुख उपाय: (1) न्यूनतम मजदूरी कानून का कड़ाई से पालन। (2) भूमि सुधार व जोत सीलिंग से भूमिहीनों को जमीन। (3) सिंचाई व बहुफसलीय खेती से साल भर रोजगार। (4) खाली 4 महीनों हेतु कुटीर उद्योग, पशुपालन व डेयरी जैसे सहायक धंधे। (5) ग्रामीण व सहकारी बैंकों से सस्ता ऋण देकर महाजनों से मुक्ति। (6) शिक्षा, प्रशिक्षण, स्वास्थ्य, आवास और श्रमिक संगठनों का विकास।",
+        "en": "Classification: Generally, agricultural labourers fall into three classes — (1) Field labourers (ploughmen), (2) Semi-skilled (well-diggers, cart-drivers), and (3) Rural artisans (carpenters, blacksmiths). The National Labour Commission divides them into landless labourers and very small farmers. Key remedies: (1) Strict enforcement of minimum wages. (2) Land reforms and ceiling redistribution. (3) Irrigation and multi-cropping for year-round work. (4) Subsidiary occupations like cottage industries and dairying for the 4 idle months. (5) Cheap institutional credit to end moneylender debt. (6) Education, training, housing, and labour unions."
+      },
+      "pts": [
+        {
+          "hi": "3 सामान्य वर्ग व NLC के 2 वर्ग",
+          "en": "3 general classes & 2 NLC classes"
+        },
+        {
+          "hi": "न्यूनतम मजदूरी व भूमि सुधार",
+          "en": "Minimum wages & land reforms"
+        },
+        {
+          "hi": "सिंचाई, बहुफसलीय खेती व सहायक धंधे",
+          "en": "Irrigation, multi-cropping & subsidiary jobs"
+        },
+        {
+          "hi": "सस्ता ऋण, शिक्षा व संगठन निर्माण",
+          "en": "Cheap credit, education & union building"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-33-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "1991 और 2001 के आँकड़ों के आधार पर बिहार एवं भारत में कृषक मजदूरों की बढ़ती संख्या का विश्लेषण करें।",
+        "en": "Analyse the rising share of agricultural labourers in Bihar and India based on 1991 and 2001 data."
+      },
+      "m": {
+        "hi": "तालिका 6.1 के आँकड़ों से स्पष्ट है कि 1991 में भारत में कृषक मजदूर 26.1% थे जो 2001 में मात्र 0.4% बढ़कर 26.5% हुए। इसके विपरीत बिहार में 1991 में 37.1% कृषक मजदूर थे जो 2001 में 10.9 प्रतिशत अंक की भारी उछाल के साथ 48.0% हो गए। यह दर्शाता है कि बिहार में लगभग आधे कामगार कृषक मजदूर बन चुके हैं। इसके मुख्य कारण हैं — (1) जनसंख्या वृद्धि से जोतों का छोटा व टुकड़ों में बँटना जिससे छोटे किसान भूमिहीन हो गए; (2) 2000 में झारखंड अलग होने के बाद उद्योगों का अभाव; (3) बाढ़-सूखे से कृषि संकट और ऋणग्रस्तता; तथा (4) 53% अशिक्षा के कारण गैर-कृषि रोजगार न मिलना। अतः क्वेसने के कथन के अनुरूप बिहार की प्रगति के लिए इनकी दशा सुधारना अनिवार्य है।",
+        "en": "Table 6.1 shows that India's agricultural labourers rose marginally by 0.4 percentage points from 26.1% (1991) to 26.5% (2001). In stark contrast, Bihar's share jumped by 10.9 percentage points from 37.1% (1991) to 48.0% (2001), meaning nearly half of Bihar's workforce became agricultural labourers. Key drivers include: (1) Population growth fragmenting landholdings and pushing small farmers into landlessness; (2) Lack of industry after Jharkhand's 2000 separation; (3) Floods, drought, and indebtedness; and (4) High illiteracy limiting non-farm jobs. True to Quesnay's maxim, uplifting them is vital for Bihar's progress."
+      },
+      "pts": [
+        {
+          "hi": "1991–2001 आँकड़े: बिहार 37.1%→48.0%, भारत 26.1%→26.5%",
+          "en": "1991–2001 stats: Bihar 37.1%→48.0%, India 26.1%→26.5%"
+        },
+        {
+          "hi": "बिहार में 10.9% अंक की तीव्र वृद्धि का तुलनात्मक विश्लेषण",
+          "en": "Comparative analysis of 10.9-point surge in Bihar"
+        },
+        {
+          "hi": "जोत विखंडन, उद्योग अभाव, बाढ़-सूखा व अशिक्षा कारण",
+          "en": "Causes: land fragmentation, lack of industry, disasters, illiteracy"
+        },
+        {
+          "hi": "क्वेसने कथन के साथ निष्कर्ष",
+          "en": "Conclusion linking Quesnay's maxim"
+        }
+      ]
+    }
+  ]
+}

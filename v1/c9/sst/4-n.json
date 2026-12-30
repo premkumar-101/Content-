@@ -1,0 +1,832 @@
+{
+  "schema": 1,
+  "id": "9-SST-04",
+  "cls": "9",
+  "sub": "sst",
+  "part": "history",
+  "ch": "04",
+  "v": 1,
+  "lang": "both",
+  "icon": "🌍",
+  "title": {
+    "hi": "विश्व युद्धों का इतिहास",
+    "en": "History of World Wars"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "प्रथम विश्वयुद्ध (1914–1918) के कारण व गुटबंदी",
+        "en": "Causes & Alliances of World War I (1914–1918)"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "प्रथम विश्वयुद्ध का घटनाक्रम व अंत",
+        "en": "Course & End of World War I"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "वर्साय की संधि (1919), राष्ट्रसंघ व परिणाम",
+        "en": "Treaty of Versailles (1919), League of Nations & Results"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "द्वितीय विश्वयुद्ध (1939–1945) के कारण",
+        "en": "Causes of World War II (1939–1945)"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "द्वितीय विश्वयुद्ध का घटनाक्रम व परमाणु बम",
+        "en": "Course of World War II & Atomic Bombs"
+      }
+    },
+    {
+      "id": "t6",
+      "title": {
+        "hi": "द्वितीय विश्वयुद्ध के परिणाम व नई विश्व व्यवस्था",
+        "en": "Results of World War II & New World Order"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार (Quick Summary)",
+          "en": "Chapter Summary"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "बीसवीं शताब्दी में हुए दो महायुद्धों ने विश्व का राजनीतिक और आर्थिक नक्शा बदल दिया। ==प्रथम विश्वयुद्ध (1914–1918)== साम्राज्यवादी प्रतिस्पर्धा, उग्र राष्ट्रवाद, सैन्यवाद और बिस्मार्क द्वारा शुरू की गई गुटबंदी (त्रिगुट बनाम त्रिदेशीय संधि) का परिणाम था। ==28 जून 1914== को साराजेवो में आर्क ड्यूक फर्डिनेण्ड की हत्या इसका तात्कालिक कारण बनी। 1917 में रूस युद्ध से हटा और अमेरिका शामिल हुआ; ==11 नवम्बर 1918== को जर्मनी की हार से युद्ध समाप्त हुआ और ==28 जून 1919== को वर्साय की संधि थोपी गई।",
+          "en": "Two global wars in the twentieth century reshaped the world's political and economic map. ==World War I (1914–1918)== arose from imperialist rivalry, aggressive nationalism, militarism, and Bismarck's alliance system (Triple Alliance vs. Triple Entente). The assassination of Archduke Franz Ferdinand at Sarajevo on ==28 June 1914== was its immediate trigger. Russia exited and the USA entered in 1917; the war ended on ==11 November 1918==, followed by the harsh Treaty of Versailles on ==28 June 1919==."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "वर्साय संधि की कठोर शर्तों, राष्ट्रसंघ की असफलता, 1929–30 की आर्थिक मंदी, हिटलर (नाजीवाद) व मुसोलिनी (फासीवाद) के उदय तथा इंग्लैंड-फ्रांस की तुष्टिकरण नीति (म्यूनिख समझौता, 1938) ने ==द्वितीय विश्वयुद्ध (1939–1945)== को जन्म दिया। ==1 सितम्बर 1939== को जर्मनी के पोलैंड आक्रमण से युद्ध शुरू हुआ। स्टालिनग्राद की पराजय और दूसरे मोर्चे से ==7 मई 1945== को जर्मनी ने तथा हिरोशिमा (6 अगस्त) व नागासाकी (9 अगस्त 1945) पर परमाणु बम गिराए जाने के बाद ==2 सितम्बर 1945== को जापान ने आत्मसमर्पण किया। इसके बाद संयुक्त राष्ट्रसंघ (UNO) बना, उपनिवेशवाद का अंत हुआ और अमेरिका व सोवियत रूस महाशक्ति बने।",
+          "en": "The harsh Treaty of Versailles, failure of the League of Nations, the 1929–30 Great Depression, the rise of Hitler (Nazism) and Mussolini (Fascism), and Appeasement (Munich Pact, 1938) caused ==World War II (1939–1945)==. It began on ==1 September 1939== with Germany's invasion of Poland. Germany surrendered on ==7 May 1945== after Stalingrad and the Second Front, and Japan surrendered on ==2 September 1945== after atomic bombs struck Hiroshima (6 Aug) and Nagasaki (9 Aug 1945). The war led to the UN (UNO), decolonization, and the rise of the USA and USSR as superpowers."
+        }
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: दोनों युद्धों की आरंभ व समाप्ति तिथियाँ साफ याद रखें — प्रथम विश्वयुद्ध: 28 जुलाई 1914 से 11 नवम्बर 1918 (वर्साय संधि: 28 जून 1919); द्वितीय विश्वयुद्ध: 1 सितम्बर 1939 से 2 सितम्बर 1945 (हिरोशिमा: 6 अगस्त, नागासाकी: 9 अगस्त 1945)।",
+          "en": "Exam Tip: Keep start and end dates crystal clear — WWI: 28 July 1914 to 11 Nov 1918 (Treaty of Versailles: 28 June 1919); WWII: 1 Sept 1939 to 2 Sept 1945 (Hiroshima: 6 Aug, Nagasaki: 9 Aug 1945)."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. प्रथम एवं द्वितीय विश्वयुद्ध की प्रमुख समय-रेखा",
+          "en": "1. Major Timeline of World War I & II"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "वर्ष / तिथि",
+            "en": "Year / Date"
+          },
+          {
+            "hi": "प्रमुख ऐतिहासिक घटना",
+            "en": "Major Historical Event"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "1882 / 1907",
+              "en": "1882 / 1907"
+            },
+            {
+              "hi": "त्रिगुट (जर्मनी, आस्ट्रिया-हंगरी, इटली) और त्रिदेशीय संधि (फ्रांस, रूस, ब्रिटेन)",
+              "en": "Triple Alliance (Germany, Austria-Hungary, Italy) & Triple Entente (France, Russia, Britain)"
+            }
+          ],
+          [
+            {
+              "hi": "28 जून 1914",
+              "en": "28 June 1914"
+            },
+            {
+              "hi": "साराजेवो में आर्क ड्यूक फर्डिनेण्ड की हत्या — प्रथम विश्वयुद्ध का तात्कालिक कारण",
+              "en": "Assassination of Archduke Ferdinand at Sarajevo — immediate cause of WWI"
+            }
+          ],
+          [
+            {
+              "hi": "28 जुलाई 1914",
+              "en": "28 July 1914"
+            },
+            {
+              "hi": "आस्ट्रिया द्वारा सर्बिया पर युद्ध की घोषणा — प्रथम विश्वयुद्ध आरंभ",
+              "en": "Austria declared war on Serbia — WWI began"
+            }
+          ],
+          [
+            {
+              "hi": "6 अप्रैल 1917",
+              "en": "6 April 1917"
+            },
+            {
+              "hi": "लुसीतानिया जहाज डूबने के बाद अमेरिका प्रथम विश्वयुद्ध में शामिल; 1917 में रूस युद्ध से अलग",
+              "en": "USA entered WWI after Lusitania sinking; Russia exited WWI in 1917"
+            }
+          ],
+          [
+            {
+              "hi": "11 नवम्बर 1918",
+              "en": "11 Nov 1918"
+            },
+            {
+              "hi": "जर्मनी द्वारा युद्ध विराम संधि पर हस्ताक्षर — प्रथम विश्वयुद्ध समाप्त",
+              "en": "Germany signed the Armistice — WWI ended"
+            }
+          ],
+          [
+            {
+              "hi": "28 जून 1919",
+              "en": "28 June 1919"
+            },
+            {
+              "hi": "वर्साय की संधि — जर्मनी पर कठोर शर्तें व 6 अरब 10 करोड़ पाँड हर्जाना",
+              "en": "Treaty of Versailles — harsh terms & 6.1 billion pound reparations on Germany"
+            }
+          ],
+          [
+            {
+              "hi": "1929–1931",
+              "en": "1929–1931"
+            },
+            {
+              "hi": "विश्वव्यापी आर्थिक मंदी (1931 में चरम); 1931 में जापान का मंचूरिया पर कब्जा",
+              "en": "Great Depression (peaked 1931); Japan seized Manchuria in 1931"
+            }
+          ],
+          [
+            {
+              "hi": "1938 ई०",
+              "en": "1938 CE"
+            },
+            {
+              "hi": "म्यूनिख समझौता — तुष्टिकरण की नीति के तहत हिटलर को सुडेटनलैंड मिला",
+              "en": "Munich Agreement — Hitler granted Sudetenland under Appeasement"
+            }
+          ],
+          [
+            {
+              "hi": "1 सितम्बर 1939",
+              "en": "1 Sept 1939"
+            },
+            {
+              "hi": "जर्मनी का पोलैंड पर आक्रमण — द्वितीय विश्वयुद्ध का आरंभ",
+              "en": "Germany invaded Poland — World War II began"
+            }
+          ],
+          [
+            {
+              "hi": "22 जून 1941",
+              "en": "22 June 1941"
+            },
+            {
+              "hi": "जर्मनी का सोवियत रूस पर आक्रमण (स्टालिनग्राद में फरवरी 1943 में जर्मनी हारा)",
+              "en": "Germany invaded USSR (defeated at Stalingrad in Feb 1943)"
+            }
+          ],
+          [
+            {
+              "hi": "7 दिसम्बर 1941",
+              "en": "7 Dec 1941"
+            },
+            {
+              "hi": "जापान का पर्ल हार्बर पर हमला; 8 दिसम्बर को अमेरिका युद्ध में शामिल",
+              "en": "Japan attacked Pearl Harbor; USA declared war on 8 Dec 1941"
+            }
+          ],
+          [
+            {
+              "hi": "7 मई 1945",
+              "en": "7 May 1945"
+            },
+            {
+              "hi": "दूसरे मोर्चे (6 जून 1944) के बाद जर्मनी का आत्मसमर्पण",
+              "en": "Germany surrendered after the Second Front (6 June 1944)"
+            }
+          ],
+          [
+            {
+              "hi": "6 व 9 अगस्त 1945",
+              "en": "6 & 9 Aug 1945"
+            },
+            {
+              "hi": "अमेरिका ने हिरोशिमा (6 अगस्त) व नागासाकी (9 अगस्त) पर परमाणु बम गिराए",
+              "en": "USA dropped atomic bombs on Hiroshima (6 Aug) and Nagasaki (9 Aug)"
+            }
+          ],
+          [
+            {
+              "hi": "2 सितम्बर 1945",
+              "en": "2 Sept 1945"
+            },
+            {
+              "hi": "जापान का आत्मसमर्पण — द्वितीय विश्वयुद्ध समाप्त",
+              "en": "Japan surrendered — World War II ended"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. दोनों विश्वयुद्धों की तुलना (Comparison)",
+          "en": "2. Comparison of WWI & WWII"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "आधार",
+            "en": "Basis"
+          },
+          {
+            "hi": "प्रथम विश्वयुद्ध (1914–1918)",
+            "en": "World War I (1914–1918)"
+          },
+          {
+            "hi": "द्वितीय विश्वयुद्ध (1939–1945)",
+            "en": "World War II (1939–1945)"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "प्रमुख गुट",
+              "en": "Main Blocs"
+            },
+            {
+              "hi": "त्रिगुट/केंद्रीय शक्तियाँ बनाम मित्र राष्ट्र",
+              "en": "Triple Alliance / Central Powers vs. Allies"
+            },
+            {
+              "hi": "धुरी राष्ट्र (जर्मनी, इटली, जापान) बनाम मित्र राष्ट्र",
+              "en": "Axis Powers (Germany, Italy, Japan) vs. Allies"
+            }
+          ],
+          [
+            {
+              "hi": "तात्कालिक कारण",
+              "en": "Immediate Cause"
+            },
+            {
+              "hi": "साराजेवो में आर्क ड्यूक फर्डिनेण्ड की हत्या (28 जून 1914)",
+              "en": "Assassination of Archduke Ferdinand (28 June 1914)"
+            },
+            {
+              "hi": "जर्मनी का पोलैंड पर आक्रमण (1 सितम्बर 1939)",
+              "en": "Germany's invasion of Poland (1 Sept 1939)"
+            }
+          ],
+          [
+            {
+              "hi": "जनहानि",
+              "en": "Casualties"
+            },
+            {
+              "hi": "~90 लाख मृत, ~45 करोड़ प्रभावित",
+              "en": "~9 million dead, ~450 million affected"
+            },
+            {
+              "hi": "5 करोड़ से अधिक मृत (2.2 करोड़ सैनिक, 2.8 करोड़+ नागरिक)",
+              "en": "Over 50 million dead (22M soldiers, 28M+ civilians)"
+            }
+          ],
+          [
+            {
+              "hi": "अंतर्राष्ट्रीय संस्था",
+              "en": "Global Body"
+            },
+            {
+              "hi": "राष्ट्रसंघ (League of Nations)",
+              "en": "League of Nations"
+            },
+            {
+              "hi": "संयुक्त राष्ट्रसंघ (UNO)",
+              "en": "United Nations Organization (UNO)"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. प्रथम विश्वयुद्ध (1914–1918) के कारण और घटनाक्रम",
+          "en": "1. Causes & Course of World War I (1914–1918)"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**साम्राज्यवादी प्रतिस्पर्धा व सैन्यवाद**: जर्मनी ने तुर्की से बर्लिन-बगदाद रेलवे लाइन चाही जिसका फ्रांस-रूस ने विरोध किया। यूरोपीय देश राष्ट्रीय आय का ~85% सेना पर खर्च कर रहे थे। 1912 में जर्मनी ने सबसे बड़ा जहाज =='इम्परेटर'== बनाया।",
+            "en": "**Imperialist Rivalry & Militarism**: Germany sought the Berlin–Baghdad railway from Turkey, opposed by France and Russia. European powers spent ~85% of national income on arms; in 1912 Germany built the giant ship =='Imperator'==."
+          },
+          {
+            "hi": "**उग्र राष्ट्रवाद व गुटबंदी**: सर्वस्लाव व सर्वजर्मन आंदोलनों ने तनाव बढ़ाया। जर्मन चांसलर ==बिस्मार्क== गुटबंदी का जन्मदाता था — 1882 में **त्रिगुट** (जर्मनी, आस्ट्रिया-हंगरी, इटली) और इसके विरोध में 1907 में **त्रिदेशीय संधि** (फ्रांस, रूस, ब्रिटेन) बनी। अल्सास-लारेन व मोरक्को विवाद ने खाई और बढ़ाई।",
+            "en": "**Aggressive Nationalism & Alliances**: Pan-Slav and Pan-German movements heightened tension. German Chancellor ==Bismarck== pioneered alliances — **Triple Alliance (1882)** (Germany, Austria-Hungary, Italy) countered by **Triple Entente (1907)** (France, Russia, Britain). Alsace-Lorraine and Morocco worsened hostility."
+          },
+          {
+            "hi": "**युद्ध की शुरुआत और अंत**: ==28 जून 1914== को साराजेवो में आर्क ड्यूक फर्डिनेण्ड की हत्या हुई और 28 जुलाई 1914 को आस्ट्रिया ने सर्बिया पर युद्ध घोषित किया। 1917 में बोल्शेविक नेता लेनिन के नेतृत्व में रूस युद्ध से अलग हुआ (मार्च 1918 शांति संधि)। जर्मनी की यू-नौका पनडुब्बी द्वारा 'लुसीतानिया' डुबोए जाने पर 6 अप्रैल 1917 को अमेरिका युद्ध में कूदा। कैसर विलियम द्वितीय हॉलैंड भाग गया और ==11 नवम्बर 1918== को युद्ध समाप्त हुआ।",
+            "en": "**Outbreak & End of WWI**: Archduke Ferdinand was assassinated at Sarajevo on ==28 June 1914==; Austria declared war on Serbia on 28 July 1914. Russia exited in 1917 under Lenin (March 1918 peace treaty). After German U-boats sank the 'Lusitania', the USA joined on 6 April 1917. Kaiser Wilhelm II fled to Holland and Germany signed the Armistice on ==11 November 1918==."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. वर्साय की संधि (28 जून 1919), राष्ट्रसंघ और परिणाम",
+          "en": "2. Treaty of Versailles (28 June 1919), League of Nations & Results"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**वर्साय की संधि**: पेरिस शांति सम्मेलन (27 देश) में तीन नेताओं — वुडरो विल्सन (अमेरिका), लायड जार्ज (ब्रिटेन), जार्ज क्लीमेंशू (फ्रांस) — की निर्णायक भूमिका रही। 28 जून 1919 को जर्मनी पर कठोर शर्तें थोपी गईं: अल्सास-लारेन फ्रांस को, सार की कोयला खदानें 15 वर्ष के लिए फ्रांस को, सेना 1 लाख तक सीमित, वायुसेना-पनडुब्बी प्रतिबंधित, उपनिवेश छीने गए और ==6 अरब 10 करोड़ पाँड== का हर्जाना।",
+            "en": "**Treaty of Versailles**: At the Paris Peace Conference (27 nations), Woodrow Wilson (USA), Lloyd George (Britain), and Georges Clemenceau (France) dominated. On 28 June 1919, Germany lost Alsace-Lorraine, Saar coal mines for 15 years, colonies, air force/submarines, had its army capped at 100,000, and owed ==6.1 billion pounds== in reparations."
+          },
+          {
+            "hi": "**मैंडेट व्यवस्था व राष्ट्रसंघ**: आस्ट्रिया-हंगरी व तुर्की साम्राज्य विभाजित हुए। मैंडेट (शासनादेश) व्यवस्था के तहत ब्रिटेन को फिलिस्तीन-इराक व फ्रांस को सीरिया मिला। वुडरो विल्सन के 14 सूत्री सिद्धांत पर **राष्ट्रसंघ (League of Nations)** बना।",
+            "en": "**Mandate System & League of Nations**: Austria-Hungary and Ottoman Turkey were dismantled. Under the Mandate system, Britain got Palestine and Iraq while France got Syria. The **League of Nations** was formed from Woodrow Wilson's 14 Points."
+          },
+          {
+            "hi": "**राजनीतिक परिणाम**: यूरोप का मानचित्र बदल गया। रोमानोव (रूस), होहेनजोलर्न (जर्मनी), हेब्सबर्ग (आस्ट्रिया-हंगरी) और उस्मानिया (तुर्की) राजवंश समाप्त हुए; अमेरिका व सोवियत रूस शक्ति बनकर उभरे।",
+            "en": "**Political Results**: Europe's map was redrawn. The Romanov (Russia), Hohenzollern (Germany), Habsburg (Austria-Hungary), and Ottoman (Turkey) dynasties fell; the USA and USSR rose."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. द्वितीय विश्वयुद्ध (1939–1945): कारण, घटनाक्रम व परिणाम",
+          "en": "3. World War II (1939–1945): Causes, Course & Results"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**प्रमुख कारण**: वर्साय संधि की अपमानजनक शर्तें, राष्ट्रसंघ की असफलता, 1929–30 की विश्वव्यापी आर्थिक मंदी, जर्मनी में ==हिटलर (नाजीवाद)== व इटली में ==मुसोलिनी (फासीवाद)== का उदय, जापान द्वारा 1931 में मंचूरिया पर कब्जा, गुटबंदी (धुरी राष्ट्र: जर्मनी-इटली-जापान), हथियारबंदी और इंग्लैंड-फ्रांस की **तुष्टिकरण नीति** (1938 म्यूनिख समझौता)।",
+            "en": "**Major Causes**: Humiliating Versailles terms, failure of the League of Nations, the 1929–30 Great Depression, rise of ==Hitler (Nazism)== and ==Mussolini (Fascism)==, Japan's seizure of Manchuria (1931), Axis bloc formation, rearmament, and British-French **Appeasement** (1938 Munich Pact)."
+          },
+          {
+            "hi": "**युद्ध का घटनाक्रम**: ==1 सितम्बर 1939== को डेन्जिंग व पोलिश गलियारे के मुद्दे पर जर्मनी ने पोलैंड पर आक्रमण किया (3 सितम्बर को ब्रिटेन-फ्रांस युद्ध में आए)। 22 जून 1940 को फ्रांस हारा; 22 जून 1941 को जर्मनी ने रूस पर हमला किया पर स्टालिनग्राद (फरवरी 1943) में रूस ने जर्मनी को परास्त किया। ==7 दिसम्बर 1941== को जापान ने पर्ल हार्बर पर हमला किया तो 8 दिसम्बर को अमेरिका युद्ध में कूदा। दूसरे मोर्चे (6 जून 1944) के बाद 7 मई 1945 को जर्मनी हारा। ==6 अगस्त 1945== को हिरोशिमा व ==9 अगस्त 1945== को नागासाकी पर परमाणु बम गिरने के बाद 2 सितम्बर 1945 को जापान ने आत्मसमर्पण किया।",
+            "en": "**Course of War**: On ==1 September 1939==, Germany invaded Poland over Danzig and the Polish Corridor (Britain & France declared war on 3 Sept). France fell on 22 June 1940; Germany invaded USSR on 22 June 1941 but suffered a turning-point defeat at Stalingrad (Feb 1943). Japan bombed Pearl Harbor on ==7 December 1941==, bringing the USA into war on 8 Dec. After the Second Front (6 June 1944), Germany surrendered on 7 May 1945. Following atomic bombs on Hiroshima (==6 August 1945==) and Nagasaki (==9 August 1945==), Japan surrendered on 2 September 1945."
+          },
+          {
+            "hi": "**द्वितीय विश्वयुद्ध के परिणाम**: 5 करोड़ से अधिक मौतें (60 लाख यहूदी, 2 करोड़ रूसी), 13 खरब 84 अरब 90 करोड़ डॉलर की लागत; यूरोपीय श्रेष्ठता व उपनिवेशवाद का अंत (भारत, श्रीलंका, बर्मा, मिस्र आदि स्वतंत्र); इंग्लैंड कमजोर पड़ा और अमेरिका (पूँजीवादी खेमा) व सोवियत रूस (साम्यवादी खेमा) महाशक्ति बने; **संयुक्त राष्ट्रसंघ (UNO)** तथा तीसरे **गुटनिरपेक्ष** खेमे का उदय हुआ।",
+            "en": "**Results of WWII**: Over 50 million deaths (6M Jews, 20M Soviets), ~$1.385 trillion cost; end of European supremacy and colonialism (independence of India, Sri Lanka, Burma, Egypt, etc.); Britain declined while USA (Capitalist bloc) and USSR (Communist bloc) became superpowers; birth of the **UN (UNO)** and the **Non-Aligned** movement."
+          }
+        ]
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: !!त्रिगुट (Triple Alliance, 1882)!! में जर्मनी, आस्ट्रिया-हंगरी और इटली थे, जबकि !!त्रिदेशीय संधि (Triple Entente, 1907)!! में फ्रांस, रूस और ब्रिटेन थे। इसी तरह पहला परमाणु बम हिरोशिमा (6 अगस्त) और दूसरा नागासाकी (9 अगस्त 1945) पर गिराया गया था — क्रम न बदलें।",
+          "en": "Common Mistake: Do not mix up !!Triple Alliance (1882)!! (Germany, Austria-Hungary, Italy) with !!Triple Entente (1907)!! (France, Russia, Britain). Also keep the atomic bomb order exact: Hiroshima first (6 Aug 1945), Nagasaki second (9 Aug 1945)."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "प्रमुख शब्द / संधि",
+            "en": "Key Term / Treaty"
+          },
+          {
+            "hi": "अर्थ एवं महत्व",
+            "en": "Meaning & Significance"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "त्रिगुट (Triple Alliance, 1882)",
+              "en": "Triple Alliance (1882)"
+            },
+            {
+              "hi": "बिस्मार्क द्वारा निर्मित जर्मनी, आस्ट्रिया-हंगरी और इटली का सैन्य गुट।",
+              "en": "Military alliance of Germany, Austria-Hungary, and Italy formed by Bismarck."
+            }
+          ],
+          [
+            {
+              "hi": "त्रिदेशीय संधि (Triple Entente, 1907)",
+              "en": "Triple Entente (1907)"
+            },
+            {
+              "hi": "त्रिगुट के विरोध में फ्रांस, रूस और ब्रिटेन का गठजोड़।",
+              "en": "Counter-alliance of France, Russia, and Britain against the Triple Alliance."
+            }
+          ],
+          [
+            {
+              "hi": "सर्वस्लाव आन्दोलन",
+              "en": "Pan-Slav Movement"
+            },
+            {
+              "hi": "यूरोप के सभी स्लाव जाति के लोगों को एक राष्ट्र मानने वाला उग्र राष्ट्रवादी आंदोलन।",
+              "en": "Nationalist movement aiming to unite all Slavic peoples of Europe into one nation."
+            }
+          ],
+          [
+            {
+              "hi": "लुसीतानिया (Lusitania)",
+              "en": "Lusitania"
+            },
+            {
+              "hi": "ब्रिटिश जहाज जिसे जर्मनी की यू-नौका पनडुब्बी ने डुबोया, जिससे अमेरिका 1917 में युद्ध में उतरा।",
+              "en": "British ship sunk by a German U-boat, prompting the USA to enter WWI in 1917."
+            }
+          ],
+          [
+            {
+              "hi": "चौदह सूत्र (14 Points)",
+              "en": "Fourteen Points"
+            },
+            {
+              "hi": "जनवरी 1918 में अमेरिकी राष्ट्रपति वुडरो विल्सन द्वारा प्रस्तुत शांति कार्यक्रम।",
+              "en": "Peace program presented by US President Woodrow Wilson in January 1918."
+            }
+          ],
+          [
+            {
+              "hi": "वर्साय की संधि (28 जून 1919)",
+              "en": "Treaty of Versailles (28 June 1919)"
+            },
+            {
+              "hi": "प्रथम विश्वयुद्ध के बाद पराजित जर्मनी पर थोपी गई कठोर शांति संधि।",
+              "en": "Harsh peace treaty imposed on defeated Germany after World War I."
+            }
+          ],
+          [
+            {
+              "hi": "शासनादेश (मैंडेट) व्यवस्था",
+              "en": "Mandate System"
+            },
+            {
+              "hi": "प्रथम विश्वयुद्ध के बाद तुर्की व जर्मनी के क्षेत्रों का ब्रिटेन-फ्रांस को प्रशासन हेतु हस्तांतरण।",
+              "en": "Post-WWI system transferring former Ottoman/German territories to Britain and France."
+            }
+          ],
+          [
+            {
+              "hi": "राष्ट्रसंघ (League of Nations)",
+              "en": "League of Nations"
+            },
+            {
+              "hi": "प्रथम विश्वयुद्ध के बाद विश्व शांति के लिए स्थापित अंतर्राष्ट्रीय संस्था।",
+              "en": "International organization created after WWI to maintain world peace."
+            }
+          ],
+          [
+            {
+              "hi": "तुष्टिकरण की नीति",
+              "en": "Policy of Appeasement"
+            },
+            {
+              "hi": "इंग्लैंड-फ्रांस द्वारा हिटलर की आक्रामक माँगों को स्वीकार करने की नीति (म्यूनिख समझौता, 1938)।",
+              "en": "British-French policy of conceding to Hitler's demands (climaxing in the 1938 Munich Pact)."
+            }
+          ],
+          [
+            {
+              "hi": "धुरी राष्ट्र (Axis Powers)",
+              "en": "Axis Powers"
+            },
+            {
+              "hi": "द्वितीय विश्वयुद्ध में जर्मनी, इटली और जापान का सैन्य गुट।",
+              "en": "The military alliance of Germany, Italy, and Japan in World War II."
+            }
+          ],
+          [
+            {
+              "hi": "पर्ल हार्बर (7 दिसम्बर 1941)",
+              "en": "Pearl Harbor (7 Dec 1941)"
+            },
+            {
+              "hi": "हवाई द्वीप का अमेरिकी नौसैनिक अड्डा जिस पर जापान के हमले से अमेरिका WWII में शामिल हुआ।",
+              "en": "US naval base in Hawaii bombed by Japan, bringing the USA into WWII."
+            }
+          ],
+          [
+            {
+              "hi": "गुटनिरपेक्ष खेमा",
+              "en": "Non-Aligned Bloc"
+            },
+            {
+              "hi": "द्वितीय विश्वयुद्ध के बाद पूँजीवादी व साम्यवादी गुटों से अलग नवोदित स्वतंत्र राष्ट्रों का संघ।",
+              "en": "Post-WWII grouping of newly independent nations unaffiliated with US or Soviet blocs."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-04-FC-001",
+      "f": {
+        "hi": "प्रथम विश्वयुद्ध कब से कब तक चला?",
+        "en": "When did World War I take place?"
+      },
+      "b": {
+        "hi": "1914 ई० से 1918 ई० (28 जुलाई 1914 – 11 नवम्बर 1918)",
+        "en": "1914 CE to 1918 CE (28 July 1914 – 11 Nov 1918)"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-002",
+      "f": {
+        "hi": "यूरोप में गुटबंदी का जन्मदाता किसे माना जाता है?",
+        "en": "Who is considered the architect of European alliances?"
+      },
+      "b": {
+        "hi": "जर्मनी के चांसलर बिस्मार्क (Bismarck)",
+        "en": "German Chancellor Bismarck"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-003",
+      "f": {
+        "hi": "1882 के त्रिगुट (Triple Alliance) में कौन-से देश शामिल थे?",
+        "en": "Which countries were in the Triple Alliance (1882)?"
+      },
+      "b": {
+        "hi": "जर्मनी, आस्ट्रिया-हंगरी और इटली",
+        "en": "Germany, Austria-Hungary, and Italy"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-004",
+      "f": {
+        "hi": "1907 की त्रिदेशीय संधि (Triple Entente) में कौन-से देश थे?",
+        "en": "Which countries formed the Triple Entente (1907)?"
+      },
+      "b": {
+        "hi": "फ्रांस, रूस और ब्रिटेन",
+        "en": "France, Russia, and Britain"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-005",
+      "f": {
+        "hi": "1912 में जर्मनी द्वारा बनाया गया सबसे बड़ा जहाज कौन-सा था?",
+        "en": "Which was the largest ship built by Germany in 1912?"
+      },
+      "b": {
+        "hi": "इम्परेटर (Imperator)",
+        "en": "Imperator"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-006",
+      "f": {
+        "hi": "प्रथम विश्वयुद्ध का तात्कालिक कारण क्या था?",
+        "en": "What was the immediate cause of World War I?"
+      },
+      "b": {
+        "hi": "28 जून 1914 को साराजेवो में आर्क ड्यूक फर्डिनेण्ड की हत्या",
+        "en": "Assassination of Archduke Franz Ferdinand at Sarajevo on 28 June 1914"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-007",
+      "f": {
+        "hi": "1917 में कौन-सा देश प्रथम विश्वयुद्ध से अलग हो गया?",
+        "en": "Which country withdrew from World War I in 1917?"
+      },
+      "b": {
+        "hi": "रूस (बोल्शेविक नेता लेनिन के नेतृत्व में; मार्च 1918 शांति संधि)",
+        "en": "Russia (under Bolshevik leader Lenin; March 1918 peace treaty)"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-008",
+      "f": {
+        "hi": "अमेरिका प्रथम विश्वयुद्ध में कब और क्यों शामिल हुआ?",
+        "en": "When and why did the USA enter World War I?"
+      },
+      "b": {
+        "hi": "6 अप्रैल 1917 — जर्मनी की यू-नौका द्वारा 'लुसीतानिया' जहाज डुबोने पर",
+        "en": "6 April 1917 — after a German U-boat sank the ship 'Lusitania'"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-009",
+      "f": {
+        "hi": "शांति के 'चौदह सूत्र' (14 Points) किसने प्रस्तुत किए?",
+        "en": "Who presented the 'Fourteen Points' for peace?"
+      },
+      "b": {
+        "hi": "अमेरिकी राष्ट्रपति वुडरो विल्सन (जनवरी 1918)",
+        "en": "US President Woodrow Wilson (January 1918)"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-010",
+      "f": {
+        "hi": "वर्साय की संधि कब और किसके साथ हुई?",
+        "en": "When and with whom was the Treaty of Versailles signed?"
+      },
+      "b": {
+        "hi": "28 जून 1919 को पराजित जर्मनी के साथ",
+        "en": "28 June 1919 with defeated Germany"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-011",
+      "f": {
+        "hi": "वर्साय संधि में जर्मनी पर कितना युद्ध हर्जाना व सेना सीमा रखी गई?",
+        "en": "What reparations and army limit did Versailles impose on Germany?"
+      },
+      "b": {
+        "hi": "6 अरब 10 करोड़ पाँड हर्जाना और 1 लाख सैनिकों की सीमा",
+        "en": "6.1 billion pounds reparations and a 100,000-soldier army cap"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-012",
+      "f": {
+        "hi": "प्रथम विश्वयुद्ध के बाद कौन-से प्रमुख राजवंश समाप्त हो गए?",
+        "en": "Which major ruling dynasties ended after World War I?"
+      },
+      "b": {
+        "hi": "रोमानोव (रूस), होहेनजोलर्न (जर्मनी), हेब्सबर्ग (आस्ट्रिया-हंगरी) व उस्मानिया (तुर्की)",
+        "en": "Romanov (Russia), Hohenzollern (Germany), Habsburg (Austria-Hungary) & Ottoman (Turkey)"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-013",
+      "f": {
+        "hi": "विश्वव्यापी आर्थिक मंदी कब आई और कब चरम पर पहुँची?",
+        "en": "When did the Great Depression occur and peak?"
+      },
+      "b": {
+        "hi": "1929–30 में आई और 1931 में चरम सीमा पर पहुँची",
+        "en": "Occurred in 1929–30 and peaked in 1931"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-014",
+      "f": {
+        "hi": "नाजीवाद और फासीवाद के प्रमुख नेता कौन थे?",
+        "en": "Who were the leaders of Nazism and Fascism?"
+      },
+      "b": {
+        "hi": "हिटलर (जर्मनी — नाजीवाद) और मुसोलिनी (इटली — फासीवाद)",
+        "en": "Hitler (Germany — Nazism) and Mussolini (Italy — Fascism)"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-015",
+      "f": {
+        "hi": "जापान ने चीन के मंचूरिया क्षेत्र पर कब कब्जा किया?",
+        "en": "When did Japan occupy China's Manchuria region?"
+      },
+      "b": {
+        "hi": "1931 ई०",
+        "en": "1931 CE"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-016",
+      "f": {
+        "hi": "तुष्टिकरण की नीति का अंतिम कदम कौन-सा समझौता था?",
+        "en": "Which pact was the final step of the Policy of Appeasement?"
+      },
+      "b": {
+        "hi": "1938 का म्यूनिख समझौता (हिटलर को सुडेटनलैंड दिया गया)",
+        "en": "1938 Munich Agreement (Hitler was granted Sudetenland)"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-017",
+      "f": {
+        "hi": "द्वितीय विश्वयुद्ध कब और कैसे आरंभ हुआ?",
+        "en": "When and how did World War II begin?"
+      },
+      "b": {
+        "hi": "1 सितम्बर 1939 को जर्मनी द्वारा पोलैंड पर आक्रमण से",
+        "en": "1 September 1939 when Germany invaded Poland"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-018",
+      "f": {
+        "hi": "द्वितीय विश्वयुद्ध के 'धुरी राष्ट्र' (Axis Powers) कौन थे?",
+        "en": "Who were the Axis Powers in World War II?"
+      },
+      "b": {
+        "hi": "जर्मनी, इटली और जापान",
+        "en": "Germany, Italy, and Japan"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-019",
+      "f": {
+        "hi": "जर्मनी ने सोवियत रूस पर कब आक्रमण किया और किस युद्ध में हारा?",
+        "en": "When did Germany invade USSR and in which key battle did it lose?"
+      },
+      "b": {
+        "hi": "22 जून 1941 को आक्रमण; फरवरी 1943 में स्टालिनग्राद में पराजय",
+        "en": "Invaded on 22 June 1941; defeated at Stalingrad in Feb 1943"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-020",
+      "f": {
+        "hi": "जापान ने पर्ल हार्बर पर कब हमला किया?",
+        "en": "When did Japan attack Pearl Harbor?"
+      },
+      "b": {
+        "hi": "7 दिसम्बर 1941 (8 दिसम्बर को अमेरिका युद्ध में शामिल हुआ)",
+        "en": "7 December 1941 (USA declared war on 8 December)"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-021",
+      "f": {
+        "hi": "द्वितीय विश्वयुद्ध में जर्मनी ने कब आत्मसमर्पण किया?",
+        "en": "When did Germany surrender in World War II?"
+      },
+      "b": {
+        "hi": "7 मई 1945 ई०",
+        "en": "7 May 1945 CE"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-022",
+      "f": {
+        "hi": "पहला और दूसरा परमाणु बम कब और कहाँ गिराया गया?",
+        "en": "When and where were the first and second atomic bombs dropped?"
+      },
+      "b": {
+        "hi": "पहला: हिरोशिमा (6 अगस्त 1945); दूसरा: नागासाकी (9 अगस्त 1945)",
+        "en": "First: Hiroshima (6 Aug 1945); Second: Nagasaki (9 Aug 1945)"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-023",
+      "f": {
+        "hi": "जापान के आत्मसमर्पण के साथ द्वितीय विश्वयुद्ध कब समाप्त हुआ?",
+        "en": "When did World War II end with Japan's surrender?"
+      },
+      "b": {
+        "hi": "2 सितम्बर 1945 ई०",
+        "en": "2 September 1945 CE"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-024",
+      "f": {
+        "hi": "द्वितीय विश्वयुद्ध में कुल कितनी जनहानि और अनुमानित लागत थी?",
+        "en": "What were the approximate deaths and financial cost of World War II?"
+      },
+      "b": {
+        "hi": "5 करोड़ से अधिक मौतें; लागत ~13 खरब 84 अरब 90 करोड़ डॉलर",
+        "en": "Over 50 million deaths; cost ~$1.3849 trillion"
+      }
+    },
+    {
+      "id": "B9-SST-04-FC-025",
+      "f": {
+        "hi": "द्वितीय विश्वयुद्ध के बाद विश्व शांति के लिए किस संस्था की स्थापना हुई?",
+        "en": "Which organization was founded after WWII for world peace?"
+      },
+      "b": {
+        "hi": "संयुक्त राष्ट्रसंघ (UNO)",
+        "en": "United Nations Organization (UNO)"
+      }
+    }
+  ]
+}

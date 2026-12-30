@@ -1,0 +1,2008 @@
+{
+  "schema": 1,
+  "id": "9-SST-28",
+  "cls": "9",
+  "sub": "sst",
+  "part": "economics",
+  "ch": "28",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-28-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: उत्पादन के प्रमुख साधन कितने हैं?",
+        "en": "Exercise: How many main factors of production are there?"
+      },
+      "o": [
+        {
+          "hi": "तीन",
+          "en": "Three"
+        },
+        {
+          "hi": "चार",
+          "en": "Four"
+        },
+        {
+          "hi": "पाँच",
+          "en": "Five"
+        },
+        {
+          "hi": "दो",
+          "en": "Two"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "बिहार बोर्ड पाठ्यपुस्तक के अनुसार उत्पादन के पाँच साधन हैं—भूमि, श्रम, पूंजी, संगठन व साहस।",
+        "en": "Per the Bihar Board textbook, there are five factors: Land, Labour, Capital, Organisation, Enterprise."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: उत्पादन का अर्थ है—",
+        "en": "Exercise: The meaning of production is—"
+      },
+      "o": [
+        {
+          "hi": "नई वस्तु का सृजन",
+          "en": "Creation of new matter"
+        },
+        {
+          "hi": "उपयोगिता का सृजन",
+          "en": "Creation of utility"
+        },
+        {
+          "hi": "उपयोगिता का नाश",
+          "en": "Destruction of utility"
+        },
+        {
+          "hi": "लाभदायक होना",
+          "en": "Being profitable"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अर्थशास्त्र में उत्पादन का अर्थ वस्तुओं व सेवाओं में उपयोगिता का सृजन करना है।",
+        "en": "In economics, production means creating utility."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: उत्पादन का निष्क्रिय साधन है—",
+        "en": "Exercise: The passive factor of production is—"
+      },
+      "o": [
+        {
+          "hi": "श्रम",
+          "en": "Labour"
+        },
+        {
+          "hi": "संगठन",
+          "en": "Organisation"
+        },
+        {
+          "hi": "साहसी",
+          "en": "Entrepreneur"
+        },
+        {
+          "hi": "भूमि",
+          "en": "Land"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "भूमि उत्पादन का निष्क्रिय साधन है, जबकि श्रम और संगठन सक्रिय साधन हैं।",
+        "en": "Land is a passive factor, whereas labour and organisation are active factors."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: निम्नलिखित में से भूमि की विशेषता कौन-सी है?",
+        "en": "Exercise: Which of the following is a feature of land?"
+      },
+      "o": [
+        {
+          "hi": "वह नाशवान है",
+          "en": "It is perishable"
+        },
+        {
+          "hi": "वह मनुष्य निर्मित है",
+          "en": "It is man-made"
+        },
+        {
+          "hi": "उसमें गतिशीलता का अभाव है",
+          "en": "It lacks mobility"
+        },
+        {
+          "hi": "उसमें समान उर्वरता है",
+          "en": "It has uniform fertility"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भूमि स्थिर होती है और उसे एक स्थान से दूसरे स्थान नहीं ले जाया जा सकता (गतिशीलता का अभाव)।",
+        "en": "Land is fixed and immobile (lacks geographical mobility)."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: अर्थशास्त्र में भूमि का तात्पर्य है—",
+        "en": "Exercise: In economics, land refers to—"
+      },
+      "o": [
+        {
+          "hi": "प्रकृति प्रदत्त सभी निःशुल्क वस्तुएँ",
+          "en": "All free gifts of nature"
+        },
+        {
+          "hi": "जमीन की ऊपरी सतह",
+          "en": "Only upper surface of earth"
+        },
+        {
+          "hi": "जमीन की निचली सतह",
+          "en": "Lower surface of earth"
+        },
+        {
+          "hi": "केवल खनिज सम्पत्ति",
+          "en": "Only mineral wealth"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भूमि में जमीन के अतिरिक्त जल, वायु, प्रकाश, पहाड़, जंगल, खनिज आदि सभी निःशुल्क प्राकृतिक उपहार शामिल हैं।",
+        "en": "Land includes all free gifts of nature like soil, water, air, sunlight, forests, and minerals."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: निम्नलिखित में से कौन उत्पादक है?",
+        "en": "Exercise: Who among the following is a producer?"
+      },
+      "o": [
+        {
+          "hi": "बढ़ई",
+          "en": "Carpenter"
+        },
+        {
+          "hi": "भिखारी",
+          "en": "Beggar"
+        },
+        {
+          "hi": "ठग",
+          "en": "Cheat"
+        },
+        {
+          "hi": "शराबी",
+          "en": "Drunkard"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "बढ़ई लकड़ी से फर्नीचर बनाकर उपयोगिता का सृजन करता है, अतः वह उत्पादक है।",
+        "en": "A carpenter creates utility by turning wood into furniture, so he is a producer."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: उत्पादन का साधन है—",
+        "en": "Exercise: Which of the following is a factor of production?"
+      },
+      "o": [
+        {
+          "hi": "वितरण",
+          "en": "Distribution"
+        },
+        {
+          "hi": "श्रम",
+          "en": "Labour"
+        },
+        {
+          "hi": "विनिमय",
+          "en": "Exchange"
+        },
+        {
+          "hi": "उपभोग",
+          "en": "Consumption"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "श्रम उत्पादन का दूसरा और सक्रिय साधन है।",
+        "en": "Labour is an active factor of production."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अभ्यास: निम्नलिखित में कौन उत्पादन का साधन नहीं है?",
+        "en": "Exercise: Which of the following is NOT a factor of production?"
+      },
+      "o": [
+        {
+          "hi": "संगठन",
+          "en": "Organisation"
+        },
+        {
+          "hi": "उद्यम",
+          "en": "Enterprise"
+        },
+        {
+          "hi": "पूंजी",
+          "en": "Capital"
+        },
+        {
+          "hi": "उपभोग",
+          "en": "Consumption"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "उपभोग उत्पादन का साधन नहीं है।",
+        "en": "Consumption is not a factor of production."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाठ्यपुस्तक में वर्णित बिहार के आदर्श गाँव का नाम क्या है?",
+        "en": "What is the name of the Bihar village described in Chapter 1?"
+      },
+      "o": [
+        {
+          "hi": "पालमपुर",
+          "en": "Palampur"
+        },
+        {
+          "hi": "फतेहपुर",
+          "en": "Fatehpur"
+        },
+        {
+          "hi": "गोबिन्दपुर",
+          "en": "Gobindpur"
+        },
+        {
+          "hi": "माधोपुर",
+          "en": "Madhopur"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अध्याय में पटना से 9 किमी दूर स्थित 'फतेहपुर' गाँव की कहानी दी गई है।",
+        "en": "The chapter describes 'Fatehpur' village located 9 km from Patna."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फतेहपुर गाँव के पूर्व में कौन-सी नदी बहती है?",
+        "en": "Which river flows to the east of Fatehpur village?"
+      },
+      "o": [
+        {
+          "hi": "गंगा",
+          "en": "Ganga"
+        },
+        {
+          "hi": "कोसी",
+          "en": "Kosi"
+        },
+        {
+          "hi": "पुनपुन",
+          "en": "Punpun"
+        },
+        {
+          "hi": "सोन",
+          "en": "Son"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "फतेहपुर गाँव के पूर्व में पुनपुन नदी और पश्चिम में पटना-गया मुख्य सड़क है।",
+        "en": "Punpun river flows to the east of Fatehpur."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फतेहपुर गाँव का नाम किस प्रसिद्ध स्वतंत्रता सेनानी के नाम पर पड़ा?",
+        "en": "After which famous freedom fighter was Fatehpur village named?"
+      },
+      "o": [
+        {
+          "hi": "वीर कुँवर सिंह",
+          "en": "Veer Kunwar Singh"
+        },
+        {
+          "hi": "श्री फतेहश्वर नारायण सिंह",
+          "en": "Shri Fateheshwar Narayan Singh"
+        },
+        {
+          "hi": "डॉ. राजेंद्र प्रसाद",
+          "en": "Dr. Rajendra Prasad"
+        },
+        {
+          "hi": "जयप्रकाश नारायण",
+          "en": "Jayaprakash Narayan"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रसिद्ध स्वतंत्रता सेनानी श्री फतेहश्वर नारायण सिंह के नाम पर फतेहपुर नाम पड़ा।",
+        "en": "Named after freedom fighter Shri Fateheshwar Narayan Singh."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फतेहपुर गाँव पटना से लगभग कितनी दूरी पर स्थित है?",
+        "en": "How far is Fatehpur village from Patna?"
+      },
+      "o": [
+        {
+          "hi": "9 किमी",
+          "en": "9 km"
+        },
+        {
+          "hi": "25 किमी",
+          "en": "25 km"
+        },
+        {
+          "hi": "50 किमी",
+          "en": "50 km"
+        },
+        {
+          "hi": "90 किमी",
+          "en": "90 km"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "फतेहपुर पटना से मात्र 9 किमी की दूरी पर स्थित है।",
+        "en": "Fatehpur is located just 9 km from Patna."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फतेहपुर गाँव में विभिन्न जातियों के लगभग कितने परिवार रहते हैं?",
+        "en": "Approximately how many families live in Fatehpur village?"
+      },
+      "o": [
+        {
+          "hi": "450 परिवार",
+          "en": "450 families"
+        },
+        {
+          "hi": "800 परिवार",
+          "en": "800 families"
+        },
+        {
+          "hi": "1500 परिवार",
+          "en": "1500 families"
+        },
+        {
+          "hi": "3000 परिवार",
+          "en": "3000 families"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "गाँव में लगभग 1500 परिवार रहते हैं, जिनमें से एक-चौथाई गरीब हैं।",
+        "en": "About 1,500 families live in Fatehpur, one-fourth of them poor."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फतेहपुर में गरीब परिवारों को पक्के मकान किस सरकारी योजना से मिले?",
+        "en": "Under which government scheme did poor families in Fatehpur get pucca houses?"
+      },
+      "o": [
+        {
+          "hi": "मनरेगा",
+          "en": "MGNREGA"
+        },
+        {
+          "hi": "इंदिरा आवास योजना",
+          "en": "Indira Awas Yojana"
+        },
+        {
+          "hi": "मध्याह्न भोजन योजना",
+          "en": "Mid-Day Meal Scheme"
+        },
+        {
+          "hi": "अंत्योदय योजना",
+          "en": "Antyodaya Scheme"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सरकार द्वारा इंदिरा आवास योजना के तहत गरीब परिवारों को पक्के मकान दिए गए।",
+        "en": "Pucca houses were provided under Indira Awas Yojana."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फतेहपुर में काम करने वाले कितने प्रतिशत लोग जीविका के लिए खेती पर निर्भर हैं?",
+        "en": "What percentage of working people in Fatehpur depend on farming for livelihood?"
+      },
+      "o": [
+        {
+          "hi": "25%",
+          "en": "25%"
+        },
+        {
+          "hi": "50%",
+          "en": "50%"
+        },
+        {
+          "hi": "75%",
+          "en": "75%"
+        },
+        {
+          "hi": "95%",
+          "en": "95%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "फतेहपुर में 75 प्रतिशत लोग अपनी जीविका के लिए खेती पर निर्भर हैं।",
+        "en": "75% of workers in Fatehpur depend on agriculture."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फतेहपुर गाँव में कितने राजकीय प्राथमिक स्वास्थ्य केंद्र (PHC) हैं?",
+        "en": "How many government Primary Health Centres are in Fatehpur village?"
+      },
+      "o": [
+        {
+          "hi": "एक",
+          "en": "One"
+        },
+        {
+          "hi": "दो",
+          "en": "Two"
+        },
+        {
+          "hi": "चार",
+          "en": "Four"
+        },
+        {
+          "hi": "छह",
+          "en": "Six"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गाँव में दो राजकीय प्राथमिक स्वास्थ्य केंद्र और एक निजी अस्पताल है।",
+        "en": "There are two government PHCs and one private hospital."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भूमि मापने की मानक इकाई क्या है?",
+        "en": "What is the standard unit of measuring land?"
+      },
+      "o": [
+        {
+          "hi": "बीघा",
+          "en": "Bigha"
+        },
+        {
+          "hi": "कट्ठा",
+          "en": "Kattha"
+        },
+        {
+          "hi": "हेक्टेयर",
+          "en": "Hectare"
+        },
+        {
+          "hi": "धुर",
+          "en": "Dhur"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "हेक्टेयर भूमि मापने की मानक इकाई है (1 हेक्टेयर = 100मी × 100मी वर्ग)।",
+        "en": "Hectare is the standard unit (100m × 100m square)."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "एक हेक्टेयर कितने मीटर की भुजा वाले वर्ग के क्षेत्रफल के बराबर होता है?",
+        "en": "One hectare equals the area of a square with sides of how many metres?"
+      },
+      "o": [
+        {
+          "hi": "10 मीटर",
+          "en": "10 metres"
+        },
+        {
+          "hi": "50 मीटर",
+          "en": "50 metres"
+        },
+        {
+          "hi": "100 मीटर",
+          "en": "100 metres"
+        },
+        {
+          "hi": "1000 मीटर",
+          "en": "1000 metres"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "एक हेक्टेयर 100 मीटर की भुजा वाले वर्ग के क्षेत्रफल (10,000 वर्ग मीटर) के बराबर होता है।",
+        "en": "One hectare equals a 100m × 100m square."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फतेहपुर गाँव में किस वर्ष से आज तक जुताई के अंतर्गत भूमि-क्षेत्र में कोई विस्तार नहीं हुआ है?",
+        "en": "Since which year has there been no expansion in cultivated land area in Fatehpur?"
+      },
+      "o": [
+        {
+          "hi": "1947",
+          "en": "1947"
+        },
+        {
+          "hi": "1960",
+          "en": "1960"
+        },
+        {
+          "hi": "1980",
+          "en": "1980"
+        },
+        {
+          "hi": "2000",
+          "en": "2000"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "फतेहपुर में 1960 से आज तक कृषि योग्य भूमि क्षेत्र स्थिर है।",
+        "en": "Cultivated area has remained static since 1960."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "एक वर्ष में किसी एक ही भूमि पर एक से अधिक फसल पैदा करने को क्या कहते हैं?",
+        "en": "What is growing more than one crop on the same land in a year called?"
+      },
+      "o": [
+        {
+          "hi": "झूम खेती",
+          "en": "Shifting cultivation"
+        },
+        {
+          "hi": "बहुविध फसल प्रणाली (Multiple Cropping)",
+          "en": "Multiple Cropping"
+        },
+        {
+          "hi": "एकल खेती",
+          "en": "Monocropping"
+        },
+        {
+          "hi": "जैविक खेती",
+          "en": "Organic farming"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एक वर्ष में एक से ज्यादा फसल पैदा करना बहुविध फसल प्रणाली कहलाता है।",
+        "en": "Growing more than one crop per year on the same land is Multiple Cropping."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जुलाई से अक्टूबर (बरसात) के मौसम में उगाई जाने वाली धान व सब्जियाँ किस फसल के अंतर्गत आती हैं?",
+        "en": "Paddy and vegetables grown from July to October (rainy season) belong to which crop?"
+      },
+      "o": [
+        {
+          "hi": "रबी फसल",
+          "en": "Rabi crop"
+        },
+        {
+          "hi": "खरीफ फसल",
+          "en": "Kharif crop"
+        },
+        {
+          "hi": "जायद फसल",
+          "en": "Zaid crop"
+        },
+        {
+          "hi": "बागानी फसल",
+          "en": "Plantation crop"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जुलाई से अक्टूबर बरसात की फसल को खरीफ फसल कहते हैं।",
+        "en": "July–October rainy season crops are Kharif crops."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "नवम्बर से फरवरी (जाड़े) के मौसम में उगाई जाने वाली गेहूँ, दलहन, तिलहन व आलू किस फसल में आते हैं?",
+        "en": "Wheat, pulses, oilseeds, and potato grown from November to February are which crops?"
+      },
+      "o": [
+        {
+          "hi": "खरीफ फसल",
+          "en": "Kharif crop"
+        },
+        {
+          "hi": "रबी फसल",
+          "en": "Rabi crop"
+        },
+        {
+          "hi": "गरमा फसल",
+          "en": "Garma crop"
+        },
+        {
+          "hi": "भदई फसल",
+          "en": "Bhadai crop"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नवम्बर से फरवरी जाड़े की फसल को रबी फसल कहते हैं।",
+        "en": "November–February winter crops are Rabi crops."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "देश में आज भी कुल कृषि क्षेत्र के कितने प्रतिशत से कम क्षेत्र में ही सिंचाई होती है?",
+        "en": "Less than what percent of India's total agricultural area is irrigated?"
+      },
+      "o": [
+        {
+          "hi": "20%",
+          "en": "20%"
+        },
+        {
+          "hi": "40%",
+          "en": "40%"
+        },
+        {
+          "hi": "60%",
+          "en": "60%"
+        },
+        {
+          "hi": "80%",
+          "en": "80%"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कुल कृषि क्षेत्र के 40% से भी कम क्षेत्र में सिंचाई उपलब्ध है; शेष वर्षा पर निर्भर है।",
+        "en": "Less than 40% of total agricultural land is irrigated."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में छोटे किसानों (2 हेक्टेयर से कम) की संख्या कुल किसानों का कितना प्रतिशत है?",
+        "en": "Small farmers (owning less than 2 hectares) form what percentage of all Indian farmers?"
+      },
+      "o": [
+        {
+          "hi": "20%",
+          "en": "20%"
+        },
+        {
+          "hi": "36%",
+          "en": "36%"
+        },
+        {
+          "hi": "64%",
+          "en": "64%"
+        },
+        {
+          "hi": "80%",
+          "en": "80%"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "आरेख 1.1 के अनुसार 80% छोटे किसानों के पास केवल 36% कृषि भूमि है।",
+        "en": "Per Chart 1.1, 80% small farmers own only 36% of cultivated area."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में 20% मझोले व बड़े किसानों (2 हेक्टेयर से अधिक) के पास कुल कृषि क्षेत्र का कितना प्रतिशत है?",
+        "en": "20% medium and large farmers (>2 hectares) control what percentage of India's total agricultural land?"
+      },
+      "o": [
+        {
+          "hi": "20%",
+          "en": "20%"
+        },
+        {
+          "hi": "36%",
+          "en": "36%"
+        },
+        {
+          "hi": "64%",
+          "en": "64%"
+        },
+        {
+          "hi": "80%",
+          "en": "80%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "20% बड़े व मझोले किसानों के पास 64% कृषि क्षेत्र है, जो भूमि का असमान वितरण दर्शाता है।",
+        "en": "20% medium/large farmers hold 64% of cultivated land."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1960–70 के दशक के किसान मुरारी के पास कितनी भूमि थी जो तीन बेटों में बँट गई?",
+        "en": "How much land did farmer Murari own in the 1960s–70s before it was divided among his three sons?"
+      },
+      "o": [
+        {
+          "hi": "1 हेक्टेयर",
+          "en": "1 hectare"
+        },
+        {
+          "hi": "3 हेक्टेयर",
+          "en": "3 hectares"
+        },
+        {
+          "hi": "6 हेक्टेयर",
+          "en": "6 hectares"
+        },
+        {
+          "hi": "10 हेक्टेयर",
+          "en": "10 hectares"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मुरारी की 3 हेक्टेयर भूमि तीनों पुत्रों में 1-1 हेक्टेयर के टुकड़ों में बँट गई।",
+        "en": "Murari's 3 hectares split into 1 hectare each among his three sons."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अध्ययन की दृष्टि से श्रम (Labour) कितने प्रकार का होता है?",
+        "en": "From the study perspective, how many types of labour exist?"
+      },
+      "o": [
+        {
+          "hi": "दो (शारीरिक एवं मानसिक)",
+          "en": "Two (Physical and Mental)"
+        },
+        {
+          "hi": "तीन",
+          "en": "Three"
+        },
+        {
+          "hi": "चार",
+          "en": "Four"
+        },
+        {
+          "hi": "पाँच",
+          "en": "Five"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "श्रम दो प्रकार का होता है—शारीरिक श्रम और मानसिक श्रम।",
+        "en": "Labour is of two types: Physical labour and Mental labour."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "श्रम के प्रयोग के बदले श्रमिक को दी जाने वाली कीमत क्या कहलाती है?",
+        "en": "What is the price paid for the use of labour called?"
+      },
+      "o": [
+        {
+          "hi": "लगान",
+          "en": "Rent"
+        },
+        {
+          "hi": "ब्याज",
+          "en": "Interest"
+        },
+        {
+          "hi": "मजदूरी (Wages)",
+          "en": "Wages"
+        },
+        {
+          "hi": "लाभ",
+          "en": "Profit"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "राष्ट्रीय आय का वह हिस्सा जो श्रमिकों को उनके परिश्रम के लिए दिया जाता है, मजदूरी कहलाता है।",
+        "en": "Payment to workers for labour is called Wages."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'श्रम का मतलब मनुष्य के आर्थिक कार्य से है चाहे वह हाथ से किया जाए या मस्तिष्क से।' यह कथन किसका है?",
+        "en": "'Labour means any economic work of man whether by hand or mind.' Whose statement is this?"
+      },
+      "o": [
+        {
+          "hi": "एडम स्मिथ",
+          "en": "Adam Smith"
+        },
+        {
+          "hi": "प्रो. मार्शल (Marshall)",
+          "en": "Prof. Marshall"
+        },
+        {
+          "hi": "कार्ल मार्क्स",
+          "en": "Karl Marx"
+        },
+        {
+          "hi": "अमर्त्य सेन",
+          "en": "Amartya Sen"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रो. मार्शल ने भूमि, श्रम और पूंजी तीनों की प्रसिद्ध परिभाषाएँ दी हैं।",
+        "en": "Prof. Marshall gave this definition of labour."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-030",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'प्रकृति की निःशुल्क देन को छोड़कर वह सब संपत्ति जिससे आय प्राप्त होती है, पूंजी कहलाती है।' यह किसका कथन है?",
+        "en": "'Except free gifts of nature, all wealth yielding income is capital.' Whose definition is this?"
+      },
+      "o": [
+        {
+          "hi": "प्रो. मार्शल",
+          "en": "Prof. Marshall"
+        },
+        {
+          "hi": "प्रो. नर्क्स",
+          "en": "Prof. Nurkse"
+        },
+        {
+          "hi": "क्वेसने",
+          "en": "Quesnay"
+        },
+        {
+          "hi": "कीन्स",
+          "en": "Keynes"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "यह पूंजी की परिभाषा प्रो. मार्शल द्वारा दी गई है (पृष्ठ 10)।",
+        "en": "This definition of capital was given by Prof. Marshall (p. 10)."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-031",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सविता की कहानी में उसे 1 हेक्टेयर भूमि पर गेहूँ उगाने के लिए कितनी कार्यशील पूंजी की जरूरत थी?",
+        "en": "In Savita's story, how much working capital did she need to grow wheat on 1 hectare?"
+      },
+      "o": [
+        {
+          "hi": "₹1,000",
+          "en": "₹1,000"
+        },
+        {
+          "hi": "₹3,000",
+          "en": "₹3,000"
+        },
+        {
+          "hi": "₹10,000",
+          "en": "₹10,000"
+        },
+        {
+          "hi": "₹25,000",
+          "en": "₹25,000"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सविता को कार्यशील पूंजी के रूप में ₹3,000 की आवश्यकता थी।",
+        "en": "Savita needed ₹3,000 as working capital."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बड़े किसान तेजपाल सिंह ने सविता को किस ब्याज दर पर 4 महीने के लिए कर्ज दिया?",
+        "en": "At what interest rate did big farmer Tejpal Singh lend ₹3,000 to Savita for 4 months?"
+      },
+      "o": [
+        {
+          "hi": "5% वार्षिक",
+          "en": "5% per year"
+        },
+        {
+          "hi": "12% वार्षिक",
+          "en": "12% per year"
+        },
+        {
+          "hi": "24% प्रतिमाह",
+          "en": "24% per month"
+        },
+        {
+          "hi": "2% प्रतिमाह",
+          "en": "2% per month"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "तेजपाल सिंह ने 24% प्रतिमाह की अत्यंत ऊँची ब्याज दर पर कर्ज दिया और ₹35/दिन मजदूरी तय की।",
+        "en": "Tejpal Singh charged a very high rate of 24% per month plus ₹35/day wage work."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सविता को तेजपाल सिंह के खेतों में कटाई के मौसम में कितने रुपये प्रतिदिन मजदूरी पर काम करना पड़ा?",
+        "en": "At what daily wage did Savita agree to work on Tejpal Singh's farm during harvest?"
+      },
+      "o": [
+        {
+          "hi": "₹35 प्रतिदिन",
+          "en": "₹35 per day"
+        },
+        {
+          "hi": "₹60 प्रतिदिन",
+          "en": "₹60 per day"
+        },
+        {
+          "hi": "₹100 प्रतिदिन",
+          "en": "₹100 per day"
+        },
+        {
+          "hi": "₹150 प्रतिदिन",
+          "en": "₹150 per day"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सविता ने ₹35 प्रतिदिन की बहुत कम मजदूरी पर काम करने की शर्त मानी।",
+        "en": "Savita agreed to work for a very low wage of ₹35 per day."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-034",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "उत्पादन के विभिन्न साधनों (भूमि, श्रम, पूंजी) को एकत्र कर उत्पादन में लगाने की क्रिया को क्या कहते हैं?",
+        "en": "What is the activity of coordinating land, labour, and capital into production called?"
+      },
+      "o": [
+        {
+          "hi": "उपभोग",
+          "en": "Consumption"
+        },
+        {
+          "hi": "संगठन या व्यवस्था (Organisation)",
+          "en": "Organisation"
+        },
+        {
+          "hi": "विनिमय",
+          "en": "Exchange"
+        },
+        {
+          "hi": "कर",
+          "en": "Tax"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "यह क्रिया संगठन/व्यवस्था कहलाती है और इसे उत्पादन का सक्रिय साधन माना गया है।",
+        "en": "This is called Organisation, an active factor of production."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "उत्पादन में भविष्य के घाटे व अनिश्चितता का जोखिम उठाने वाले व्यक्ति को क्या कहते हैं?",
+        "en": "What is the person who bears the risk and uncertainty of production called?"
+      },
+      "o": [
+        {
+          "hi": "मजदूर",
+          "en": "Labourer"
+        },
+        {
+          "hi": "साहसी या उद्यमी (Entrepreneur)",
+          "en": "Entrepreneur"
+        },
+        {
+          "hi": "भू-स्वामी",
+          "en": "Landlord"
+        },
+        {
+          "hi": "उपभोक्ता",
+          "en": "Consumer"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जोखिम उठाने के कार्य को साहस और उठाने वाले को साहसी या उद्यमी कहते हैं।",
+        "en": "The risk-bearer is called an Entrepreneur."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार उपयोगिता सृजन के कितने तरीके बताए गए हैं?",
+        "en": "How many ways of creating utility are listed in the textbook?"
+      },
+      "o": [
+        {
+          "hi": "तीन",
+          "en": "Three"
+        },
+        {
+          "hi": "चार",
+          "en": "Four"
+        },
+        {
+          "hi": "छह",
+          "en": "Six"
+        },
+        {
+          "hi": "दस",
+          "en": "Ten"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पृष्ठ 13 पर 6 तरीके दिए हैं—रूप, स्थान, समय, स्वामित्व, सेवा और ज्ञान उपयोगिता।",
+        "en": "Six ways (p. 13): form, place, time, ownership, service, and knowledge utility."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-037",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अर्थव्यवस्था में उत्पादित वस्तुओं को मुख्यतः किन दो वर्गों में बाँटा जाता है?",
+        "en": "Into which two main categories are produced goods classified?"
+      },
+      "o": [
+        {
+          "hi": "सस्ती व महँगी वस्तुएँ",
+          "en": "Cheap & costly goods"
+        },
+        {
+          "hi": "उपभोग की वस्तुएँ तथा उत्पादक वस्तुएँ",
+          "en": "Consumer goods and Producer goods"
+        },
+        {
+          "hi": "देशी व विदेशी वस्तुएँ",
+          "en": "Local & foreign goods"
+        },
+        {
+          "hi": "कृषि व खनिज वस्तुएँ",
+          "en": "Farm & mineral goods"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वस्तुओं को उपभोग की वस्तुएँ (Consumer Goods) और उत्पादक वस्तुएँ (Producer Goods) में बाँटा जाता है।",
+        "en": "Goods are classified as Consumer Goods and Producer Goods."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-038",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भोजन और पेय पदार्थ किस प्रकार की वस्तुओं के उदाहरण हैं?",
+        "en": "Food and beverages are examples of which type of goods?"
+      },
+      "o": [
+        {
+          "hi": "टिकाऊ उपभोग वस्तुएँ",
+          "en": "Durable consumer goods"
+        },
+        {
+          "hi": "गैर-टिकाऊ (एकल प्रयोग) उपभोग वस्तुएँ",
+          "en": "Non-durable (single-use) consumer goods"
+        },
+        {
+          "hi": "टिकाऊ उत्पादक वस्तुएँ",
+          "en": "Durable producer goods"
+        },
+        {
+          "hi": "गैर-टिकाऊ उत्पादक वस्तुएँ",
+          "en": "Non-durable producer goods"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भोजन व पेय पदार्थ एक बार प्रयोग में समाप्त हो जाते हैं, अतः गैर-टिकाऊ उपभोग वस्तुएँ हैं।",
+        "en": "Food and beverages are consumed in one use, hence non-durable consumer goods."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मकान, साइकिल, टेलीविजन और घड़ी किस प्रकार की वस्तुएँ हैं?",
+        "en": "House, bicycle, television, and watch are which type of goods?"
+      },
+      "o": [
+        {
+          "hi": "गैर-टिकाऊ उपभोग वस्तुएँ",
+          "en": "Non-durable consumer goods"
+        },
+        {
+          "hi": "टिकाऊ उपभोग वस्तुएँ",
+          "en": "Durable consumer goods"
+        },
+        {
+          "hi": "गैर-टिकाऊ उत्पादक वस्तुएँ",
+          "en": "Non-durable producer goods"
+        },
+        {
+          "hi": "निःशुल्क वस्तुएँ",
+          "en": "Free goods"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इनका लंबे समय तक प्रत्यक्ष उपभोग होता है, अतः ये टिकाऊ उपभोग वस्तुएँ हैं।",
+        "en": "They are used over a long period directly by consumers, hence durable consumer goods."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-040",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कच्चा माल, खाद और बीज किस प्रकार की वस्तुएँ हैं?",
+        "en": "Raw materials, fertilizers, and seeds are examples of which goods?"
+      },
+      "o": [
+        {
+          "hi": "गैर-टिकाऊ उत्पादक वस्तुएँ",
+          "en": "Non-durable producer goods"
+        },
+        {
+          "hi": "टिकाऊ उत्पादक वस्तुएँ",
+          "en": "Durable producer goods"
+        },
+        {
+          "hi": "टिकाऊ उपभोग वस्तुएँ",
+          "en": "Durable consumer goods"
+        },
+        {
+          "hi": "गैर-टिकाऊ उपभोग वस्तुएँ",
+          "en": "Non-durable consumer goods"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "ये आगे उत्पादन में एक बार प्रयुक्त होकर समाप्त हो जाती हैं, अतः गैर-टिकाऊ उत्पादक वस्तुएँ हैं।",
+        "en": "Used once in further production, they are non-durable producer goods."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मशीन, यंत्र और उपकरण किस प्रकार की वस्तुएँ कहलाती हैं?",
+        "en": "Machines, tools, and equipment are called which type of goods?"
+      },
+      "o": [
+        {
+          "hi": "टिकाऊ उत्पादक वस्तुएँ",
+          "en": "Durable producer goods"
+        },
+        {
+          "hi": "गैर-टिकाऊ उत्पादक वस्तुएँ",
+          "en": "Non-durable producer goods"
+        },
+        {
+          "hi": "गैर-टिकाऊ उपभोग वस्तुएँ",
+          "en": "Non-durable consumer goods"
+        },
+        {
+          "hi": "प्राकृतिक वस्तुएँ",
+          "en": "Natural goods"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मशीनें व उपकरण लंबे समय तक उत्पादन में सहायक होती हैं, अतः टिकाऊ उत्पादक वस्तुएँ हैं।",
+        "en": "Machines assist production for years, hence durable producer goods."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किशोर की कहानी में वह पहले क्या काम करता था?",
+        "en": "In Kishor's story, what was his earlier occupation?"
+      },
+      "o": [
+        {
+          "hi": "बड़ा जमींदार",
+          "en": "Big landlord"
+        },
+        {
+          "hi": "खेतिहर मजदूर",
+          "en": "Agricultural labourer"
+        },
+        {
+          "hi": "डॉक्टर",
+          "en": "Doctor"
+        },
+        {
+          "hi": "बैंक मैनेजर",
+          "en": "Bank manager"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "किशोर एक भूमिहीन खेतिहर मजदूर था जिसने सस्ते बैंक कर्ज से भैंस व भैंसगाड़ी खरीदी।",
+        "en": "Kishor was a landless agricultural labourer who bought a buffalo and cart via bank loan."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किशोर ने बैंक कर्ज से खरीदी भैंसगाड़ी का उपयोग किन कार्यों में किया?",
+        "en": "For what work did Kishor use the buffalo cart bought with a bank loan?"
+      },
+      "o": [
+        {
+          "hi": "केवल खेती जोतने में",
+          "en": "Only ploughing"
+        },
+        {
+          "hi": "गंगा किनारे से कुम्हार हेतु मिट्टी व मंडी में गुड़ आदि ढोने (परिवहन) में",
+          "en": "Transporting clay from Ganga bank for potters and jaggery to mandi"
+        },
+        {
+          "hi": "स्कूल बस चलाने में",
+          "en": "Running a school bus"
+        },
+        {
+          "hi": "विदेश यात्रा में",
+          "en": "Foreign travel"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दूध बेचने के साथ वह कुम्हार के लिए मिट्टी और मंडी के लिए गुड़ आदि ढोकर परिवहन से कमाने लगा।",
+        "en": "Besides selling milk, he earned transport income hauling clay and jaggery."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-044",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में गाँव के प्रत्येक 100 कामगारों में से कितने गैर-कृषि कार्यों में लगे हैं?",
+        "en": "In India, how many out of every 100 rural workers are engaged in non-farm activities?"
+      },
+      "o": [
+        {
+          "hi": "10",
+          "en": "10"
+        },
+        {
+          "hi": "24",
+          "en": "24"
+        },
+        {
+          "hi": "50",
+          "en": "50"
+        },
+        {
+          "hi": "75",
+          "en": "75"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पृष्ठ 16 के अनुसार भारत में गाँव के 100 कामगारों में से केवल 24 गैर-कृषि कार्यों में लगे हैं।",
+        "en": "Per p. 16, only 24 out of 100 rural workers in India work in non-farm activities."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-045",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हरित क्रांति के दौरान किसके अत्यधिक प्रयोग से कई क्षेत्रों में मिट्टी की उर्वरता कम हो गई है?",
+        "en": "Excessive use of what during the Green Revolution reduced soil fertility in many areas?"
+      },
+      "o": [
+        {
+          "hi": "गोबर खाद",
+          "en": "Cow dung manure"
+        },
+        {
+          "hi": "रासायनिक उर्वरकों",
+          "en": "Chemical fertilizers"
+        },
+        {
+          "hi": "बारिश के पानी",
+          "en": "Rainwater"
+        },
+        {
+          "hi": "लकड़ी के हल",
+          "en": "Wooden plough"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रासायनिक उर्वरकों के अत्यधिक प्रयोग से मिट्टी की उर्वरता कम हुई है।",
+        "en": "Overuse of chemical fertilizers has reduced soil fertility."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-046",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सी एक गैर-कृषि उत्पादन क्रिया है?",
+        "en": "Which of the following is a non-farm production activity?"
+      },
+      "o": [
+        {
+          "hi": "धान की रोपनी",
+          "en": "Paddy transplanting"
+        },
+        {
+          "hi": "डेयरी, दुकानदारी, परिवहन और लघु विनिर्माण",
+          "en": "Dairy, shopkeeping, transport, and small manufacturing"
+        },
+        {
+          "hi": "गेहूँ की कटाई",
+          "en": "Wheat harvesting"
+        },
+        {
+          "hi": "सिंचाई करना",
+          "en": "Irrigation"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "डेयरी, दुकानदारी, परिवहन और लघु विनिर्माण गैर-कृषि क्रियाएँ हैं।",
+        "en": "Dairy, shopkeeping, transport, and small manufacturing are non-farm activities."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "श्रम की प्रकृति कैसी होती है?",
+        "en": "What is the nature of Labour as a factor of production?"
+      },
+      "o": [
+        {
+          "hi": "निष्क्रिय साधन",
+          "en": "Passive factor"
+        },
+        {
+          "hi": "सक्रिय साधन",
+          "en": "Active factor"
+        },
+        {
+          "hi": "निर्जीव साधन",
+          "en": "Non-living factor"
+        },
+        {
+          "hi": "अप्राकृतिक साधन",
+          "en": "Unnatural factor"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "श्रम उत्पादन का सक्रिय साधन है; इसके बिना कोई उत्पादन संभव नहीं।",
+        "en": "Labour is an active factor without which no production is possible."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-048",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गन्ने की फसल की कटाई वर्ष में कितनी बार होती है?",
+        "en": "How many times a year is sugarcane harvested?"
+      },
+      "o": [
+        {
+          "hi": "एक बार",
+          "en": "Once"
+        },
+        {
+          "hi": "दो बार",
+          "en": "Twice"
+        },
+        {
+          "hi": "तीन बार",
+          "en": "Thrice"
+        },
+        {
+          "hi": "चार बार",
+          "en": "Four times"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "गन्ने की कटाई वर्ष में एक बार होती है और इसे कच्चे रूप में या गुड़ बनाकर बेचा जाता है।",
+        "en": "Sugarcane is harvested once a year and sold raw or as jaggery."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-049",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गाँवों में गैर-कृषि उत्पादन क्रियाओं को बढ़ाने के लिए सबसे आवश्यक क्या है?",
+        "en": "What is most essential to expand non-farm production activities in villages?"
+      },
+      "o": [
+        {
+          "hi": "अत्यधिक ऊँची ब्याज दर",
+          "en": "Very high interest rates"
+        },
+        {
+          "hi": "कम ब्याज पर कर्ज, अच्छी सड़कें, परिवहन व बाजार से जुड़ाव",
+          "en": "Low-interest credit, good roads, transport, and market connectivity"
+        },
+        {
+          "hi": "खेती बंद करना",
+          "en": "Stopping farming"
+        },
+        {
+          "hi": "बिजली काटना",
+          "en": "Cutting electricity"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सस्ता कर्ज, बाजार, अच्छी सड़कें, परिवहन और दूरसंचार से गैर-कृषि अवसर बढ़ते हैं।",
+        "en": "Cheap credit, markets, good roads, transport, and telecom boost non-farm opportunities."
+      }
+    },
+    {
+      "id": "B9-SST-28-MCQ-050",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जब कोई बढ़ई लकड़ी को काट-छाँटकर टेबल बनाता है, तो यह किस प्रकार की उपयोगिता का सृजन है?",
+        "en": "When a carpenter turns wood into a table, which type of utility is created?"
+      },
+      "o": [
+        {
+          "hi": "रूप उपयोगिता (Form Utility)",
+          "en": "Form Utility"
+        },
+        {
+          "hi": "समय उपयोगिता",
+          "en": "Time Utility"
+        },
+        {
+          "hi": "स्थान उपयोगिता",
+          "en": "Place Utility"
+        },
+        {
+          "hi": "स्वामित्व उपयोगिता",
+          "en": "Ownership Utility"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "लकड़ी के रूप में परिवर्तन कर उपयोगी वस्तु बनाना रूप उपयोगिता का सृजन है।",
+        "en": "Changing the physical form of wood into a table creates Form Utility."
+      }
+    },
+    {
+      "id": "B9-SST-28-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अर्थशास्त्र में 'उत्पादन' से आप क्या समझते हैं? उदाहरण सहित स्पष्ट कीजिए।",
+        "en": "What do you mean by 'Production' in economics? Explain with an example."
+      },
+      "m": {
+        "hi": "अर्थशास्त्र में उत्पादन का अर्थ किसी नए भौतिक पदार्थ का निर्माण नहीं, बल्कि वस्तुओं व सेवाओं में 'उपयोगिता का सृजन' करना है। जैसे जब कोई बढ़ई लकड़ी को काट-छाँटकर टेबल या कुर्सी बनाता है, तो उसकी उपयोगिता बढ़ जाती है—इसे ही उत्पादन कहते हैं।",
+        "en": "In economics, production means 'creating utility' in goods and services rather than creating matter from nothing. For example, when a carpenter turns wood into a table or chair, its utility increases—this is production."
+      },
+      "pts": [
+        {
+          "hi": "उत्पादन: उपयोगिता का सृजन (1 अंक)",
+          "en": "Production: creation of utility (1 mark)"
+        },
+        {
+          "hi": "उपयुक्त उदाहरण (बढ़ई व लकड़ी) (1 अंक)",
+          "en": "Suitable example (carpenter & wood) (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "उत्पादन के पाँच प्रमुख साधनों के नाम लिखिए। इनमें कौन निष्क्रिय और कौन सक्रिय साधन है?",
+        "en": "Name the five main factors of production. Which is passive and which are active?"
+      },
+      "m": {
+        "hi": "उत्पादन के पाँच प्रमुख साधन हैं—(1) भूमि, (2) श्रम, (3) पूंजी, (4) संगठन (व्यवस्था) और (5) साहस (उद्यम)। इनमें 'भूमि' निष्क्रिय साधन है, जबकि 'श्रम' और 'संगठन' सक्रिय साधन हैं।",
+        "en": "The five main factors of production are: (1) Land, (2) Labour, (3) Capital, (4) Organisation, and (5) Enterprise. Among them, 'Land' is a passive factor while 'Labour' and 'Organisation' are active factors."
+      },
+      "pts": [
+        {
+          "hi": "पाँचों साधनों के सही नाम (1 अंक)",
+          "en": "Correct names of all five factors (1 mark)"
+        },
+        {
+          "hi": "भूमि निष्क्रिय तथा श्रम व संगठन सक्रिय साधन (1 अंक)",
+          "en": "Land passive; Labour & Organisation active (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अर्थशास्त्र में 'भूमि' की परिभाषा और इसकी किन्हीं दो विशेषताओं को लिखिए।",
+        "en": "Define 'Land' in economics and write any two of its characteristics."
+      },
+      "m": {
+        "hi": "प्रो. मार्शल के अनुसार अर्थशास्त्र में भूमि का अर्थ केवल जमीन की ऊपरी सतह नहीं, बल्कि प्रकृति द्वारा निःशुल्क प्रदत्त सभी वस्तुएँ व शक्तियाँ (जल, वायु, प्रकाश, खनिज, वन) हैं। विशेषताएँ: (1) यह स्थिर व सीमित है, (2) इसमें गतिशीलता का अभाव होता है।",
+        "en": "Per Prof. Marshall, land includes all free gifts of nature (soil, water, air, sunlight, minerals, forests). Features: (1) It is fixed and limited, (2) It lacks geographical mobility."
+      },
+      "pts": [
+        {
+          "hi": "प्रकृति प्रदत्त सभी निःशुल्क वस्तुएँ (1 अंक)",
+          "en": "All free gifts of nature (1 mark)"
+        },
+        {
+          "hi": "दो विशेषताएँ: स्थिरता व गतिशीलता का अभाव (1 अंक)",
+          "en": "Two features: fixed & immobile (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "बहुविध फसल प्रणाली (Multiple Cropping) क्या है? इसके क्या लाभ हैं?",
+        "en": "What is Multiple Cropping? What are its benefits?"
+      },
+      "m": {
+        "hi": "एक वर्ष में किसी एक ही भूमि के टुकड़े पर एक से अधिक फसलें (जैसे खरीफ में धान, रबी में गेहूँ-दलहन व तीसरी फसल के रूप में आलू/सब्जी) पैदा करने को बहुविध फसल प्रणाली कहते हैं। इससे सीमित भूमि से अधिक उत्पादन और किसानों की आय में वृद्धि होती है।",
+        "en": "Growing more than one crop (e.g., Kharif paddy, Rabi wheat/pulses, and third crop potato/vegetables) on the same land in a year is called Multiple Cropping. It boosts output and farmer income from limited land."
+      },
+      "pts": [
+        {
+          "hi": "बहुविध फसल प्रणाली की परिभाषा (1 अंक)",
+          "en": "Definition of Multiple Cropping (1 mark)"
+        },
+        {
+          "hi": "लाभ: सीमित भूमि से अधिक उपज व आय (1 अंक)",
+          "en": "Benefit: higher output & income from fixed land (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "श्रम (Labour) और मजदूरी (Wages) से आप क्या समझते हैं?",
+        "en": "What do you understand by Labour and Wages?"
+      },
+      "m": {
+        "hi": "आर्थिक उद्देश्य से मनुष्य द्वारा किया गया शारीरिक या मानसिक कार्य 'श्रम' कहलाता है (प्रो. मार्शल)। श्रम के प्रयोग के बदले श्रमिकों को जो कीमत नकद या अनाज के रूप में दी जाती है, उसे 'मजदूरी' (Wages) कहते हैं।",
+        "en": "Any physical or mental human effort done for economic purpose is called 'Labour' (Prof. Marshall). The price paid to workers in cash or kind for their labour is called 'Wages'."
+      },
+      "pts": [
+        {
+          "hi": "श्रम की परिभाषा: शारीरिक व मानसिक आर्थिक कार्य (1 अंक)",
+          "en": "Definition of Labour: physical/mental economic work (1 mark)"
+        },
+        {
+          "hi": "मजदूरी की परिभाषा: श्रम की कीमत (1 अंक)",
+          "en": "Definition of Wages: price for labour (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अर्थशास्त्र में 'पूंजी' किसे कहते हैं? छोटे किसान पूंजी की व्यवस्था कैसे करते हैं?",
+        "en": "What is 'Capital' in economics? How do small farmers arrange capital?"
+      },
+      "m": {
+        "hi": "मनुष्य द्वारा उत्पादित धन का वह अंश जिसका प्रयोग पुनः उत्पादन के लिए किया जाता है (बीज, खाद, मशीन, नकद मुद्रा), पूंजी कहलाता है। छोटे किसानों के पास बचत न होने से उन्हें बड़े किसानों या साहूकारों से बहुत ऊँची ब्याज दर पर कर्ज लेना पड़ता है (जैसे सविता ने 24% प्रतिमाह पर लिया)।",
+        "en": "Man-made wealth used for further production (seeds, fertilizers, machines, cash) is Capital. Lacking savings, small farmers borrow from big farmers or moneylenders at very high interest rates (e.g., Savita at 24% per month)."
+      },
+      "pts": [
+        {
+          "hi": "पूंजी की परिभाषा (1 अंक)",
+          "en": "Definition of Capital (1 mark)"
+        },
+        {
+          "hi": "छोटे किसानों द्वारा ऊँची ब्याज दर पर कर्ज व सविता का उदाहरण (1 अंक)",
+          "en": "Small farmers borrowing at high rates & Savita's example (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-SHT-007",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "संगठन (Organisation) और साहस (Enterprise) की उत्पादन में क्या भूमिका है?",
+        "en": "What are the roles of Organisation and Enterprise in production?"
+      },
+      "m": {
+        "hi": "भूमि, श्रम व पूंजी को एकत्र कर कुशलता से उत्पादन कार्य में लगाना 'संगठन' है, जो सीमित साधनों का सर्वोत्तम उपयोग सुनिश्चित करता है। उत्पादन में भविष्य की अनिश्चितता व घाटे का जोखिम उठाना 'साहस' है, जिसके बिना बड़े पैमाने का आधुनिक उत्पादन नहीं चल सकता।",
+        "en": "Organisation coordinates land, labour, and capital efficiently for optimal resource use. Enterprise bears risk and uncertainty of loss, without which modern large-scale production cannot operate."
+      },
+      "pts": [
+        {
+          "hi": "संगठन की भूमिका: साधनों का समन्वय (1 अंक)",
+          "en": "Role of Organisation: coordinating factors (1 mark)"
+        },
+        {
+          "hi": "साहस की भूमिका: जोखिम वहन करना (1 अंक)",
+          "en": "Role of Enterprise: bearing risk (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-SHT-008",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "उपभोग की वस्तुएँ और उत्पादक वस्तुएँ में उदाहरण सहित अंतर लिखिए।",
+        "en": "Distinguish between Consumer Goods and Producer Goods with examples."
+      },
+      "m": {
+        "hi": "उपभोग की वस्तुएँ मानवीय आवश्यकताओं की प्रत्यक्ष संतुष्टि करती हैं—जैसे भोजन, वस्त्र, मकान, साइकिल। उत्पादक वस्तुएँ अधिक उत्पादन या आय प्राप्त करने में प्रयुक्त होती हैं—जैसे कच्चा माल, खाद, बीज (गैर-टिकाऊ) और मशीनें, उपकरण (टिकाऊ)।",
+        "en": "Consumer goods directly satisfy human wants—e.g., food, clothes, house, bicycle. Producer goods are used for further production or income—e.g., raw materials, fertilizers, seeds (non-durable) and machines/tools (durable)."
+      },
+      "pts": [
+        {
+          "hi": "उपभोग वस्तुओं की परिभाषा व उदाहरण (1 अंक)",
+          "en": "Definition & examples of Consumer Goods (1 mark)"
+        },
+        {
+          "hi": "उत्पादक वस्तुओं की परिभाषा व उदाहरण (1 अंक)",
+          "en": "Definition & examples of Producer Goods (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-SHT-009",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "गैर-कृषि उत्पादन क्रियाएँ क्या हैं? किशोर की कहानी से इसका लाभ बताइए।",
+        "en": "What are non-farm production activities? State their benefit using Kishor's story."
+      },
+      "m": {
+        "hi": "गाँवों में खेती के अलावा डेयरी, परिवहन, दुकानदारी व लघु विनिर्माण गैर-कृषि क्रियाएँ कहलाती हैं। भूमिहीन मजदूर किशोर ने सस्ते बैंक कर्ज से भैंस खरीदी (दूध बिक्री) और भैंसगाड़ी से परिवहन का काम शुरू किया, जिससे उसकी आय पहले से काफी बढ़ गई।",
+        "en": "Activities other than farming in villages—dairy, transport, shopkeeping, small manufacturing—are non-farm activities. Landless labourer Kishor bought a buffalo and cart via cheap bank credit to sell milk and haul goods, raising his income significantly."
+      },
+      "pts": [
+        {
+          "hi": "गैर-कृषि क्रियाओं का अर्थ व उदाहरण (1 अंक)",
+          "en": "Meaning & examples of non-farm activities (1 mark)"
+        },
+        {
+          "hi": "किशोर की कहानी का लाभ (1 अंक)",
+          "en": "Benefit shown by Kishor's story (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-SHT-010",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "फतेहपुर गाँव को एक विकसित या आधुनिक गाँव क्यों कहा गया है?",
+        "en": "Why is Fatehpur described as a well-developed modern village?"
+      },
+      "m": {
+        "hi": "पटना से 9 किमी दूर फतेहपुर सड़क व परिवहन से जुड़ा है, यहाँ पावर ग्रिड व बिजली से चलने वाले नलकूप हैं, 6 प्राथमिक, 1 मध्य, 1 हाई स्कूल व 1 डिग्री कॉलेज है, 2 राजकीय स्वास्थ्य केंद्र, 1 निजी अस्पताल, आंगनबाड़ी व सामुदायिक भवन उपलब्ध हैं।",
+        "en": "Located 9 km from Patna, Fatehpur has good road/transport connectivity, a power grid, electric tubewells, 6 primary schools, 1 middle school, 1 high school, 1 degree college, 2 govt PHCs, 1 private hospital, and an Anganwadi."
+      },
+      "pts": [
+        {
+          "hi": "सड़क, बिजली (पावर ग्रिड) व सिंचाई सुविधाएँ (1 अंक)",
+          "en": "Roads, power grid & irrigation facilities (1 mark)"
+        },
+        {
+          "hi": "शिक्षा (डिग्री कॉलेज तक) व स्वास्थ्य केंद्र (1 अंक)",
+          "en": "Education (up to degree college) & health centres (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "उत्पादन के पाँच प्रमुख साधनों का विस्तार से वर्णन कीजिए।",
+        "en": "Describe the five main factors of production in detail."
+      },
+      "m": {
+        "hi": "वस्तुओं एवं सेवाओं के उत्पादन (उपयोगिता सृजन) में सहयोग देने वाले तत्व उत्पादन के साधन कहलाते हैं। बिहार बोर्ड पाठ्यपुस्तक के अनुसार इसके पाँच प्रमुख साधन हैं:\n1. भूमि (Land): प्रकृति प्रदत्त सभी निःशुल्क वस्तुएँ (जमीन, जल, वायु, प्रकाश, खनिज)। यह निष्क्रिय, स्थिर व गतिशीलता-रहित साधन है। मानक इकाई हेक्टेयर है।\n2. श्रम (Labour): आर्थिक उद्देश्य से किया गया शारीरिक या मानसिक कार्य। यह सक्रिय साधन है और इसके प्रतिफल को मजदूरी (Wages) कहते हैं।\n3. पूंजी (Capital): मनुष्य द्वारा उत्पादित धन जिसका प्रयोग पुनः उत्पादन में हो—बीज, कच्चा माल, मशीन, कारखाना, नकद मुद्रा।\n4. संगठन/व्यवस्था (Organisation): भूमि, श्रम और पूंजी को एकत्र कर कुशलतापूर्वक उत्पादन में लगाना। यह सक्रिय साधन है।\n5. साहस या उद्यम (Enterprise): भविष्य की अनिश्चितता व घाटे का जोखिम उठाकर उत्पादन प्रारंभ व संचालित करना। सभी पाँचों साधनों के समन्वय से ही उत्पादन संभव होता है।",
+        "en": "Resources assisting in production (creating utility) are factors of production. Per the Bihar Board textbook, there are five main factors:\n1. Land: All free gifts of nature (soil, water, air, light, minerals). It is passive, fixed, and immobile; measured in hectares.\n2. Labour: Physical or mental effort for economic purpose. An active factor rewarded through wages.\n3. Capital: Man-made wealth used for further production—seeds, raw materials, machines, buildings, cash.\n4. Organisation: Coordinating land, labour, and capital efficiently into production; an active factor.\n5. Enterprise: Bearing risk and uncertainty of loss to initiate and sustain production. All five together make production possible."
+      },
+      "pts": [
+        {
+          "hi": "भूमि (निष्क्रिय, प्रकृति प्रदत्त) व श्रम (सक्रिय, मजदूरी) (1.5 अंक)",
+          "en": "Land (passive, free gift) & Labour (active, wages) (1.5 marks)"
+        },
+        {
+          "hi": "पूंजी (पुनः उत्पादन हेतु धन) (1 अंक)",
+          "en": "Capital (wealth for further production) (1 mark)"
+        },
+        {
+          "hi": "संगठन (सक्रिय समन्वय) व साहस (जोखिम वहन) (1.5 अंक)",
+          "en": "Organisation (coordination) & Enterprise (risk-bearing) (1.5 marks)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत और फतेहपुर गाँव में भूमि के वितरण और छोटे किसानों की पूंजी की समस्या पर विस्तार से प्रकाश डालिए।",
+        "en": "Explain in detail the distribution of land and the problem of capital for small farmers in India and Fatehpur."
+      },
+      "m": {
+        "hi": "कृषि में भूमि सबसे महत्वपूर्ण साधन है, पर इसका वितरण अत्यंत असमान है:\n1. भूमि का असमान वितरण: भारत में 80% छोटे किसानों (2 हेक्टेयर से कम) के पास केवल 36% कृषि भूमि है, जबकि 20% मझोले और बड़े किसानों (2 हेक्टेयर से अधिक) के पास 64% भूमि है। बढ़ती जनसंख्या व परिवार के बंटवारे से खेत छोटे होते जा रहे हैं (जैसे मुरारी की 3 हेक्टेयर भूमि तीन बेटों में 1-1 हेक्टेयर बँट गई)।\n2. छोटे किसानों की पूंजी समस्या: आधुनिक खेती (HYV बीज, खाद, सिंचाई, मशीन) के लिए अधिक पूंजी चाहिए। मझोले व बड़े किसान अपनी बचत से पूंजी जुटा लेते हैं, पर 80% छोटे किसानों के पास बचत नहीं होती।\n3. सविता का उदाहरण: लघु कृषक सविता को 1 हेक्टेयर पर गेहूँ उगाने हेतु ₹3,000 कार्यशील पूंजी के लिए बड़े किसान तेजपाल सिंह से 24% प्रतिमाह ब्याज दर पर कर्ज लेना पड़ा और ₹35/दिन की कम मजदूरी पर काम करना पड़ा। समाधान हेतु किसानों को बैंकों से सस्ता कर्ज मिलना जरूरी है।",
+        "en": "Land is the most vital resource in farming, yet its distribution is highly unequal:\n1. Unequal Distribution: In India, 80% small farmers (<2 ha) own just 36% land, whereas 20% medium/large farmers (>2 ha) control 64%. Rising population and family division fragment holdings (e.g., Murari's 3 ha split into 1 ha each among 3 sons).\n2. Capital Problem: Modern farming demands higher capital. Medium/large farmers use savings, but 80% small farmers lack surplus.\n3. Savita's Case: Small farmer Savita needed ₹3,000 working capital for 1 ha of wheat and had to borrow from big farmer Tejpal Singh at 24% per month plus work at ₹35/day. Cheap institutional bank credit is vital to solve this."
+      },
+      "pts": [
+        {
+          "hi": "80% छोटे किसान (36% भूमि) vs 20% बड़े किसान (64% भूमि) (1 अंक)",
+          "en": "80% small (36% land) vs 20% large (64% land) (1 mark)"
+        },
+        {
+          "hi": "मुरारी की कहानी द्वारा भूमि विखंडन (1 अंक)",
+          "en": "Land fragmentation via Murari's story (1 mark)"
+        },
+        {
+          "hi": "सविता की कहानी: ₹3,000, 24% प्रतिमाह, ₹35/दिन (1 अंक)",
+          "en": "Savita's story: ₹3,000, 24%/month, ₹35/day (1 mark)"
+        },
+        {
+          "hi": "समाधान: सस्ता बैंक ऋण (1 अंक)",
+          "en": "Solution: cheap bank credit (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "वस्तुओं के वर्गीकरण (उपभोग एवं उत्पादक वस्तुएँ) को चार्ट/उदाहरण सहित स्पष्ट कीजिए।",
+        "en": "Explain the classification of goods (Consumer Goods and Producer Goods) with clear examples."
+      },
+      "m": {
+        "hi": "अर्थव्यवस्था में उत्पादित वस्तुओं को मुख्यतः दो वर्गों में बाँटा जाता है:\n1. उपभोग की वस्तुएँ (Consumer Goods): वे वस्तुएँ जो मानवीय आवश्यकताओं की प्रत्यक्ष संतुष्टि करती हैं। इसके दो उपवर्ग हैं—\n   (क) एकल प्रयोग / गैर-टिकाऊ उपभोग वस्तुएँ: जिनका केवल एक बार उपभोग होता है, जैसे भोजन, दूध, पेय पदार्थ।\n   (ख) टिकाऊ उपभोग वस्तुएँ: जिनका लंबे समय तक बार-बार उपभोग होता है, जैसे मकान, साइकिल, टेलीविजन, घड़ी, वस्त्र।\n2. उत्पादक वस्तुएँ (Producer Goods): वे वस्तुएँ जिनका उपयोग अधिक उत्पादन करने या आय प्राप्त करने में किया जाता है। ये अर्थव्यवस्था की उत्पादन-क्षमता बढ़ाती हैं। इसके भी दो उपवर्ग हैं—\n   (क) गैर-टिकाऊ उत्पादक वस्तुएँ: कच्चा माल, खाद, बीज आदि जो उत्पादन में एक बार प्रयुक्त हो जाते हैं।\n   (ख) टिकाऊ उत्पादक वस्तुएँ: मशीनें, यंत्र, ट्रैक्टर, उपकरण आदि जो लंबे समय तक उत्पादन में सहायक होते हैं।",
+        "en": "Produced goods in an economy are divided into two main groups:\n1. Consumer Goods: Goods that directly satisfy human wants. Sub-types:\n   (a) Single-use / Non-durable Consumer Goods: Consumed in a single use—e.g., food, milk, beverages.\n   (b) Durable Consumer Goods: Used repeatedly over a long period—e.g., house, bicycle, TV, watch, clothes.\n2. Producer Goods: Goods used for further production or income generation, expanding productive capacity. Sub-types:\n   (a) Non-durable Producer Goods: Raw materials, fertilizers, seeds used up once in production.\n   (b) Durable Producer Goods: Machines, tools, tractors, equipment assisting production for years."
+      },
+      "pts": [
+        {
+          "hi": "उपभोग वस्तुओं की परिभाषा व गैर-टिकाऊ उदाहरण (1 अंक)",
+          "en": "Consumer goods definition & non-durable examples (1 mark)"
+        },
+        {
+          "hi": "टिकाऊ उपभोग वस्तुओं के उदाहरण (1 अंक)",
+          "en": "Durable consumer goods examples (1 mark)"
+        },
+        {
+          "hi": "उत्पादक वस्तुओं की परिभाषा व गैर-टिकाऊ उदाहरण (1 अंक)",
+          "en": "Producer goods definition & non-durable examples (1 mark)"
+        },
+        {
+          "hi": "टिकाऊ उत्पादक वस्तुओं के उदाहरण (1 अंक)",
+          "en": "Durable producer goods examples (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "गाँवों में गैर-कृषि उत्पादन क्रियाओं का क्या महत्व है? इन्हें कैसे बढ़ावा दिया जा सकता है?",
+        "en": "What is the importance of non-farm production activities in villages? How can they be promoted?"
+      },
+      "m": {
+        "hi": "गाँवों में खेती के लिए भूमि स्थिर है और बढ़ती जनसंख्या के कारण कृषि में सभी को रोजगार नहीं मिल पाता। ऐसे में डेयरी, पशुपालन, दुकानदारी, परिवहन और लघु विनिर्माण जैसी गैर-कृषि क्रियाएँ अत्यंत महत्वपूर्ण हैं।\nवर्तमान स्थिति: भारत में गाँव के 100 कामगारों में से केवल 24 ही गैर-कृषि कार्यों में लगे हैं। किशोर (खेतिहर मजदूर) ने सस्ते बैंक कर्ज से भैंस व भैंसगाड़ी खरीदकर डेयरी व परिवहन से अपनी आय में भारी सुधार किया।\nबढ़ावा देने के उपाय:\n1. कम ब्याज पर बैंक ऋण: ताकि बिना बचत वाले गरीब व भूमिहीन लोग भी कम पूंजी से गैर-कृषि व्यवसाय शुरू कर सकें।\n2. बाजार की उपलब्धता: ऐसे बाजार जहाँ गाँव में उत्पादित दूध, गुड़ व अन्य वस्तुएँ बेची जा सकें।\n3. आधारभूत संरचना: गाँवों को कस्बों व शहरों से अच्छी सड़कों, परिवहन, बिजली और दूरसंचार से जोड़ना।",
+        "en": "Cultivable land is fixed and farming cannot absorb all rural labour, making non-farm activities (dairy, animal husbandry, shops, transport, small manufacturing) vital.\nCurrent Status: Only 24 of every 100 rural workers in India work in non-farm activities. Landless labourer Kishor took a cheap bank loan to buy a buffalo and cart, raising his income via milk sales and transport.\nWays to Promote:\n1. Low-interest credit: Enabling poor/landless households without savings to start small businesses.\n2. Markets: Accessible markets to sell village goods like milk, jaggery, and crafts.\n3. Infrastructure: Connecting villages to towns via good roads, transport, electricity, and telecom."
+      },
+      "pts": [
+        {
+          "hi": "भूमि की स्थिरता व गैर-कृषि क्रियाओं का महत्व (1 अंक)",
+          "en": "Fixed land & importance of non-farm work (1 mark)"
+        },
+        {
+          "hi": "भारत में 24/100 आँकड़ा व किशोर का उदाहरण (1 अंक)",
+          "en": "24/100 statistic & Kishor's example (1 mark)"
+        },
+        {
+          "hi": "बढ़ावा देने के उपाय: सस्ता कर्ज व बाजार (1 अंक)",
+          "en": "Promotion: cheap loans & markets (1 mark)"
+        },
+        {
+          "hi": "बढ़ावा देने के उपाय: सड़क, बिजली, परिवहन व दूरसंचार (1 अंक)",
+          "en": "Promotion: roads, electricity, transport & telecom (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-28-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "बिहार के फतेहपुर गाँव की सामाजिक-आर्थिक विशेषताओं और खेती की प्रणाली का वर्णन कीजिए।",
+        "en": "Describe the socio-economic features and farming system of Fatehpur village in Bihar."
+      },
+      "m": {
+        "hi": "फतेहपुर बिहार का एक प्रगतिशील गाँव है जो पटना से 9 किमी दूर पटना-गया मार्ग से पूर्व (पुनपुन नदी के पास) स्थित है और स्वतंत्रता सेनानी श्री फतेहश्वर नारायण सिंह के नाम पर बसा है:\n1. जनसंख्या व आवास: लगभग 1500 परिवार रहते हैं। अधिकांश भू-स्वामियों के पक्के मकान हैं; एक-चौथाई गरीब परिवारों के लिए इंदिरा आवास योजना से पक्के मकान बने हैं।\n2. आधारभूत सुविधाएँ: पावर ग्रिड से बिजली, बिजली चालित नलकूप, 6 प्राथमिक विद्यालय, 1 मध्य विद्यालय, 1 हाई स्कूल, 1 डिग्री कॉलेज, 2 राजकीय प्राथमिक स्वास्थ्य केंद्र, 1 निजी अस्पताल, आंगनबाड़ी व प्रसिद्ध काली मंदिर।\n3. खेती की प्रणाली: 75% कामगार खेती पर निर्भर हैं। 1960 से कृषि भूमि स्थिर है, इसलिए किसान बहुविध फसल प्रणाली अपनाते हैं—खरीफ (जुलाई–अक्टूबर: धान, सब्जियाँ), रबी (नवम्बर–फरवरी: गेहूँ, दलहन, तिलहन, आलू) तथा गन्ना। सीमित स्तर पर डेयरी, दुकानदारी व परिवहन भी चलता है।",
+        "en": "Fatehpur is a progressive village 9 km from Patna (east of Patna–Gaya road, near Punpun river), named after freedom fighter Shri Fateheshwar Narayan Singh:\n1. Population & Housing: ~1,500 families; landowners have pucca houses, while one-fourth poor families received pucca homes under Indira Awas Yojana.\n2. Infrastructure: Power grid, electric tubewells, 6 primary schools, 1 middle school, 1 high school, 1 degree college, 2 govt PHCs, 1 private hospital, Anganwadi, and Kali temple.\n3. Farming System: 75% workers depend on farming. With land static since 1960, farmers use multiple cropping—Kharif (Jul–Oct: paddy, vegetables), Rabi (Nov–Feb: wheat, pulses, oilseeds, potato), and sugarcane, alongside limited dairy, shops, and transport."
+      },
+      "pts": [
+        {
+          "hi": "स्थिति (पटना 9 किमी, पुनपुन) व नामकरण (1 अंक)",
+          "en": "Location (9 km Patna, Punpun) & naming (1 mark)"
+        },
+        {
+          "hi": "1500 परिवार, 1/4 गरीब व इंदिरा आवास योजना (1 अंक)",
+          "en": "1500 families, 1/4 poor & Indira Awas Yojana (1 mark)"
+        },
+        {
+          "hi": "बिजली, शिक्षा (डिग्री कॉलेज) व स्वास्थ्य सुविधाएँ (1 अंक)",
+          "en": "Power, education (up to college) & health facilities (1 mark)"
+        },
+        {
+          "hi": "75% कृषि निर्भरता, बहुविध फसल (खरीफ, रबी, गन्ना) (1 अंक)",
+          "en": "75% farming dependence & multiple cropping (1 mark)"
+        }
+      ]
+    }
+  ]
+}

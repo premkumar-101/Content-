@@ -1,0 +1,2008 @@
+{
+  "schema": 1,
+  "id": "9-SST-29",
+  "cls": "9",
+  "sub": "sst",
+  "part": "economics",
+  "ch": "29",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-29-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मानवीय पूंजी उत्पादन का किस प्रकार का साधन है?",
+        "en": "What type of resource is Human Capital in production?"
+      },
+      "o": [
+        {
+          "hi": "निष्क्रिय व निर्जीव",
+          "en": "Passive and non-living"
+        },
+        {
+          "hi": "सक्रिय व सजीव",
+          "en": "Active and living"
+        },
+        {
+          "hi": "केवल मूर्त",
+          "en": "Only tangible"
+        },
+        {
+          "hi": "पूर्णतः गतिशील",
+          "en": "Perfectly mobile"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मानवीय पूंजी सजीव और सक्रिय साधन है, जबकि भौतिक पूंजी निर्जीव व निष्क्रिय है।",
+        "en": "Human capital is active and living, whereas physical capital is passive and non-living."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन मानवीय पूंजी की विशेषता है?",
+        "en": "Which of the following is a feature of Human Capital?"
+      },
+      "o": [
+        {
+          "hi": "यह मूर्त (Tangible) होती है",
+          "en": "It is tangible"
+        },
+        {
+          "hi": "इसे स्वामी से अलग किया जा सकता है",
+          "en": "Can be separated from owner"
+        },
+        {
+          "hi": "यह अमूर्त (Intangible) है और स्वामी से अलग नहीं हो सकती",
+          "en": "It is intangible and inseparable from its owner"
+        },
+        {
+          "hi": "इसमें केवल निजी लाभ होता है",
+          "en": "Gives only private benefit"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "मानवीय पूंजी अमूर्त है, स्वामी से अलग नहीं हो सकती और निजी के साथ सामाजिक लाभ भी देती है।",
+        "en": "Human capital is intangible, inseparable from its owner, and yields both private and social benefits."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भौतिक पूंजी की तुलना में मानवीय पूंजी किस कारण पूर्णतः गतिशील नहीं होती?",
+        "en": "Why is Human Capital not perfectly mobile compared to Physical Capital?"
+      },
+      "o": [
+        {
+          "hi": "राष्ट्रीयता और संस्कृति की बाधा के कारण",
+          "en": "Due to barriers of nationality and culture"
+        },
+        {
+          "hi": "वजन अधिक होने से",
+          "en": "Due to heavy weight"
+        },
+        {
+          "hi": "कानूनी प्रतिबंध से",
+          "en": "Due to legal ban"
+        },
+        {
+          "hi": "मशीन न होने से",
+          "en": "Lack of machines"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मानवीय पूंजी राष्ट्रीयता (Nationality) और संस्कृति (Culture) से बाधित होती है।",
+        "en": "Human capital mobility is restricted by nationality and culture."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस नोबेल पुरस्कार विजेता ने प्राथमिक शिक्षा को नागरिक का 'मूल अधिकार' बनाने पर जोर दिया?",
+        "en": "Which Nobel Prize winner stressed making primary education a 'Fundamental Right'?"
+      },
+      "o": [
+        {
+          "hi": "डॉ. सी. वी. रमन",
+          "en": "Dr. C. V. Raman"
+        },
+        {
+          "hi": "प्रो. अमर्त्य सेन",
+          "en": "Prof. Amartya Sen"
+        },
+        {
+          "hi": "रवीन्द्रनाथ टैगोर",
+          "en": "Rabindranath Tagore"
+        },
+        {
+          "hi": "मदर टेरेसा",
+          "en": "Mother Teresa"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नोबेल पुरस्कार विजेता प्रो. अमर्त्य सेन ने प्राथमिक शिक्षा को मूल अधिकार बनाने पर बल दिया।",
+        "en": "Nobel laureate Prof. Amartya Sen advocated making primary education a Fundamental Right."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन मानव पूंजी का एक प्रमुख स्रोत है?",
+        "en": "Which of the following is a major source of Human Capital?"
+      },
+      "o": [
+        {
+          "hi": "शिक्षा, स्वास्थ्य और प्रशिक्षण",
+          "en": "Education, health, and training"
+        },
+        {
+          "hi": "केवल कोयला",
+          "en": "Only coal"
+        },
+        {
+          "hi": "केवल कच्चा लोहा",
+          "en": "Only iron ore"
+        },
+        {
+          "hi": "बंजर भूमि",
+          "en": "Barren land"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भोजन, वस्त्र, आवास, स्वास्थ्य, शिक्षा, प्रशिक्षण, सूचना-तकनीक और प्रबंधन मानव पूंजी के स्रोत हैं।",
+        "en": "Education, health, training, nutrition, IT, and management build human capital."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1951 में भारत की कुल साक्षरता दर कितनी थी जो 2001 में बढ़कर 65.4% हो गई?",
+        "en": "What was India's total literacy rate in 1951 which rose to 65.4% in 2001?"
+      },
+      "o": [
+        {
+          "hi": "12.5%",
+          "en": "12.5%"
+        },
+        {
+          "hi": "18.3%",
+          "en": "18.3%"
+        },
+        {
+          "hi": "28.3%",
+          "en": "28.3%"
+        },
+        {
+          "hi": "34.5%",
+          "en": "34.5%"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1951 में भारत की साक्षरता दर 18.3% (पुरुष 27.2%, महिला 8.9%) थी।",
+        "en": "India's literacy rate was 18.3% in 1951 (male 27.2%, female 8.9%)."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 में भारत में पुरुष और महिला साक्षरता दर क्रमशः कितनी थी?",
+        "en": "What were the male and female literacy rates in India in 2001?"
+      },
+      "o": [
+        {
+          "hi": "पुरुष 75.9%, महिला 54.2%",
+          "en": "Male 75.9%, Female 54.2%"
+        },
+        {
+          "hi": "पुरुष 64.2%, महिला 39.3%",
+          "en": "Male 64.2%, Female 39.3%"
+        },
+        {
+          "hi": "पुरुष 56.4%, महिला 29.8%",
+          "en": "Male 56.4%, Female 29.8%"
+        },
+        {
+          "hi": "पुरुष 85%, महिला 70%",
+          "en": "Male 85%, Female 70%"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "तालिका (पृष्ठ 28) के अनुसार 2001 में पुरुष साक्षरता 75.9% और महिला साक्षरता 54.2% थी।",
+        "en": "Per table (p. 28), 2001 literacy was 75.9% for males and 54.2% for females."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1951 में भारत में जीने की औसत आयु (Life Expectancy) कितनी थी जो 2001 में 63.8 वर्ष हो गई?",
+        "en": "What was India's life expectancy in 1951 that rose to 63.8 years in 2001?"
+      },
+      "o": [
+        {
+          "hi": "25.4 वर्ष",
+          "en": "25.4 years"
+        },
+        {
+          "hi": "32.1 वर्ष",
+          "en": "32.1 years"
+        },
+        {
+          "hi": "41.3 वर्ष",
+          "en": "41.3 years"
+        },
+        {
+          "hi": "54.4 वर्ष",
+          "en": "54.4 years"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1951 में जीने की औसत आयु 32.1 वर्ष थी जो 2001 में 63.8 वर्ष हो गई।",
+        "en": "Life expectancy rose from 32.1 years in 1951 to 63.8 years in 2001."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में शिशु मृत्यु दर (IMR) 1951 में 146 प्रति हजार से घटकर 2001 में कितनी रह गई?",
+        "en": "India's Infant Mortality Rate dropped from 146 per 1,000 in 1951 to what in 2001?"
+      },
+      "o": [
+        {
+          "hi": "110",
+          "en": "110"
+        },
+        {
+          "hi": "80",
+          "en": "80"
+        },
+        {
+          "hi": "63",
+          "en": "63"
+        },
+        {
+          "hi": "30",
+          "en": "30"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "शिशु मृत्यु दर 146 (1951) से घटकर 63 (2001) रह गई।",
+        "en": "IMR dropped from 146 in 1951 to 63 per 1,000 in 2001."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "U.G.C. का पूर्ण रूप क्या है?",
+        "en": "What is the full form of U.G.C.?"
+      },
+      "o": [
+        {
+          "hi": "Union Government Council",
+          "en": "Union Government Council"
+        },
+        {
+          "hi": "University Grants Commission",
+          "en": "University Grants Commission"
+        },
+        {
+          "hi": "Universal General Council",
+          "en": "Universal General Council"
+        },
+        {
+          "hi": "Urban Growth Centre",
+          "en": "Urban Growth Centre"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "U.G.C. = University Grants Commission (विश्वविद्यालय अनुदान आयोग)।",
+        "en": "U.G.C. stands for University Grants Commission."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "N.C.E.R.T. का पूर्ण रूप क्या है?",
+        "en": "What is the full form of N.C.E.R.T.?"
+      },
+      "o": [
+        {
+          "hi": "National Council of Educational Research and Training",
+          "en": "National Council of Educational Research and Training"
+        },
+        {
+          "hi": "National Centre for Economic Reform and Trade",
+          "en": "National Centre for Economic Reform and Trade"
+        },
+        {
+          "hi": "National Commission of Engineering Research",
+          "en": "National Commission of Engineering Research"
+        },
+        {
+          "hi": "National Council of Energy Resources",
+          "en": "National Council of Energy Resources"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "राष्ट्रीय शैक्षिक अनुसंधान और प्रशिक्षण परिषद (NCERT)।",
+        "en": "National Council of Educational Research and Training."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "I.C.A.R. का संबंध किस क्षेत्र के अनुसंधान से है?",
+        "en": "I.C.A.R. is related to research in which field?"
+      },
+      "o": [
+        {
+          "hi": "चिकित्सा",
+          "en": "Medicine"
+        },
+        {
+          "hi": "कृषि (Indian Council of Agricultural Research)",
+          "en": "Agriculture (Indian Council of Agricultural Research)"
+        },
+        {
+          "hi": "समाज विज्ञान",
+          "en": "Social Science"
+        },
+        {
+          "hi": "अंतरिक्ष",
+          "en": "Space"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ICAR = भारतीय कृषि अनुसंधान परिषद (Indian Council of Agricultural Research)।",
+        "en": "ICAR is the Indian Council of Agricultural Research."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "I.C.M.R. का पूर्ण रूप क्या है?",
+        "en": "What is the full form of I.C.M.R.?"
+      },
+      "o": [
+        {
+          "hi": "Indian Council of Medical Research",
+          "en": "Indian Council of Medical Research"
+        },
+        {
+          "hi": "Indian Centre of Mineral Resources",
+          "en": "Indian Centre of Mineral Resources"
+        },
+        {
+          "hi": "International Council of Marine Research",
+          "en": "International Council of Marine Research"
+        },
+        {
+          "hi": "Indian Council of Market Reform",
+          "en": "Indian Council of Market Reform"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "ICMR = भारतीय आयुर्विज्ञान अनुसंधान परिषद (Indian Council of Medical Research)।",
+        "en": "ICMR stands for Indian Council of Medical Research."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "I.C.S.S.R. का पूर्ण रूप क्या है?",
+        "en": "What is the full form of I.C.S.S.R.?"
+      },
+      "o": [
+        {
+          "hi": "Indian Council of Space Science Research",
+          "en": "Indian Council of Space Science Research"
+        },
+        {
+          "hi": "Indian Council of Social Science Research",
+          "en": "Indian Council of Social Science Research"
+        },
+        {
+          "hi": "Indian Centre for School Studies",
+          "en": "Indian Centre for School Studies"
+        },
+        {
+          "hi": "Indian Commission of State Services",
+          "en": "Indian Commission of State Services"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ICSSR = भारतीय समाज विज्ञान अनुसंधान परिषद।",
+        "en": "ICSSR stands for Indian Council of Social Science Research."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में जनगणना (Census) कितने वर्षों के अंतराल पर की जाती है?",
+        "en": "At what interval is the Census conducted in India?"
+      },
+      "o": [
+        {
+          "hi": "5 वर्ष",
+          "en": "5 years"
+        },
+        {
+          "hi": "10 वर्ष",
+          "en": "10 years"
+        },
+        {
+          "hi": "15 वर्ष",
+          "en": "15 years"
+        },
+        {
+          "hi": "20 वर्ष",
+          "en": "20 years"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत में प्रत्येक दस वर्ष पर नियमित जनगणना की जाती है।",
+        "en": "India's Census is conducted every 10 years."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आजादी के समय भारत की जनसंख्या लगभग कितनी थी?",
+        "en": "Approximately what was India's population at the time of independence?"
+      },
+      "o": [
+        {
+          "hi": "23 करोड़",
+          "en": "23 crore"
+        },
+        {
+          "hi": "33 करोड़",
+          "en": "33 crore"
+        },
+        {
+          "hi": "54 करोड़",
+          "en": "54 crore"
+        },
+        {
+          "hi": "84 करोड़",
+          "en": "84 crore"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक (पृष्ठ 34) के अनुसार आजादी के समय भारत की जनसंख्या लगभग 33 करोड़ थी।",
+        "en": "Per textbook (p. 34), India's population at independence was ~33 crore."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 की जनगणना के अनुसार भारत की कुल जनसंख्या कितनी थी?",
+        "en": "What was India's total population according to the 2001 Census?"
+      },
+      "o": [
+        {
+          "hi": "84.63 करोड़",
+          "en": "84.63 crore"
+        },
+        {
+          "hi": "102.70 करोड़",
+          "en": "102.70 crore"
+        },
+        {
+          "hi": "68.33 करोड़",
+          "en": "68.33 crore"
+        },
+        {
+          "hi": "121.02 करोड़",
+          "en": "121.02 crore"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "2001 में भारत की जनसंख्या 102.70 करोड़ (1,02,70,15,247) थी।",
+        "en": "India's 2001 population was 102.70 crore (1,027,015,247)."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस जनगणना वर्ष में भारत की जनसंख्या में ऋणात्मक वृद्धि (-0.31%) दर्ज की गई थी?",
+        "en": "In which Census year did India record negative population growth (-0.31%)?"
+      },
+      "o": [
+        {
+          "hi": "1911",
+          "en": "1911"
+        },
+        {
+          "hi": "1921",
+          "en": "1921"
+        },
+        {
+          "hi": "1951",
+          "en": "1951"
+        },
+        {
+          "hi": "1971",
+          "en": "1971"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1911–21 के दशक में जनसंख्या 25.21 करोड़ से घटकर 25.13 करोड़ (-0.31%) रह गई थी।",
+        "en": "In 1921, India's population dipped by -0.31% (from 25.21 cr to 25.13 cr)."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 की जनगणना के अनुसार बिहार की कुल जनसंख्या कितनी थी?",
+        "en": "What was Bihar's total population according to the 2001 Census?"
+      },
+      "o": [
+        {
+          "hi": "6.45 करोड़",
+          "en": "6.45 crore"
+        },
+        {
+          "hi": "8.28 करोड़ (8,28,78,796)",
+          "en": "8.28 crore (82,878,796)"
+        },
+        {
+          "hi": "10.40 करोड़",
+          "en": "10.40 crore"
+        },
+        {
+          "hi": "12.10 करोड़",
+          "en": "12.10 crore"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "2001 में बिहार की जनसंख्या 8,28,78,796 (8.28 करोड़) थी, जो भारत का 8.07% है।",
+        "en": "Bihar's 2001 population was 8.28 crore (8.07% of India)."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 की जनगणना के अनुसार जनसंख्या की दृष्टि से भारत में बिहार का कौन-सा स्थान है?",
+        "en": "What was Bihar's rank in India by population in the 2001 Census?"
+      },
+      "o": [
+        {
+          "hi": "पहला",
+          "en": "First"
+        },
+        {
+          "hi": "दूसरा",
+          "en": "Second"
+        },
+        {
+          "hi": "तीसरा",
+          "en": "Third"
+        },
+        {
+          "hi": "चौथा",
+          "en": "Fourth"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "उत्तर प्रदेश (16.17%) और महाराष्ट्र (9.42%) के बाद बिहार (8.07%) तीसरा बड़ा राज्य है।",
+        "en": "Bihar (8.07%) ranked third after UP (16.17%) and Maharashtra (9.42%)."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1991–2001 की अवधि में बिहार की जनसंख्या वृद्धि दर कितनी प्रतिशत रही?",
+        "en": "What was Bihar's population growth rate during 1991–2001?"
+      },
+      "o": [
+        {
+          "hi": "21.34%",
+          "en": "21.34%"
+        },
+        {
+          "hi": "28.43%",
+          "en": "28.43%"
+        },
+        {
+          "hi": "36.16%",
+          "en": "36.16%"
+        },
+        {
+          "hi": "18.64%",
+          "en": "18.64%"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बिहार की जनसंख्या वृद्धि दर 28.43% थी, जो राष्ट्रीय औसत 21.34% से अधिक है।",
+        "en": "Bihar's growth rate was 28.43%, higher than India's 21.34%."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 में बिहार में सर्वाधिक जनसंख्या वाला जिला कौन-सा है?",
+        "en": "Which district of Bihar had the highest population in 2001?"
+      },
+      "o": [
+        {
+          "hi": "पूर्वी चम्पारण",
+          "en": "East Champaran"
+        },
+        {
+          "hi": "पटना",
+          "en": "Patna"
+        },
+        {
+          "hi": "मुजफ्फरपुर",
+          "en": "Muzaffarpur"
+        },
+        {
+          "hi": "गया",
+          "en": "Gaya"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पटना (47,09,851) सर्वाधिक जनसंख्या वाला जिला है।",
+        "en": "Patna (47,09,851) had the highest population in Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 में बिहार में सबसे कम जनसंख्या वाला जिला कौन-सा है?",
+        "en": "Which district of Bihar had the lowest population in 2001?"
+      },
+      "o": [
+        {
+          "hi": "शेखपुरा",
+          "en": "Sheikhpura"
+        },
+        {
+          "hi": "शिवहर",
+          "en": "Sheohar"
+        },
+        {
+          "hi": "लखीसराय",
+          "en": "Lakhisarai"
+        },
+        {
+          "hi": "कैमूर",
+          "en": "Kaimur"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "शिवहर (5,14,288) सबसे कम जनसंख्या वाला जिला है।",
+        "en": "Sheohar (5,14,288) had the lowest population."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1991–2001 के दौरान बिहार में सर्वाधिक जनसंख्या वृद्धि दर किस जिले की रही?",
+        "en": "Which Bihar district recorded the highest population growth rate in 1991–2001?"
+      },
+      "o": [
+        {
+          "hi": "पटना",
+          "en": "Patna"
+        },
+        {
+          "hi": "शिवहर (36.16%)",
+          "en": "Sheohar (36.16%)"
+        },
+        {
+          "hi": "पूर्णिया",
+          "en": "Purnia"
+        },
+        {
+          "hi": "नालंदा",
+          "en": "Nalanda"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "शिवहर जिले की वृद्धि दर 36.16% सर्वाधिक थी।",
+        "en": "Sheohar recorded the highest growth rate at 36.16%."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1991–2001 में बिहार के किस जिले की जनसंख्या वृद्धि दर सबसे कम रही?",
+        "en": "Which Bihar district had the lowest population growth rate in 1991–2001?"
+      },
+      "o": [
+        {
+          "hi": "नालंदा (18.64%)",
+          "en": "Nalanda (18.64%)"
+        },
+        {
+          "hi": "मुंगेर",
+          "en": "Munger"
+        },
+        {
+          "hi": "बांका",
+          "en": "Banka"
+        },
+        {
+          "hi": "भोजपुर",
+          "en": "Bhojpur"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "नालंदा की जनसंख्या वृद्धि दर 18.64% राज्य में सबसे कम थी।",
+        "en": "Nalanda had the lowest growth rate at 18.64%."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 की जनगणना के अनुसार बिहार का जनसंख्या घनत्व कितना है?",
+        "en": "What was Bihar's population density according to the 2001 Census?"
+      },
+      "o": [
+        {
+          "hi": "685 प्रति वर्ग किमी",
+          "en": "685 per sq km"
+        },
+        {
+          "hi": "880 प्रति वर्ग किमी",
+          "en": "880 per sq km"
+        },
+        {
+          "hi": "1106 प्रति वर्ग किमी",
+          "en": "1106 per sq km"
+        },
+        {
+          "hi": "382 प्रति वर्ग किमी",
+          "en": "382 per sq km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "2001 में बिहार का जनसंख्या घनत्व 880 व्यक्ति प्रति वर्ग किमी था (1991 में 685)।",
+        "en": "Bihar's 2001 density was 880 persons/sq km (up from 685 in 1991)."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 में बिहार में सर्वाधिक जनसंख्या घनत्व वाला जिला कौन-सा था?",
+        "en": "Which Bihar district had the highest population density in 2001?"
+      },
+      "o": [
+        {
+          "hi": "दरभंगा",
+          "en": "Darbhanga"
+        },
+        {
+          "hi": "पटना (1,471)",
+          "en": "Patna (1,471)"
+        },
+        {
+          "hi": "वैशाली",
+          "en": "Vaishali"
+        },
+        {
+          "hi": "सारण",
+          "en": "Saran"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पटना (1,471 व्यक्ति/वर्ग किमी) सर्वाधिक घनत्व वाला जिला है।",
+        "en": "Patna (1,471 persons/sq km) had the highest density."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 में बिहार में सबसे कम जनसंख्या घनत्व वाला जिला कौन-सा था?",
+        "en": "Which Bihar district had the lowest population density in 2001?"
+      },
+      "o": [
+        {
+          "hi": "जमुई",
+          "en": "Jamui"
+        },
+        {
+          "hi": "कैमूर (382)",
+          "en": "Kaimur (382)"
+        },
+        {
+          "hi": "बांका",
+          "en": "Banka"
+        },
+        {
+          "hi": "औरंगाबाद",
+          "en": "Aurangabad"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कैमूर (382 व्यक्ति/वर्ग किमी) राज्य में सबसे कम घनत्व वाला जिला है।",
+        "en": "Kaimur (382 persons/sq km) had the lowest density in Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 की जनगणना के अनुसार बिहार का लिंगानुपात (प्रति हजार पुरुष पर स्त्रियाँ) कितना था?",
+        "en": "What was Bihar's sex ratio (females per 1,000 males) in 2001?"
+      },
+      "o": [
+        {
+          "hi": "907",
+          "en": "907"
+        },
+        {
+          "hi": "921",
+          "en": "921"
+        },
+        {
+          "hi": "933",
+          "en": "933"
+        },
+        {
+          "hi": "873",
+          "en": "873"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "2001 में बिहार का लिंगानुपात 921 था (1991 में 907)।",
+        "en": "Bihar's sex ratio was 921 in 2001 (up from 907 in 1991)."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-030",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 में बिहार में सर्वाधिक लिंगानुपात वाला जिला कौन-सा था?",
+        "en": "Which Bihar district had the highest sex ratio in 2001?"
+      },
+      "o": [
+        {
+          "hi": "गोपालगंज (1005)",
+          "en": "Gopalganj (1005)"
+        },
+        {
+          "hi": "सिवान (1033)",
+          "en": "Siwan (1033)"
+        },
+        {
+          "hi": "सारण (965)",
+          "en": "Saran (965)"
+        },
+        {
+          "hi": "नवादा (948)",
+          "en": "Nawada (948)"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सिवान (1033) प्रथम और गोपालगंज (1005) द्वितीय स्थान पर था।",
+        "en": "Siwan (1033) ranked first and Gopalganj (1005) second."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-031",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 में बिहार में सबसे कम लिंगानुपात किस जिले का था?",
+        "en": "Which Bihar district had the lowest sex ratio in 2001?"
+      },
+      "o": [
+        {
+          "hi": "पटना (873)",
+          "en": "Patna (873)"
+        },
+        {
+          "hi": "भागलपुर (878)",
+          "en": "Bhagalpur (878)"
+        },
+        {
+          "hi": "मुंगेर (878)",
+          "en": "Munger (878)"
+        },
+        {
+          "hi": "सीतामढ़ी (893)",
+          "en": "Sitamarhi (893)"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पटना (873) में बिहार का सबसे कम लिंगानुपात था।",
+        "en": "Patna (873) had the lowest sex ratio in Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 की जनगणना के अनुसार बिहार की साक्षरता दर कितनी प्रतिशत थी?",
+        "en": "What was Bihar's literacy rate according to the 2001 Census?"
+      },
+      "o": [
+        {
+          "hi": "37.49%",
+          "en": "37.49%"
+        },
+        {
+          "hi": "47.53%",
+          "en": "47.53%"
+        },
+        {
+          "hi": "65.38%",
+          "en": "65.38%"
+        },
+        {
+          "hi": "52.20%",
+          "en": "52.20%"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "2001 में बिहार की साक्षरता दर 47.53% थी (1991 में 37.49%)।",
+        "en": "Bihar's 2001 literacy rate was 47.53% (up from 37.49% in 1991)."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 में बिहार में सर्वाधिक साक्षरता दर किस जिले की थी?",
+        "en": "Which Bihar district had the highest literacy rate in 2001?"
+      },
+      "o": [
+        {
+          "hi": "रोहतास (62.36%)",
+          "en": "Rohtas (62.36%)"
+        },
+        {
+          "hi": "पटना (63.82%)",
+          "en": "Patna (63.82%)"
+        },
+        {
+          "hi": "मुंगेर (60.11%)",
+          "en": "Munger (60.11%)"
+        },
+        {
+          "hi": "भोजपुर (59.71%)",
+          "en": "Bhojpur (59.71%)"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तालिका (9) पृष्ठ 39 के अनुसार पटना (63.82%) प्रथम और रोहतास (62.36%) द्वितीय था।",
+        "en": "Per Table 9 (p. 39), Patna (63.82%) was 1st and Rohtas (62.36%) 2nd."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-034",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 में बिहार में सबसे कम साक्षरता दर किस जिले की थी?",
+        "en": "Which Bihar district had the lowest literacy rate in 2001?"
+      },
+      "o": [
+        {
+          "hi": "अररिया (34.94%)",
+          "en": "Araria (34.94%)"
+        },
+        {
+          "hi": "किशनगंज (31.02%)",
+          "en": "Kishanganj (31.02%)"
+        },
+        {
+          "hi": "कटिहार (35.29%)",
+          "en": "Katihar (35.29%)"
+        },
+        {
+          "hi": "पूर्णिया (35.51%)",
+          "en": "Purnia (35.51%)"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "किशनगंज (31.02%) में राज्य की सबसे कम साक्षरता दर थी।",
+        "en": "Kishanganj (31.02%) had the lowest literacy rate in Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 की जनगणना के अनुसार बिहार में ग्रामीण एवं शहरी जनसंख्या का अनुपात कितना है?",
+        "en": "What was Bihar's rural-to-urban population ratio per the 2001 Census?"
+      },
+      "o": [
+        {
+          "hi": "70 : 30",
+          "en": "70 : 30"
+        },
+        {
+          "hi": "80 : 20",
+          "en": "80 : 20"
+        },
+        {
+          "hi": "89 : 11",
+          "en": "89 : 11"
+        },
+        {
+          "hi": "60 : 40",
+          "en": "60 : 40"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "बिहार में ग्रामीण और शहरी जनसंख्या का अनुपात 89 : 11 है।",
+        "en": "The rural:urban ratio in Bihar is 89:11."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत सरकार द्वारा 'राष्ट्रीय जनसंख्या नीति 2000' कब घोषित की गई?",
+        "en": "When was the 'National Population Policy 2000' announced by the Government of India?"
+      },
+      "o": [
+        {
+          "hi": "26 जनवरी 2000",
+          "en": "26 January 2000"
+        },
+        {
+          "hi": "15 फरवरी 2000",
+          "en": "15 February 2000"
+        },
+        {
+          "hi": "15 अगस्त 2000",
+          "en": "15 August 2000"
+        },
+        {
+          "hi": "2 अक्टूबर 2000",
+          "en": "2 October 2000"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नौवीं पंचवर्षीय योजना के तहत 15 फरवरी 2000 को राष्ट्रीय जनसंख्या नीति घोषित की गई।",
+        "en": "Announced on 15 February 2000 under the 9th Five-Year Plan."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-037",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राष्ट्रीय जनसंख्या नीति 2000 किस पंचवर्षीय योजना के अंतर्गत घोषित की गई?",
+        "en": "Under which Five-Year Plan was the National Population Policy 2000 announced?"
+      },
+      "o": [
+        {
+          "hi": "सातवीं योजना",
+          "en": "7th Plan"
+        },
+        {
+          "hi": "आठवीं योजना",
+          "en": "8th Plan"
+        },
+        {
+          "hi": "नौवीं योजना (1997–2002)",
+          "en": "9th Plan (1997–2002)"
+        },
+        {
+          "hi": "दसवीं योजना",
+          "en": "10th Plan"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "यह नौवीं पंचवर्षीय योजना (1997–2002) के अंतर्गत घोषित की गई।",
+        "en": "It was announced under the 9th Five-Year Plan (1997–2002)."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-038",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राष्ट्रीय जनसंख्या नीति 2000 का दीर्घकालीन उद्देश्य किस वर्ष तक जनसंख्या को स्थिर बनाना है?",
+        "en": "By which year is the long-term goal of NPP 2000 to stabilize population?"
+      },
+      "o": [
+        {
+          "hi": "2010",
+          "en": "2010"
+        },
+        {
+          "hi": "2025",
+          "en": "2025"
+        },
+        {
+          "hi": "2045",
+          "en": "2045"
+        },
+        {
+          "hi": "2060",
+          "en": "2060"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "मध्यकालीन उद्देश्य 2010 तक प्रतिस्थापन स्तर व दीर्घकालीन उद्देश्य 2045 तक स्थिरीकरण है।",
+        "en": "Medium-term goal is 2010; long-term stabilization goal is 2045."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राष्ट्रीय जनसंख्या नीति 2000 के अनुसार शिशु मृत्यु दर (IMR) को प्रति हजार कितने से नीचे लाना है?",
+        "en": "Under NPP 2000, Infant Mortality Rate (IMR) is to be brought below how many per 1,000?"
+      },
+      "o": [
+        {
+          "hi": "10",
+          "en": "10"
+        },
+        {
+          "hi": "30",
+          "en": "30"
+        },
+        {
+          "hi": "50",
+          "en": "50"
+        },
+        {
+          "hi": "100",
+          "en": "100"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "शिशु मृत्यु दर को प्रति हजार 30 से नीचे और मातृ मृत्यु दर को प्रति लाख 100 से नीचे लाना है।",
+        "en": "Target is IMR below 30 per 1,000 and MMR below 100 per lakh."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-040",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राष्ट्रीय जनसंख्या नीति 2000 के तहत मातृ मृत्यु दर (MMR) को प्रति लाख कितने से नीचे लाना है?",
+        "en": "Under NPP 2000, Maternal Mortality Rate (MMR) is to be reduced below how many per lakh?"
+      },
+      "o": [
+        {
+          "hi": "30",
+          "en": "30"
+        },
+        {
+          "hi": "50",
+          "en": "50"
+        },
+        {
+          "hi": "100",
+          "en": "100"
+        },
+        {
+          "hi": "200",
+          "en": "200"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "मातृ मृत्यु दर को प्रति लाख 100 से नीचे लाने का लक्ष्य रखा गया है।",
+        "en": "MMR target is below 100 per lakh live births."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राष्ट्रीय जनसंख्या नीति 2000 में लड़कियों के विवाह की आयु कम-से-कम कितने वर्ष या अधिक करने को प्रोत्साहित किया गया है?",
+        "en": "NPP 2000 encourages raising girls' marriage age to at least how many years?"
+      },
+      "o": [
+        {
+          "hi": "18 वर्ष",
+          "en": "18 years"
+        },
+        {
+          "hi": "20 वर्ष या अधिक",
+          "en": "20 years or more"
+        },
+        {
+          "hi": "25 वर्ष",
+          "en": "25 years"
+        },
+        {
+          "hi": "16 वर्ष",
+          "en": "16 years"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लड़कियों के विवाह की न्यूनतम आयु 20 वर्ष या अधिक करने तथा 21 वर्ष बाद विवाह पर विशेष पुरस्कार की बात है।",
+        "en": "NPP 2000 promotes 20+ years (and rewards marriage after 21 with 2-child norm)."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "राष्ट्रीय जनसंख्या नीति पर नजर रखने के लिए किसकी अध्यक्षता में National Commission on Population का गठन हुआ?",
+        "en": "Under whose chairmanship was the National Commission on Population formed?"
+      },
+      "o": [
+        {
+          "hi": "राष्ट्रपति",
+          "en": "President"
+        },
+        {
+          "hi": "प्रधानमंत्री",
+          "en": "Prime Minister"
+        },
+        {
+          "hi": "स्वास्थ्य मंत्री",
+          "en": "Health Minister"
+        },
+        {
+          "hi": "मुख्य न्यायाधीश",
+          "en": "Chief Justice"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रधानमंत्री की अध्यक्षता में National Commission on Population का गठन किया गया।",
+        "en": "Formed under the chairmanship of the Prime Minister."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गाडगिल फॉर्मूला (Gadgil Formula) के अनुसार केंद्रीय आय में किन राज्यों को प्रतिव्यक्ति अधिक हिस्सा मिलेगा?",
+        "en": "Under the Gadgil Formula, which states receive a higher per-capita share of central revenue?"
+      },
+      "o": [
+        {
+          "hi": "अधिक जनसंख्या वाले राज्यों को",
+          "en": "Higher population states"
+        },
+        {
+          "hi": "कम जनसंख्या वाले राज्यों को",
+          "en": "Lower population states"
+        },
+        {
+          "hi": "केवल तटीय राज्यों को",
+          "en": "Only coastal states"
+        },
+        {
+          "hi": "केवल पहाड़ी राज्यों को",
+          "en": "Only hill states"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कम जनसंख्या वाले राज्यों को केंद्रीय आय में प्रतिव्यक्ति अधिक हिस्सा मिलता है।",
+        "en": "States with lower population receive a higher per-capita share."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-044",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जब किसी देश के उपलब्ध संसाधन जनसंख्या को संतुष्ट करने हेतु पर्याप्त नहीं होते, तो इसे क्या कहते हैं?",
+        "en": "What is the situation called when available resources are insufficient to satisfy a country's population?"
+      },
+      "o": [
+        {
+          "hi": "अनुकूल जनसंख्या",
+          "en": "Optimum population"
+        },
+        {
+          "hi": "जनाधिक्य (अत्यधिक जनसंख्या)",
+          "en": "Overpopulation"
+        },
+        {
+          "hi": "शून्य जनसंख्या",
+          "en": "Zero population"
+        },
+        {
+          "hi": "मानव विकास",
+          "en": "Human development"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इस स्थिति को जनाधिक्य और भारत के संदर्भ में 'जनसंख्या-विस्फोट' कहा जाता है।",
+        "en": "This is called overpopulation, termed 'Population Explosion' in India's context."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-045",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस सूचक से किसी देश में मानव संसाधन के विकास की प्रगति का पता चलता है?",
+        "en": "Which indicators reflect progress in human resource development?"
+      },
+      "o": [
+        {
+          "hi": "जीने की औसत आयु, साक्षरता दर, जन्म-मृत्यु व शिशु मृत्यु दर",
+          "en": "Life expectancy, literacy rate, birth/death rates & IMR"
+        },
+        {
+          "hi": "केवल कारखानों की संख्या",
+          "en": "Only number of factories"
+        },
+        {
+          "hi": "केवल सड़कों की लंबाई",
+          "en": "Only road length"
+        },
+        {
+          "hi": "केवल सोने का भंडार",
+          "en": "Only gold reserves"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "जीने की औसत आयु, साक्षरता दर, जन्म दर, मृत्यु दर और शिशु मृत्यु दर मानवीय विकास के मूल सूचक हैं।",
+        "en": "Life expectancy, literacy, birth/death rates, and IMR are core indicators of human development."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-046",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 की जनगणना के अनुसार भारत के किस राज्य में देश की सर्वाधिक (16.17%) जनसंख्या निवास करती है?",
+        "en": "Which state held the largest share (16.17%) of India's population in 2001?"
+      },
+      "o": [
+        {
+          "hi": "महाराष्ट्र",
+          "en": "Maharashtra"
+        },
+        {
+          "hi": "उत्तर प्रदेश",
+          "en": "Uttar Pradesh"
+        },
+        {
+          "hi": "बिहार",
+          "en": "Bihar"
+        },
+        {
+          "hi": "पश्चिम बंगाल",
+          "en": "West Bengal"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उत्तर प्रदेश (16.17%) प्रथम, महाराष्ट्र (9.42%) द्वितीय व बिहार (8.07%) तृतीय।",
+        "en": "UP (16.17%) 1st, Maharashtra (9.42%) 2nd, Bihar (8.07%) 3rd."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'स्वस्थ शरीर में ही स्वस्थ मस्तिष्क का विकास होता है'—यह कथन मानव पूंजी के किस स्रोत के महत्व को दर्शाता है?",
+        "en": "'A healthy mind develops in a healthy body' highlights which source of Human Capital?"
+      },
+      "o": [
+        {
+          "hi": "भवन निर्माण",
+          "en": "Building construction"
+        },
+        {
+          "hi": "स्वास्थ्य",
+          "en": "Health"
+        },
+        {
+          "hi": "परिवहन",
+          "en": "Transport"
+        },
+        {
+          "hi": "खनन",
+          "en": "Mining"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मनुष्य का अच्छा स्वास्थ्य उसकी सबसे महत्वपूर्ण पूंजी है।",
+        "en": "Good health is a vital source of human capital."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-048",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिहार में अत्यधिक जनसंख्या वृद्धि का इनमें से कौन-सा एक प्रमुख कारण है?",
+        "en": "Which of the following is a major cause of rapid population growth in Bihar?"
+      },
+      "o": [
+        {
+          "hi": "उच्च शहरीकरण",
+          "en": "High urbanization"
+        },
+        {
+          "hi": "अशिक्षा, गरीबी, बाल विवाह व परिवार नियोजन की कमी",
+          "en": "Illiteracy, poverty, child marriage & lack of family planning"
+        },
+        {
+          "hi": "कड़ाके की ठंड",
+          "en": "Extreme cold"
+        },
+        {
+          "hi": "अधिक औद्योगीकरण",
+          "en": "High industrialization"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गर्म जलवायु, बाल विवाह, अशिक्षा, गरीबी व परिवार नियोजन के प्रति जागरूकता का अभाव प्रमुख कारण हैं।",
+        "en": "Illiteracy, poverty, child marriage, warm climate, and low family planning awareness drive growth."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-049",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिहार में किन दो जिलों का लिंगानुपात 2001 में 1000 से अधिक था?",
+        "en": "Which two Bihar districts had a sex ratio above 1,000 in 2001?"
+      },
+      "o": [
+        {
+          "hi": "पटना और गया",
+          "en": "Patna and Gaya"
+        },
+        {
+          "hi": "सिवान (1033) और गोपालगंज (1005)",
+          "en": "Siwan (1033) and Gopalganj (1005)"
+        },
+        {
+          "hi": "मुंगेर और भागलपुर",
+          "en": "Munger and Bhagalpur"
+        },
+        {
+          "hi": "किशनगंज और अररिया",
+          "en": "Kishanganj and Araria"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सिवान (1033) और गोपालगंज (1005) दोनों में प्रति हजार पुरुषों पर महिलाओं की संख्या 1000 से अधिक थी।",
+        "en": "Both Siwan (1033) and Gopalganj (1005) had sex ratios above 1,000."
+      }
+    },
+    {
+      "id": "B9-SST-29-MCQ-050",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2001 की जनगणना के अनुसार भारत में प्रति व्यक्ति आय (1993–94 मूल्य पर) 1951 के ₹3,687 से बढ़कर कितनी हो गई?",
+        "en": "India's per capita income (at 1993–94 prices) rose from ₹3,687 in 1951 to what in 2001?"
+      },
+      "o": [
+        {
+          "hi": "₹5,002",
+          "en": "₹5,002"
+        },
+        {
+          "hi": "₹7,321",
+          "en": "₹7,321"
+        },
+        {
+          "hi": "₹10,306",
+          "en": "₹10,306"
+        },
+        {
+          "hi": "₹15,000",
+          "en": "₹15,000"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पृष्ठ 30 की तालिका के अनुसार 2001 में प्रति व्यक्ति आय ₹10,306 हो गई।",
+        "en": "Per table on p. 30, per capita income rose to ₹10,306 in 2001."
+      }
+    },
+    {
+      "id": "B9-SST-29-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मानव संसाधन और मानव पूंजी से आप क्या समझते हैं?",
+        "en": "What do you understand by Human Resource and Human Capital?"
+      },
+      "m": {
+        "hi": "'मानव संसाधन' का अर्थ देश की कार्यशील जनसंख्या के कौशल और योग्यताओं से है। जब मानव में शिक्षा, स्वास्थ्य और प्रशिक्षण के रूप में निवेश किया जाता है और वह अधिक उत्पादक बन जाता है, तो उसे 'मानव पूंजी' कहते हैं।",
+        "en": "'Human Resource' refers to the skills and abilities of the working population. When investment in education, health, and training enhances their productivity, they become 'Human Capital'."
+      },
+      "pts": [
+        {
+          "hi": "मानव संसाधन: कार्यशील जनसंख्या का कौशल व योग्यता (1 अंक)",
+          "en": "Human Resource: skills & abilities of workforce (1 mark)"
+        },
+        {
+          "hi": "मानव पूंजी: शिक्षा-स्वास्थ्य-प्रशिक्षण में निवेश से उत्पादकता (1 अंक)",
+          "en": "Human Capital: productivity via education-health-training (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भौतिक पूंजी और मानवीय पूंजी में कोई दो अंतर लिखिए।",
+        "en": "Write any two differences between Physical Capital and Human Capital."
+      },
+      "m": {
+        "hi": "1. भौतिक पूंजी उत्पादन का निष्क्रिय व मूर्त साधन है जिसे स्वामी से अलग किया जा सकता है; मानवीय पूंजी सक्रिय व अमूर्त है जिसे स्वामी से अलग नहीं किया जा सकता।\n2. भौतिक पूंजी से केवल निजी लाभ होता है, जबकि मानवीय पूंजी से निजी लाभ के साथ-साथ समाज को सामाजिक लाभ भी होता है।",
+        "en": "1. Physical capital is passive, tangible, and separable from its owner; Human capital is active, intangible, and inseparable.\n2. Physical capital gives only private benefit, whereas Human capital gives both private and social benefits."
+      },
+      "pts": [
+        {
+          "hi": "सक्रिय/निष्क्रिय व मूर्त/अमूर्त अंतर (1 अंक)",
+          "en": "Active/passive & tangible/intangible difference (1 mark)"
+        },
+        {
+          "hi": "निजी बनाम सामाजिक लाभ अंतर (1 अंक)",
+          "en": "Private vs social benefit difference (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मानव पूंजी निर्माण में शिक्षा और स्वास्थ्य की क्या भूमिका है?",
+        "en": "What is the role of education and health in Human Capital formation?"
+      },
+      "m": {
+        "hi": "अच्छा स्वास्थ्य मनुष्य की कार्यक्षमता बढ़ाता है ('स्वस्थ शरीर में ही स्वस्थ मस्तिष्क')। शिक्षा व्यक्ति के ज्ञान, कौशल व उत्पादकता को बढ़ाती है और उसे बेहतर आय व राष्ट्र निर्माण में सक्षम बनाती है; प्रो. अमर्त्य सेन ने प्राथमिक शिक्षा को मूल अधिकार बनाने पर जोर दिया।",
+        "en": "Good health boosts a person's work efficiency ('healthy mind in a healthy body'). Education builds knowledge, skill, and productivity; Prof. Amartya Sen stressed making primary education a Fundamental Right."
+      },
+      "pts": [
+        {
+          "hi": "स्वास्थ्य की भूमिका: कार्यक्षमता में वृद्धि (1 अंक)",
+          "en": "Role of health: boosts work capacity (1 mark)"
+        },
+        {
+          "hi": "शिक्षा की भूमिका व प्रो. अमर्त्य सेन का विचार (1 अंक)",
+          "en": "Role of education & Prof. Amartya Sen's view (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "निम्नलिखित संक्षिप्त रूपों के पूर्ण रूप लिखिए: UGC, NCERT, ICAR, ICMR।",
+        "en": "Write the full forms of: UGC, NCERT, ICAR, ICMR."
+      },
+      "m": {
+        "hi": "1. UGC — University Grants Commission (विश्वविद्यालय अनुदान आयोग)\n2. NCERT — National Council of Educational Research and Training\n3. ICAR — Indian Council of Agricultural Research (भारतीय कृषि अनुसंधान परिषद)\n4. ICMR — Indian Council of Medical Research (भारतीय आयुर्विज्ञान अनुसंधान परिषद)",
+        "en": "1. UGC — University Grants Commission\n2. NCERT — National Council of Educational Research and Training\n3. ICAR — Indian Council of Agricultural Research\n4. ICMR — Indian Council of Medical Research"
+      },
+      "pts": [
+        {
+          "hi": "UGC व NCERT के सही पूर्ण रूप (1 अंक)",
+          "en": "Correct full forms of UGC & NCERT (1 mark)"
+        },
+        {
+          "hi": "ICAR व ICMR के सही पूर्ण रूप (1 अंक)",
+          "en": "Correct full forms of ICAR & ICMR (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "जनसंख्या घनत्व और लिंगानुपात की परिभाषा लिखिए तथा 2001 में बिहार के आँकड़े बताइए।",
+        "en": "Define Population Density and Sex Ratio, and state Bihar's 2001 figures."
+      },
+      "m": {
+        "hi": "प्रति वर्ग किलोमीटर क्षेत्रफल में रहने वाले लोगों की संख्या 'जनसंख्या घनत्व' कहलाती है (2001 में बिहार: 880 व्यक्ति/वर्ग किमी)। प्रति 1000 पुरुषों पर स्त्रियों की संख्या 'लिंगानुपात' कहलाती है (2001 में बिहार: 921)।",
+        "en": "Population Density is the number of persons per sq km (Bihar 2001: 880/sq km). Sex Ratio is the number of females per 1,000 males (Bihar 2001: 921)."
+      },
+      "pts": [
+        {
+          "hi": "जनसंख्या घनत्व परिभाषा व बिहार 880 (1 अंक)",
+          "en": "Density definition & Bihar 880 (1 mark)"
+        },
+        {
+          "hi": "लिंगानुपात परिभाषा व बिहार 921 (1 अंक)",
+          "en": "Sex ratio definition & Bihar 921 (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "2001 की जनगणना के अनुसार बिहार में सर्वाधिक और सबसे कम साक्षरता दर व घनत्व वाले जिले कौन हैं?",
+        "en": "According to 2001 Census, which Bihar districts had highest/lowest literacy and density?"
+      },
+      "m": {
+        "hi": "साक्षरता दर (बिहार 47.53%): सर्वाधिक पटना (63.82%) और सबसे कम किशनगंज (31.02%)।\nजनसंख्या घनत्व (बिहार 880): सर्वाधिक पटना (1,471) और सबसे कम कैमूर (382)।",
+        "en": "Literacy rate (Bihar 47.53%): highest Patna (63.82%), lowest Kishanganj (31.02%).\nDensity (Bihar 880): highest Patna (1,471), lowest Kaimur (382)."
+      },
+      "pts": [
+        {
+          "hi": "साक्षरता: पटना व किशनगंज (1 अंक)",
+          "en": "Literacy: Patna & Kishanganj (1 mark)"
+        },
+        {
+          "hi": "घनत्व: पटना व कैमूर (1 अंक)",
+          "en": "Density: Patna & Kaimur (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-SHT-007",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "जनसंख्या विस्फोट (Population Explosion) से आप क्या समझते हैं?",
+        "en": "What do you understand by Population Explosion?"
+      },
+      "m": {
+        "hi": "जब किसी देश के उपलब्ध संसाधन वहाँ की तेजी से बढ़ती आबादी की आवश्यकताएँ पूरी करने में असमर्थ हो जाते हैं और जनाधिक्य खतरनाक स्तर पर पहुँच जाता है, तो इसे 'जनसंख्या विस्फोट' कहते हैं। भारत की आबादी 1947 के 33 करोड़ से बढ़कर 2001 में 102.70 करोड़ हो गई।",
+        "en": "When a country's rapidly growing population far exceeds its available resources, reaching an alarming stage of overpopulation, it is called 'Population Explosion'. India grew from 33 crore (1947) to 102.70 crore (2001)."
+      },
+      "pts": [
+        {
+          "hi": "संसाधनों के सापेक्ष अत्यधिक आबादी का अर्थ (1 अंक)",
+          "en": "Meaning: population exceeding resources (1 mark)"
+        },
+        {
+          "hi": "भारत का आँकड़ा: 33 करोड़ से 102.70 करोड़ (1 अंक)",
+          "en": "India's figure: 33 cr to 102.70 cr (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-SHT-008",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "बिहार में अत्यधिक जनसंख्या वृद्धि के किन्हीं चार कारणों को लिखिए।",
+        "en": "Write any four causes of rapid population growth in Bihar."
+      },
+      "m": {
+        "hi": "1. अशिक्षा और परिवार नियोजन के प्रति जागरूकता का अभाव।\n2. गरीबी और संयुक्त परिवार प्रथा।\n3. बाल विवाह और परंपरागत सामाजिक मान्यताएँ।\n4. गर्म जलवायु।",
+        "en": "1. Illiteracy and lack of awareness about family planning.\n2. Poverty and joint family system.\n3. Child marriage and traditional beliefs.\n4. Warm climate."
+      },
+      "pts": [
+        {
+          "hi": "अशिक्षा, गरीबी व परिवार नियोजन की कमी (1 अंक)",
+          "en": "Illiteracy, poverty & low family planning (1 mark)"
+        },
+        {
+          "hi": "बाल विवाह, परंपरागत मान्यताएँ व गर्म जलवायु (1 अंक)",
+          "en": "Child marriage, traditions & warm climate (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-SHT-009",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "राष्ट्रीय जनसंख्या नीति 2000 के मुख्य उद्देश्य क्या हैं?",
+        "en": "What are the main objectives of the National Population Policy 2000?"
+      },
+      "m": {
+        "hi": "15 फरवरी 2000 को घोषित इस नीति का तात्कालिक उद्देश्य गर्भनिरोधक व मातृ-शिशु स्वास्थ्य सेवाएँ देना, मध्यकालीन उद्देश्य 2010 तक प्रजनन दर को प्रतिस्थापन स्तर पर लाना तथा दीर्घकालीन उद्देश्य 2045 तक जनसंख्या को स्थिर बनाना है (IMR < 30, MMR < 100)।",
+        "en": "Announced on 15 Feb 2000, its immediate aim is contraception & maternal-child care, medium-term aim is replacement fertility by 2010, and long-term aim is population stabilization by 2045 (IMR < 30, MMR < 100)."
+      },
+      "pts": [
+        {
+          "hi": "15 फरवरी 2000 व तात्कालिक/मध्यकालीन उद्देश्य (1 अंक)",
+          "en": "15 Feb 2000 & immediate/medium goals (1 mark)"
+        },
+        {
+          "hi": "2045 स्थिरीकरण व IMR < 30 / MMR < 100 लक्ष्य (1 अंक)",
+          "en": "2045 stabilization & IMR/MMR targets (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-SHT-010",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "गाडगिल फॉर्मूला (Gadgil Formula) बिहार के लिए जनसंख्या नियंत्रण को क्यों जरूरी बनाता है?",
+        "en": "Why does the Gadgil Formula make population control essential for Bihar?"
+      },
+      "m": {
+        "hi": "गाडगिल फॉर्मूला के तहत केंद्र की आय से राज्यों को हिस्सा मिलता है—जिस राज्य की जनसंख्या कम होगी, उसके लोगों का प्रतिव्यक्ति केंद्रीय हिस्सा अधिक होगा। अतः बिहार में जनसंख्या नियंत्रित न होने पर प्रतिव्यक्ति आय गिरेगी और गरीबी व बेरोजगारी बढ़ेगी।",
+        "en": "Under the Gadgil Formula for sharing central revenue, states with lower population get a higher per-capita share. Without controlling population growth, Bihar's per-capita income will fall and poverty/unemployment will worsen."
+      },
+      "pts": [
+        {
+          "hi": "गाडगिल फॉर्मूला का सिद्धांत (1 अंक)",
+          "en": "Principle of Gadgil Formula (1 mark)"
+        },
+        {
+          "hi": "बिहार पर प्रभाव: प्रतिव्यक्ति आय व गरीबी (1 अंक)",
+          "en": "Impact on Bihar: per-capita income & poverty (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भौतिक पूंजी और मानवीय पूंजी में विस्तार से अंतर स्पष्ट कीजिए। मानव पूंजी को भौतिक पूंजी से श्रेष्ठ क्यों माना जाता है?",
+        "en": "Distinguish in detail between Physical Capital and Human Capital. Why is Human Capital considered superior?"
+      },
+      "m": {
+        "hi": "दोनों ही निवेश का परिणाम हैं, पर इनमें छह प्रमुख अंतर हैं:\n1. सक्रियता: भौतिक पूंजी निष्क्रिय साधन है, जबकि मानवीय पूंजी सक्रिय साधन है जो भौतिक पूंजी को भी क्रियाशील बनाती है।\n2. मूर्तता: भौतिक पूंजी मूर्त (मशीन, इमारत) है जिसे बाजार में बेचा जा सकता है; मानवीय पूंजी अमूर्त है, केवल इसकी सेवाएँ खरीदी-बेची जाती हैं।\n3. स्वामी से संबंध: भौतिक पूंजी को स्वामी से अलग किया जा सकता है, मानवीय पूंजी को नहीं।\n4. गतिशीलता: भौतिक पूंजी देश में पूर्णतः गतिशील है; मानवीय पूंजी राष्ट्रीयता व संस्कृति से बाधित होती है।\n5. ह्रास: भौतिक पूंजी प्रयोग से घिसती है; मानवीय पूंजी में उम्र के ह्रास की क्षतिपूर्ति शिक्षा-स्वास्थ्य निवेश से संभव है।\n6. लाभ: भौतिक पूंजी केवल निजी लाभ देती है, जबकि मानवीय पूंजी निजी के साथ-साथ समाज को व्यापक सामाजिक लाभ भी देती है। यही कारण है कि मानव पूंजी भौतिक पूंजी से श्रेष्ठ है।",
+        "en": "Both result from investment, yet differ in six key ways:\n1. Activity: Physical capital is passive; Human capital is active and activates physical capital.\n2. Tangibility: Physical capital is tangible and tradable; Human capital is intangible—only its services are traded.\n3. Separability: Physical capital can be separated from its owner; Human capital cannot.\n4. Mobility: Physical capital is perfectly mobile domestically; Human capital faces cultural/national barriers.\n5. Depreciation: Physical capital wears out with use; age effects on Human capital can be offset by education/health investment.\n6. Benefit: Physical capital gives only private returns; Human capital yields both private and social benefits, making it superior."
+      },
+      "pts": [
+        {
+          "hi": "सक्रिय/निष्क्रिय व मूर्त/अमूर्त अंतर (1 अंक)",
+          "en": "Active/passive & tangible/intangible (1 mark)"
+        },
+        {
+          "hi": "स्वामी से संबंध व गतिशीलता अंतर (1 अंक)",
+          "en": "Separability & mobility (1 mark)"
+        },
+        {
+          "hi": "ह्रास व निजी बनाम सामाजिक लाभ अंतर (1 अंक)",
+          "en": "Depreciation & private vs social benefit (1 mark)"
+        },
+        {
+          "hi": "मानव पूंजी श्रेष्ठ क्यों—निष्कर्ष (1 अंक)",
+          "en": "Why Human Capital is superior—conclusion (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "मानव पूंजी निर्माण के प्रमुख स्रोतों का वर्णन कीजिए। भारत में 1951 से 2001 तक मानव विकास में हुई प्रगति को दर्शाइए।",
+        "en": "Describe the major sources of Human Capital formation. Highlight India's progress in human development from 1951 to 2001."
+      },
+      "m": {
+        "hi": "मानव को संसाधन से मानव पूंजी में बदलने के प्रमुख स्रोत हैं:\n1. भोजन, वस्त्र एवं आवास: भूखा या असुरक्षित व्यक्ति मानसिक व शारीरिक विकास नहीं कर सकता।\n2. स्वास्थ्य: स्वस्थ व्यक्ति अधिक कुशलता से कार्य करता है और देश के विकास में योगदान देता है।\n3. शिक्षा एवं प्रशिक्षण: शिक्षा ज्ञान बढ़ाती है (प्रो. अमर्त्य सेन ने प्राथमिक शिक्षा को मूल अधिकार बनाने पर बल दिया) और तकनीकी प्रशिक्षण व्यावहारिक कौशल देता है। UGC, NCERT, SCERT, ICAR, ICMR, ICSSR इसमें सहायक हैं।\n4. सूचना-तकनीक एवं प्रबंधन: सीमित पूंजी से अधिक उत्पादन व कुशल संगठन संभव बनाती हैं।\nभारत में प्रगति (1951 → 2001): जीने की औसत आयु 32.1 → 63.8 वर्ष, साक्षरता 18.3% → 65.4%, शिशु मृत्यु दर 146 → 63 प्रति हजार, जन्म दर 39.9 → 25.8, मृत्यु दर 27.4 → 8.1 तथा प्रति व्यक्ति आय ₹3,687 → ₹10,306 हो गई।",
+        "en": "Key sources converting people into Human Capital:\n1. Food, clothing & shelter: Basic needs essential for physical and mental productivity.\n2. Health: Healthy workers are far more efficient and productive.\n3. Education & Training: Education builds knowledge (Prof. Amartya Sen stressed primary education as a Fundamental Right) and training adds practical skill, aided by UGC, NCERT, SCERT, ICAR, ICMR, ICSSR.\n4. IT & Management: Maximize output from limited capital through smart coordination.\nIndia's Progress (1951 → 2001): Life expectancy 32.1 → 63.8 yrs, literacy 18.3% → 65.4%, IMR 146 → 63/1000, birth rate 39.9 → 25.8, death rate 27.4 → 8.1, per capita income ₹3,687 → ₹10,306."
+      },
+      "pts": [
+        {
+          "hi": "भोजन, वस्त्र, आवास व स्वास्थ्य (1 अंक)",
+          "en": "Food, clothing, shelter & health (1 mark)"
+        },
+        {
+          "hi": "शिक्षा, प्रशिक्षण व अनुसंधान संस्थाएँ (1 अंक)",
+          "en": "Education, training & research bodies (1 mark)"
+        },
+        {
+          "hi": "सूचना-तकनीक व प्रबंधन (1 अंक)",
+          "en": "IT & management (1 mark)"
+        },
+        {
+          "hi": "1951–2001 भारत मानव विकास के आँकड़े (1 अंक)",
+          "en": "1951–2001 India human development statistics (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "2001 की जनगणना के आधार पर बिहार की जनसंख्या की प्रमुख विशेषताओं (वृद्धि, घनत्व, लिंगानुपात, साक्षरता व शहरीकरण) का वर्णन कीजिए।",
+        "en": "Describe the key demographic features of Bihar based on the 2001 Census (growth, density, sex ratio, literacy, urbanization)."
+      },
+      "m": {
+        "hi": "2001 की जनगणना के अनुसार बिहार की जनसंख्या की प्रमुख विशेषताएँ हैं:\n1. कुल जनसंख्या व स्थान: बिहार की जनसंख्या 8,28,78,796 (8.28 करोड़) थी जो भारत का 8.07% है। यूपी व महाराष्ट्र के बाद यह तीसरा बड़ा राज्य है। सर्वाधिक जनसंख्या पटना (47.09 लाख) व सबसे कम शिवहर (5.14 लाख) में है।\n2. वृद्धि दर: 1991–2001 में वृद्धि दर 28.43% रही (भारत 21.34% से अधिक); सर्वाधिक शिवहर (36.16%) व सबसे कम नालंदा (18.64%)।\n3. जनसंख्या घनत्व: बिहार का घनत्व 880 व्यक्ति/वर्ग किमी (1991 में 685); सर्वाधिक पटना (1,471) व सबसे कम कैमूर (382)।\n4. लिंगानुपात: 921 प्रति हजार पुरुष (1991 में 907); सर्वाधिक सिवान (1033) व गोपालगंज (1005), सबसे कम पटना (873)।\n5. साक्षरता व शहरीकरण: साक्षरता 47.53% (सर्वाधिक पटना 63.82%, सबसे कम किशनगंज 31.02%) तथा ग्रामीण-शहरी अनुपात 89:11 है।",
+        "en": "Key demographic features of Bihar per the 2001 Census:\n1. Population & Rank: 8.28 crore (8.07% of India), 3rd largest after UP and Maharashtra. Highest: Patna (47.09 lakh); lowest: Sheohar (5.14 lakh).\n2. Growth Rate: 28.43% during 1991–2001 (above India's 21.34%); highest Sheohar (36.16%), lowest Nalanda (18.64%).\n3. Density: 880/sq km (685 in 1991); highest Patna (1,471), lowest Kaimur (382).\n4. Sex Ratio: 921 females/1,000 males (907 in 1991); highest Siwan (1033) & Gopalganj (1005), lowest Patna (873).\n5. Literacy & Urbanization: Literacy 47.53% (highest Patna 63.82%, lowest Kishanganj 31.02%); rural:urban ratio 89:11."
+      },
+      "pts": [
+        {
+          "hi": "कुल जनसंख्या (8.28 करोड़, तीसरा स्थान) व वृद्धि दर (28.43%) (1 अंक)",
+          "en": "Total population & growth rate (1 mark)"
+        },
+        {
+          "hi": "जनसंख्या घनत्व (880; पटना/कैमूर) (1 अंक)",
+          "en": "Density (880; Patna/Kaimur) (1 mark)"
+        },
+        {
+          "hi": "लिंगानुपात (921; सिवान/पटना) (1 अंक)",
+          "en": "Sex ratio (921; Siwan/Patna) (1 mark)"
+        },
+        {
+          "hi": "साक्षरता (47.53%; पटना/किशनगंज) व 89:11 अनुपात (1 अंक)",
+          "en": "Literacy (47.53%; Patna/Kishanganj) & 89:11 ratio (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "राष्ट्रीय जनसंख्या नीति, 2000 के प्रमुख उद्देश्यों, लक्ष्यों और उपायों की विस्तार से विवेचना कीजिए।",
+        "en": "Discuss in detail the objectives, targets, and measures of the National Population Policy, 2000."
+      },
+      "m": {
+        "hi": "नौवीं पंचवर्षीय योजना के अंतर्गत 15 फरवरी 2000 को घोषित राष्ट्रीय जनसंख्या नीति का लक्ष्य दीर्घकालीन विकास के साथ जनसंख्या स्थिरीकरण है:\n1. तीन उद्देश्य: तात्कालिक (गर्भनिरोधक व मातृ-शिशु स्वास्थ्य सेवा), मध्यकालीन (2010 तक प्रजनन दर को प्रतिस्थापन स्तर पर लाना) और दीर्घकालीन (2045 तक जनसंख्या स्थिर करना)।\n2. प्रमुख लक्ष्य व उपाय:\n   - शिशु मृत्यु दर (IMR) को प्रति हजार 30 से नीचे व मातृ मृत्यु दर (MMR) को प्रति लाख 100 से नीचे लाना।\n   - सार्वजनिक टीकाकरण (Universal Immunisation) तथा 80% प्रसव प्रशिक्षित कर्मियों द्वारा अस्पताल में कराना।\n   - बाल विवाह पर सख्ती, लड़कियों की विवाह आयु 20+ वर्ष प्रोत्साहित करना, 21+ विवाह व दो बच्चों के बाद नसबंदी पर पुरस्कार तथा BPL को स्वास्थ्य बीमा।\n   - 10-वर्षीय Action Plan: पंचायत स्तर पर स्वयंसेवी वर्ग (SHG), निःशुल्क अनिवार्य प्रारंभिक शिक्षा, जन्म-मृत्यु-विवाह-गर्भाधान पंजीकरण अनिवार्य।\n   - प्रधानमंत्री की अध्यक्षता में National Commission on Population व राज्यों में गाडगिल फॉर्मूला।",
+        "en": "Announced on 15 Feb 2000 under the 9th Plan, NPP 2000 links population stabilization with sustainable development:\n1. Three Objectives: Immediate (contraception & maternal-child care), Medium-term (replacement fertility by 2010), Long-term (stabilization by 2045).\n2. Key Targets & Measures:\n   - Reduce IMR below 30/1,000 and MMR below 100/lakh.\n   - Universal Immunisation and 80% institutional deliveries.\n   - Enforce child marriage ban, encourage 20+ marriage age for girls, reward 21+ marriage with 2-child sterilization, health insurance for BPL.\n   - 10-year Action Plan: Village SHGs, free compulsory elementary education, mandatory birth/death/marriage/pregnancy registration.\n   - National Commission on Population chaired by PM and Gadgil Formula."
+      },
+      "pts": [
+        {
+          "hi": "घोषणा तिथि (15 फरवरी 2000) व तीनों उद्देश्य (1 अंक)",
+          "en": "Date (15 Feb 2000) & three objectives (1 mark)"
+        },
+        {
+          "hi": "IMR < 30, MMR < 100, टीकाकरण व 80% प्रसव (1 अंक)",
+          "en": "IMR, MMR, immunisation & 80% deliveries (1 mark)"
+        },
+        {
+          "hi": "विवाह आयु प्रोत्साहन, BPL बीमा व Action Plan (1 अंक)",
+          "en": "Marriage age, BPL insurance & Action Plan (1 mark)"
+        },
+        {
+          "hi": "National Commission on Population व गाडगिल फॉर्मूला (1 अंक)",
+          "en": "National Commission & Gadgil Formula (1 mark)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-29-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "बिहार में अत्यधिक जनसंख्या वृद्धि के कारणों और इसे नियंत्रित करने के प्रभावी उपायों का वर्णन कीजिए।",
+        "en": "Describe the causes of rapid population growth in Bihar and effective measures to control it."
+      },
+      "m": {
+        "hi": "1991–2001 में बिहार की जनसंख्या वृद्धि दर 28.43% रही जो राष्ट्रीय औसत (21.34%) से काफी अधिक है।\nप्रमुख कारण:\n1. अशिक्षा व जागरूकता का अभाव: साक्षरता मात्र 47.53% (विशेषकर महिला साक्षरता कम) होने से परिवार नियोजन को बढ़ावा नहीं मिला।\n2. गरीबी व बाल विवाह: गरीब परिवार अधिक बच्चों को आय का स्रोत मानते हैं और कम उम्र में विवाह से प्रजनन अवधि बढ़ती है।\n3. संयुक्त परिवार, परंपरागत मान्यताएँ व गर्म जलवायु।\nनियंत्रण के उपाय:\n1. शिक्षा का प्रसार (विशेषकर महिला शिक्षा) एवं जन-जागरूकता अभियान।\n2. परिवार नियोजन के साधनों की सुलभ उपलब्धता व छोटा परिवार प्रोत्साहन।\n3. तीव्र आर्थिक विकास, औद्योगीकरण व आय का न्यायपूर्ण वितरण।\n4. आत्म-संयम, बाल विवाह कानून का कड़ाई से पालन तथा राष्ट्रीय जनसंख्या नीति 2000 का प्रभावी क्रियान्वयन।",
+        "en": "Bihar's 1991–2001 growth rate of 28.43% far exceeded India's 21.34%.\nMajor Causes:\n1. Illiteracy & low awareness: Low literacy (47.53%, especially female) limits family planning adoption.\n2. Poverty & Child Marriage: Poor families view extra children as earners; early marriage extends reproductive years.\n3. Joint family norms, traditional beliefs, and warm climate.\nControl Measures:\n1. Expanding education (especially for girls) and mass awareness.\n2. Accessible family planning services and two-child incentives.\n3. Rapid economic development and equitable income distribution.\n4. Self-restraint, strict enforcement of child marriage laws, and implementing NPP 2000."
+      },
+      "pts": [
+        {
+          "hi": "बिहार की वृद्धि दर 28.43% का उल्लेख (0.5 अंक)",
+          "en": "Mention of Bihar's 28.43% growth rate (0.5 mark)"
+        },
+        {
+          "hi": "कारण: अशिक्षा, गरीबी, बाल विवाह, परंपराएँ, जलवायु (1.5 अंक)",
+          "en": "Causes: illiteracy, poverty, child marriage, traditions, climate (1.5 marks)"
+        },
+        {
+          "hi": "उपाय: शिक्षा प्रसार, परिवार नियोजन, आर्थिक विकास, कानून पालन (2 अंक)",
+          "en": "Measures: education, family planning, growth, law enforcement (2 marks)"
+        }
+      ]
+    }
+  ]
+}

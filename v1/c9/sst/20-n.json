@@ -1,0 +1,588 @@
+{
+  "schema": 1,
+  "id": "9-SST-20",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "20",
+  "v": 1,
+  "lang": "both",
+  "icon": "🚦",
+  "title": {
+    "hi": "सामान्य आपदायें : निवारण एवं नियंत्रण",
+    "en": "Common Disasters: Eradication and Control"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "सामान्य आपदाओं के दो वर्ग — लघु-स्तरीय (रोग) एवं बृहद्-स्तरीय",
+        "en": "Two Categories of Common Disasters — Small-Scale & Large-Scale"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "परिवहन दुर्घटनाएँ — सड़क, रेल (समपार फाटक) एवं वायु दुर्घटना",
+        "en": "Transport Accidents — Road, Rail (Level Crossings) & Air"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "आग से उत्पन्न आपदा — कारण, बचाव एवं विद्यालय स्तरीय सुरक्षा",
+        "en": "Fire Disasters — Causes, Prevention & School-Level Safety"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "सांप्रदायिक दंगे एवं आतंकवादी हमले — बचाव व शांति समिति",
+        "en": "Communal Riots & Terrorist Attacks — Safety & Peace Committees"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "एक नजर में: सामान्य आपदाएँ — निवारण एवं नियंत्रण",
+          "en": "At a Glance: Common Disasters — Eradication and Control"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "दैनिक जीवन, खान-पान, परिवहन और सामाजिक पहलुओं से जुड़ी मानवीय भूल या समझ की कमी से उत्पन्न आपदाओं को ==सामान्य आपदाएँ== कहते हैं। इन्हें ==दो वर्गों== में बाँटा गया है: (अ) ==लघु-स्तरीय== और (ब) ==बृहद्-स्तरीय==।",
+          "en": "Disasters arising from human error or lack of awareness in daily life, diet, transport, and social affairs are called ==Common Disasters==. They are divided into ==two categories==: (a) ==Small-Scale== and (b) ==Large-Scale==."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==लघु-स्तरीय आपदाएँ==: कुपाचन, कै-दस्त (नमक-चीनी घोल / ORS), हैजा, प्लेग, कालाजार, मलेरिया व ==तीव्र ज्वर== (==विषाणु/Virus== जनित, मस्तिष्क प्रभावित)।",
+            "en": "==Small-Scale Disasters==: Indigestion, vomiting/diarrhoea (salt-sugar solution/ORS), cholera, plague, kala-azar, malaria, and ==high fever== (caused by ==virus==, affects brain)."
+          },
+          {
+            "hi": "==परिवहन सुरक्षा==: सड़क पर सदैव ==बाईं ओर== चलें और नगरों में ==जेब्रा क्रॉसिंग== से पार करें। ~50% रेल दुर्घटनाएँ ==मानवरहित समपार (फाटक)== पर होती हैं (भारत में ~3,700); बंद फाटक पार करने पर 3 साल जेल। होमी जहाँगीर भाभा की मृत्यु वायु दुर्घटना में हुई और एयर इंडिया कनिष्क बम हमले में नष्ट हुआ।",
+            "en": "==Transport Safety==: Always walk on the ==left side== and cross cities at ==Zebra Crossings==. ~50% rail accidents occur at ==unmanned level crossings== (~3,700 in India); crossing a closed gate risks 3 years jail. Homi J. Bhabha died in a plane crash; Air India Kanishka was bombed."
+          },
+          {
+            "hi": "==आग, दंगे व आतंकवाद==: बिजली की आग पर !!पानी कभी न डालें!! (करंट का खतरा); जलने पर ठंडा पानी/बर्फ डालें। ==11 सितम्बर 2001 (WTC)==, ==13 दिसम्बर 2001 (भारतीय संसद)== व ==26 नवम्बर 2008 (मुंबई ताज होटल)== प्रमुख आतंकी हमले; अफवाह न फैलाएँ व शांति समिति बनाएँ।",
+            "en": "==Fire, Riots & Terrorism==: !!Never use water!! on electrical fires (shock hazard); put cold water/ice on burns. Major terror attacks: ==11 Sept 2001 (WTC)==, ==13 Dec 2001 (Indian Parliament)==, ==26 Nov 2008 (Mumbai Taj Hotel)==. Stop rumours and form Peace Committees."
+          }
+        ]
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. सामान्य आपदाओं का वर्गीकरण एवं प्रमुख बचाव",
+          "en": "1. Classification of Common Disasters & Key Safety Rules"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "आपदा प्रकार",
+            "en": "Disaster Type"
+          },
+          {
+            "hi": "प्रमुख कारण / तथ्य",
+            "en": "Key Causes / Facts"
+          },
+          {
+            "hi": "तत्काल बचाव / उपाय",
+            "en": "Immediate Safety / Remedy"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "लघु-स्तरीय (रोग)",
+              "en": "Small-Scale (Diseases)"
+            },
+            {
+              "hi": "अशुद्ध भोजन/जल, स्वच्छता की कमी; तीव्र ज्वर (विषाणु)",
+              "en": "Unsafe food/water, poor hygiene; High fever (Virus)"
+            },
+            {
+              "hi": "गर्म भोजन, उबला पानी, नमक-चीनी घोल / ORS, समय पर अस्पताल",
+              "en": "Warm food, boiled water, salt-sugar/ORS, prompt hospital care"
+            }
+          ],
+          [
+            {
+              "hi": "सड़क व रेल दुर्घटना",
+              "en": "Road & Rail Accidents"
+            },
+            {
+              "hi": "जल्दबाजी, ~3,700 मानवरहित समपार फाटक (50% रेल हादसे)",
+              "en": "Haste, ~3,700 unmanned crossings (50% rail accidents)"
+            },
+            {
+              "hi": "सड़क के बाईं ओर चलना, जेब्रा क्रॉसिंग; लाल बत्ती = बंद, सफेद = खुला",
+              "en": "Walk on left, Zebra crossing; Red light = closed, White = open"
+            }
+          ],
+          [
+            {
+              "hi": "वायु व आग आपदा",
+              "en": "Air & Fire Disasters"
+            },
+            {
+              "hi": "कुहासा (भाभा मृत्यु), हाईजैकिंग, कनिष्क बम; गैस रिसाव व शॉर्ट सर्किट",
+              "en": "Fog (Bhabha crash), hijacking, Kanishka bomb; gas leak & overload"
+            },
+            {
+              "hi": "सीट बेल्ट, धुएँ में रेंगना, बिजली आग पर पानी नहीं, जलने पर ठंडा पानी/कंबल",
+              "en": "Seat belt, crawl in smoke, no water on electric fire, cold water/blanket"
+            }
+          ],
+          [
+            {
+              "hi": "दंगे व आतंकवाद",
+              "en": "Riots & Terrorism"
+            },
+            {
+              "hi": "अलकायदा (9/11), संसद (13 दिस 2001), मुंबई (26/11, ~200 मौतें)",
+              "en": "Al-Qaeda (9/11), Parliament (13 Dec 2001), Mumbai (26/11, ~200 killed)"
+            },
+            {
+              "hi": "अफवाह न फैलाएँ, शांति समिति, लावारिस बैग/घड़ी न छुएँ, पुलिस सूचना",
+              "en": "No rumours, Peace Committee, don't touch unattended bags, alert police"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. सामान्य आपदाओं के दो वर्ग — लघु-स्तरीय आपदाएँ",
+          "en": "1. Two Categories — Small-Scale Disasters"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "सामान्य आपदाओं को ==दो वर्गों== में रखा गया है: (अ) ==लघु-स्तरीय== और (ब) ==बृहद्-स्तरीय==। लघु-स्तरीय आपदाएँ मुख्यतः अस्वस्थ खान-पान व जीवनशैली से उत्पन्न होती हैं — जैसे कुपाचन, कै-दस्त, हैजा, प्लेग, कालाजार, मलेरिया और ==तीव्र ज्वर==। कै-दस्त में तुरंत नमक-चीनी का घोल या इलेक्ट्रॉल (ORS) देना चाहिए। तीव्र ज्वर (जो विषाणु/Virus से फैलता है) मस्तिष्क को प्रभावित करता है। कालाजार की चिकित्सा लंबी अवधि की होती है।",
+          "en": "Common disasters fall into ==two classes==: (a) ==Small-Scale== and (b) ==Large-Scale==. Small-scale disasters arise from poor diet and hygiene — indigestion, vomiting/diarrhoea (treat immediately with ==salt-sugar solution / ORS==), cholera, plague, kala-azar, malaria, and high fever (caused by a virus, affecting the brain). Kala-azar requires long-term hospital treatment."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. बृहद्-स्तरीय आपदाएँ — सड़क, रेल एवं वायु दुर्घटना",
+          "en": "2. Large-Scale Disasters — Road, Rail & Air Accidents"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==सड़क दुर्घटना==: सदैव सड़क के ==बाईं ओर== चलें और नगरों में हरी बत्ती पर ==जेब्रा क्रॉसिंग==, भूमिगत पैदल मार्ग (Subsurface) या पैदल पुल से सड़क पार करें। बस दुर्घटना में ग्रामीणों द्वारा प्राथमिक उपचार, स्वच्छ जल व आर्थिक सहयोग महत्वपूर्ण है।",
+            "en": "==Road Accidents==: Always walk on the ==left side== and cross cities at ==Zebra Crossings== on green light, subways, or footbridges. Prompt first aid and help from locals save lives in bus crashes."
+          },
+          {
+            "hi": "==रेल दुर्घटना==: ट्रेन में गैस, पेट्रोल, पटाखे आदि ज्वलनशील पदार्थ न ले जाएँ। रेलवे की ~50% दुर्घटनाएँ ==मानवरहित समपार (फाटक)== पर होती हैं (भारत में ~3,700 मानवरहित फाटक; 2001–2006 के बीच 27.39% दुर्घटनाएँ)। रक्षित फाटक पर रात में लाल बत्ती (बंद) और सफेद बत्ती (खुला)। बंद फाटक पार करने पर ==तीन साल तक जेल== की सजा हो सकती है।",
+            "en": "==Rail Accidents==: Never carry flammables (gas, petrol, crackers) on trains. ~50% rail accidents happen at ==unmanned level crossings== (~3,700 in India; 27.39% of 2001–2006 accidents). At manned gates at night, red light (closed) and white light (open); crossing a closed gate risks ==up to 3 years jail==."
+          },
+          {
+            "hi": "==वायु दुर्घटना==: छह कारण — कुहासा/मौसम (महान वैज्ञानिक ==होमी जहाँगीर भाभा== की मृत्यु वायु दुर्घटना में हुई), तकनीकी खराबी, सिगरेट/ज्वलनशील वस्तु, तूफान, हाईजैकिंग व बम आक्रमण (कनाडा से आ रहा ==एयर इंडिया का कनिष्क विमान==)। सुरक्षा हेतु सीट बेल्ट, आपातकालीन द्वार की जानकारी व इलेक्ट्रॉनिक जाँच आवश्यक है।",
+            "en": "==Air Accidents==: Six causes — fog/weather (scientist ==Homi J. Bhabha== died in a crash), technical fault, cigarettes/flammables, storms, hijacking, and bomb attack (==Air India Kanishka== from Canada). Seat belts, knowing emergency exits, and security screening are vital."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. आग से उत्पन्न आपदा एवं बचाव के उपाय",
+          "en": "3. Fire Disasters and Prevention Measures"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==कारण==: खाना पकाते समय लापरवाही/गैस रिसाव, बिजली के हीटर व वायरिंग पर अधिक भार (ओवरलोड), जंगल में जलती बीड़ी-सिगरेट फेंकना, कचरे में आग व ज्वलनशील पैकिंग सामग्री।",
+            "en": "==Causes==: Careless cooking/gas leaks, overloaded wiring/heaters, tossing lit beedis/cigarettes in forests, burning trash, and unsafe storage of flammables."
+          },
+          {
+            "hi": "==रोकथाम व प्राथमिक उपचार==: घर में अग्निशामक यंत्र रखें, गैस का नॉब बंद करें, एक सॉकेट में अधिक उपकरण न लगाएँ, धुएँ में ==रेंगकर== बाहर निकलें। !!बिजली की आग पर पानी कभी न डालें!! (करंट लग सकता है)। आग लगने पर ==जिला नियंत्रण कक्ष व दमकल कार्यालय== को सूचित करें। जलने पर ==ठंडा पानी या बर्फ== डालें तथा आग बुझाने हेतु कंबल से ढँक दें।",
+            "en": "==Prevention & First Aid==: Keep fire extinguishers, turn off gas knobs, avoid overloading sockets, ==crawl== under smoke. !!Never throw water on electrical fires!! (electric shock risk). Call ==District Control Room & Fire Brigade==. Apply ==cold water or ice== on burns and wrap with a blanket to smother flames."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. सांप्रदायिक दंगे एवं आतंकवादी हमले",
+          "en": "4. Communal Riots and Terrorist Attacks"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==प्रमुख आतंकी घटनाएँ==: विश्वव्यापी संगठन ==अलकायदा== द्वारा अमेरिका के ==वर्ल्ड ट्रेड सेंटर (11 सितम्बर 2001)== पर हमला; ==13 दिसम्बर 2001 को भारतीय संसद== पर हमला; 26 नवम्बर 2008 को मुंबई (ताज होटल आदि) पर हमला (~200 मौतें); 2008 में बेंगलुरु, जयपुर, सूरत व दिल्ली विस्फोट; तथा राजीव गांधी व बेनजीर भुट्टो की हत्या।",
+            "en": "==Major Terror Attacks==: ==Al-Qaeda== attack on ==World Trade Center (11 Sept 2001)==; ==Indian Parliament attack (13 Dec 2001)==; Mumbai 26/11 (26 Nov 2008, Taj Hotel) (~200 killed); 2008 blasts in Bengaluru, Jaipur, Surat & Delhi; assassinations of Rajiv Gandhi & Benazir Bhutto."
+          },
+          {
+            "hi": "==बचाव के उपाय==: अफवाह न फैलाएँ और न विश्वास करें, पुलिस को सूचना दें, गाँव-मुहल्लों में ==शांति समिति== बनाएँ, दंगा भड़काने वालों को आजीवन कारावास/मृत्युदंड की सजा की जानकारी दें। लावारिस घड़ी, सूटकेस, थैला न छुएँ व किरायेदार का फोटो सहित पुलिस सत्यापन कराएँ।",
+            "en": "==Safety Measures==: Neither spread nor believe rumours, alert police, form ==Peace Committees==, spread awareness of strict punishments for rioters. Never touch unattended watches/bags/suitcases, and verify tenants with police."
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "प्रमुख शब्द",
+            "en": "Key Term"
+          },
+          {
+            "hi": "अर्थ / महत्व",
+            "en": "Meaning / Significance"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "जेब्रा क्रॉसिंग (Zebra Crossing)",
+              "en": "Zebra Crossing"
+            },
+            {
+              "hi": "सड़क पर बनी सफेद-काली धारियाँ जहाँ से पैदल यात्रियों को हरी बत्ती पर सड़क पार करनी चाहिए।",
+              "en": "Black-and-white road stripes where pedestrians should cross on the green signal."
+            }
+          ],
+          [
+            {
+              "hi": "समपार (Level Crossing)",
+              "en": "Level Crossing"
+            },
+            {
+              "hi": "वह स्थान जहाँ सड़क मार्ग और रेलमार्ग एक-दूसरे को काटते हैं।",
+              "en": "The intersection where a road crosses a railway track."
+            }
+          ],
+          [
+            {
+              "hi": "हाईजैकिंग (Hijacking)",
+              "en": "Hijacking"
+            },
+            {
+              "hi": "आतंकवादियों द्वारा अपनी माँगें मनवाने हेतु विमान या वाहन का बलपूर्वक अपहरण।",
+              "en": "Forcible seizure of an aircraft or vehicle by terrorists to press demands."
+            }
+          ],
+          [
+            {
+              "hi": "शांति समिति (Peace Committee)",
+              "en": "Peace Committee"
+            },
+            {
+              "hi": "गाँव या मोहल्ले में सांप्रदायिक सद्भाव बनाए रखने और अफवाह रोकने हेतु गठित स्थानीय समिति।",
+              "en": "Local committee in villages/neighbourhoods to maintain communal harmony and curb rumours."
+            }
+          ],
+          [
+            {
+              "hi": "आतंकवाद (Terrorism)",
+              "en": "Terrorism"
+            },
+            {
+              "hi": "राजनीतिक उद्देश्यों की पूर्ति हेतु हिंसा, बम विस्फोट व भय फैलाने वाली मानवजनित आपदा।",
+              "en": "A man-made disaster using violence, bombings, and fear to achieve political ends."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-20-FC-001",
+      "f": {
+        "hi": "सामान्य आपदाओं को कितने वर्गों में रखा जाता है?",
+        "en": "Into how many categories are common disasters classified?"
+      },
+      "b": {
+        "hi": "दो वर्गों में — (अ) लघु-स्तरीय आपदाएँ और (ब) बृहद्-स्तरीय आपदाएँ।",
+        "en": "Two categories — (a) Small-scale disasters and (b) Large-scale disasters."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-002",
+      "f": {
+        "hi": "तीव्र ज्वर (High Fever) का मुख्य कारण क्या है?",
+        "en": "What is the main cause of High Fever (Teevra Jwar)?"
+      },
+      "b": {
+        "hi": "विषाणु (Virus) — जो मनुष्य के मस्तिष्क को भी प्रभावित करता है।",
+        "en": "Virus — which also affects the human brain."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-003",
+      "f": {
+        "hi": "कै-दस्त (उल्टी-दस्त) होने पर प्रारंभिक घरेलू उपचार क्या देना चाहिए?",
+        "en": "What immediate home first aid should be given for vomiting and diarrhoea?"
+      },
+      "b": {
+        "hi": "नमक और चीनी का घोल अथवा इलेक्ट्रॉल पाउडर (ORS) का घोल।",
+        "en": "Salt-and-sugar solution or ORS (Electral powder)."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-004",
+      "f": {
+        "hi": "सड़क के किनारे पैदल चलते समय किस तरफ चलना चाहिए?",
+        "en": "Which side of the road should pedestrians walk on?"
+      },
+      "b": {
+        "hi": "सदैव मार्ग के बाईं तरफ (Left side) चलना चाहिए।",
+        "en": "Always walk on the left side of the road."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-005",
+      "f": {
+        "hi": "नगरों में सड़क कहाँ से पार करनी चाहिए?",
+        "en": "Where should one cross the road in cities?"
+      },
+      "b": {
+        "hi": "हरी बत्ती जलने पर जेब्रा क्रॉसिंग से (या भूमिगत पैदल मार्ग / पैदल पुल से)।",
+        "en": "At a Zebra Crossing on the green light (or via subways/footbridges)."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-006",
+      "f": {
+        "hi": "रेलवे की लगभग 50% दुर्घटनाएँ कहाँ होती हैं?",
+        "en": "Where do roughly 50% of railway accidents occur?"
+      },
+      "b": {
+        "hi": "मानवरहित समपार (फाटक) पर (भारत में करीब 3,700 मानवरहित फाटक हैं)।",
+        "en": "At unmanned level crossings (~3,700 unmanned crossings in India)."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-007",
+      "f": {
+        "hi": "रक्षित समपार फाटक पर रात्रि में लाल बत्ती और सफेद बत्ती का क्या अर्थ है?",
+        "en": "What do red and white lights mean at night at a manned railway crossing?"
+      },
+      "b": {
+        "hi": "लाल बत्ती = समपार फाटक बंद है; सफेद बत्ती = गेट खुला है।",
+        "en": "Red light = gate is closed; White light = gate is open."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-008",
+      "f": {
+        "hi": "बंद समपार फाटक को जबरदस्ती पार करने का प्रयास करने पर कितनी सजा हो सकती है?",
+        "en": "What punishment can occur for trying to cross a closed manned railway gate?"
+      },
+      "b": {
+        "hi": "तीन साल तक जेल की सजा हो सकती है।",
+        "en": "Up to three years of imprisonment."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-009",
+      "f": {
+        "hi": "भारत के किस महान वैज्ञानिक की मृत्यु वायु दुर्घटना में हुई थी?",
+        "en": "Which great Indian scientist died in an aircraft accident?"
+      },
+      "b": {
+        "hi": "डॉ० होमी जहाँगीर भाभा (कुहासे व खराब मौसम के कारण वायु दुर्घटना में)।",
+        "en": "Dr. Homi Jehangir Bhabha."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-010",
+      "f": {
+        "hi": "कनाडा से भारत आ रहे एयर इंडिया के किस विमान को बम से उड़ा दिया गया था?",
+        "en": "Which Air India flight coming from Canada to India was blown up by a bomb?"
+      },
+      "b": {
+        "hi": "एयर इंडिया का कनिष्क विमान (Kanishka)।",
+        "en": "Air India's Kanishka aircraft."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-011",
+      "f": {
+        "hi": "बिजली के कारण आग लगने पर पानी का प्रयोग क्यों नहीं करना चाहिए?",
+        "en": "Why must water NEVER be used on an electrical fire?"
+      },
+      "b": {
+        "hi": "क्योंकि पानी बिजली का सुचालक है और पानी डालने से जानलेवा करंट लग सकता है।",
+        "en": "Because water conducts electricity and can cause fatal electric shock."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-012",
+      "f": {
+        "hi": "आग से जलने की स्थिति में तत्काल प्राथमिक उपचार क्या करना चाहिए?",
+        "en": "What immediate first aid should be given for burns?"
+      },
+      "b": {
+        "hi": "जले हुए अंग पर तुरंत ठंडा पानी डालें या बर्फ रखें; आग बुझाने हेतु कंबल से ढँकें।",
+        "en": "Immediately pour cold water or apply ice on burns; wrap with a blanket to extinguish flames."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-013",
+      "f": {
+        "hi": "जिस घर में धुआँ भर गया हो, उससे बाहर कैसे निकलना चाहिए?",
+        "en": "How should one exit a smoke-filled house?"
+      },
+      "b": {
+        "hi": "हाथ-पैर या पेट के बल रेंगकर (क्योंकि धुआँ ऊपर उठता है और नीचे साफ हवा रहती है)।",
+        "en": "By crawling on hands and knees (as smoke rises and cleaner air stays near the floor)."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-014",
+      "f": {
+        "hi": "घर या पड़ोस में आग लगने पर किसे तत्काल सूचित करना चाहिए?",
+        "en": "Whom should you immediately inform if a fire breaks out?"
+      },
+      "b": {
+        "hi": "जिला नियंत्रण कक्ष एवं दमकल कार्यालय (Fire Brigade) को।",
+        "en": "District Control Room and the Fire Brigade office."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-015",
+      "f": {
+        "hi": "अमेरिका के वर्ल्ड ट्रेड सेंटर (WTC) पर आतंकवादी हमला कब हुआ था?",
+        "en": "When did the terrorist attack on the US World Trade Center occur?"
+      },
+      "b": {
+        "hi": "11 सितम्बर 2001 को (अलकायदा द्वारा)।",
+        "en": "On 11 September 2001 (by Al-Qaeda)."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-016",
+      "f": {
+        "hi": "भारतीय संसद पर आतंकवादी हमला कब हुआ था?",
+        "en": "When did the terrorist attack on the Indian Parliament occur?"
+      },
+      "b": {
+        "hi": "13 दिसम्बर 2001 को।",
+        "en": "On 13 December 2001."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-017",
+      "f": {
+        "hi": "मुंबई महानगर (ताज होटल आदि) पर भीषण आतंकवादी हमला कब हुआ था?",
+        "en": "When did the horrific Mumbai (Taj Hotel) terrorist attack take place?"
+      },
+      "b": {
+        "hi": "26 नवम्बर 2008 को (जिसमें करीब 200 व्यक्ति मारे गए)।",
+        "en": "On 26 November 2008 (in which around 200 people were killed)."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-018",
+      "f": {
+        "hi": "भारत और पाकिस्तान के किन दो पूर्व प्रधानमंत्रियों की हत्या आतंकवादियों ने की?",
+        "en": "Which two former Prime Ministers of India and Pakistan were assassinated by terrorists?"
+      },
+      "b": {
+        "hi": "भारत के पूर्व प्रधानमंत्री राजीव गांधी और पाकिस्तान की पूर्व प्रधानमंत्री बेनजीर भुट्टो।",
+        "en": "India's former PM Rajiv Gandhi and Pakistan's former PM Benazir Bhutto."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-019",
+      "f": {
+        "hi": "आतंकवादी हमलों से बचाव हेतु लावारिस घड़ी, सूटकेस या थैला दिखने पर क्या करें?",
+        "en": "What should you do if you see an unattended watch, suitcase, or bag?"
+      },
+      "b": {
+        "hi": "उसे कभी न छुएँ और तुरंत पुलिस को सूचित करें।",
+        "en": "Never touch it and immediately inform the police."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-020",
+      "f": {
+        "hi": "सांप्रदायिक दंगों से बचाव के दो मुख्य उपाय लिखें।",
+        "en": "Write two main measures to prevent communal riots."
+      },
+      "b": {
+        "hi": "न अफवाह फैलाएँ न विश्वास करें, पुलिस को सूचना दें तथा गाँव/मोहल्लों में शांति समिति का गठन करें।",
+        "en": "Neither spread nor believe rumours, alert police, and form Peace Committees in neighbourhoods."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-021",
+      "f": {
+        "hi": "समपार (Level Crossing) किसे कहते हैं?",
+        "en": "What is a Level Crossing?"
+      },
+      "b": {
+        "hi": "वह स्थान जहाँ सड़क मार्ग और रेलमार्ग एक-दूसरे को काटते हैं।",
+        "en": "The point where a road and a railway line intersect."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-022",
+      "f": {
+        "hi": "आजादी के बाद महात्मा गांधी का सांप्रदायिक एकता पर प्रसिद्ध नारा क्या था?",
+        "en": "What was Mahatma Gandhi's famous slogan for communal harmony after independence?"
+      },
+      "b": {
+        "hi": "'हिन्दू, मुस्लिम, सिक्ख, ईसाई हम सब हैं भाई-भाई'।",
+        "en": "'Hindu, Muslim, Sikh, Christian — we are all brothers'."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-023",
+      "f": {
+        "hi": "1980 के दशक में भारत का कौन-सा राज्य आतंकवाद का शिकार बना था?",
+        "en": "Which Indian state was a victim of terrorism in the 1980s?"
+      },
+      "b": {
+        "hi": "पंजाब राज्य।",
+        "en": "Punjab."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-024",
+      "f": {
+        "hi": "मकान में किरायेदार रखने से पहले कौन-सी सुरक्षा सावधानी जरूरी है?",
+        "en": "What security precaution is necessary before renting out a house to a tenant?"
+      },
+      "b": {
+        "hi": "उनकी सही शिनाख्त कर फोटोग्राफ सहित जानकारी पुलिस को देना।",
+        "en": "Properly verifying their identity and submitting their details with a photograph to police."
+      }
+    },
+    {
+      "id": "B9-SST-20-FC-025",
+      "f": {
+        "hi": "लघु-स्तरीय आपदाओं (बीमारियों) से बचाव का सबसे सरल दैनिक नियम क्या है?",
+        "en": "What is the simplest daily rule to prevent small-scale disease disasters?"
+      },
+      "b": {
+        "hi": "गर्म व ताजा सुपाच्य भोजन करना और पानी उबालकर ठंडा कर पीना।",
+        "en": "Eating warm, fresh digestible food and drinking boiled-and-cooled water."
+      }
+    }
+  ]
+}

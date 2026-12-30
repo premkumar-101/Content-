@@ -1,0 +1,722 @@
+{
+  "schema": 1,
+  "id": "9-SST-02",
+  "cls": "9",
+  "sub": "sst",
+  "part": "history",
+  "ch": "02",
+  "v": 1,
+  "lang": "both",
+  "icon": "🗽",
+  "title": {
+    "hi": "अमेरिकी स्वतंत्रता संग्राम",
+    "en": "American War of Independence"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम के प्रमुख कारण",
+        "en": "Major Causes of the American War of Independence"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "स्टांप एक्ट, लेखकों की भूमिका और बोस्टन चाय पार्टी",
+        "en": "Stamp Act, Role of Writers, and Boston Tea Party"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "स्वतंत्रता की घोषणा (1776) एवं युद्ध का घटनाक्रम",
+        "en": "Declaration of Independence (1776) & Course of War"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "पेरिस की संधि (1783), अमेरिकी संविधान (1789) एवं परिणाम",
+        "en": "Treaty of Paris (1783), US Constitution (1789) & Outcomes"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "इंग्लैंड की असफलता के कारण एवं 13 उपनिवेश",
+        "en": "Causes of England's Failure & the 13 Colonies"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार (Quick Summary)",
+          "en": "Chapter Summary"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "उत्तरी अमेरिका में इंग्लैंड के ==13 उपनिवेश== थे। राजनीतिक स्वायत्तता का अभाव, 3,000 मील की भौगोलिक दूरी, सप्तवर्षीय युद्ध (1756–63) के बाद फ्रांसीसी भय का अंत, और ब्रिटिश सरकार के आपत्तिजनक करों ने उपनिवेशवासियों को विद्रोह के लिए प्रेरित किया।",
+          "en": "England held ==13 colonies== in North America. Lack of political autonomy, 3,000 miles of geographical distance, removal of the French threat after the Seven Years' War (1756–63), and objectionable British taxes drove the colonists to revolt."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "1765 के **स्टांप एक्ट** के विरुद्ध सैमुअल एडम्स ने !!'प्रतिनिधित्व नहीं तो कर नहीं'!! का नारा दिया। !!1773 ई० की बोस्टन चाय पार्टी!! इस संग्राम का तात्कालिक कारण बनी। **4 जुलाई 1776** को फिलाडेल्फिया में टॉमस जेफरसन द्वारा रचित स्वतंत्रता का घोषणा-पत्र जारी हुआ और **जॉर्ज वाशिंगटन** अमेरिकी सेनापति बने।",
+          "en": "Against the **Stamp Act (1765)**, Samuel Adams raised the slogan !!'No Taxation Without Representation'!!. The !!Boston Tea Party (1773)!! became the immediate trigger. On **4 July 1776**, the Declaration of Independence drafted by Thomas Jefferson was issued at Philadelphia, and **George Washington** became Commander-in-Chief."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**1783 ई० (पेरिस की संधि)**: अंग्रेज सेनापति **लॉर्ड कार्नवालिस** की हार के बाद अमेरिका को औपचारिक स्वतंत्रता मिली।",
+            "en": "**1783 CE (Treaty of Paris)**: Following British general **Lord Cornwallis's** defeat, American independence was formally recognized."
+          },
+          {
+            "hi": "**1787–1789 ई०**: अमेरिका में **विश्व का प्रथम लिखित संविधान** (1787 में निर्मित, **1789 में लागू**) बना और **जॉर्ज वाशिंगटन** प्रथम राष्ट्रपति बने।",
+            "en": "**1787–1789 CE**: The **world's first written Constitution** was framed (1787) and implemented (**1789**), with **George Washington** as the first President."
+          },
+          {
+            "hi": "**वैश्विक प्रभाव**: अमेरिका प्रथम आधुनिक **गणतंत्र** व **धर्मनिरपेक्ष राज्य** बना, **मॉन्टेस्क्यू** का शक्ति-पृथक्करण सिद्धांत और **एडम स्मिथ** का **लेसेज-फेयर** सिद्धांत मजबूत हुआ तथा **लफायते** के जरिए फ्रांस की क्रांति (1789) को प्रेरणा मिली।",
+            "en": "**Global Impact**: USA became the first modern **republic** and **secular state**, strengthening **Montesquieu's** Separation of Powers, **Adam Smith's Laissez-Faire**, and inspiring the French Revolution (1789) via **Lafayette**."
+          }
+        ]
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. प्रमुख घटनाओं की समय-रेखा (Timeline)",
+          "en": "1. Key Events Timeline"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "वर्ष / तिथि",
+            "en": "Year / Date"
+          },
+          {
+            "hi": "प्रमुख ऐतिहासिक घटना",
+            "en": "Major Historical Event"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "1756–1763",
+              "en": "1756–1763"
+            },
+            {
+              "hi": "सप्तवर्षीय युद्ध (ब्रिटेन और फ्रांस के बीच) — फ्रांस की पराजय",
+              "en": "Seven Years' War (Britain vs. France) — defeat of France"
+            }
+          ],
+          [
+            {
+              "hi": "1765 ई०",
+              "en": "1765 CE"
+            },
+            {
+              "hi": "प्रधानमंत्री ग्रेनविले द्वारा स्टांप एक्ट पारित (20 शिलिंग का स्टांप)",
+              "en": "Stamp Act passed by PM Grenville (mandatory 20-shilling stamp)"
+            }
+          ],
+          [
+            {
+              "hi": "1767 ई०",
+              "en": "1767 CE"
+            },
+            {
+              "hi": "ब्रिटिश संसद द्वारा कागज, शीशा, चाय और रोगन पर कर",
+              "en": "British Parliament taxed paper, glass, tea, and lead/paint"
+            }
+          ],
+          [
+            {
+              "hi": "1773 ई०",
+              "en": "1773 CE"
+            },
+            {
+              "hi": "चाय कानून और बोस्टन चाय पार्टी (तात्कालिक कारण)",
+              "en": "Tea Act and Boston Tea Party (immediate cause)"
+            }
+          ],
+          [
+            {
+              "hi": "5 सितम्बर 1774",
+              "en": "5 Sept 1774"
+            },
+            {
+              "hi": "फिलाडेल्फिया में 13 उपनिवेशों का प्रथम महादेशीय सम्मेलन",
+              "en": "First Continental Congress of 13 colonies at Philadelphia"
+            }
+          ],
+          [
+            {
+              "hi": "18 अप्रैल 1775",
+              "en": "18 April 1775"
+            },
+            {
+              "hi": "लेक्सिंगटन में ब्रिटिश सेना व उपनिवेशवासियों का प्रथम संघर्ष",
+              "en": "First armed clash at Lexington between British troops and colonists"
+            }
+          ],
+          [
+            {
+              "hi": "4 जुलाई 1776",
+              "en": "4 July 1776"
+            },
+            {
+              "hi": "दूसरा महादेशीय सम्मेलन (फिलाडेल्फिया), स्वतंत्रता घोषणा-पत्र (टॉमस जेफरसन) व टॉमस पेन की 'कॉमनसेंस'",
+              "en": "Second Continental Congress, Declaration of Independence (Jefferson) & Paine's 'Common Sense'"
+            }
+          ],
+          [
+            {
+              "hi": "1783 ई०",
+              "en": "1783 CE"
+            },
+            {
+              "hi": "पेरिस की संधि द्वारा अमेरिकी स्वतंत्रता को मान्यता",
+              "en": "Treaty of Paris formally recognized US independence"
+            }
+          ],
+          [
+            {
+              "hi": "1787 / 1789",
+              "en": "1787 / 1789"
+            },
+            {
+              "hi": "अमेरिकी संविधान का निर्माण (1787) एवं विश्व का प्रथम लिखित संविधान लागू (1789)",
+              "en": "US Constitution drafted (1787) & world's first written Constitution implemented (1789)"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. प्रमुख व्यक्ति एवं उनका योगदान",
+          "en": "2. Key Personalities & Contributions"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**सैमुअल एडम्स**: 'प्रतिनिधित्व नहीं तो कर नहीं' का नारा दिया।",
+            "en": "**Samuel Adams**: Gave the slogan 'No Taxation Without Representation'."
+          },
+          {
+            "hi": "**टॉमस पेन**: 1776 में **'कॉमनसेंस'** तथा **'राइट्स ऑफ मैन'** की रचना की।",
+            "en": "**Thomas Paine**: Authored **'Common Sense'** (1776) and **'Rights of Man'**."
+          },
+          {
+            "hi": "**टॉमस जेफरसन**: 4 जुलाई 1776 को **स्वतंत्रता का घोषणा-पत्र** तैयार किया।",
+            "en": "**Thomas Jefferson**: Drafted the **Declaration of Independence** (4 July 1776)."
+          },
+          {
+            "hi": "**जॉर्ज वाशिंगटन**: अमेरिकी सेना के सेनापति एवं अमेरिका के **प्रथम राष्ट्रपति**।",
+            "en": "**George Washington**: Commander-in-Chief and **first President** of the USA."
+          },
+          {
+            "hi": "**लॉर्ड कार्नवालिस**: अमेरिकी स्वतंत्रता संग्राम में अंग्रेजी सेना के सेनापति।",
+            "en": "**Lord Cornwallis**: Commander of the British forces in the war."
+          },
+          {
+            "hi": "**सेनापति लफायते**: फ्रांसीसी सेनापति जिन्होंने अमेरिका की ओर से युद्ध में भाग लिया।",
+            "en": "**General Lafayette**: French general who fought alongside the Americans."
+          }
+        ]
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "बोर्ड ट्रिक: **संविधान बना = 1787**, **लागू हुआ = 1789**; **लेसेज-फेयर = एडम स्मिथ**, **शक्ति पृथक्करण = मॉन्टेस्क्यू**, **कॉमनसेंस व राइट्स ऑफ मैन = टॉमस पेन**!",
+          "en": "Board Trick: **Constitution framed = 1787**, **implemented = 1789**; **Laissez-Faire = Adam Smith**, **Separation of Powers = Montesquieu**, **Common Sense & Rights of Man = Thomas Paine**!"
+        }
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. अमेरिकी स्वतंत्रता संग्राम के प्रमुख कारण",
+          "en": "1. Major Causes of the American War of Independence"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**राजनीतिक स्वायत्तता का अभाव**: उपनिवेशों के गवर्नर इंग्लैंड के राजा द्वारा मनोनीत होते थे और उपनिवेशवासियों के प्रति उत्तरदायी नहीं थे।",
+            "en": "**Lack of Political Autonomy**: Colonial governors were appointed by the British King and were not accountable to the colonists."
+          },
+          {
+            "hi": "**भौगोलिक दूरी**: इंग्लैंड और अमेरिका अटलांटिक महासागर के पार लगभग **3,000 मील** दूर थे, जिससे प्रभावी नियंत्रण कठिन था।",
+            "en": "**Geographical Distance**: Separated by about **3,000 miles** across the Atlantic, Britain could not maintain effective control."
+          },
+          {
+            "hi": "**धार्मिक एवं सामाजिक मतभेद**: ब्रिटिश समाज सामंती व **एंग्लिकन** मत वाला था, जबकि अमेरिकी जनता धार्मिक उत्पीड़न से भागे **प्यूरिटन** व प्रोटेस्टेंट थे जिनका समाज समतामूलक व प्रजातांत्रिक था।",
+            "en": "**Religious & Social Differences**: Britain was feudal and **Anglican**, whereas Americans were largely **Puritans** and Protestants with an egalitarian, democratic society."
+          },
+          {
+            "hi": "**सप्तवर्षीय युद्ध (1756–63)**: ब्रिटेन और फ्रांस के बीच हुए इस युद्ध में फ्रांस की पराजय के बाद कनाडा से फ्रांसीसी खतरा समाप्त हो गया। प्रो० पोलार्ड ने कहा — *'फ्रांस की पराजय ने अमेरिकावासियों की स्वतंत्रता की इच्छा को भड़काया।'*",
+            "en": "**Seven Years' War (1756–63)**: After France's defeat by Britain, colonists no longer feared French Canada. Prof. Pollard remarked: *'The defeat of France ignited the American desire for independence.'*"
+          },
+          {
+            "hi": "**प्रगति विरोधी आर्थिक नीति व आपत्तिजनक कर**: 1765 में प्रधानमंत्री **ग्रेनविले** ने **स्टांप एक्ट** (20 शिलिंग का अनिवार्य स्टांप) तथा 1767 में कागज, शीशा, चाय व रोगन पर कर लगाया। विरोध में **'स्वाधीनता के पुत्र'** व **'स्वाधीनता की पुत्रियाँ'** संगठन बने।",
+            "en": "**Economic Exploitation & Taxes**: PM **Grenville's Stamp Act (1765)** (20-shilling stamp) and 1767 taxes on paper, glass, tea, and lead provoked boycotts and groups like **'Sons of Liberty'** and **'Daughters of Liberty'**."
+          },
+          {
+            "hi": "**लेखक, जॉर्ज तृतीय और बोस्टन चाय पार्टी (1773)**: टॉमस पेन की **'कॉमनसेंस'** (1776), राजा **जॉर्ज तृतीय** की निरंकुश नीति, तथा 1773 के चाय कानून के विरोध में **बोस्टन चाय पार्टी** (आदिवासियों के वेश में चाय की पेटियाँ समुद्र में फेंकना) ने क्रांति की आग भड़का दी।",
+            "en": "**Writers, George III & Boston Tea Party (1773)**: Thomas Paine's **'Common Sense'** (1776), King **George III's** autocracy, and the 1773 **Boston Tea Party** (colonists dressed as Red Indians dumping tea chests into Boston harbor) sparked open revolt."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. संग्राम का घटनाक्रम और परिणाम",
+          "en": "2. Course of the War and Its Outcomes"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "**5 सितम्बर 1774** को **फिलाडेल्फिया** में 13 उपनिवेशों का प्रथम महादेशीय सम्मेलन हुआ। **18 अप्रैल 1775** को **लेक्सिंगटन** में पहला संघर्ष हुआ और **4 जुलाई 1776** को दूसरे महादेशीय सम्मेलन में **टॉमस जेफरसन** द्वारा तैयार ==स्वतंत्रता का घोषणा-पत्र== जारी किया गया। **जॉर्ज वाशिंगटन** सेनापति बने। अंततः **1783 ई० में पेरिस की संधि** से युद्ध समाप्त हुआ और **1789 ई०** में विश्व का प्रथम लिखित संविधान लागू हुआ।",
+          "en": "On **5 September 1774**, the First Continental Congress met at **Philadelphia**. Fighting began at **Lexington** on **18 April 1775**, and on **4 July 1776**, the Second Continental Congress issued the ==Declaration of Independence== drafted by **Thomas Jefferson**, naming **George Washington** Commander-in-Chief. The war ended with the **Treaty of Paris (1783)**, and the world's first written Constitution took effect in **1789 CE**."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**आर्थिक व राजनीतिक परिणाम**: अमेरिका शक्तिशाली राष्ट्र बना; **एडम स्मिथ** के **लेसेज-फेयर (मुक्त व्यापार)** को बल मिला; इंग्लैंड में लॉर्ड नार्थ का मंत्रिमंडल बर्खास्त हुआ, आयरलैंड संसद को स्वतंत्रता (1782), कैथोलिक आयरिश मताधिकार (1793) व वेस्टमिंस्टर विलय (1800) हुआ।",
+            "en": "**Economic & Political Effects**: USA emerged as a strong power; **Adam Smith's Laissez-Faire** gained strength; in Britain, Lord North's cabinet fell, Irish Parliament gained autonomy (1782), Catholic Irish got voting rights (1793), and merged with Westminster (1800)."
+          },
+          {
+            "hi": "**संवैधानिक आदर्श**: विश्व का प्रथम लिखित संविधान (1789), **गणतंत्र**, **धर्मनिरपेक्ष राज्य**, मौलिक अधिकार, महिलाओं को संपत्ति का अधिकार और **मॉन्टेस्क्यू** का **शक्ति पृथक्करण सिद्धांत** लागू हुआ। (हालाँकि वयस्क व स्त्री मताधिकार तब लागू नहीं था — मताधिकार संपत्ति आधारित था।)",
+            "en": "**Constitutional Ideals**: First written Constitution (1789), **republic**, **secular state**, fundamental rights, women's property rights, and **Montesquieu's Separation of Powers** (though voting was initially property-based, excluding women)."
+          },
+          {
+            "hi": "**फ्रांस व औद्योगीकरण पर प्रभाव**: **लफायते** के नेतृत्व में लड़े फ्रांसीसी सैनिकों ने स्वदेश लौटकर 1789 की फ्रांसीसी क्रांति को प्रेरित किया। साथ ही औद्योगीकरण से अमेरिका आर्थिक महाशक्ति बना।",
+            "en": "**Impact on France & Industrialization**: French soldiers led by **Lafayette** returned home to inspire the 1789 French Revolution, while industrialization transformed the USA into an economic giant."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. इंग्लैंड की असफलता के कारण एवं 13 उपनिवेश",
+          "en": "3. Causes of England's Failure & the 13 Colonies"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "इंग्लैंड की हार के मुख्य कारण थे: (1) अटलांटिक पार **3,000 मील** की दूरी व अपरिचित भूगोल, (2) अमेरिकी शक्ति को कम आँकना, (3) उपनिवेशवासियों की एकता व उत्साह, (4) ब्रिटिश सेनापतियों की सामरिक भूलें, (5) जॉर्ज तृतीय की हठधर्मिता व ब्रिटिश राजनेताओं में मतभेद, (6) फ्रांस से अमेरिका को मिली विदेशी सहायता, और (7) **जॉर्ज वाशिंगटन** का कुशल नेतृत्व।",
+          "en": "England lost due to: (1) **3,000-mile** Atlantic distance & unfamiliar terrain, (2) underestimating American strength, (3) colonial unity and zeal, (4) British military blunders, (5) George III's stubbornness and political divisions in Britain, (6) foreign aid to America (especially France), and (7) **George Washington's** skilled leadership."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "**अमेरिका के 13 उपनिवेश**: न्यू हैंपशायर, मैसाचुसेट्स, रोड आइलैंड, कनेक्टिकट, न्यूयॉर्क, न्यूजर्सी, पेनसिल्वेनिया, डेलावेयर, मेरीलैंड, वर्जीनिया, उत्तरी कैरोलाइना, दक्षिणी कैरोलाइना और जॉर्जिया।",
+          "en": "**The 13 American Colonies**: New Hampshire, Massachusetts, Rhode Island, Connecticut, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, North Carolina, South Carolina, and Georgia."
+        }
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती से बचें: **'राइट्स ऑफ मैन' (Rights of Man)** की रचना अब्राहम लिंकन ने नहीं बल्कि **टॉमस पेन** ने की थी। इसी तरह **जॉर्ज वाशिंगटन** अमेरिका के प्रथम **राष्ट्रपति** थे, प्रधानमंत्री नहीं।",
+          "en": "Avoid this common mistake: **'Rights of Man'** was written by **Thomas Paine** (not Abraham Lincoln). Also, **George Washington** was the first **President** of the USA, not Prime Minister."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "प्रमुख शब्द / सिद्धांत",
+            "en": "Key Term / Principle"
+          },
+          {
+            "hi": "अर्थ एवं महत्व",
+            "en": "Meaning & Significance"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "स्टांप एक्ट (1765)",
+              "en": "Stamp Act (1765)"
+            },
+            {
+              "hi": "ब्रिटिश प्रधानमंत्री ग्रेनविले द्वारा अदालती कागजों व अखबारों पर 20 शिलिंग का अनिवार्य स्टांप कर",
+              "en": "Tax passed by PM Grenville requiring a 20-shilling stamp on legal papers and newspapers"
+            }
+          ],
+          [
+            {
+              "hi": "बोस्टन चाय पार्टी (1773)",
+              "en": "Boston Tea Party (1773)"
+            },
+            {
+              "hi": "चाय कानून के विरोध में बोस्टन बंदरगाह पर चाय की पेटियाँ समुद्र में फेंकने की घटना",
+              "en": "Protest where colonists dumped tea chests into Boston harbor against the Tea Act"
+            }
+          ],
+          [
+            {
+              "hi": "लेसेज-फेयर (Laissez-Faire)",
+              "en": "Laissez-Faire"
+            },
+            {
+              "hi": "एडम स्मिथ का मुक्त व्यापार सिद्धांत, जिसमें राज्य का आर्थिक हस्तक्षेप न्यूनतम हो",
+              "en": "Adam Smith's free-trade principle opposing state interference in commerce"
+            }
+          ],
+          [
+            {
+              "hi": "शक्ति पृथक्करण सिद्धांत",
+              "en": "Separation of Powers"
+            },
+            {
+              "hi": "मॉन्टेस्क्यू का सिद्धांत — विधायिका, कार्यपालिका और न्यायपालिका की शक्तियों का विभाजन",
+              "en": "Montesquieu's principle dividing power among legislature, executive, and judiciary"
+            }
+          ],
+          [
+            {
+              "hi": "प्यूरिटन (Puritans)",
+              "en": "Puritans"
+            },
+            {
+              "hi": "इंग्लैंड के धार्मिक उत्पीड़न से बचकर अमेरिका में बसे प्रोटेस्टेंट मतावलंबी",
+              "en": "Protestants who fled religious persecution in England to settle in America"
+            }
+          ],
+          [
+            {
+              "hi": "एंग्लिकन मत (Anglican)",
+              "en": "Anglican Faith"
+            },
+            {
+              "hi": "ब्रिटेन का राजकीय चर्च मत जिसे ब्रिटिशवासी मानते थे",
+              "en": "The official Church of England faith followed in Britain"
+            }
+          ],
+          [
+            {
+              "hi": "पेरिस की संधि (1783)",
+              "en": "Treaty of Paris (1783)"
+            },
+            {
+              "hi": "वह संधि जिससे अमेरिकी स्वतंत्रता संग्राम समाप्त हुआ और अमेरिका को मान्यता मिली",
+              "en": "The treaty ending the War of Independence and recognizing US sovereignty"
+            }
+          ],
+          [
+            {
+              "hi": "धर्मनिरपेक्ष राज्य",
+              "en": "Secular State"
+            },
+            {
+              "hi": "ऐसा राज्य जिसका कोई राजकीय धर्म न हो और सभी को धार्मिक स्वतंत्रता मिले (सर्वप्रथम अमेरिका)",
+              "en": "A state with no official religion guaranteeing religious freedom (first established in USA)"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-02-FC-001",
+      "f": {
+        "hi": "उत्तरी अमेरिका में इंग्लैंड के कितने उपनिवेश थे?",
+        "en": "How many British colonies were there in North America?"
+      },
+      "b": {
+        "hi": "13 उपनिवेश",
+        "en": "13 colonies"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-002",
+      "f": {
+        "hi": "सप्तवर्षीय युद्ध कब और किन दो देशों के बीच हुआ था?",
+        "en": "When and between which two countries was the Seven Years' War fought?"
+      },
+      "b": {
+        "hi": "1756 से 1763 ई० के बीच इंग्लैंड (ब्रिटेन) और फ्रांस के बीच",
+        "en": "Between England (Britain) and France from 1756 to 1763 CE"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-003",
+      "f": {
+        "hi": "स्टांप एक्ट किसने और किस वर्ष पारित किया?",
+        "en": "Who passed the Stamp Act and in which year?"
+      },
+      "b": {
+        "hi": "ब्रिटिश प्रधानमंत्री ग्रेनविले ने 1765 ई० में",
+        "en": "British Prime Minister Grenville in 1765 CE"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-004",
+      "f": {
+        "hi": "'प्रतिनिधित्व नहीं तो कर नहीं' का नारा किसने दिया?",
+        "en": "Who gave the slogan 'No Taxation Without Representation'?"
+      },
+      "b": {
+        "hi": "सैमुअल एडम्स ने",
+        "en": "Samuel Adams"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-005",
+      "f": {
+        "hi": "ब्रिटिश कार्रवाइयों के विरोध में उपनिवेशवासियों ने कौन-से दो संगठन बनाए?",
+        "en": "Which two organizations did colonists form to oppose British actions?"
+      },
+      "b": {
+        "hi": "'स्वाधीनता के पुत्र' (Sons of Liberty) और 'स्वाधीनता की पुत्रियाँ' (Daughters of Liberty)",
+        "en": "'Sons of Liberty' and 'Daughters of Liberty'"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-006",
+      "f": {
+        "hi": "'कॉमनसेंस' (Common Sense) की रचना किसने और कब की?",
+        "en": "Who wrote 'Common Sense' and when?"
+      },
+      "b": {
+        "hi": "टॉमस पेन ने 1776 ई० में",
+        "en": "Thomas Paine in 1776 CE"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-007",
+      "f": {
+        "hi": "'राइट्स ऑफ मैन' (Rights of Man) के लेखक कौन थे?",
+        "en": "Who was the author of 'Rights of Man'?"
+      },
+      "b": {
+        "hi": "टॉमस पेन",
+        "en": "Thomas Paine"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-008",
+      "f": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम का तात्कालिक कारण क्या था?",
+        "en": "What was the immediate cause of the American War of Independence?"
+      },
+      "b": {
+        "hi": "बोस्टन चाय पार्टी (1773 ई०)",
+        "en": "The Boston Tea Party (1773 CE)"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-009",
+      "f": {
+        "hi": "प्रथम महादेशीय सम्मेलन कब और कहाँ आयोजित हुआ?",
+        "en": "When and where was the First Continental Congress held?"
+      },
+      "b": {
+        "hi": "5 सितम्बर 1774 को फिलाडेल्फिया शहर में",
+        "en": "On 5 September 1774 at Philadelphia"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-010",
+      "f": {
+        "hi": "ब्रिटिश सेना और उपनिवेशवासियों के बीच प्रथम संघर्ष कब और कहाँ हुआ?",
+        "en": "When and where did the first armed clash occur?"
+      },
+      "b": {
+        "hi": "18 अप्रैल 1775 को लेक्सिंगटन में",
+        "en": "On 18 April 1775 at Lexington"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-011",
+      "f": {
+        "hi": "अमेरिकी स्वतंत्रता का घोषणा-पत्र कब और किसने तैयार किया?",
+        "en": "When and by whom was the American Declaration of Independence drafted?"
+      },
+      "b": {
+        "hi": "4 जुलाई 1776 को टॉमस जेफरसन ने",
+        "en": "On 4 July 1776 by Thomas Jefferson"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-012",
+      "f": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम में अमेरिका के सेनापति कौन थे?",
+        "en": "Who was the American Commander-in-Chief in the War of Independence?"
+      },
+      "b": {
+        "hi": "जॉर्ज वाशिंगटन",
+        "en": "George Washington"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-013",
+      "f": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम में अंग्रेजों का सेनापति कौन था?",
+        "en": "Who was the British Commander in the American War of Independence?"
+      },
+      "b": {
+        "hi": "लॉर्ड कार्नवालिस",
+        "en": "Lord Cornwallis"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-014",
+      "f": {
+        "hi": "किस संधि से अमेरिकी स्वतंत्रता संग्राम को औपचारिक मान्यता मिली?",
+        "en": "Which treaty formally recognized American independence?"
+      },
+      "b": {
+        "hi": "पेरिस की संधि (1783 ई०)",
+        "en": "The Treaty of Paris (1783 CE)"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-015",
+      "f": {
+        "hi": "विश्व का प्रथम लिखित संविधान किस देश में और कब लागू हुआ?",
+        "en": "In which country and when was the world's first written Constitution implemented?"
+      },
+      "b": {
+        "hi": "संयुक्त राज्य अमेरिका में 1789 ई० में (निर्माण 1787 ई०)",
+        "en": "In the USA in 1789 CE (drafted in 1787 CE)"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-016",
+      "f": {
+        "hi": "अमेरिका के प्रथम राष्ट्रपति कौन थे और राजधानी कहाँ है?",
+        "en": "Who was the first President of the USA and where is its capital?"
+      },
+      "b": {
+        "hi": "प्रथम राष्ट्रपति: जॉर्ज वाशिंगटन; राजधानी: वाशिंगटन डी.सी.",
+        "en": "First President: George Washington; Capital: Washington, D.C."
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-017",
+      "f": {
+        "hi": "'लेसेज-फेयर' (मुक्त व्यापार) का सिद्धांत किसने दिया?",
+        "en": "Who proposed the 'Laissez-Faire' (free trade) principle?"
+      },
+      "b": {
+        "hi": "एडम स्मिथ ने",
+        "en": "Adam Smith"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-018",
+      "f": {
+        "hi": "'शक्ति के पृथक्करण' (Separation of Powers) का सिद्धांत किसने दिया?",
+        "en": "Who gave the theory of 'Separation of Powers'?"
+      },
+      "b": {
+        "hi": "मॉन्टेस्क्यू ने",
+        "en": "Montesquieu"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-019",
+      "f": {
+        "hi": "सेनापति लफायते किस देश के रहने वाले थे?",
+        "en": "Which country did General Lafayette belong to?"
+      },
+      "b": {
+        "hi": "फ्रांस के",
+        "en": "France"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-020",
+      "f": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम के समय इंग्लैंड का शासक कौन था?",
+        "en": "Who was the King of England during the American War of Independence?"
+      },
+      "b": {
+        "hi": "जॉर्ज तृतीय (George III)",
+        "en": "George III"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-021",
+      "f": {
+        "hi": "धर्मनिरपेक्ष राज्य और आधुनिक गणतंत्र की स्थापना सर्वप्रथम किस देश में हुई?",
+        "en": "In which country were a secular state and modern republic first established?"
+      },
+      "b": {
+        "hi": "संयुक्त राज्य अमेरिका में",
+        "en": "In the United States of America"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-022",
+      "f": {
+        "hi": "1767 ई० में ब्रिटिश संसद ने किन चार उपभोक्ता वस्तुओं पर कर लगाया?",
+        "en": "Which four consumer goods were taxed by Britain in 1767 CE?"
+      },
+      "b": {
+        "hi": "कागज, शीशा, चाय और रोगन",
+        "en": "Paper, glass, tea, and lead/paint"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-023",
+      "f": {
+        "hi": "'फ्रांस की पराजय ने अमेरिकावासियों की स्वतंत्रता की इच्छा को भड़काया' — यह कथन किसका है?",
+        "en": "Who said 'The defeat of France ignited the American desire for independence'?"
+      },
+      "b": {
+        "hi": "प्रो० पोलार्ड का",
+        "en": "Prof. Pollard"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-024",
+      "f": {
+        "hi": "अमेरिकी उपनिवेश इंग्लैंड से लगभग कितनी दूरी पर स्थित थे?",
+        "en": "Roughly how far were the American colonies from England?"
+      },
+      "b": {
+        "hi": "अटलांटिक महासागर के पार लगभग 3,000 मील दूर",
+        "en": "About 3,000 miles across the Atlantic Ocean"
+      }
+    },
+    {
+      "id": "B9-SST-02-FC-025",
+      "f": {
+        "hi": "ब्रिटिशवासी और अमेरिकी जनता मुख्यतः किन धार्मिक मतों को मानते थे?",
+        "en": "Which religious faiths did the British and Americans mainly follow?"
+      },
+      "b": {
+        "hi": "ब्रिटिशवासी एंग्लिकन मत और अमेरिकी जनता प्यूरिटन (प्रोटेस्टेंट) मत को मानते थे",
+        "en": "British followed the Anglican faith, while Americans were mostly Puritans (Protestants)"
+      }
+    }
+  ]
+}

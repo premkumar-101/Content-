@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-16",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "16",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-16-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कौन-सी मापक विधि सर्वाधिक मान्य है?",
+        "en": "Which scale method is most universally accepted?"
+      },
+      "o": [
+        {
+          "hi": "प्राकथन",
+          "en": "Statement"
+        },
+        {
+          "hi": "निरूपक भिन्न",
+          "en": "Representative Fraction"
+        },
+        {
+          "hi": "आरेख",
+          "en": "Graphical"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "निरूपक भिन्न (प्रदर्शक भिन्न / R.F.) इकाई-रहित होने के कारण विश्व भर में सर्वाधिक मान्य है।",
+        "en": "Representative Fraction (R.F.) is unit-free and hence most universally accepted."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मानचित्र की दूरी को मापनी में कैसे जाना जाता है?",
+        "en": "How is map distance represented in a Representative Fraction scale?"
+      },
+      "o": [
+        {
+          "hi": "अंश",
+          "en": "Numerator"
+        },
+        {
+          "hi": "हर",
+          "en": "Denominator"
+        },
+        {
+          "hi": "मापनी का प्रकथन",
+          "en": "Statement of scale"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्रदर्शक भिन्न (R.F.) में अंश सदैव 1 होता है जो मानचित्र की दूरी दर्शाता है।",
+        "en": "In R.F., the numerator is always 1 and represents map distance."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मापनी में 'हर' (Denominator) व्यक्त करता है—",
+        "en": "The denominator in a scale expresses —"
+      },
+      "o": [
+        {
+          "hi": "धरातल की दूरी",
+          "en": "Ground distance"
+        },
+        {
+          "hi": "मानचित्र पर दूरी",
+          "en": "Map distance"
+        },
+        {
+          "hi": "दोनों दूरियाँ",
+          "en": "Both distances"
+        },
+        {
+          "hi": "उनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मापनी में हर धरातल की वास्तविक दूरी को व्यक्त करता है।",
+        "en": "The denominator represents actual ground distance."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-004",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा मापक निरूपक भिन्न (R.F.) का है?",
+        "en": "Which of the following units belongs to Representative Fraction (R.F.)?"
+      },
+      "o": [
+        {
+          "hi": "मीटर",
+          "en": "Metre"
+        },
+        {
+          "hi": "सेंटीमीटर",
+          "en": "Centimetre"
+        },
+        {
+          "hi": "इंच",
+          "en": "Inch"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "निरूपक भिन्न (R.F.) इकाई-रहित होता है; इसकी कोई निश्चित इकाई (मीटर, सेमी या इंच) नहीं होती।",
+        "en": "R.F. is unitless; it does not carry any specific unit like metre, cm, or inch."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्न में किस मापनी के द्वारा किलोमीटर और मील दोनों की दूरियों को दर्शाया जा सकता है?",
+        "en": "Which scale can show distances in both kilometres and miles simultaneously?"
+      },
+      "o": [
+        {
+          "hi": "रेखीय मापनी",
+          "en": "Linear scale"
+        },
+        {
+          "hi": "आरेखीय मापनी",
+          "en": "Graphical scale"
+        },
+        {
+          "hi": "प्रतिनिधि भिन्न",
+          "en": "Representative fraction"
+        },
+        {
+          "hi": "तुलनात्मक मापनी",
+          "en": "Comparative scale"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "तुलनात्मक मापनी में एक से अधिक माप प्रणालियों (जैसे किमी और मील) को एक साथ दिखाया जाता है।",
+        "en": "Comparative scale shows two or more measurement systems (like km and miles) together."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किसे 'मानचित्र का विज्ञान' भी कहा जाता है?",
+        "en": "Which discipline is also called the 'Science of Maps'?"
+      },
+      "o": [
+        {
+          "hi": "इतिहास",
+          "en": "History"
+        },
+        {
+          "hi": "भूगोल",
+          "en": "Geography"
+        },
+        {
+          "hi": "अर्थशास्त्र",
+          "en": "Economics"
+        },
+        {
+          "hi": "नागरिक शास्त्र",
+          "en": "Civics"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार भूगोल को मानचित्र का विज्ञान भी कहते हैं।",
+        "en": "According to the textbook, Geography is also called the Science of Maps."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मानचित्र पर दो बिन्दुओं की दूरी और धरातल पर उन्हीं दो बिन्दुओं की वास्तविक दूरी के अनुपात को क्या कहते हैं?",
+        "en": "What is the ratio of map distance to actual ground distance between two points called?"
+      },
+      "o": [
+        {
+          "hi": "अक्षांश",
+          "en": "Latitude"
+        },
+        {
+          "hi": "देशांतर",
+          "en": "Longitude"
+        },
+        {
+          "hi": "मापक",
+          "en": "Scale"
+        },
+        {
+          "hi": "समोच्च रेखा",
+          "en": "Contour line"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "मानचित्र की दूरी व धरातल की वास्तविक दूरी के अनुपात को मापक (Scale) कहते हैं।",
+        "en": "The ratio of map distance to ground distance is called Scale."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हमारी पृथ्वी की आकृति कैसी है?",
+        "en": "What is the shape of our Earth?"
+      },
+      "o": [
+        {
+          "hi": "समतल",
+          "en": "Flat"
+        },
+        {
+          "hi": "गोलाकार (Spherical)",
+          "en": "Spherical"
+        },
+        {
+          "hi": "त्रिभुजाकार",
+          "en": "Triangular"
+        },
+        {
+          "hi": "घनाकार",
+          "en": "Cubical"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पृथ्वी एक विशाल गोलाकार (Spherical) आकाशीय पिंड है।",
+        "en": "Earth is a vast spherical celestial body."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मानचित्र पर मापक प्रदर्शित करने की कुल कितनी विधियाँ हैं?",
+        "en": "How many methods are used to represent scale on a map?"
+      },
+      "o": [
+        {
+          "hi": "दो",
+          "en": "Two"
+        },
+        {
+          "hi": "तीन",
+          "en": "Three"
+        },
+        {
+          "hi": "चार",
+          "en": "Four"
+        },
+        {
+          "hi": "पाँच",
+          "en": "Five"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तीन विधियाँ हैं: कथन विधि, प्रदर्शक भिन्न विधि और रैखिक मापक विधि।",
+        "en": "There are three methods: Statement, Representative Fraction, and Linear Scale."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'1 सेमी = 5 किलोमीटर' किस मापक विधि का उदाहरण है?",
+        "en": "'1 cm = 5 kilometres' is an example of which scale method?"
+      },
+      "o": [
+        {
+          "hi": "कथन विधि",
+          "en": "Statement method"
+        },
+        {
+          "hi": "प्रदर्शक भिन्न",
+          "en": "Representative fraction"
+        },
+        {
+          "hi": "रैखिक मापक",
+          "en": "Linear scale"
+        },
+        {
+          "hi": "कर्णवत मापक",
+          "en": "Diagonal scale"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "शब्दों में व्यक्त मापक को कथन विधि कहते हैं।",
+        "en": "Scale expressed in words is the Statement Method."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'1 इंच = 18 मील' में '1 इंच' किसे प्रदर्शित करता है?",
+        "en": "In '1 inch = 18 miles', what does '1 inch' represent?"
+      },
+      "o": [
+        {
+          "hi": "धरातल की दूरी",
+          "en": "Ground distance"
+        },
+        {
+          "hi": "मानचित्र पर दो स्थानों के बीच की दूरी",
+          "en": "Distance between two places on the map"
+        },
+        {
+          "hi": "समुद्र तल की ऊँचाई",
+          "en": "Height above sea level"
+        },
+        {
+          "hi": "समय का अंतर",
+          "en": "Time difference"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कथन का पहला भाग मानचित्र की दूरी और दूसरा भाग धरातल की दूरी दर्शाता है।",
+        "en": "The first part of a statement scale shows map distance and the second shows ground distance."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्रदर्शक भिन्न (R.F.) में अंश का मान सदैव कितना होता है?",
+        "en": "What is always the value of the numerator in Representative Fraction (R.F.)?"
+      },
+      "o": [
+        {
+          "hi": "0",
+          "en": "0"
+        },
+        {
+          "hi": "1",
+          "en": "1"
+        },
+        {
+          "hi": "10",
+          "en": "10"
+        },
+        {
+          "hi": "100",
+          "en": "100"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रदर्शक भिन्न का अंश सदैव 1 होता है।",
+        "en": "The numerator of R.F. is always 1."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्रदर्शक भिन्न (R.F.) को किस अन्य नाम से भी जाना जाता है?",
+        "en": "By what other name is Representative Fraction (R.F.) known?"
+      },
+      "o": [
+        {
+          "hi": "अन्तर्राष्ट्रीय मापक",
+          "en": "International Scale"
+        },
+        {
+          "hi": "स्थानीय मापक",
+          "en": "Local Scale"
+        },
+        {
+          "hi": "लघु कथन",
+          "en": "Short Statement"
+        },
+        {
+          "hi": "क्षेत्रीय मापक",
+          "en": "Regional Scale"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "किसी भी देश की माप प्रणाली में समझे जाने के कारण इसे अन्तर्राष्ट्रीय मापक कहते हैं।",
+        "en": "Because it can be read in any country's unit system, R.F. is called International Scale."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-014",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "प्रदर्शक भिन्न (R.F.) के हिंदी पर्यायवाची नाम क्या हैं?",
+        "en": "What are the Hindi synonyms for Representative Fraction (R.F.)?"
+      },
+      "o": [
+        {
+          "hi": "उपलक्षक एवं निरूपक भिन्न",
+          "en": "Upalakshak & Nirupak Bhinn"
+        },
+        {
+          "hi": "कथन एवं रेखा",
+          "en": "Statement & Line"
+        },
+        {
+          "hi": "लघु एवं दीर्घ",
+          "en": "Small & Large"
+        },
+        {
+          "hi": "प्राथमिक एवं द्वितीयक",
+          "en": "Primary & Secondary"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्रदर्शक भिन्न को उपलक्षक एवं निरूपक भिन्न भी कहते हैं।",
+        "en": "Representative Fraction is also called Upalakshak and Nirupak Bhinn."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-015",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "यदि R.F. = 1 : 250,000,000 हो, तो मानचित्र का 1 सेमी धरातल पर कितना दर्शाएगा?",
+        "en": "If R.F. = 1 : 250,000,000, what does 1 cm on the map represent on the ground?"
+      },
+      "o": [
+        {
+          "hi": "250,000,000 मील",
+          "en": "250,000,000 miles"
+        },
+        {
+          "hi": "250,000,000 सेमी",
+          "en": "250,000,000 cm"
+        },
+        {
+          "hi": "250,000,000 इंच",
+          "en": "250,000,000 inches"
+        },
+        {
+          "hi": "250 किमी",
+          "en": "250 km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अंश और हर एक ही इकाई में होते हैं, अतः 1 सेमी धरातल के 250,000,000 सेमी को दर्शाएगा।",
+        "en": "Numerator and denominator share the same unit, so 1 cm represents 250,000,000 cm on ground."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-016",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 : 5,00,000 का कथन रूप (सेमी और किमी में) क्या होगा?",
+        "en": "What is the statement form (in cm and km) of R.F. 1 : 500,000?"
+      },
+      "o": [
+        {
+          "hi": "1 सेमी = 50 किमी",
+          "en": "1 cm = 50 km"
+        },
+        {
+          "hi": "1 सेमी = 5 किमी",
+          "en": "1 cm = 5 km"
+        },
+        {
+          "hi": "5 सेमी = 1 किमी",
+          "en": "5 cm = 1 km"
+        },
+        {
+          "hi": "1 सेमी = 500 किमी",
+          "en": "1 cm = 500 km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 किमी = 1,00,000 सेमी; अतः 5,00,000 सेमी = 5 किमी। इसलिए 1 सेमी = 5 किमी।",
+        "en": "1 km = 100,000 cm, so 500,000 cm = 5 km; hence 1 cm = 5 km."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-017",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "5 सेमी = 1 किमी का प्रदर्शक भिन्न (R.F.) क्या होगा?",
+        "en": "What is the R.F. of the statement '5 cm = 1 km'?"
+      },
+      "o": [
+        {
+          "hi": "1 : 5,00,000",
+          "en": "1 : 500,000"
+        },
+        {
+          "hi": "1 : 1,00,000",
+          "en": "1 : 100,000"
+        },
+        {
+          "hi": "1 : 20,000",
+          "en": "1 : 20,000"
+        },
+        {
+          "hi": "1 : 50,000",
+          "en": "1 : 50,000"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "R.F. = 5 सेमी / 1,00,000 सेमी = 1 / 20,000 = 1 : 20,000।",
+        "en": "R.F. = 5 cm / 100,000 cm = 1 / 20,000 = 1 : 20,000."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 किलोमीटर में कितने सेंटीमीटर होते हैं?",
+        "en": "How many centimetres are there in 1 kilometre?"
+      },
+      "o": [
+        {
+          "hi": "1,000",
+          "en": "1,000"
+        },
+        {
+          "hi": "10,000",
+          "en": "10,000"
+        },
+        {
+          "hi": "1,00,000",
+          "en": "100,000"
+        },
+        {
+          "hi": "10,00,000",
+          "en": "1,000,000"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1 किमी = 1,000 मीटर = 1,00,000 सेंटीमीटर।",
+        "en": "1 km = 1,000 m = 100,000 cm."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "रैखिक मापक को किस अन्य नाम से जाना जाता है?",
+        "en": "By what other name is Linear Scale known?"
+      },
+      "o": [
+        {
+          "hi": "सरल मापक विधि",
+          "en": "Plain/Simple scale method"
+        },
+        {
+          "hi": "कथन विधि",
+          "en": "Statement method"
+        },
+        {
+          "hi": "निरूपक भिन्न",
+          "en": "Representative fraction"
+        },
+        {
+          "hi": "क्षेत्रीय विधि",
+          "en": "Regional method"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "रैखिक मापक विधि को सरल मापक (या आलेखी) विधि भी कहते हैं।",
+        "en": "Linear scale is also called plain/simple graphical scale method."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रैखिक मापक में शून्य (0) के दाईं ओर कौन-से विभाग अंकित होते हैं?",
+        "en": "Which divisions are marked to the right of zero (0) on a Linear Scale?"
+      },
+      "o": [
+        {
+          "hi": "द्वितीयक (गौण) विभाग",
+          "en": "Secondary divisions"
+        },
+        {
+          "hi": "प्राथमिक (मुख्य) विभाग",
+          "en": "Primary divisions"
+        },
+        {
+          "hi": "कर्णवत विभाग",
+          "en": "Diagonal divisions"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "0 के दाईं ओर प्राथमिक/मुख्य विभाग (जैसे किमी या मील) अंकित होते हैं।",
+        "en": "Primary divisions (larger units like km or miles) are marked to the right of 0."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रैखिक मापक में शून्य (0) के बाईं ओर कौन-से विभाग अंकित होते हैं?",
+        "en": "Which divisions are marked to the left of zero (0) on a Linear Scale?"
+      },
+      "o": [
+        {
+          "hi": "प्राथमिक विभाग",
+          "en": "Primary divisions"
+        },
+        {
+          "hi": "द्वितीयक (गौण) उपविभाग",
+          "en": "Secondary subdivisions"
+        },
+        {
+          "hi": "अक्षांश विभाग",
+          "en": "Latitude divisions"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "0 के बाईं ओर एक मुख्य भाग को पुनः द्वितीयक उपविभागों (जैसे मीटर या फर्लांग) में बाँटा जाता है।",
+        "en": "To the left of 0, one primary unit is subdivided into secondary divisions (like metres or furlongs)."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रैखिक मापक में शून्य (0) कहाँ से प्रारंभ होता है?",
+        "en": "Where is zero (0) placed on a divided Linear Scale line?"
+      },
+      "o": [
+        {
+          "hi": "बिल्कुल बाएँ छोर पर",
+          "en": "At the extreme left end"
+        },
+        {
+          "hi": "बाईं ओर से प्रथम मूल भाग छोड़कर",
+          "en": "Leaving the first primary division from the left"
+        },
+        {
+          "hi": "बिल्कुल दाएँ छोर पर",
+          "en": "At the extreme right end"
+        },
+        {
+          "hi": "रेखा के ठीक मध्य में",
+          "en": "Exactly in the middle"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "विभाजित रेखा पर 0 बाईं तरफ से प्रथम मूल भाग को छोड़कर अंकित किया जाता है।",
+        "en": "Zero is marked leaving the first primary division from the left end."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "तुलनात्मक मापक में दूरी के अतिरिक्त किन दो भिन्न तत्वों को एक साथ दर्शाया जा सकता है?",
+        "en": "Besides two unit systems, which two different elements can be shown together on a Comparative Scale?"
+      },
+      "o": [
+        {
+          "hi": "दूरी एवं समय",
+          "en": "Distance and time"
+        },
+        {
+          "hi": "तापमान एवं वर्षा",
+          "en": "Temperature and rainfall"
+        },
+        {
+          "hi": "अक्षांश एवं देशांतर",
+          "en": "Latitude and longitude"
+        },
+        {
+          "hi": "जनसंख्या एवं वन",
+          "en": "Population and forests"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "तुलनात्मक मापक में कभी-कभी दूरी एवं समय जैसे दो भिन्न तत्वों को भी दर्शाया जाता है।",
+        "en": "Comparative scales can sometimes depict two different elements such as distance and time."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "तुलनात्मक मापक की सबसे बड़ी विशेषता क्या होती है?",
+        "en": "What is the hallmark feature of a Comparative Scale?"
+      },
+      "o": [
+        {
+          "hi": "दोनों मापकों का शून्य एक ही संदर्भ रेखा पर होता है",
+          "en": "Both scales share a single zero reference line"
+        },
+        {
+          "hi": "इसमें शून्य नहीं होता",
+          "en": "It has no zero"
+        },
+        {
+          "hi": "इसमें केवल इंच होता है",
+          "en": "It uses only inches"
+        },
+        {
+          "hi": "यह केवल दीवार मानचित्र में बनता है",
+          "en": "Used only on wall maps"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्राथमिक और द्वितीयक दोनों मापकों की शुरुआत एक ही शून्य संदर्भ रेखा से होती है।",
+        "en": "Both scales start from the exact same zero reference line."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "साधारण (रैखिक) मापक किसी इकाई का कौन-सा भाग प्रदर्शित कर सकता है?",
+        "en": "A plain linear scale can display up to which fraction of a unit?"
+      },
+      "o": [
+        {
+          "hi": "दसवाँ भाग (दूसरा भाग)",
+          "en": "Tenth part (second subdivision)"
+        },
+        {
+          "hi": "हजारवाँ भाग",
+          "en": "Thousandth part"
+        },
+        {
+          "hi": "लाखवाँ भाग",
+          "en": "Hundred-thousandth part"
+        },
+        {
+          "hi": "केवल पूर्णांक",
+          "en": "Only whole numbers"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "साधारण मापक किसी इकाई का दसवाँ भाग अथवा दूसरा भाग प्रदर्शित करता है।",
+        "en": "A plain linear scale shows up to the tenth (second) part of a unit."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "यदि किसी इकाई का सौवाँ भाग अथवा तीसरा भाग प्रदर्शित करना हो, तो किस मापक का उपयोग होता है?",
+        "en": "Which scale is used to show the 100th part (third subdivision) of a unit?"
+      },
+      "o": [
+        {
+          "hi": "कथन मापक",
+          "en": "Statement scale"
+        },
+        {
+          "hi": "तुलनात्मक मापक",
+          "en": "Comparative scale"
+        },
+        {
+          "hi": "कर्णवत (विकर्णी) मापक",
+          "en": "Diagonal scale"
+        },
+        {
+          "hi": "लघु मापक",
+          "en": "Small scale"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "सौवाँ भाग या सूक्ष्म दूरी दिखाने के लिए कर्णवत (विकर्णी) मापक का उपयोग किया जाता है।",
+        "en": "A Diagonal Scale is used to measure up to the 100th part or very fine distances."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कर्णवत मापक पर किन तीन इकाइयों को एक साथ पढ़ा जा सकता है?",
+        "en": "Which three units can be read together on a Diagonal Scale?"
+      },
+      "o": [
+        {
+          "hi": "मीटर, डेसीमीटर, सेंटीमीटर",
+          "en": "Metre, decimetre, centimetre"
+        },
+        {
+          "hi": "केवल किलोमीटर",
+          "en": "Only kilometre"
+        },
+        {
+          "hi": "केवल मील",
+          "en": "Only mile"
+        },
+        {
+          "hi": "घंटा और दिन",
+          "en": "Hour and day"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "कर्णवत मापक पर किमी-हेक्टोमीटर-डेकामीटर या मीटर-डेसीमीटर-सेंटीमीटर दर्शाए जाते हैं।",
+        "en": "Diagonal scales show km-hm-dam or m-dm-cm simultaneously."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मापक के मुख्य रूप से कितने प्रकार होते हैं?",
+        "en": "How many main types of scale are there?"
+      },
+      "o": [
+        {
+          "hi": "दो (लघु व दीर्घ)",
+          "en": "Two (Small & Large)"
+        },
+        {
+          "hi": "तीन",
+          "en": "Three"
+        },
+        {
+          "hi": "चार",
+          "en": "Four"
+        },
+        {
+          "hi": "पाँच",
+          "en": "Five"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मापक दो प्रकार के होते हैं: लघु मापक (छोटा मापक) और दीर्घ मापक (बड़ा मापक)।",
+        "en": "There are two main types: Small Scale and Large Scale."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अधिकतर दीवार मानचित्र (Wall Maps) किस मापक पर आधारित होते हैं?",
+        "en": "Most Wall Maps are based on which type of scale?"
+      },
+      "o": [
+        {
+          "hi": "दीर्घ मापक",
+          "en": "Large scale"
+        },
+        {
+          "hi": "लघु मापक",
+          "en": "Small scale"
+        },
+        {
+          "hi": "कर्णवत मापक",
+          "en": "Diagonal scale"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दीवार मानचित्र बड़ी दूरियाँ दिखाने के लिए लघु मापक पर बनाए जाते हैं।",
+        "en": "Wall maps represent vast areas using a Small Scale."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-030",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत के गाँवों एवं शहरों के मानचित्र किस मापक पर बनाए जाते हैं?",
+        "en": "Maps of Indian villages and cities are prepared on which scale?"
+      },
+      "o": [
+        {
+          "hi": "लघु मापक",
+          "en": "Small scale"
+        },
+        {
+          "hi": "दीर्घ मापक",
+          "en": "Large scale"
+        },
+        {
+          "hi": "अंतर्राष्ट्रीय मापक",
+          "en": "International scale"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गाँवों, शहरों, सड़कों, रेल मार्गों और भू-उपयोग के मानचित्र दीर्घ मापक पर बनते हैं।",
+        "en": "Village, city, road, railway, and land-use maps are drawn on a Large Scale."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "नगर नियोजन तथा भू-उपयोग मानचित्र किस मापक पर बनाए जाते हैं?",
+        "en": "Town planning and land-use maps are drawn on which scale?"
+      },
+      "o": [
+        {
+          "hi": "लघु मापक",
+          "en": "Small scale"
+        },
+        {
+          "hi": "दीर्घ मापक",
+          "en": "Large scale"
+        },
+        {
+          "hi": "तुलनात्मक मापक",
+          "en": "Comparative scale"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "छोटी दूरियों की पूर्ण जानकारी हेतु नगर नियोजन व भू-उपयोग मानचित्र दीर्घ मापक पर बनते हैं।",
+        "en": "Town planning and land-use maps require fine detail, so they use a Large Scale."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-032",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा दीर्घ मापक (Large Scale) का उदाहरण है?",
+        "en": "Which of the following is an example of a Large Scale?"
+      },
+      "o": [
+        {
+          "hi": "1 : 5,00,000",
+          "en": "1 : 500,000"
+        },
+        {
+          "hi": "1 : 10,00,000",
+          "en": "1 : 1,000,000"
+        },
+        {
+          "hi": "1 : 20,000",
+          "en": "1 : 20,000"
+        },
+        {
+          "hi": "1 : 25,00,00,000",
+          "en": "1 : 250,000,000"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "जिसका हर सबसे छोटा हो वह सबसे बड़ा (दीर्घ) मापक होता है; अतः 1 : 20,000 दीर्घ मापक है।",
+        "en": "A smaller denominator means a larger scale; hence 1 : 20,000 is a Large Scale."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा लघु मापक (Small Scale) का उदाहरण है?",
+        "en": "Which of the following is an example of a Small Scale?"
+      },
+      "o": [
+        {
+          "hi": "1 : 1,000",
+          "en": "1 : 1,000"
+        },
+        {
+          "hi": "1 : 5,000",
+          "en": "1 : 5,000"
+        },
+        {
+          "hi": "1 : 20,000",
+          "en": "1 : 20,000"
+        },
+        {
+          "hi": "1 : 5,00,000",
+          "en": "1 : 500,000"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "1 : 5,00,000 (1 सेमी = 5 किमी) बड़ी दूरियाँ दिखाने वाला लघु मापक है।",
+        "en": "1 : 500,000 (1 cm = 5 km) is a Small Scale showing large areas."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "यदि किसी मानचित्र का मापक 1 सेमी = 5 किमी है, तो मानचित्र पर 4 सेमी की दूरी धरातल पर कितनी होगी?",
+        "en": "If a map scale is 1 cm = 5 km, what ground distance does 4 cm on the map represent?"
+      },
+      "o": [
+        {
+          "hi": "10 किमी",
+          "en": "10 km"
+        },
+        {
+          "hi": "15 किमी",
+          "en": "15 km"
+        },
+        {
+          "hi": "20 किमी",
+          "en": "20 km"
+        },
+        {
+          "hi": "25 किमी",
+          "en": "25 km"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "4 सेमी × 5 किमी/सेमी = 20 किलोमीटर।",
+        "en": "4 cm × 5 km/cm = 20 km."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "यदि 5 सेमी = 1 किमी हो, तो 1 सेमी धरातल के कितने मीटर को दर्शाएगा?",
+        "en": "If 5 cm = 1 km, how many metres on the ground does 1 cm represent?"
+      },
+      "o": [
+        {
+          "hi": "100 मीटर",
+          "en": "100 m"
+        },
+        {
+          "hi": "200 मीटर",
+          "en": "200 m"
+        },
+        {
+          "hi": "500 मीटर",
+          "en": "500 m"
+        },
+        {
+          "hi": "2,000 मीटर",
+          "en": "2,000 m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 किमी = 1,000 मीटर; अतः 1 सेमी = 1,000 / 5 = 200 मीटर (20,000 सेमी)।",
+        "en": "1 km = 1,000 m, so 1 cm = 1,000 / 5 = 200 m (20,000 cm)."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-036",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कथन विधि की प्रमुख सीमा (कमी) क्या है?",
+        "en": "What is the main limitation of the Statement Method?"
+      },
+      "o": [
+        {
+          "hi": "यह केवल उसी माप प्रणाली को जानने वाले देशों में उपयोगी है",
+          "en": "Useful only in countries familiar with that unit system"
+        },
+        {
+          "hi": "यह गणितीय नहीं है",
+          "en": "It is not mathematical"
+        },
+        {
+          "hi": "इसमें मानचित्र नहीं बन सकता",
+          "en": "Maps cannot be drawn with it"
+        },
+        {
+          "hi": "इसमें दूरी नहीं दिखती",
+          "en": "It shows no distance"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "कथन विधि केवल उसी देश या प्रणाली के लोगों के लिए उपयोगी होती है (जैसे मील बनाम किमी)।",
+        "en": "Statement method is only convenient where that particular unit system is used."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मीट्रिक प्रणाली में बड़ी व छोटी दूरी की इकाइयाँ कौन-सी हैं?",
+        "en": "Which are the distance units in the Metric system?"
+      },
+      "o": [
+        {
+          "hi": "इंच, फर्लांग, मील",
+          "en": "Inch, furlong, mile"
+        },
+        {
+          "hi": "सेंटीमीटर, मीटर, किलोमीटर",
+          "en": "Centimetre, metre, kilometre"
+        },
+        {
+          "hi": "गज व फुट",
+          "en": "Yard and foot"
+        },
+        {
+          "hi": "पौंड व औंस",
+          "en": "Pound and ounce"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सेंटीमीटर, मीटर और किलोमीटर मीट्रिक प्रणाली की इकाइयाँ हैं।",
+        "en": "Centimetre, metre, and kilometre belong to the Metric system."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ब्रिटिश प्रणाली में दूरी की प्रमुख इकाइयाँ कौन-सी हैं?",
+        "en": "Which are distance units in the British system?"
+      },
+      "o": [
+        {
+          "hi": "मीटर व किमी",
+          "en": "Metre and km"
+        },
+        {
+          "hi": "इंच, गज, फर्लांग व मील",
+          "en": "Inch, yard, furlong, and mile"
+        },
+        {
+          "hi": "डेसीमीटर व हेक्टोमीटर",
+          "en": "Decimetre and hectometre"
+        },
+        {
+          "hi": "मिलीमीटर व सेमी",
+          "en": "Millimetre and cm"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इंच, गज, फर्लांग और मील ब्रिटिश माप प्रणाली की इकाइयाँ हैं।",
+        "en": "Inch, yard, furlong, and mile are British system units."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रैखिक मापक में रेखा की लंबाई किस आधार पर निश्चित की जाती है?",
+        "en": "On what basis is the length of the line in a Linear Scale determined?"
+      },
+      "o": [
+        {
+          "hi": "अनुमान से",
+          "en": "By guesswork"
+        },
+        {
+          "hi": "कथन अथवा प्रदर्शक भिन्न की सहायता से गणित के आधार पर",
+          "en": "Mathematically using Statement or R.F."
+        },
+        {
+          "hi": "रंगों के आधार पर",
+          "en": "By colours"
+        },
+        {
+          "hi": "केवल पृथ्वी की त्रिज्या से",
+          "en": "Only from Earth's radius"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सरल रेखा की लंबाई कथन या R.F. की सहायता से गणितीय गणना द्वारा निश्चित की जाती है।",
+        "en": "The line length is mathematically calculated using the Statement scale or R.F."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रैखिक मापक की रेखा को प्राथमिक व द्वितीयक विभागों में किस विधि से बाँटा जाता है?",
+        "en": "By which method is the Linear Scale line divided into primary and secondary parts?"
+      },
+      "o": [
+        {
+          "hi": "ज्यामितीय विधि द्वारा",
+          "en": "By geometric method"
+        },
+        {
+          "hi": "रासायनिक विधि द्वारा",
+          "en": "By chemical method"
+        },
+        {
+          "hi": "अनुमान विधि द्वारा",
+          "en": "By estimation"
+        },
+        {
+          "hi": "सांख्यिकीय विधि द्वारा",
+          "en": "By statistical method"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "रेखा को ज्यामितीय विधि द्वारा समान प्राथमिक और द्वितीयक विभागों में बाँटा जाता है।",
+        "en": "The line is divided into equal primary and secondary divisions geometrically."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भवन, कारखाने और रेलवे लाइन के चित्र बनाने के लिए क्या आवश्यक होता है?",
+        "en": "What is essential for drawing plans of buildings, factories, and railway lines?"
+      },
+      "o": [
+        {
+          "hi": "केवल रंग",
+          "en": "Only colours"
+        },
+        {
+          "hi": "मापक (Scale)",
+          "en": "Scale"
+        },
+        {
+          "hi": "ग्लोब",
+          "en": "Globe"
+        },
+        {
+          "hi": "थर्मामीटर",
+          "en": "Thermometer"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भवन, कारखाने, रेलवे लाइन व भू-सर्वेक्षण के लिए मापक अनिवार्य होता है।",
+        "en": "Scale is indispensable for buildings, factories, railways, and land surveying."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भूगोल के विद्यार्थियों के लिए एक आवश्यक यन्त्र (Tool) क्या है?",
+        "en": "What is an essential tool for students of Geography?"
+      },
+      "o": [
+        {
+          "hi": "मानचित्र",
+          "en": "Map"
+        },
+        {
+          "hi": "दूरबीन",
+          "en": "Telescope"
+        },
+        {
+          "hi": "सूक्ष्मदर्शी",
+          "en": "Microscope"
+        },
+        {
+          "hi": "अमीटर",
+          "en": "Ammeter"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार मानचित्र भूगोल के विद्यार्थियों के लिए एक आवश्यक यन्त्र (Tool) है।",
+        "en": "Per the textbook, a map is an essential tool for geography students."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "प्रदर्शक भिन्न (R.F.) में मानचित्र की दूरी और धरातल की दूरी किस इकाई में होती है?",
+        "en": "In Representative Fraction (R.F.), the map distance and ground distance are in:"
+      },
+      "o": [
+        {
+          "hi": "अलग-अलग इकाइयों में",
+          "en": "Different units"
+        },
+        {
+          "hi": "एक ही इकाई में",
+          "en": "The same unit"
+        },
+        {
+          "hi": "केवल मीटर में",
+          "en": "Only metres"
+        },
+        {
+          "hi": "केवल मील में",
+          "en": "Only miles"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "R.F. में अंश और हर दोनों एक ही इकाई में होते हैं जिससे इकाई कट जाती है।",
+        "en": "Both numerator and denominator are in the same unit so the units cancel out."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सड़क मार्ग एवं रेल मार्ग को आसानी से और पूर्ण विवरण के साथ किस मापक पर दर्शाया जाता है?",
+        "en": "Roads and railway lines are easily shown with full detail on which scale?"
+      },
+      "o": [
+        {
+          "hi": "लघु मापक",
+          "en": "Small scale"
+        },
+        {
+          "hi": "दीर्घ मापक",
+          "en": "Large scale"
+        },
+        {
+          "hi": "अति लघु मापक",
+          "en": "Very small scale"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दीर्घ मापक पर छोटी दूरियों, सड़क मार्गों और रेल मार्गों को आसानी से दर्शाया जाता है।",
+        "en": "Large-scale maps easily depict small distances, roads, and railway routes."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "यदि किसी मानचित्र को फोटोकॉपी से बड़ा या छोटा किया जाए, तो कौन-सा मापक तब भी सही बना रहता है?",
+        "en": "Which scale remains accurate even when a map is enlarged or reduced by photocopying?"
+      },
+      "o": [
+        {
+          "hi": "कथन विधि",
+          "en": "Statement method"
+        },
+        {
+          "hi": "प्रदर्शक भिन्न",
+          "en": "R.F."
+        },
+        {
+          "hi": "रैखिक (आलेखी) मापक",
+          "en": "Linear/Graphical scale"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "रैखिक मापक मानचित्र के साथ समान अनुपात में बड़ा या छोटा हो जाता है, अतः सही बना रहता है।",
+        "en": "A linear scale enlarges or shrinks proportionally with the map, staying accurate."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 : 1,00,000 का अर्थ कथन विधि में क्या है?",
+        "en": "What does R.F. 1 : 100,000 mean in Statement form?"
+      },
+      "o": [
+        {
+          "hi": "1 सेमी = 10 किमी",
+          "en": "1 cm = 10 km"
+        },
+        {
+          "hi": "1 सेमी = 1 किमी",
+          "en": "1 cm = 1 km"
+        },
+        {
+          "hi": "1 सेमी = 100 किमी",
+          "en": "1 cm = 100 km"
+        },
+        {
+          "hi": "10 सेमी = 1 किमी",
+          "en": "10 cm = 1 km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1,00,000 सेमी = 1 किलोमीटर, अतः 1 सेमी = 1 किमी।",
+        "en": "100,000 cm = 1 km, so 1 cm = 1 km."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मानचित्र पर किसी क्षेत्र का क्षेत्रफल जानने में कौन सहायक होता है?",
+        "en": "What helps determine the area of a region shown on a map?"
+      },
+      "o": [
+        {
+          "hi": "मापक",
+          "en": "Scale"
+        },
+        {
+          "hi": "शीर्षक",
+          "en": "Title"
+        },
+        {
+          "hi": "रंग",
+          "en": "Colour"
+        },
+        {
+          "hi": "हवा की दिशा",
+          "en": "Wind direction"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मापक की सहायता से मानचित्र पर किसी क्षेत्र का वास्तविक क्षेत्रफल ज्ञात किया जाता है।",
+        "en": "Scale enables calculating the true area of any region on a map."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कर्णवत मापक बनाने के लिए उपविभागों पर निश्चित दूरी पर समानांतर रेखाएँ खींचकर क्या डाले जाते हैं?",
+        "en": "In constructing a Diagonal Scale, what is drawn across parallel lines on subdivisions?"
+      },
+      "o": [
+        {
+          "hi": "वृत्त",
+          "en": "Circles"
+        },
+        {
+          "hi": "कर्ण (Diagonals)",
+          "en": "Diagonals"
+        },
+        {
+          "hi": "अक्षांश",
+          "en": "Latitudes"
+        },
+        {
+          "hi": "तीर",
+          "en": "Arrows"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "निश्चित दूरी पर समानांतर रेखाएँ खींचकर उन पर कर्ण (Diagonals) डाले जाते हैं।",
+        "en": "Diagonals are drawn across equally spaced parallel lines on the subdivisions."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "यदि दो शहरों के बीच की वास्तविक दूरी 25 किमी है और मापक 1 सेमी = 5 किमी है, तो मानचित्र पर दूरी कितनी होगी?",
+        "en": "If the actual distance between two cities is 25 km and scale is 1 cm = 5 km, what is the map distance?"
+      },
+      "o": [
+        {
+          "hi": "3 सेमी",
+          "en": "3 cm"
+        },
+        {
+          "hi": "4 सेमी",
+          "en": "4 cm"
+        },
+        {
+          "hi": "5 सेमी",
+          "en": "5 cm"
+        },
+        {
+          "hi": "10 सेमी",
+          "en": "10 cm"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "मानचित्र की दूरी = 25 किमी / 5 किमी प्रति सेमी = 5 सेंटीमीटर।",
+        "en": "Map distance = 25 km / 5 km per cm = 5 cm."
+      }
+    },
+    {
+      "id": "B9-SST-16-MCQ-050",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिना किसके कोई भी वैज्ञानिक मानचित्र नहीं बनाया जा सकता?",
+        "en": "Without which of the following can no scientific map be created?"
+      },
+      "o": [
+        {
+          "hi": "मापक (Scale)",
+          "en": "Scale"
+        },
+        {
+          "hi": "कहानी",
+          "en": "Story"
+        },
+        {
+          "hi": "पहाड़",
+          "en": "Mountain"
+        },
+        {
+          "hi": "तस्वीर",
+          "en": "Photograph"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मानचित्र बनाने के लिए मापक का उपयोग अनिवार्य है।",
+        "en": "Using a scale is mandatory for drawing any map."
+      }
+    },
+    {
+      "id": "B9-SST-16-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मापक क्या है? मापक का क्या महत्व है?",
+        "en": "What is a scale? What is its importance?"
+      },
+      "m": {
+        "hi": "मानचित्र पर प्रदर्शित किन्हीं दो बिन्दुओं के बीच की दूरी और धरातल पर उन्हीं दो बिन्दुओं के बीच की वास्तविक दूरी के अनुपात को मापक (Scale) कहते हैं। इसके बिना मानचित्र नहीं बन सकता; इससे विस्तृत भू-भाग को छोटे रूप में सही-सही दिखाने व क्षेत्रफल ज्ञात करने में सहायता मिलती है।",
+        "en": "Scale is the ratio between the distance between two points on a map and the actual distance between them on the ground. No map can be made without it; it helps represent vast areas accurately in compact form and compute areas."
+      },
+      "pts": [
+        {
+          "hi": "परिभाषा: मानचित्र की दूरी और धरातल की वास्तविक दूरी का अनुपात।",
+          "en": "Definition: Ratio of map distance to actual ground distance."
+        },
+        {
+          "hi": "महत्व: सही निरूपण, क्षेत्रफल गणना, भवन/रेलवे नक्शे व भू-सर्वेक्षण।",
+          "en": "Importance: Accurate depiction, area measurement, engineering plans & surveying."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मापक को प्रदर्शित करने की विधियाँ बताएँ।",
+        "en": "Name the methods of representing a map scale."
+      },
+      "m": {
+        "hi": "मानचित्र पर मापक को प्रदर्शित करने की तीन प्रमुख विधियाँ हैं: (1) कथन विधि (Statement Method), (2) प्रदर्शक भिन्न या निरूपक भिन्न विधि (Representative Fraction / R.F.), और (3) रैखिक या आलेखी मापक विधि (Linear/Graphical Scale)।",
+        "en": "The three main methods of representing scale on a map are: (1) Statement Method, (2) Representative Fraction (R.F.) Method, and (3) Linear or Graphical Scale Method."
+      },
+      "pts": [
+        {
+          "hi": "कथन विधि (शब्दों में) एवं प्रदर्शक भिन्न (R.F.) विधि।",
+          "en": "Statement Method (in words) and Representative Fraction (R.F.)."
+        },
+        {
+          "hi": "रैखिक या आलेखी मापक विधि (सरल रेखा द्वारा)।",
+          "en": "Linear or Graphical Scale Method (using a divided line)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "प्रतिनिधि अथवा प्रदर्शक भिन्न (R.F.) क्या है?",
+        "en": "What is a Representative Fraction (R.F.)?"
+      },
+      "m": {
+        "hi": "प्रदर्शक भिन्न वह विधि है जिसमें मानचित्र की दूरी और धरातल की वास्तविक दूरी को एक भिन्न के रूप में व्यक्त किया जाता है: R.F. = मानचित्र की दूरी / धरातल की दूरी। इसमें अंश सदैव 1 होता है और दोनों एक ही इकाई में होने से यह इकाई-रहित होता है।",
+        "en": "Representative Fraction expresses the ratio of map distance to ground distance as a fraction: R.F. = Map Distance / Ground Distance. Its numerator is always 1 and both distances share the same unit, making it unit-free."
+      },
+      "pts": [
+        {
+          "hi": "सूत्र: R.F. = मानचित्र की दूरी / धरातल की दूरी।",
+          "en": "Formula: R.F. = Map Distance / Ground Distance."
+        },
+        {
+          "hi": "अंश सदैव 1 और इकाई-रहित (अन्तर्राष्ट्रीय मापक)।",
+          "en": "Numerator always 1 and unit-free (International Scale)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मापक कितने प्रकार का होता है?",
+        "en": "How many types of scale are there?"
+      },
+      "m": {
+        "hi": "मापक मुख्यतः दो प्रकार का होता है: (1) लघु मापक (Small Scale) — जैसे 1:5,00,000, जिस पर बड़े क्षेत्र व दीवार मानचित्र बनते हैं; और (2) दीर्घ मापक (Large Scale) — जैसे 1:20,000, जिस पर गाँव, शहर व भू-उपयोग के विस्तृत मानचित्र बनते हैं।",
+        "en": "Scale is of two main types: (1) Small Scale (e.g., 1:500,000) used for large areas and wall maps, and (2) Large Scale (e.g., 1:20,000) used for detailed maps of villages, cities, and land use."
+      },
+      "pts": [
+        {
+          "hi": "1. लघु मापक (छोटा मापक — जैसे 1:5,00,000)।",
+          "en": "1. Small Scale (e.g., 1:500,000)."
+        },
+        {
+          "hi": "2. दीर्घ मापक (बड़ा मापक — जैसे 1:20,000)।",
+          "en": "2. Large Scale (e.g., 1:20,000)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मापक की दो विभिन्न प्रणालियाँ कौन-कौन सी हैं?",
+        "en": "What are the two different systems of measurement for scales?"
+      },
+      "m": {
+        "hi": "मापक में प्रयुक्त दो प्रमुख प्रणालियाँ हैं: (1) मीट्रिक प्रणाली (Metric System) — जिसमें मिलीमीटर, सेंटीमीटर, मीटर और किलोमीटर का उपयोग होता है; और (2) ब्रिटिश प्रणाली (British System) — जिसमें इंच, फुट, गज, फर्लांग और मील का उपयोग होता है।",
+        "en": "The two main measurement systems are: (1) Metric System (millimetre, centimetre, metre, kilometre) and (2) British/Imperial System (inch, foot, yard, furlong, mile)."
+      },
+      "pts": [
+        {
+          "hi": "मीट्रिक प्रणाली: सेमी, मीटर, किलोमीटर।",
+          "en": "Metric system: cm, m, km."
+        },
+        {
+          "hi": "ब्रिटिश प्रणाली: इंच, गज, फर्लांग, मील।",
+          "en": "British system: inch, yard, furlong, mile."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "प्रदर्शक भिन्न विधि को सर्वमान्य विधि क्यों कहा जाता है?",
+        "en": "Why is Representative Fraction called the universally accepted method?"
+      },
+      "m": {
+        "hi": "प्रदर्शक भिन्न (R.F.) में कोई निश्चित इकाई (सेमी, इंच आदि) नहीं लिखी जाती। अतः विश्व के किसी भी देश का नागरिक इसे अपनी स्थानीय माप प्रणाली (मीट्रिक या ब्रिटिश) में बदलकर आसानी से पढ़ सकता है। इसी कारण इसे सर्वमान्य व अन्तर्राष्ट्रीय मापक कहते हैं।",
+        "en": "R.F. carries no fixed unit (cm, inch, etc.), so a reader in any country can interpret it in their own unit system (Metric or British). Hence it is called the universal or international scale."
+      },
+      "pts": [
+        {
+          "hi": "इकाई-रहित होने के कारण सभी देशों में समान रूप से पठनीय।",
+          "en": "Unitless, so readable across all countries."
+        },
+        {
+          "hi": "अपनी माप प्रणाली (मीट्रिक या ब्रिटिश) के अनुसार आसानी से समझा जा सकता है।",
+          "en": "Easily interpreted in either Metric or British units."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "आलेखी (रैखिक) विधि के मुख्य उपयोग क्या हैं?",
+        "en": "What are the main uses of the Graphical (Linear) Scale method?"
+      },
+      "m": {
+        "hi": "आलेखी विधि से मानचित्र पर दो स्थानों के बीच की दूरी सीधे डिवाइडर या कागज की पट्टी से बिना गणितीय गणना किए मापी जा सकती है। साथ ही मानचित्र को छोटा या बड़ा (फोटोकॉपी) करने पर भी यह मापक अनुपात में बदलकर सही बना रहता है।",
+        "en": "A graphical scale lets users measure ground distance directly from a map using a divider or paper strip without calculations. Moreover, it stays accurate even if the map is enlarged or reduced."
+      },
+      "pts": [
+        {
+          "hi": "बिना गणना के सीधे दूरी मापने में सरल।",
+          "en": "Direct distance measurement without calculation."
+        },
+        {
+          "hi": "मानचित्र बड़ा या छोटा होने पर भी मापक सही बना रहता है।",
+          "en": "Remains accurate when the map is enlarged or reduced."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "तुलनात्मक मापक की क्या विशेषताएँ हैं?",
+        "en": "What are the features of a Comparative Scale?"
+      },
+      "m": {
+        "hi": "तुलनात्मक मापक में एक ही मापक पर दो अलग-अलग माप प्रणालियों (जैसे मील और किलोमीटर) अथवा दो भिन्न तत्वों (जैसे दूरी और समय) को प्रदर्शित किया जाता है। इसकी सबसे बड़ी विशेषता है कि दोनों मापकों की शुरुआत एक ही शून्य संदर्भ रेखा से होती है।",
+        "en": "A Comparative Scale displays two different unit systems (e.g., miles and km) or two different elements (e.g., distance and time) together. Its key feature is that both scales start from the same zero reference line."
+      },
+      "pts": [
+        {
+          "hi": "एक साथ दो माप प्रणालियों (किमी व मील) या दूरी-समय का प्रदर्शन।",
+          "en": "Shows two unit systems (km & miles) or distance-time together."
+        },
+        {
+          "hi": "दोनों मापकों का शून्य (0) एक ही संदर्भ रेखा पर होता है।",
+          "en": "Both scales begin at a common zero reference line."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "कर्णवत (विकर्णी) मापक किसे कहते हैं?",
+        "en": "What is a Diagonal Scale?"
+      },
+      "m": {
+        "hi": "जब किसी इकाई के दसवें भाग से भी अधिक सूक्ष्म अर्थात् सौवें भाग (तीसरे उपविभाग, जैसे मीटर-डेसीमीटर-सेंटीमीटर) को प्रदर्शित करना हो, तो समानांतर रेखाओं पर कर्ण खींचकर जो मापक बनाया जाता है उसे कर्णवत मापक कहते हैं।",
+        "en": "When distances must be read finer than tenths — up to the 100th part (third subdivision, e.g., metre–decimetre–centimetre) — a scale constructed using diagonals across parallel lines is called a Diagonal Scale."
+      },
+      "pts": [
+        {
+          "hi": "किसी इकाई के सौवें भाग (तीसरे उपविभाग) तक सूक्ष्म माप।",
+          "en": "Measures up to the 100th part (third subdivision) of a unit."
+        },
+        {
+          "hi": "समानांतर रेखाओं पर कर्ण (Diagonals) खींचकर बनाया जाता है।",
+          "en": "Built by drawing diagonals across parallel lines."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "लघु मापक और दीर्घ मापक में दो अंतर लिखें।",
+        "en": "Write two differences between Small Scale and Large Scale."
+      },
+      "m": {
+        "hi": "1. लघु मापक में 1 सेमी कई किमी दर्शाता है (जैसे 1:5,00,000), जबकि दीर्घ मापक में कई सेमी 1 किमी दर्शाते हैं (जैसे 5 सेमी = 1 किमी या 1:20,000)।\n2. लघु मापक का उपयोग दीवार मानचित्र व बड़े क्षेत्रों के लिए होता है, जबकि दीर्घ मापक का उपयोग गाँव, शहर, सड़क, रेल व भू-उपयोग मानचित्र के लिए होता है।",
+        "en": "1. In Small Scale, 1 cm represents many km (e.g., 1:500,000), whereas in Large Scale, several cm represent 1 km (e.g., 5 cm = 1 km or 1:20,000).\n2. Small Scale is used for wall maps and vast areas, whereas Large Scale is used for villages, cities, roads, railways, and land-use maps."
+      },
+      "pts": [
+        {
+          "hi": "अनुपात अंतर: लघु (1:5,00,000) बनाम दीर्घ (1:20,000)।",
+          "en": "Ratio: Small (1:500,000) vs Large (1:20,000)."
+        },
+        {
+          "hi": "उपयोग अंतर: दीवार मानचित्र बनाम गाँव/शहर/भू-उपयोग मानचित्र।",
+          "en": "Use: Wall maps vs village/city/land-use maps."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "मापक क्या है? मानचित्र के लिए इसका क्या महत्व है? मापक को प्रदर्शित करने की विभिन्न विधियों का विस्तृत वर्णन करें।",
+        "en": "What is a scale? What is its importance for maps? Describe the different methods of representing a scale in detail."
+      },
+      "m": {
+        "hi": "मापक: मानचित्र पर किन्हीं दो बिन्दुओं की दूरी और धरातल पर उन्हीं दो बिन्दुओं की वास्तविक दूरी के अनुपात को मापक कहते हैं।\nमहत्व: इसके बिना मानचित्र नहीं बन सकता; इससे बड़े भू-भाग को लघु रूप में सही-सही दिखाने, क्षेत्रफल ज्ञात करने, भवन/रेलवे नक्शे बनाने और भू-सर्वेक्षण में सहायता मिलती है।\nप्रदर्शित करने की तीन विधियाँ:\n1. कथन विधि: शब्दों में व्यक्त (जैसे 1 सेमी = 5 किमी)। सरल है पर केवल उसी माप प्रणाली वाले देश में उपयोगी।\n2. प्रदर्शक भिन्न (R.F.): मानचित्र दूरी / धरातल दूरी (अंश सदैव 1, इकाई-रहित)। विश्व में सर्वाधिक मान्य व अन्तर्राष्ट्रीय मापक।\n3. रैखिक मापक: सरल रेखा पर ज्यामितीय विधि से प्राथमिक (0 के दाईं ओर) व द्वितीयक (0 के बाईं ओर) विभाग। मानचित्र बड़ा-छोटा होने पर भी सटीक रहता है।",
+        "en": "Scale: The ratio between map distance and actual ground distance between two points.\nImportance: Essential for every map; depicts vast landmasses compactly, measures areas, supports building/railway plans, and aids land surveying.\nThree Methods:\n1. Statement Method: Expressed in words (e.g., 1 cm = 5 km). Simple, but limited to countries using that unit system.\n2. Representative Fraction (R.F.): Map Distance / Ground Distance (numerator always 1, unit-free). Universally accepted International Scale.\n3. Linear Scale: A straight line geometrically split into Primary (right of 0) and Secondary (left of 0) divisions. Remains accurate even if the map is resized."
+      },
+      "pts": [
+        {
+          "hi": "मापक की सटीक परिभाषा (मानचित्र दूरी व धरातल दूरी का अनुपात)।",
+          "en": "Accurate definition of scale (ratio of map to ground distance)."
+        },
+        {
+          "hi": "महत्व: सही निरूपण, क्षेत्रफल गणना, इंजीनियरिंग नक्शे व भू-सर्वेक्षण।",
+          "en": "Importance: Accurate depiction, area calculation, plans & surveying."
+        },
+        {
+          "hi": "कथन विधि व प्रदर्शक भिन्न (R.F. सूत्र, अंश=1, इकाई-रहित) की व्याख्या।",
+          "en": "Explanation of Statement Method and R.F. (formula, numerator=1, unitless)."
+        },
+        {
+          "hi": "रैखिक मापक (प्राथमिक व द्वितीयक विभाग, शून्य की स्थिति) की व्याख्या।",
+          "en": "Explanation of Linear Scale (primary/secondary divisions, zero position)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "प्रदर्शक भिन्न, रैखिक मापक तथा कथनात्मक मापक पर संक्षिप्त टिप्पणी लिखिए।",
+        "en": "Write short notes on Representative Fraction, Linear Scale, and Statement Scale."
+      },
+      "m": {
+        "hi": "1. प्रदर्शक भिन्न (R.F.): मानचित्र की दूरी और धरातल की दूरी को भिन्न (अंश सदैव 1) के रूप में दर्शाया जाता है। इकाई-रहित होने के कारण इसे अन्तर्राष्ट्रीय मापक कहते हैं और किसी भी देश की प्रणाली में पढ़ा जा सकता है।\n2. रैखिक मापक: गणितीय गणना से खींची गई सरल रेखा को प्राथमिक (किमी/मील) व द्वितीयक (मीटर/फर्लांग) भागों में बाँटा जाता है। बाईं ओर से पहला भाग छोड़कर 0 अंकित करते हैं। मानचित्र का आकार बदलने पर भी यह सटीक रहता है।\n3. कथनात्मक मापक: इसमें मापक शब्दों में लिखा जाता है (जैसे 1 सेमी = 5 किमी या 1 इंच = 18 मील)। पहला भाग मानचित्र दूरी व दूसरा धरातल दूरी बताता है।",
+        "en": "1. Representative Fraction (R.F.): Expresses map distance to ground distance as a fraction (numerator always 1). Being unit-free, it is an International Scale readable in any unit system.\n2. Linear Scale: A mathematically sized straight line divided into primary (km/miles) and secondary (m/furlongs) divisions with 0 marked after the first left division. Stays accurate if resized.\n3. Statement Scale: Stated in words (e.g., 1 cm = 5 km or 1 inch = 18 miles), where the first part is map distance and the second is ground distance."
+      },
+      "pts": [
+        {
+          "hi": "प्रदर्शक भिन्न: सूत्र, अंश=1, इकाई-रहित व अन्तर्राष्ट्रीय मान्यता।",
+          "en": "R.F.: Formula, numerator=1, unit-free & international utility."
+        },
+        {
+          "hi": "रैखिक मापक: सरल रेखा, प्राथमिक-द्वितीयक विभाग व शून्य का स्थान।",
+          "en": "Linear Scale: Straight line, primary/secondary parts & zero placement."
+        },
+        {
+          "hi": "कथनात्मक मापक: शब्दों में अभिव्यक्ति, उदाहरण व सीमा।",
+          "en": "Statement Scale: Verbal form, example & unit-system limitation."
+        },
+        {
+          "hi": "प्रत्येक के साथ एक स्पष्ट उदाहरण।",
+          "en": "Clear example for each method."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "तुलनात्मक मापक और कर्णवत मापक की संरचना तथा उपयोगिता स्पष्ट कीजिए।",
+        "en": "Explain the structure and utility of Comparative Scale and Diagonal Scale."
+      },
+      "m": {
+        "hi": "1. तुलनात्मक मापक: जब एक ही मानचित्र पर दो अलग-अलग माप प्रणालियों (जैसे मील-फर्लांग और किमी-मीटर) या दो भिन्न तत्वों (दूरी और समय) की तुलना करनी हो, तो तुलनात्मक मापक बनाया जाता है। इसमें दोनों मापकों के शून्य (0) एक ही ऊर्ध्वाधर संदर्भ रेखा पर होते हैं।\n2. कर्णवत (विकर्णी) मापक: साधारण मापक से केवल 10वें भाग तक की दूरी मापी जा सकती है। किसी इकाई के 100वें भाग (तीसरे उपविभाग, जैसे किमी-हेक्टोमीटर-डेकामीटर या मीटर-डेसीमीटर-सेंटीमीटर) की सूक्ष्म दूरी मापने के लिए समानांतर रेखाओं पर कर्ण खींचकर कर्णवत मापक तैयार किया जाता है।",
+        "en": "1. Comparative Scale: Used to display two different unit systems (e.g., miles-furlongs and km-metres) or two different quantities (distance and time) together. Both scales share a single vertical zero reference line.\n2. Diagonal Scale: Plain scales measure only up to tenths. To read up to the 100th part (third subdivision, e.g., km-hm-dam or m-dm-cm), parallel lines are drawn over subdivisions and crossed with diagonals."
+      },
+      "pts": [
+        {
+          "hi": "तुलनात्मक मापक: दो माप प्रणालियाँ या दूरी-समय का एक साथ प्रदर्शन।",
+          "en": "Comparative Scale: Two unit systems or distance-time together."
+        },
+        {
+          "hi": "तुलनात्मक मापक की मुख्य विशेषता: एक ही शून्य संदर्भ रेखा।",
+          "en": "Key feature of Comparative Scale: Common zero reference line."
+        },
+        {
+          "hi": "कर्णवत मापक: किसी इकाई के सौवें भाग (तीसरे उपविभाग) की सूक्ष्म माप।",
+          "en": "Diagonal Scale: Fine reading up to 100th part (third subdivision)."
+        },
+        {
+          "hi": "रचना व इकाइयाँ: समानांतर रेखाओं पर कर्ण; मीटर-डेसीमीटर-सेंटीमीटर।",
+          "en": "Construction & units: Diagonals on parallel lines; m-dm-cm."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "लघु मापक और दीर्घ मापक का उदाहरण सहित विस्तार से वर्णन करें।",
+        "en": "Describe Small Scale and Large Scale in detail with examples."
+      },
+      "m": {
+        "hi": "मापक के दो मुख्य प्रकार हैं:\n1. लघु मापक (Small Scale): इसे छोटा मापक भी कहते हैं। इसमें 1 सेमी कई किलोमीटर को दर्शाता है, जैसे 1 सेमी = 5 किमी या R.F. 1:5,00,000। इसमें हर बड़ा होता है। इसका उपयोग बड़े भू-भागों (विश्व, महाद्वीप, देश) तथा दीवार मानचित्र (Wall Maps) बनाने में होता है; इसमें सूक्ष्म विवरण कम होते हैं।\n2. दीर्घ मापक (Large Scale): इसे बड़ा मापक भी कहते हैं। इसमें 1 किमी को कई सेमी में दर्शाया जाता है, जैसे 5 सेमी = 1 किमी या R.F. 1:20,000। इसमें हर छोटा होता है। इस पर छोटी दूरियाँ पूर्ण विवरण सहित दिखाई जाती हैं — गाँव, शहर, सड़क, रेल मार्ग, नगर नियोजन तथा भू-उपयोग मानचित्र दीर्घ मापक पर बनते हैं।",
+        "en": "There are two main types of scale:\n1. Small Scale: Here 1 cm represents many km, e.g., 1 cm = 5 km or R.F. 1:500,000 (large denominator). Used for vast areas (world, continents, countries) and Wall Maps, showing broad features with less detail.\n2. Large Scale: Here 1 km is shown by several cm, e.g., 5 cm = 1 km or R.F. 1:20,000 (small denominator). Shows small areas in full detail — maps of villages, cities, roads, railways, town planning, and land use."
+      },
+      "pts": [
+        {
+          "hi": "लघु मापक की परिभाषा व उदाहरण (1 सेमी = 5 किमी / 1:5,00,000)।",
+          "en": "Small Scale definition & example (1 cm = 5 km / 1:500,000)."
+        },
+        {
+          "hi": "लघु मापक का उपयोग: दीवार मानचित्र (Wall Maps) व बड़े भू-भाग।",
+          "en": "Small Scale use: Wall Maps and large territories."
+        },
+        {
+          "hi": "दीर्घ मापक की परिभाषा व उदाहरण (5 सेमी = 1 किमी / 1:20,000)।",
+          "en": "Large Scale definition & example (5 cm = 1 km / 1:20,000)."
+        },
+        {
+          "hi": "दीर्घ मापक का उपयोग: गाँव, शहर, सड़क, रेल, नगर नियोजन व भू-उपयोग।",
+          "en": "Large Scale use: Villages, cities, roads, railways, town planning & land use."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-16-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "मानचित्र में मापक की छह प्रमुख उपयोगिताएँ लिखें तथा बताएँ कि मापक के बिना मानचित्र क्यों अधूरा है।",
+        "en": "Write six major uses of scale in a map and explain why a map is incomplete without a scale."
+      },
+      "m": {
+        "hi": "मानचित्र में मापक की छह प्रमुख उपयोगिताएँ:\n1. धरातल के किसी क्षेत्र को मानचित्र पर सही-सही प्रदर्शित करना।\n2. विस्तृत भू-खंडों को कागज पर लघु रूप में दिखाना।\n3. किसी क्षेत्र के वास्तविक क्षेत्रफल की जानकारी प्राप्त करना।\n4. किसी धरातल को आवश्यकतानुसार बड़े या छोटे आकार में प्रदर्शित करना।\n5. भवन, कारखाने, रेलवे लाइन आदि के सटीक मानचित्र बनाना।\n6. भू-सर्वेक्षण (Land Surveying) के लिए अनिवार्य आधार प्रदान करना।\nमापक के बिना कोई भी चित्र केवल एक रेखाचित्र (Sketch) रह जाता है, जिससे वास्तविक दूरी, दिशा या क्षेत्रफल का सही ज्ञान नहीं हो सकता।",
+        "en": "Six major uses of scale in a map:\n1. Accurately representing a ground area on a map.\n2. Depicting vast landmasses in compact form on paper.\n3. Determining the actual area of any region.\n4. Enlarging or reducing ground representation as needed.\n5. Preparing accurate plans for buildings, factories, and railway lines.\n6. Providing an essential basis for land surveying.\nWithout a scale, a drawing is merely a rough sketch and cannot convey true distances or areas."
+      },
+      "pts": [
+        {
+          "hi": "सही क्षेत्र निरूपण व विस्तृत भू-खंड का लघु चित्रण।",
+          "en": "Accurate area depiction & compact display of vast landmasses."
+        },
+        {
+          "hi": "क्षेत्रफल गणना व धरातल को बड़े-छोटे आकार में दिखाना।",
+          "en": "Area measurement & scaling ground features up or down."
+        },
+        {
+          "hi": "भवन, कारखाने, रेलवे लाइन व भू-सर्वेक्षण में अनिवार्यता।",
+          "en": "Essential for buildings, factories, railways & land surveying."
+        },
+        {
+          "hi": "मापक के बिना मानचित्र केवल रेखाचित्र (Sketch) रह जाता है।",
+          "en": "Without scale, a map is merely a rough sketch."
+        }
+      ]
+    }
+  ]
+}

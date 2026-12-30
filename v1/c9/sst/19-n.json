@@ -1,0 +1,593 @@
+{
+  "schema": 1,
+  "id": "9-SST-19",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "19",
+  "v": 1,
+  "lang": "both",
+  "icon": "☢️",
+  "title": {
+    "hi": "मानवीय गलतियों के कारण घटित आपदायें : नाभिकीय, जैविक और रासायनिक",
+    "en": "Disasters Due to Human Errors: Nuclear, Biological and Chemical"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "नाभिकीय आपदा — हिरोशिमा-नागासाकी, चेर्नोबिल व रेडिएशन से बचाव",
+        "en": "Nuclear Disaster — Hiroshima-Nagasaki, Chernobyl & Radiation Safety"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "रासायनिक आपदा — अम्लीय वर्षा, भोपाल (1984) व तूतीकोरिन (1997)",
+        "en": "Chemical Disaster — Acid Rain, Bhopal (1984) & Tuticorin (1997)"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "जैविक आपदा — CDC के चार वर्ग, कालाजार, डेंगू, एड्स व एंथ्रेक्स",
+        "en": "Biological Disaster — 4 CDC Classes, Kala-azar, Dengue, AIDS & Anthrax"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "तीनों आपदाओं के अंतर्राष्ट्रीय प्रतीक व प्रबंधन उपाय",
+        "en": "International Symbols & Management of NBC Disasters"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "एक नजर में: नाभिकीय, रासायनिक एवं जैविक आपदाएँ",
+          "en": "At a Glance: Nuclear, Chemical & Biological Disasters"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "वैज्ञानिक व औद्योगिक प्रगति के दुरुपयोग और मानवीय भूल से उत्पन्न तीन सबसे भयावह आपदाएँ हैं — ==नाभिकीय (Nuclear)==, ==रासायनिक (Chemical)== और ==जैविक (Biological)== आपदाएँ। समय पर नियंत्रण न होने पर ये प्राकृतिक आपदाओं से भी अधिक घातक सिद्ध होती हैं।",
+          "en": "The three deadliest hazards caused by human error or misuse of science are ==Nuclear==, ==Chemical==, and ==Biological== disasters. Without timely control, they can be even deadlier than natural disasters."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==नाभिकीय आपदा==: यूरेनियम/प्लूटोनियम विखंडन; ==6 अगस्त 1945 (हिरोशिमा)== व ==9 अगस्त 1945 (नागासाकी, जापान)== पर परमाणु बम; ==चेर्नोबिल (1986, सोवियत संघ)== दुर्घटना व नरोरा (1993)। कैलिफोर्निया विश्वविद्यालय (1946) ने रेडियोधर्मी प्रतीक बनाया; कैगा (भारत) प्रमुख परमाणु केंद्र।",
+            "en": "==Nuclear Disaster==: Uranium/plutonium fission; US atomic bombs on ==Hiroshima (6 Aug 1945)== & ==Nagasaki (9 Aug 1945, Japan)==; ==Chernobyl (1986, USSR)== & Narora (1993). Univ. of California (1946) designed the radiation symbol; Kaiga is a major Indian nuclear plant."
+          },
+          {
+            "hi": "==रासायनिक आपदा==: ==भोपाल गैस त्रासदी (2–3 दिसम्बर 1984)== में यूनियन कार्बाइड से ==45 टन मिथाइल आइसोसायनेट (MIC)== रिसाव; ==तूतीकोरिन (5 जुलाई 1997)== गैस रिसाव (उल्टी व छाती में जलन); अम्लीय वर्षा (SO2 व NOx) का सर्वाधिक प्रभाव दामोदर घाटी में; गैस रिसाव में वायु की उल्टी दिशा में जाएँ।",
+            "en": "==Chemical Disaster==: ==Bhopal Gas Tragedy (2–3 Dec 1984)== leaked ==45 tonnes of Methyl Isocyanate (MIC)== from Union Carbide; ==Tuticorin (5 July 1997)== leak (vomiting & chest burning); Acid Rain (SO2 & NOx) hits Damodar Valley hardest; move against the wind during leaks."
+          },
+          {
+            "hi": "==जैविक आपदा==: ==डेंगू== (बर्तन में अधिक समय तक पानी रहने से), ==कालाजार== (बालू मक्खी), ==एड्स/HIV== (भारत में 1986 में पता चला, WHO अनुसार 25 लाख प्रभावित), और एंथ्रेक्स (अति सूक्ष्म जीव, 2001 अमेरिका डाक हमला, 'गंदा बम')।",
+            "en": "==Biological Disaster==: ==Dengue== (stagnant water in containers), ==Kala-azar== (Sand Fly), ==AIDS/HIV== (first detected in India in 1986, ~25 lakh infected per WHO), and Anthrax (micro-organism, 2001 US mail attacks, 'Dirty Bomb')."
+          }
+        ]
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. तीनों मानवीय आपदाओं की प्रमुख घटनाएँ एवं तथ्य",
+          "en": "1. Key Events & Facts of NBC Disasters"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "आपदा वर्ग",
+            "en": "Disaster Type"
+          },
+          {
+            "hi": "प्रमुख घटनाएँ / वर्ष",
+            "en": "Major Incidents / Years"
+          },
+          {
+            "hi": "मुख्य कारण व बचाव",
+            "en": "Key Cause & Safety"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "नाभिकीय (Nuclear)",
+              "en": "Nuclear"
+            },
+            {
+              "hi": "हिरोशिमा (6 अग 1945), नागासाकी (9 अग 1945), चेर्नोबिल (1986), नरोरा (1993)",
+              "en": "Hiroshima (6 Aug 1945), Nagasaki (9 Aug 1945), Chernobyl (1986), Narora (1993)"
+            },
+            {
+              "hi": "यूरेनियम-प्लूटोनियम विखंडन, रेडिएशन; बचाव: रेडिएशन-रोधी जैकेट/मास्क, तहखाना, 1946 कैलिफोर्निया प्रतीक",
+              "en": "Uranium/plutonium fission & radiation; Safety: anti-radiation suit/mask, bunkers, 1946 California symbol"
+            }
+          ],
+          [
+            {
+              "hi": "रासायनिक (Chemical)",
+              "en": "Chemical"
+            },
+            {
+              "hi": "भोपाल गैस त्रासदी (2–3 दिस 1984), तूतीकोरिन (5 जुलाई 1997), दामोदर घाटी अम्लीय वर्षा",
+              "en": "Bhopal Gas Tragedy (2–3 Dec 1984), Tuticorin (5 July 1997), Damodar Valley Acid Rain"
+            },
+            {
+              "hi": "MIC (45 टन), SO2/NOx, कीटनाशक (80% जहरीले); बचाव: वायु की उल्टी दिशा में जाना, जैविक खाद",
+              "en": "MIC (45 tonnes), SO2/NOx, pesticides (80% toxic); Safety: move against wind, bio-fertilizers"
+            }
+          ],
+          [
+            {
+              "hi": "जैविक (Biological)",
+              "en": "Biological"
+            },
+            {
+              "hi": "भारत में एड्स (1986, 25 लाख), दिल्ली डेंगू (1996, 423 मौतें), अमेरिका एंथ्रेक्स हमला (2001)",
+              "en": "AIDS in India (1986, 25 lakh), Delhi Dengue (1996, 423 deaths), US Anthrax (2001)"
+            },
+            {
+              "hi": "सूक्ष्म जीवाणु/वायरस, बालू मक्खी (कालाजार), जमा पानी (डेंगू); बचाव: गर्म जल, सफाई, DDT, 4-छल्ला प्रतीक",
+              "en": "Microbes/viruses, Sand Fly (Kala-azar), stagnant water (Dengue); Safety: warm water, DDT, 4-ring symbol"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. जैविक आपदा के 4 वर्ग (US CDC के अनुसार)",
+          "en": "2. Four Biological Disaster Classes (US CDC)"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==वर्ग 1 (अ)==: चिकेनपॉक्स, केनाइन हेपाटाइटिस (कम विनाशकारी) | ==वर्ग 2 (ब)==: हेपाटाइटिस A/B/C, इंफ्लुएंजा, लाइम डिजीज, मिजिल्स, एड्स।",
+            "en": "==Class 1==: Chickenpox, canine hepatitis (less destructive) | ==Class 2==: Hepatitis A/B/C, influenza, Lyme disease, measles, AIDS."
+          },
+          {
+            "hi": "==वर्ग 3 (स)==: एंथ्रेक्स, स्मॉल पॉक्स, ट्यूबरकुलोसिस, ==कालाजार (बालू मक्खी)== | ==वर्ग 4 (द)==: ==इबोला, मारबर्ग, लासा, डेंगू, बर्ड फ्लू, HIV/एड्स== (अति विनाशकारी)।",
+            "en": "==Class 3==: Anthrax, smallpox, TB, ==Kala-azar (Sand Fly)== | ==Class 4==: ==Ebola, Marburg, Lassa, Dengue, Bird Flu, HIV/AIDS== (most destructive)."
+          }
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. नाभिकीय आपदा (Nuclear Disaster)",
+          "en": "1. Nuclear Disaster"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "यूरेनियम और प्लूटोनियम जैसे खनिजों का रिएक्टर में नाभिकीय विखंडन कर ऊर्जा प्राप्त होती है। भारत ने ==राजस्थान मरुस्थल (पोखरण)== में परमाणु परीक्षण किया, पर स्पष्ट किया कि वह परमाणु ऊर्जा विकास व विद्युत उत्पादन के लिए उपयोग करेगा। द्वितीय विश्व युद्ध में अमेरिका ने जापान के ==हिरोशिमा (6 अगस्त 1945)== व ==नागासाकी (9 अगस्त 1945)== पर परमाणु बम गिराए जिससे लाखों मौतें व अपंगता हुई। ==1986 में सोवियत संघ के चेर्नोबिल== परमाणु केंद्र में मानवीय भूल से भयानक रिसाव हुआ और 1993 में भारत के नरोरा केंद्र पर दुर्घटना होते-होते बची। तारापुर (महाराष्ट्र) व कलपक्कम (चेन्नई) में रेडिएशन अनियमितताएँ पाई गईं, जबकि कैगा (कर्नाटक) सघन बस्ती से दूर बनाया गया।",
+          "en": "Nuclear fission of uranium and plutonium in reactors generates energy. India conducted tests in the ==Rajasthan desert (Pokhran)== while committing to peaceful nuclear energy. In WWII, the USA bombed ==Hiroshima (6 Aug 1945)== and ==Nagasaki (9 Aug 1945)== in Japan. In ==1986, Chernobyl (USSR)== suffered a catastrophic meltdown, and in 1993 Narora (India) narrowly escaped disaster. Irregularities occurred at Tarapur and Kalpakkam, while Kaiga was sited away from dense settlements."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==प्रतीक व बचाव==: ==1946 में कैलिफोर्निया विश्वविद्यालय== ने रेडियोधर्मी आपदा का अंतर्राष्ट्रीय प्रतीक विकसित किया। बचाव हेतु ==रेडिएशन-प्रतिरोधी जैकेट व मास्क==, परमाणु कचरे का सुरक्षित भंडारण, सघन बस्ती से दूर केंद्र, और चेतावनी पर ==तहखाने (Underground Bunker)== में जाना आवश्यक है।",
+            "en": "==Symbol & Safety==: ==University of California (1946)== developed the international radiation symbol. Safety requires ==anti-radiation jackets & masks==, safe nuclear-waste storage, remote siting, and taking shelter in ==underground bunkers==."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. रासायनिक आपदा (Chemical Disaster)",
+          "en": "2. Chemical Disaster"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==(क) छिपी हुई आपदाएँ व अम्लीय वर्षा==: रासायनिक खाद व कीटनाशकों से मिट्टी व जल जहरीले हो रहे हैं (WHO के अनुसार भारत के ==80% कीटनाशक== अत्यधिक जहरीले हैं; ==प्रो० एम०एस० स्वामीनाथन== ने हरित क्रांति को 'सतत् हरित क्रांति / Evergreen Revolution' में बदलने पर जोर दिया)। उद्योगों से ==सल्फर डाइऑक्साइड (SO2) व नाइट्रोजन ऑक्साइड== से अम्लीय वर्षा होती है जिसका सर्वाधिक प्रभाव दामोदर घाटी क्षेत्र में है।",
+            "en": "==(a) Hidden Hazards & Acid Rain==: Chemical fertilizers/pesticides poison soil & water (WHO notes ==80% of India's pesticides== are highly toxic; ==Prof. M.S. Swaminathan== urged converting Green Revolution into Evergreen Revolution). Industrial ==SO2 & NOx== cause Acid Rain, hitting Damodar Valley hardest."
+          },
+          {
+            "hi": "==(ख) रासायनिक युद्ध==: द्वितीय विश्व युद्ध में ==जर्मनी== ने गैस चैंबर में लाखों यहूदियों की हत्या की; रासायनिक आयुधों को 'Weapons of Terror and Mass Destruction' कहा जाता है।",
+            "en": "==(b) Chemical Warfare==: In WWII, ==Germany== killed lakhs of Jews in gas chambers; chemical weapons are termed 'Weapons of Terror and Mass Destruction'."
+          },
+          {
+            "hi": "==(ग) औद्योगिक रिसाव — भोपाल व तूतीकोरिन==: ==2–3 दिसम्बर 1984== को भोपाल के ==यूनियन कार्बाइड== कारखाने से ==45 टन मिथाइल आइसोसायनेट (MIC)== व हाइड्रोजन साइनाइड रिसी (तत्काल ~2,000, कुल ~16,000 मौतें व 50,000 घायल)। 5 जुलाई 1997 को तमिलनाडु के तूतीकोरिन तांबा कारखाने में गैस रिसाव से 90 लड़कियों को उल्टी, छाती में जलन व निमोनिया हुआ। बचाव: वायु की उल्टी दिशा में जाएँ, वायुमापन यंत्र, मास्क-ग्लब्स व पर्याप्त जल रखें।",
+            "en": "==(c) Industrial Leaks — Bhopal & Tuticorin==: On ==2–3 Dec 1984==, ==45 tonnes of Methyl Isocyanate (MIC)== leaked from ==Union Carbide== in Bhopal (~2,000 immediate, ~16,000 total deaths, 50,000 injured). On 5 July 1997, a copper smelter leak in Tuticorin (TN) caused vomiting, chest burning & pneumonia in 90 girls. Safety: move against the wind, install wind vanes, wear masks/gloves."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. जैविक आपदा (Biological Disaster)",
+          "en": "3. Biological Disaster"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==चार वर्ग (US CDC)==: (अ) चिकेनपॉक्स; (ब) हेपाटाइटिस, मिजिल्स, एड्स; (स) ==एंथ्रेक्स, स्मॉल पॉक्स, टीबी, कालाजार== (बिहार-बंगाल-उ.प्र. में ==बालू मक्खी / Sand Fly== से); (द) ==इबोला, डेंगू, बर्ड फ्लू, HIV/एड्स==। भारत में एड्स का पहला पता 1986 में चला और WHO अनुसार 25 लाख लोग प्रभावित हैं। डेंगू एक बर्तन में अधिक समय तक पानी रहने से मच्छर के लार्वा से फैलता है (दिल्ली 1996 में 423 मौतें)।",
+            "en": "==Four Classes (US CDC)==: (1) Chickenpox; (2) Hepatitis, measles, AIDS; (3) ==Anthrax, smallpox, TB, Kala-azar== (spread by ==Sand Fly== in Bihar/WB/UP); (4) ==Ebola, Dengue, Bird Flu, HIV/AIDS==. AIDS was detected in India in 1986 (~25 lakh infected per WHO). Dengue spreads from larvae breeding in stagnant water in vessels (423 deaths in Delhi in 1996)."
+          },
+          {
+            "hi": "==जैविक अस्त्र व बचाव==: ==एंथ्रेक्स== एक अति सूक्ष्म जीव है जिसे =='गंदा बम' (Dirty Bomb)== भी कहते हैं (2001 में अमेरिका के WTC हमले के बाद डाक से एंथ्रेक्स भेजा गया)। जैविक प्रतीक ==चार छल्लों== से बना है। बचाव: गर्म जल, स्वच्छ भोजन, पानी जमा न होने देना, DDT छिड़काव, डॉग स्क्वाड और अनजान डिब्बे न छूना।",
+            "en": "==Bioweapons & Safety==: ==Anthrax== is a micro-organism also called =='Dirty Bomb'== (mailed in 2001 US attacks after WTC). The biohazard symbol has ==four rings==. Safety: warm water, fresh food, no stagnant water, DDT spraying, dog squads, and never touching unknown packages."
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "प्रमुख शब्द",
+            "en": "Key Term"
+          },
+          {
+            "hi": "अर्थ / महत्व",
+            "en": "Meaning / Significance"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "नाभिकीय विखंडन (Nuclear Fission)",
+              "en": "Nuclear Fission"
+            },
+            {
+              "hi": "यूरेनियम व प्लूटोनियम जैसे भारी परमाणुओं को तोड़कर अत्यधिक ऊर्जा उत्पन्न करने की प्रक्रिया।",
+              "en": "Splitting heavy atoms like uranium/plutonium in a reactor to release enormous energy."
+            }
+          ],
+          [
+            {
+              "hi": "मिथाइल आइसोसायनेट (MIC)",
+              "en": "Methyl Isocyanate (MIC)"
+            },
+            {
+              "hi": "अत्यंत जहरीली गैस जिसका 2–3 दिसम्बर 1984 को भोपाल के यूनियन कार्बाइड कारखाने से रिसाव हुआ।",
+              "en": "Highly toxic gas leaked on 2–3 Dec 1984 from Union Carbide in Bhopal."
+            }
+          ],
+          [
+            {
+              "hi": "अम्लीय वर्षा (Acid Rain)",
+              "en": "Acid Rain"
+            },
+            {
+              "hi": "वायुमंडल में सल्फर डाइऑक्साइड (SO2) व नाइट्रोजन ऑक्साइड मिलने से होने वाली अम्लीय वर्षा (दामोदर घाटी सर्वाधिक प्रभावित)।",
+              "en": "Acidic rainfall caused by SO2 and NOx emissions (Damodar Valley worst affected)."
+            }
+          ],
+          [
+            {
+              "hi": "एंथ्रेक्स (Anthrax)",
+              "en": "Anthrax"
+            },
+            {
+              "hi": "एक अति सूक्ष्म जीवाणु जो श्वसन से शरीर में जहर फैलाता है; इसे जैविक अस्त्र या 'गंदा बम' भी कहते हैं।",
+              "en": "A deadly micro-organism spread via inhalation; used as a bioweapon ('Dirty Bomb')."
+            }
+          ],
+          [
+            {
+              "hi": "बालू मक्खी (Sand Fly)",
+              "en": "Sand Fly"
+            },
+            {
+              "hi": "कालाजार बीमारी फैलाने वाला वाहक कीट (बिहार, बंगाल व उत्तर प्रदेश में प्रमुख)।",
+              "en": "Insect vector transmitting Kala-azar (prevalent in Bihar, WB, and UP)."
+            }
+          ],
+          [
+            {
+              "hi": "सतत् हरित क्रांति (Evergreen Revolution)",
+              "en": "Evergreen Revolution"
+            },
+            {
+              "hi": "प्रो० एम०एस० स्वामीनाथन द्वारा सुझाई गई पर्यावरण-अनुकूल जैविक कृषि प्रणाली।",
+              "en": "Eco-friendly sustainable farming system proposed by Prof. M.S. Swaminathan."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-19-FC-001",
+      "f": {
+        "hi": "नाभिकीय ऊर्जा उत्पादन में किन दो प्रमुख खनिजों का विखंडन होता है?",
+        "en": "Which two minerals undergo fission for nuclear energy?"
+      },
+      "b": {
+        "hi": "यूरेनियम (Uranium) और प्लूटोनियम (Plutonium)।",
+        "en": "Uranium and Plutonium."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-002",
+      "f": {
+        "hi": "हिरोशिमा और नागासाकी किस देश में हैं और उन पर परमाणु बम कब गिराए गए?",
+        "en": "In which country are Hiroshima & Nagasaki, and when were they bombed?"
+      },
+      "b": {
+        "hi": "जापान में; अमेरिका ने हिरोशिमा पर 6 अगस्त 1945 और नागासाकी पर 9 अगस्त 1945 को बम गिराया।",
+        "en": "In Japan; USA bombed Hiroshima on 6 Aug 1945 and Nagasaki on 9 Aug 1945."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-003",
+      "f": {
+        "hi": "सोवियत संघ के चेर्नोबिल परमाणु केंद्र में दुर्घटना कब हुई थी?",
+        "en": "When did the Chernobyl nuclear accident occur in the USSR?"
+      },
+      "b": {
+        "hi": "1986 ई० में (और 1993 में भारत के नरोरा केंद्र पर दुर्घटना होते-होते बची)।",
+        "en": "In 1986 (and India's Narora plant narrowly escaped an accident in 1993)."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-004",
+      "f": {
+        "hi": "परमाणु विस्फोट (रेडियोधर्मिता) से बचने का प्रतीक चिह्न सर्वप्रथम किसने और कब विकसित किया?",
+        "en": "Who first developed the international radiation warning symbol and when?"
+      },
+      "b": {
+        "hi": "कैलिफोर्निया विश्वविद्यालय (University of California) ने वर्ष 1946 में।",
+        "en": "University of California in 1946."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-005",
+      "f": {
+        "hi": "भारत के चार प्रमुख परमाणु ऊर्जा केंद्रों के नाम लिखें।",
+        "en": "Name four nuclear power centers in India mentioned in the textbook."
+      },
+      "b": {
+        "hi": "कैगा (कर्नाटक), तारापुर (महाराष्ट्र), कलपक्कम (चेन्नई) और नरोरा (उत्तर प्रदेश)।",
+        "en": "Kaiga (Karnataka), Tarapur (Maharashtra), Kalpakkam (Chennai), and Narora (UP)."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-006",
+      "f": {
+        "hi": "भारत ने परमाणु परीक्षण किस राज्य में किया था?",
+        "en": "In which state did India conduct its nuclear tests?"
+      },
+      "b": {
+        "hi": "राजस्थान के मरुस्थल (पोखरण) में।",
+        "en": "In the Rajasthan desert (Pokhran)."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-007",
+      "f": {
+        "hi": "भोपाल गैस त्रासदी कब हुई और किस गैस का रिसाव हुआ था?",
+        "en": "When did the Bhopal Gas Tragedy occur and which gas leaked?"
+      },
+      "b": {
+        "hi": "2–3 दिसम्बर 1984 को यूनियन कार्बाइड कारखाने से 45 टन मिथाइल आइसोसायनेट (MIC) का रिसाव हुआ।",
+        "en": "On 2–3 December 1984, 45 tonnes of Methyl Isocyanate (MIC) leaked from Union Carbide."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-008",
+      "f": {
+        "hi": "तूतीकोरिन (तमिलनाडु) में गैस रिसाव कब हुआ और उससे कौन-सी बीमारी हुई?",
+        "en": "When did the Tuticorin gas leak occur and what symptoms did it cause?"
+      },
+      "b": {
+        "hi": "5 जुलाई 1997 को तांबा कारखाने में; 90 लड़कियों को उल्टी, छाती में जलन और निमोनिया हुआ।",
+        "en": "On 5 July 1997 at a copper smelter; 90 girls suffered vomiting, chest burning, and pneumonia."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-009",
+      "f": {
+        "hi": "अम्लीय वर्षा का मूल कारण क्या है और इसका सर्वाधिक प्रभाव कहाँ पड़ा है?",
+        "en": "What causes Acid Rain and which region is worst affected?"
+      },
+      "b": {
+        "hi": "औद्योगिक उत्सर्जन से सल्फर डाइऑक्साइड (SO2) व नाइट्रोजन ऑक्साइड; सर्वाधिक प्रभाव दामोदर घाटी क्षेत्र में।",
+        "en": "Industrial SO2 and NOx emissions; Damodar Valley is the worst affected region."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-010",
+      "f": {
+        "hi": "रासायनिक गैस रिसाव होने पर लोगों को किस दिशा में जाना चाहिए?",
+        "en": "In which direction should people move during a chemical gas leak?"
+      },
+      "b": {
+        "hi": "वायु की उल्टी दिशा (Upwind / Opposite to wind direction) में।",
+        "en": "Against the wind (opposite to the wind direction)."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-011",
+      "f": {
+        "hi": "द्वितीय विश्व युद्ध में किस देश ने गैस चैंबर से लाखों यहूदियों की हत्या की थी?",
+        "en": "Which country killed lakhs of Jews in gas chambers during WWII?"
+      },
+      "b": {
+        "hi": "जर्मनी ने।",
+        "en": "Germany."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-012",
+      "f": {
+        "hi": "WHO के अनुसार भारत में कितने प्रतिशत कीटनाशक अत्यधिक जहरीले हैं?",
+        "en": "According to WHO, what percentage of pesticides in India are highly poisonous?"
+      },
+      "b": {
+        "hi": "80% कीटनाशक अत्यधिक जहरीले हैं।",
+        "en": "80% of pesticides in India are extremely toxic."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-013",
+      "f": {
+        "hi": "हरित क्रांति को 'सतत् हरित क्रांति (Evergreen Revolution)' में बदलने का सुझाव किसने दिया?",
+        "en": "Who suggested converting the Green Revolution into an 'Evergreen Revolution'?"
+      },
+      "b": {
+        "hi": "प्रो० एम०एस० स्वामीनाथन ने।",
+        "en": "Prof. M.S. Swaminathan."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-014",
+      "f": {
+        "hi": "डेंगू बीमारी का प्रमुख कारण क्या है?",
+        "en": "What is the main cause of Dengue fever?"
+      },
+      "b": {
+        "hi": "एक बर्तन में अधिक समय तक पानी रहने से डेंगू मच्छर के लार्वा उत्पन्न होना।",
+        "en": "Stagnant water left in a container for too long, breeding dengue mosquito larvae."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-015",
+      "f": {
+        "hi": "कालाजार (Kala-azar) किस कीट के संक्रमण से होता है और किन राज्यों में अधिक है?",
+        "en": "Which insect transmits Kala-azar and in which states is it prevalent?"
+      },
+      "b": {
+        "hi": "बालू मक्खी (Sand Fly) से; बिहार, पश्चिम बंगाल और उत्तर प्रदेश में प्रमुख।",
+        "en": "Sand Fly; mainly prevalent in Bihar, West Bengal, and Uttar Pradesh."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-016",
+      "f": {
+        "hi": "एड्स (AIDS) किस वायरस से होता है और भारत में इसका पहला पता कब चला?",
+        "en": "Which virus causes AIDS and when was it first detected in India?"
+      },
+      "b": {
+        "hi": "HIV (Human Immunodeficiency Virus) से; भारत में 1986 ई० में पता चला।",
+        "en": "HIV (Human Immunodeficiency Virus); first detected in India in 1986."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-017",
+      "f": {
+        "hi": "WHO के अनुसार भारत में एड्स से लगभग कितने लोग प्रभावित हैं?",
+        "en": "According to WHO, roughly how many people in India are affected by AIDS?"
+      },
+      "b": {
+        "hi": "लगभग 25 लाख व्यक्ति।",
+        "en": "About 25 lakh people."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-018",
+      "f": {
+        "hi": "एंथ्रेक्स (Anthrax) क्या है और इसका उपयोग कब हुआ था?",
+        "en": "What is Anthrax and when was it used as a bioweapon?"
+      },
+      "b": {
+        "hi": "अति सूक्ष्म जीव ('गंदा बम' / Dirty Bomb); 2001 में अमेरिका के WTC हमले के बाद डाक से फैलाया गया।",
+        "en": "A micro-organism ('Dirty Bomb'); mailed in the USA in 2001 after the WTC attack."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-019",
+      "f": {
+        "hi": "जैविक आपदा के अंतर्राष्ट्रीय प्रतीक में कितने छल्ले होते हैं?",
+        "en": "How many rings make up the international biohazard symbol?"
+      },
+      "b": {
+        "hi": "चार छल्लों से बना प्रतीक (जो मिल-जुलकर समाधान का संदेश देता है)।",
+        "en": "Four rings (symbolizing united collective action against biohazards)."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-020",
+      "f": {
+        "hi": "अमेरिका के CDC (Centre for Disease Control and Prevention) ने जैविक आपदा को कितने वर्गों में बाँटा है?",
+        "en": "Into how many classes has the US CDC divided biological disasters?"
+      },
+      "b": {
+        "hi": "चार वर्गों में (वर्ग 1 सबसे कम से लेकर वर्ग 4 अति विनाशकारी जैसे इबोला, डेंगू, HIV तक)।",
+        "en": "Four classes (from Class 1 mild up to Class 4 deadliest like Ebola, Dengue, HIV)."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-021",
+      "f": {
+        "hi": "परमाणु रेडिएशन से बचाव के दो प्रमुख व्यक्तिगत उपाय क्या हैं?",
+        "en": "What are two key personal safety measures against nuclear radiation?"
+      },
+      "b": {
+        "hi": "रेडिएशन-प्रतिरोधी जैकेट व मास्क पहनना और चेतावनी मिलने पर तहखाने में शरण लेना।",
+        "en": "Wearing anti-radiation jackets/masks and moving into underground bunkers on warning."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-022",
+      "f": {
+        "hi": "रेडिएशन के दुष्प्रभाव से कौन-सी गंभीर बीमारियाँ होती हैं?",
+        "en": "Which serious diseases are caused by nuclear radiation?"
+      },
+      "b": {
+        "hi": "कैंसर, चर्म रोग, स्थायी अपंगता और मनोरोग।",
+        "en": "Cancer, skin diseases, permanent disability, and psychological disorders."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-023",
+      "f": {
+        "hi": "1996 में दिल्ली महानगर में डेंगू से कितने लोगों की मृत्यु हुई थी?",
+        "en": "How many people died of Dengue in Delhi in 1996?"
+      },
+      "b": {
+        "hi": "423 लोगों की।",
+        "en": "423 people."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-024",
+      "f": {
+        "hi": "जैविक अस्त्रों की तकनीक का विकास सर्वप्रथम किस देश के वैज्ञानिकों ने किया था?",
+        "en": "Scientists of which country first developed biological weapon technology?"
+      },
+      "b": {
+        "hi": "जापानी वैज्ञानिकों ने।",
+        "en": "Japanese scientists."
+      }
+    },
+    {
+      "id": "B9-SST-19-FC-025",
+      "f": {
+        "hi": "जैविक आपदा से बचने के तीन घरेलू व सामुदायिक उपाय लिखें।",
+        "en": "Write three household/community measures to prevent biological disasters."
+      },
+      "b": {
+        "hi": "गर्म जल व ताजा भोजन, पानी जमा न होने देना, DDT छिड़काव व अनजान डिब्बे न छूना।",
+        "en": "Warm water & fresh food, preventing stagnant water, DDT spraying & not touching unknown boxes."
+      }
+    }
+  ]
+}

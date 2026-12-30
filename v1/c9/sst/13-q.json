@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-13",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "13",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-13-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में वन्यजीव संरक्षण अधिनियम कब लागू हुआ?",
+        "en": "When was the Wildlife Protection Act implemented in India?"
+      },
+      "o": [
+        {
+          "hi": "1982",
+          "en": "1982"
+        },
+        {
+          "hi": "1972",
+          "en": "1972"
+        },
+        {
+          "hi": "1992",
+          "en": "1992"
+        },
+        {
+          "hi": "1985",
+          "en": "1985"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत में वन्यजीव संरक्षण अधिनियम 1972 ई० में लागू किया गया।",
+        "en": "The Wildlife Protection Act was enacted in India in 1972."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भरतपुर पक्षी विहार कहाँ स्थित है?",
+        "en": "Where is Bharatpur Bird Sanctuary located?"
+      },
+      "o": [
+        {
+          "hi": "असम",
+          "en": "Assam"
+        },
+        {
+          "hi": "गुजरात",
+          "en": "Gujarat"
+        },
+        {
+          "hi": "राजस्थान",
+          "en": "Rajasthan"
+        },
+        {
+          "hi": "पटना",
+          "en": "Patna"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "प्रवासी पक्षियों के लिए प्रसिद्ध भरतपुर पक्षी विहार राजस्थान में स्थित है।",
+        "en": "Bharatpur Bird Sanctuary, famous for migratory birds, is in Rajasthan."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार भारत में जीवों की लगभग कितनी प्रजातियाँ पाई जाती हैं?",
+        "en": "According to the textbook, approximately how many animal species are found in India?"
+      },
+      "o": [
+        {
+          "hi": "89,000",
+          "en": "89,000"
+        },
+        {
+          "hi": "90,000",
+          "en": "90,000"
+        },
+        {
+          "hi": "95,000",
+          "en": "95,000"
+        },
+        {
+          "hi": "85,000",
+          "en": "85,000"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भारत में लगभग 89,000 जीव प्रजातियाँ (तथा ~47,000 वनस्पति प्रजातियाँ) पाई जाती हैं।",
+        "en": "India has about 89,000 animal species (and ~47,000 plant species)."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में तापमान सर्वत्र पर्याप्त होने के कारण मुख्यतः किसकी मात्रा वनस्पति के प्रकार को निर्धारित करती है?",
+        "en": "Since temperature is ample across India, what mainly determines the type of vegetation?"
+      },
+      "o": [
+        {
+          "hi": "पवन की गति",
+          "en": "Wind speed"
+        },
+        {
+          "hi": "वर्षा की मात्रा",
+          "en": "Amount of rainfall"
+        },
+        {
+          "hi": "वायुदाब",
+          "en": "Air pressure"
+        },
+        {
+          "hi": "भूकम्प",
+          "en": "Earthquakes"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत में वर्षा की मात्रा ही मुख्यतः प्राकृतिक वनस्पति के प्रकार और सघनता को निर्धारित करती है।",
+        "en": "The amount of rainfall primarily determines vegetation types and density in India."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "धरातल पर एक विशिष्ट प्रकार की वनस्पति या प्राणी जीवन वाले विशाल पारिस्थितिक तंत्र को क्या कहते हैं?",
+        "en": "A very large ecosystem on land with distinct vegetation and animal life is called—"
+      },
+      "o": [
+        {
+          "hi": "जीवोम (Biome)",
+          "en": "Biome"
+        },
+        {
+          "hi": "डेल्टा",
+          "en": "Delta"
+        },
+        {
+          "hi": "वृष्टि छाया",
+          "en": "Rain shadow"
+        },
+        {
+          "hi": "दोआब",
+          "en": "Doab"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "विशिष्ट वनस्पति व प्राणी-जगत वाले विशाल पारिस्थितिक तंत्र को जीवोम (Biome) कहते हैं।",
+        "en": "A large ecosystem with distinct flora and fauna is called a Biome."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "घड़ियाल (मगरमच्छ की एक प्रजाति) पूरे विश्व में केवल किस देश में पाया जाता है?",
+        "en": "The gharial (a crocodilian species) is found ONLY in which country in the world?"
+      },
+      "o": [
+        {
+          "hi": "ब्राजील",
+          "en": "Brazil"
+        },
+        {
+          "hi": "भारत",
+          "en": "India"
+        },
+        {
+          "hi": "ऑस्ट्रेलिया",
+          "en": "Australia"
+        },
+        {
+          "hi": "चीन",
+          "en": "China"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पूरे विश्व में भारत ही एकमात्र ऐसा देश है जहाँ घड़ियाल पाया जाता है।",
+        "en": "India is the only country in the world where the gharial is found."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार भारत में कुल कितने जीवमंडल निचय हैं और कितने विश्व नेटवर्क में शामिल हैं?",
+        "en": "According to the textbook, how many Biosphere Reserves are in India and how many in the World Network?"
+      },
+      "o": [
+        {
+          "hi": "10 और 2",
+          "en": "10 and 2"
+        },
+        {
+          "hi": "14 और 4",
+          "en": "14 and 4"
+        },
+        {
+          "hi": "18 और 6",
+          "en": "18 and 6"
+        },
+        {
+          "hi": "8 और 3",
+          "en": "8 and 3"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "देश में 14 जीवमंडल निचय स्थापित हैं, जिनमें से 4 (सुंदरवन, नंदा देवी, मन्नार की खाड़ी, नीलगिरी) विश्व नेटवर्क में शामिल हैं।",
+        "en": "India has 14 Biosphere Reserves, of which 4 (Sundarbans, Nanda Devi, Gulf of Mannar, Nilgiri) are in the World Network."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में लगभग कितनी विभिन्न प्रजातियों के पौधे पाए जाते हैं?",
+        "en": "Approximately how many plant species are found in India?"
+      },
+      "o": [
+        {
+          "hi": "15,000",
+          "en": "15,000"
+        },
+        {
+          "hi": "47,000",
+          "en": "47,000"
+        },
+        {
+          "hi": "89,000",
+          "en": "89,000"
+        },
+        {
+          "hi": "1,200",
+          "en": "1,200"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत में लगभग 47,000 विभिन्न प्रजातियों के पौधे पाए जाते हैं।",
+        "en": "India is home to approximately 47,000 different plant species."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जैव विविधता के मामले में भारत का विश्व और एशिया में क्रमशः कौन-सा स्थान है?",
+        "en": "What is India's rank in biodiversity in the world and in Asia respectively?"
+      },
+      "o": [
+        {
+          "hi": "पहला और दूसरा",
+          "en": "1st and 2nd"
+        },
+        {
+          "hi": "दसवाँ और चौथा",
+          "en": "10th and 4th"
+        },
+        {
+          "hi": "पाँचवाँ और पहला",
+          "en": "5th and 1st"
+        },
+        {
+          "hi": "बारहवाँ और छठा",
+          "en": "12th and 6th"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत जैव विविधता के मामले में विश्व में 10वें स्थान पर और एशिया में 4थे स्थान पर है।",
+        "en": "India ranks 10th in the world and 4th in Asia in biodiversity."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-010",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत में लगभग 15,000 फूलों के पौधे हैं, जो विश्व के फूलों के पौधों का कितना प्रतिशत है?",
+        "en": "India's ~15,000 flowering plants account for what percentage of the world's flowering plants?"
+      },
+      "o": [
+        {
+          "hi": "2%",
+          "en": "2%"
+        },
+        {
+          "hi": "6%",
+          "en": "6%"
+        },
+        {
+          "hi": "12%",
+          "en": "12%"
+        },
+        {
+          "hi": "20%",
+          "en": "20%"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत के लगभग 15,000 फूलों के पौधे विश्व के कुल फूलों के पौधों का 6% हैं।",
+        "en": "India's ~15,000 flowering plants represent 6% of the world's total."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जन्म के आधार पर स्थानीय वनस्पति और बाहर से आई वनस्पति क्रमशः क्या कहलाती हैं?",
+        "en": "Native local flora and flora introduced from outside are called respectively—"
+      },
+      "o": [
+        {
+          "hi": "विदेशज और देशज",
+          "en": "Exotic and Endemic"
+        },
+        {
+          "hi": "देशज और विदेशज",
+          "en": "Endemic and Exotic"
+        },
+        {
+          "hi": "सदाबहार और पतझड़",
+          "en": "Evergreen and Deciduous"
+        },
+        {
+          "hi": "उष्ण और अल्पाइन",
+          "en": "Tropical and Alpine"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्थानीय वनस्पति को 'देशज' तथा बाहर से आई हुई वनस्पति को 'विदेशज' कहा जाता है।",
+        "en": "Native flora is endemic (indigenous) and flora from outside is exotic."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "इनमें से कौन प्राकृतिक वनस्पति नहीं है?",
+        "en": "Which of the following is NOT natural vegetation?"
+      },
+      "o": [
+        {
+          "hi": "सुंदरवन के मैंग्रोव",
+          "en": "Sundarban mangroves"
+        },
+        {
+          "hi": "हिमालय के देवदार वन",
+          "en": "Himalayan deodar forests"
+        },
+        {
+          "hi": "किसानों द्वारा उगाई गई फसलें व फलों के बागान",
+          "en": "Crops and orchards planted by humans"
+        },
+        {
+          "hi": "पश्चिमी घाट के सदाबहार वन",
+          "en": "Western Ghats evergreen forests"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "कृषिगत फसलें व फलों के बगीचे मनुष्यों द्वारा लगाए जाते हैं, अतः वे प्राकृतिक वनस्पति नहीं हैं।",
+        "en": "Crops and orchards are cultivated by humans and therefore are not natural vegetation."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-013",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गंगा के डेल्टा प्रदेश में किस खास वृक्ष की बहुलता के कारण उसे 'सुंदरवन' कहते हैं?",
+        "en": "Because of the abundance of which tree is the Ganga delta called 'Sundarbans'?"
+      },
+      "o": [
+        {
+          "hi": "सागवान",
+          "en": "Teak"
+        },
+        {
+          "hi": "सुंदरी वृक्ष",
+          "en": "Sundari tree"
+        },
+        {
+          "hi": "देवदार",
+          "en": "Deodar"
+        },
+        {
+          "hi": "चंदन",
+          "en": "Sandalwood"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गंगा के डेल्टा में 'सुंदरी' नामक वृक्ष की बहुलता के कारण इसे सुंदरवन कहते हैं।",
+        "en": "The Ganga delta is named Sundarbans after the abundant 'Sundari' trees."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-014",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "उष्ण वनस्पति खंड का औसत वार्षिक तापमान कितना होता है?",
+        "en": "What is the average annual temperature of the Tropical vegetation zone?"
+      },
+      "o": [
+        {
+          "hi": "7°C से कम",
+          "en": "Below 7°C"
+        },
+        {
+          "hi": "7°C से 17°C",
+          "en": "7°C to 17°C"
+        },
+        {
+          "hi": "17°C से 24°C",
+          "en": "17°C to 24°C"
+        },
+        {
+          "hi": "24°C से अधिक",
+          "en": "Above 24°C"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "उष्ण खंड >24°C (कोई पाला नहीं), उपोष्ण 17–24°C, शीतोष्ण 7–17°C और अल्पाइन <7°C।",
+        "en": "Tropical >24°C (no frost), Subtropical 17–24°C, Temperate 7–17°C, Alpine <7°C."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में प्राकृतिक वनस्पति को मुख्यतः कितने प्रकारों में बाँटा गया है?",
+        "en": "Into how many major types is natural vegetation divided in India?"
+      },
+      "o": [
+        {
+          "hi": "3",
+          "en": "3"
+        },
+        {
+          "hi": "4",
+          "en": "4"
+        },
+        {
+          "hi": "5",
+          "en": "5"
+        },
+        {
+          "hi": "7",
+          "en": "7"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भारत में 5 प्रमुख वन प्रकार हैं: सदाबहार, पर्णपाती, कँटीले, पर्वतीय तथा मैंग्रोव वन।",
+        "en": "India has 5 major vegetation types: Evergreen, Deciduous, Thorny, Montane, and Mangrove."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "उष्ण कटिबंधीय सदाबहार वन कितनी वर्षा वाले क्षेत्रों में पाए जाते हैं?",
+        "en": "In areas of how much rainfall are Tropical Evergreen Forests found?"
+      },
+      "o": [
+        {
+          "hi": "50 सेमी से कम",
+          "en": "Less than 50 cm"
+        },
+        {
+          "hi": "50–100 सेमी",
+          "en": "50–100 cm"
+        },
+        {
+          "hi": "100–200 सेमी",
+          "en": "100–200 cm"
+        },
+        {
+          "hi": "200 सेमी से अधिक",
+          "en": "More than 200 cm"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "उष्ण कटिबंधीय सदाबहार वन पश्चिमी घाट, अंडमान-निकोबार व ऊपरी असम (>200 सेमी वर्षा) में पाए जाते हैं।",
+        "en": "Tropical Evergreen Forests grow in areas receiving over 200 cm of rainfall."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-017",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रोजवुड, सिंकोना और आबनूस (एबोनी) किस प्रकार के वन के प्रमुख वृक्ष हैं?",
+        "en": "Rosewood, cinchona, and ebony are major trees of which forest type?"
+      },
+      "o": [
+        {
+          "hi": "कँटीले वन",
+          "en": "Thorny forests"
+        },
+        {
+          "hi": "उष्ण कटिबंधीय सदाबहार वन",
+          "en": "Tropical Evergreen Forests"
+        },
+        {
+          "hi": "पर्वतीय वन",
+          "en": "Montane forests"
+        },
+        {
+          "hi": "मैंग्रोव वन",
+          "en": "Mangrove forests"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रोजवुड, सिंकोना, आबनूस (एबोनी) व बाँस उष्ण कटिबंधीय सदाबहार वन के बहुमूल्य वृक्ष हैं।",
+        "en": "Rosewood, cinchona, ebony, and bamboo are valuable trees of Tropical Evergreen Forests."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "उष्ण कटिबंधीय सदाबहार वनों के वृक्षों की ऊँचाई प्रायः कितनी होती है?",
+        "en": "What is the typical height of trees in Tropical Evergreen Forests?"
+      },
+      "o": [
+        {
+          "hi": "10 मीटर",
+          "en": "10 m"
+        },
+        {
+          "hi": "20 मीटर",
+          "en": "20 m"
+        },
+        {
+          "hi": "60 मीटर या उससे अधिक",
+          "en": "60 m or more"
+        },
+        {
+          "hi": "5 मीटर",
+          "en": "5 m"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अत्यधिक वर्षा व ऊँचे तापमान से इन वनों के वृक्ष 60 मीटर या उससे अधिक ऊँचे होते हैं।",
+        "en": "High rain and heat make evergreen trees grow 60 metres or taller."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "एक सींग वाला गैंडा भारत के किस राज्य के दलदली भागों में पाया जाता है?",
+        "en": "In the marshy lands of which Indian state is the one-horned rhinoceros found?"
+      },
+      "o": [
+        {
+          "hi": "राजस्थान",
+          "en": "Rajasthan"
+        },
+        {
+          "hi": "असम",
+          "en": "Assam"
+        },
+        {
+          "hi": "गुजरात",
+          "en": "Gujarat"
+        },
+        {
+          "hi": "केरल",
+          "en": "Kerala"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एक सींग वाला गैंडा असम के दलदली वनों का प्रसिद्ध जंतु है।",
+        "en": "The one-horned rhinoceros is a famous animal of Assam's marshy forests."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में सबसे अधिक क्षेत्र में किस प्रकार के वन फैले हैं?",
+        "en": "Which forest type has the largest area in India?"
+      },
+      "o": [
+        {
+          "hi": "सदाबहार वन",
+          "en": "Evergreen forests"
+        },
+        {
+          "hi": "उष्ण कटिबंधीय पर्णपाती (पतझड़) वन",
+          "en": "Tropical Deciduous Forests"
+        },
+        {
+          "hi": "मैंग्रोव वन",
+          "en": "Mangrove forests"
+        },
+        {
+          "hi": "कँटीले वन",
+          "en": "Thorny forests"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उष्ण कटिबंधीय पर्णपाती (पतझड़) वनों का विस्तार भारत में सबसे अधिक है (50–200 सेमी वर्षा)।",
+        "en": "Tropical Deciduous Forests cover the widest area in India (50–200 cm rainfall)."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आर्द्र पर्णपाती वन (100–200 सेमी वर्षा) की प्रमुख विशेषता किन वृक्षों की है?",
+        "en": "Which trees are characteristic of Moist Deciduous Forests (100–200 cm rain)?"
+      },
+      "o": [
+        {
+          "hi": "चंदन, सागवान, साल, शीशम, बाँस",
+          "en": "Sandalwood, teak, sal, shisham, bamboo"
+        },
+        {
+          "hi": "नागफनी और खजूर",
+          "en": "Cactus and date palm"
+        },
+        {
+          "hi": "चीड़ और देवदार",
+          "en": "Pine and deodar"
+        },
+        {
+          "hi": "सुंदरी वृक्ष",
+          "en": "Sundari tree"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आर्द्र पर्णपाती वनों की प्रमुख विशेषता चंदन, सागवान, बाँस, साल, शीशम, खैर, कुसुम, अर्जुन व शहतूत हैं।",
+        "en": "Moist Deciduous forests are characterized by sandalwood, teak, bamboo, sal, shisham, khair, and arjun."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "शुष्क पर्णपाती वन (50–100 सेमी वर्षा) में मुख्यतः कौन-से वृक्ष मिलते हैं?",
+        "en": "Which trees are commonly found in Dry Deciduous Forests (50–100 cm rain)?"
+      },
+      "o": [
+        {
+          "hi": "आबनूस व सिंकोना",
+          "en": "Ebony & cinchona"
+        },
+        {
+          "hi": "नीम, पीपल, सागवान व साल",
+          "en": "Neem, peepal, teak, and sal"
+        },
+        {
+          "hi": "सिल्वर फर व स्प्रूस",
+          "en": "Silver fir & spruce"
+        },
+        {
+          "hi": "सुंदरी",
+          "en": "Sundari"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "शुष्क पर्णपाती वनों (प्रायद्वीपीय पठार के आंतरिक भाग व उ.प्र.) में नीम, पीपल, सागवान व साल मिलते हैं।",
+        "en": "Dry Deciduous forests feature neem, peepal, teak, and sal."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "खजूर, बबूल (एकेसिया) और नागफनी (कैक्टस) किस प्रकार के वन की वनस्पतियाँ हैं?",
+        "en": "Date palm, acacia (babul), and cactus belong to which type of vegetation?"
+      },
+      "o": [
+        {
+          "hi": "सदाबहार वन",
+          "en": "Evergreen forests"
+        },
+        {
+          "hi": "उष्ण कटिबंधीय कँटीले वन व झाड़ियाँ",
+          "en": "Tropical Thorny Forests & Scrubs"
+        },
+        {
+          "hi": "पर्वतीय वन",
+          "en": "Montane forests"
+        },
+        {
+          "hi": "मैंग्रोव वन",
+          "en": "Mangrove forests"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "50 सेमी से कम वर्षा वाले क्षेत्रों में खजूर, यूफोर्बिया, एकेसिया (बबूल) और नागफनी (कैक्टस) उगते हैं।",
+        "en": "In areas with <50 cm rain, date palm, euphorbia, acacia, and cactus grow."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पर्वतीय क्षेत्रों में 1,500 से 3,000 मीटर की ऊँचाई के बीच किस प्रकार के वृक्ष पाए जाते हैं?",
+        "en": "What type of trees grow between 1,500 m and 3,000 m altitude in mountains?"
+      },
+      "o": [
+        {
+          "hi": "मैंग्रोव वृक्ष",
+          "en": "Mangrove trees"
+        },
+        {
+          "hi": "शंकुधारी वृक्ष (चीड़, देवदार, सिल्वर फर, स्प्रूस)",
+          "en": "Coniferous trees (pine, deodar, silver fir, spruce)"
+        },
+        {
+          "hi": "नागफनी व बबूल",
+          "en": "Cactus & babul"
+        },
+        {
+          "hi": "नीम व पीपल",
+          "en": "Neem & peepal"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1,000–2,000 मी. में ओक/चेस्टनट, 1,500–3,000 मी. में शंकुधारी (चीड़, देवदार, सिल्वर फर, स्प्रूस) तथा >3,600 मी. पर अल्पाइन वनस्पति मिलती है।",
+        "en": "Between 1,500–3,000 m grow coniferous trees (pine, deodar, silver fir, spruce); above 3,600 m is alpine vegetation."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गढ़वाल हिमालय में हिमरेखा और वनरेखा के बीच स्थित प्रसिद्ध स्थल कौन-सा है?",
+        "en": "Which famous site lies between the snowline and treeline in the Garhwal Himalayas?"
+      },
+      "o": [
+        {
+          "hi": "सुंदरवन",
+          "en": "Sundarbans"
+        },
+        {
+          "hi": "फूलों की घाटी (Valley of Flowers)",
+          "en": "Valley of Flowers"
+        },
+        {
+          "hi": "गिर वन",
+          "en": "Gir Forest"
+        },
+        {
+          "hi": "कच्छ का रन",
+          "en": "Rann of Kutch"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "हिमरेखा व वनरेखा के बीच घास और फूलों के मैदान हैं; गढ़वाल हिमालय की 'फूलों की घाटी' इसका प्रसिद्ध उदाहरण है।",
+        "en": "The 'Valley of Flowers' in Garhwal Himalaya is a famous alpine meadow between snowline and treeline."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पर्वतीय क्षेत्रों में गुज्जर एवं बक्करवाल जनजातियों द्वारा मौसम के अनुसार ऊपर-नीचे पशुचारण क्या कहलाता है?",
+        "en": "Seasonal migration of Gujjar and Bakarwal herders between mountain pastures and valleys is called—"
+      },
+      "o": [
+        {
+          "hi": "झूम खेती",
+          "en": "Jhum cultivation"
+        },
+        {
+          "hi": "ट्रांसह्यूमन (Transhumance)",
+          "en": "Transhumance"
+        },
+        {
+          "hi": "बागानी कृषि",
+          "en": "Plantation farming"
+        },
+        {
+          "hi": "गहन खेती",
+          "en": "Intensive farming"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गर्मी में ऊँचाई पर और जाड़े में घाटी में उतरकर पशुचारण करने की क्रिया को 'ट्रांसह्यूमन' कहा जाता है।",
+        "en": "This seasonal upward and downward herding movement is called Transhumance."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सुंदरवन प्रदेश का सबसे प्रसिद्ध जानवर कौन-सा है?",
+        "en": "Which is the most famous animal of the Sundarbans?"
+      },
+      "o": [
+        {
+          "hi": "एशियाई शेर",
+          "en": "Asiatic Lion"
+        },
+        {
+          "hi": "रॉयल बंगाल टाइगर",
+          "en": "Royal Bengal Tiger"
+        },
+        {
+          "hi": "जंगली गधा",
+          "en": "Wild Ass"
+        },
+        {
+          "hi": "याक",
+          "en": "Yak"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मैंग्रोव वन से आच्छादित सुंदरवन में रॉयल बंगाल टाइगर सबसे प्रसिद्ध जानवर है।",
+        "en": "The Royal Bengal Tiger is the most iconic animal of the Sundarbans mangroves."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-028",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आयुर्वेद में लगभग कितने औषधीय पादपों का वर्णन है?",
+        "en": "Approximately how many medicinal plants are described in Ayurveda?"
+      },
+      "o": [
+        {
+          "hi": "352",
+          "en": "352"
+        },
+        {
+          "hi": "500",
+          "en": "500"
+        },
+        {
+          "hi": "2,000",
+          "en": "2,000"
+        },
+        {
+          "hi": "10,000",
+          "en": "10,000"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "आयुर्वेद में लगभग 2,000 पादपों का वर्णन है, जिनमें से कम से कम 500 निरंतर प्रयोग में आते हैं।",
+        "en": "Ayurveda mentions about 2,000 plants, with at least 500 in regular use."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "विश्व संरक्षण संघ (IUCN) की लाल सूची में भारत के कितने पादप शामिल हैं?",
+        "en": "How many Indian plants are included in the IUCN Red List (per textbook)?"
+      },
+      "o": [
+        {
+          "hi": "52",
+          "en": "52"
+        },
+        {
+          "hi": "352",
+          "en": "352"
+        },
+        {
+          "hi": "1,200",
+          "en": "1,200"
+        },
+        {
+          "hi": "2,500",
+          "en": "2,500"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "विश्व संरक्षण संघ की लाल सूची में 352 पादप शामिल हैं (52 अति संकटग्रस्त व 49 नष्ट होने के कगार पर)।",
+        "en": "352 Indian plants are in the IUCN Red List (52 critically endangered, 49 facing extinction)."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत में पक्षियों की कितनी प्रजातियाँ और मछलियों की कितनी प्रजातियाँ पाई जाती हैं?",
+        "en": "How many bird and fish species are found in India?"
+      },
+      "o": [
+        {
+          "hi": "500 पक्षी, 1,000 मछलियाँ",
+          "en": "500 birds, 1,000 fish"
+        },
+        {
+          "hi": "1,200 से अधिक पक्षी (13%) और 2,500 मछलियाँ (12%)",
+          "en": "1,200+ birds (13%) and 2,500 fish (12%)"
+        },
+        {
+          "hi": "5,000 पक्षी, 10,000 मछलियाँ",
+          "en": "5,000 birds, 10,000 fish"
+        },
+        {
+          "hi": "200 पक्षी, 500 मछलियाँ",
+          "en": "200 birds, 500 fish"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत में 1,200+ पक्षी प्रजातियाँ (विश्व का 13%) और ~2,500 मछली प्रजातियाँ (विश्व का 12%) पाई जाती हैं।",
+        "en": "India has over 1,200 bird species (13% of world) and ~2,500 fish species (12% of world)."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-031",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कच्छ के रन और थार के मरुस्थल में क्रमशः कौन-से प्रमुख जानवर पाए जाते हैं?",
+        "en": "Which famous animals are found in the Rann of Kutch and the Thar Desert respectively?"
+      },
+      "o": [
+        {
+          "hi": "ऊँट और याक",
+          "en": "Camel and Yak"
+        },
+        {
+          "hi": "जंगली गधा और ऊँट",
+          "en": "Wild Ass and Camel"
+        },
+        {
+          "hi": "गैंडा और शेर",
+          "en": "Rhino and Lion"
+        },
+        {
+          "hi": "हाथी और बाघ",
+          "en": "Elephant and Tiger"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कच्छ के रन में जंगली गधा तथा थार के मरुस्थल में ऊँट पाए जाते हैं।",
+        "en": "The wild ass inhabits the Rann of Kutch and the camel inhabits the Thar Desert."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में भारतीय सिंहों (शेर) का प्राकृतिक निवास स्थान कहाँ है?",
+        "en": "Where is the natural habitat of Indian lions?"
+      },
+      "o": [
+        {
+          "hi": "सुंदरवन (प. बंगाल)",
+          "en": "Sundarbans (WB)"
+        },
+        {
+          "hi": "गिर जंगल (गुजरात)",
+          "en": "Gir Forest (Gujarat)"
+        },
+        {
+          "hi": "जिम कॉर्बेट (उत्तराखंड)",
+          "en": "Jim Corbett (Uttarakhand)"
+        },
+        {
+          "hi": "काजीरंगा (असम)",
+          "en": "Kaziranga (Assam)"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गुजरात का गिर जंगल भारतीय सिंहों का प्राकृतिक निवास स्थान है।",
+        "en": "The Gir Forest of Gujarat is the natural habitat of Indian lions."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विश्व का अकेला देश कौन-सा है जहाँ शेर और बाघ दोनों पाए जाते हैं?",
+        "en": "Which is the only country in the world where both lions and tigers are found?"
+      },
+      "o": [
+        {
+          "hi": "केन्या",
+          "en": "Kenya"
+        },
+        {
+          "hi": "भारत",
+          "en": "India"
+        },
+        {
+          "hi": "चीन",
+          "en": "China"
+        },
+        {
+          "hi": "ब्राजील",
+          "en": "Brazil"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत विश्व का अकेला ऐसा देश है जहाँ शेर (गिर) और बाघ (सुंदरवन, म.प्र. आदि) दोनों पाए जाते हैं।",
+        "en": "India is the only country in the world home to both lions and tigers."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-034",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "लद्दाख के ठंडे प्रदेशों में पाया जाने वाला गुच्छेदार सींगों वाला बोझ ढोने वाला पशु कौन-सा है?",
+        "en": "Which shaggy-horned beast of burden is found in the cold regions of Ladakh?"
+      },
+      "o": [
+        {
+          "hi": "ऊँट",
+          "en": "Camel"
+        },
+        {
+          "hi": "याक (Yak)",
+          "en": "Yak"
+        },
+        {
+          "hi": "नीलगाय",
+          "en": "Nilgai"
+        },
+        {
+          "hi": "गैंडा",
+          "en": "Rhinoceros"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लद्दाख के बर्फीले क्षेत्रों में बैल की तरह का बोझ ढोने वाला पशु 'याक' पाया जाता है।",
+        "en": "The yak, a hardy ox-like beast of burden, lives in the freezing heights of Ladakh."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पश्चिम बंगाल के किस समुद्री तट पर विश्व प्रसिद्ध बड़े-बड़े कछुए पाए जाते हैं?",
+        "en": "On which beach in West Bengal are world-famous large sea turtles found?"
+      },
+      "o": [
+        {
+          "hi": "दीघा समुद्री तट",
+          "en": "Digha beach"
+        },
+        {
+          "hi": "मरीना तट",
+          "en": "Marina beach"
+        },
+        {
+          "hi": "जुहू तट",
+          "en": "Juhu beach"
+        },
+        {
+          "hi": "कोवलम तट",
+          "en": "Kovalam beach"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार पश्चिम बंगाल में दीघा समुद्री तट पर विश्व प्रसिद्ध बड़े कछुए पाए जाते हैं।",
+        "en": "According to the textbook, large sea turtles are famous at Digha beach in West Bengal."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "शीत ऋतु में कौन-सा प्रसिद्ध प्रवासी पक्षी बड़ी संख्या में भारत आता है?",
+        "en": "Which famous migratory bird visits India in large numbers during winter?"
+      },
+      "o": [
+        {
+          "hi": "पेंगुइन",
+          "en": "Penguin"
+        },
+        {
+          "hi": "साइबेरियन सारस (Siberian Crane)",
+          "en": "Siberian Crane"
+        },
+        {
+          "hi": "शुतुरमुर्ग",
+          "en": "Ostrich"
+        },
+        {
+          "hi": "कीवी",
+          "en": "Kiwi"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "शीत ऋतु में साइबेरियन सारस गुजरात के कच्छ, राजस्थान के भरतपुर और बिहार के कांवर झील में आते हैं।",
+        "en": "Siberian Cranes migrate to Rann of Kutch, Bharatpur, and Bihar's Kanwar Lake in winter."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पटना जिले का कौन-सा क्षेत्र कई प्रकार के पक्षियों का निवास व क्रीड़ा स्थल है?",
+        "en": "Which region in Patna district is a habitat and playground for many bird species?"
+      },
+      "o": [
+        {
+          "hi": "मोकामा का टाल क्षेत्र",
+          "en": "Mokama Tal region"
+        },
+        {
+          "hi": "राजगीर पहाड़ी",
+          "en": "Rajgir hills"
+        },
+        {
+          "hi": "कैमूर पठार",
+          "en": "Kaimur plateau"
+        },
+        {
+          "hi": "रोहतास गढ़",
+          "en": "Rohtas Fort"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पटना में मोकामा का टाल क्षेत्र तथा बेगूसराय का कांवर झील पक्षियों के प्रसिद्ध निवास स्थल हैं।",
+        "en": "Mokama Tal in Patna and Kanwar Lake in Begusarai are renowned bird habitats in Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "प्रकृति के अत्यधिक दोहन से भारत में लगभग कितनी पादप प्रजातियाँ संकटग्रस्त और कितनी विलुप्त हो चुकी हैं?",
+        "en": "How many plant species in India are endangered and how many are extinct due to over-exploitation?"
+      },
+      "o": [
+        {
+          "hi": "500 संकटग्रस्त, 5 विलुप्त",
+          "en": "500 endangered, 5 extinct"
+        },
+        {
+          "hi": "1,300 संकटग्रस्त, 20 विलुप्त",
+          "en": "1,300 endangered, 20 extinct"
+        },
+        {
+          "hi": "3,000 संकटग्रस्त, 100 विलुप्त",
+          "en": "3,000 endangered, 100 extinct"
+        },
+        {
+          "hi": "100 संकटग्रस्त, 2 विलुप्त",
+          "en": "100 endangered, 2 extinct"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लगभग 1,300 पादप प्रजातियाँ संकट में हैं तथा 20 प्रजातियाँ विनष्ट (विलुप्त) हो चुकी हैं।",
+        "en": "Roughly 1,300 plant species are endangered and 20 species have become extinct."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "इनमें से कौन-सा जीवमंडल निचय विश्व के जीवमंडल निचयों में शामिल 4 भारतीय निचयों में से नहीं है?",
+        "en": "Which of the following is NOT among the 4 Indian Biosphere Reserves in the World Network (textbook)?"
+      },
+      "o": [
+        {
+          "hi": "सुंदरवन",
+          "en": "Sundarbans"
+        },
+        {
+          "hi": "नंदा देवी",
+          "en": "Nanda Devi"
+        },
+        {
+          "hi": "नीलगिरी",
+          "en": "Nilgiri"
+        },
+        {
+          "hi": "मानस",
+          "en": "Manas"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार विश्व नेटवर्क में शामिल 4 निचय हैं: सुंदरवन, नंदा देवी, मन्नार की खाड़ी और नीलगिरी।",
+        "en": "Per textbook, the 4 reserves in the World Network are Sundarbans, Nanda Devi, Gulf of Mannar, and Nilgiri."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "नंदा देवी जीवमंडल निचय किस राज्य में स्थित है?",
+        "en": "In which state is the Nanda Devi Biosphere Reserve located?"
+      },
+      "o": [
+        {
+          "hi": "असम",
+          "en": "Assam"
+        },
+        {
+          "hi": "उत्तरांचल (उत्तराखंड)",
+          "en": "Uttarakhand (Uttaranchal)"
+        },
+        {
+          "hi": "तमिलनाडु",
+          "en": "Tamil Nadu"
+        },
+        {
+          "hi": "मध्य प्रदेश",
+          "en": "Madhya Pradesh"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नंदा देवी जीवमंडल निचय उत्तरांचल (उत्तराखंड) में स्थित है।",
+        "en": "Nanda Devi Biosphere Reserve is situated in Uttarakhand (Uttaranchal)."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "नीलगिरी जीवमंडल निचय किन तीन राज्यों में फैला है?",
+        "en": "Across which three states is the Nilgiri Biosphere Reserve spread?"
+      },
+      "o": [
+        {
+          "hi": "बिहार, झारखंड, उड़ीसा",
+          "en": "Bihar, Jharkhand, Odisha"
+        },
+        {
+          "hi": "केरल, कर्नाटक तथा तमिलनाडु",
+          "en": "Kerala, Karnataka, and Tamil Nadu"
+        },
+        {
+          "hi": "गुजरात, राजस्थान, म.प्र.",
+          "en": "Gujarat, Rajasthan, MP"
+        },
+        {
+          "hi": "असम, मेघालय, त्रिपुरा",
+          "en": "Assam, Meghalaya, Tripura"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नीलगिरी जीवमंडल निचय केरल, कर्नाटक और तमिलनाडु में फैला हुआ है।",
+        "en": "Nilgiri Biosphere Reserve spans Kerala, Karnataka, and Tamil Nadu."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-042",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार भारत में कितने नेशनल पार्क और कितने वन्य प्राणी अभयवन स्थापित किए गए हैं?",
+        "en": "According to the textbook, how many National Parks and Wildlife Sanctuaries exist in India?"
+      },
+      "o": [
+        {
+          "hi": "50 नेशनल पार्क, 100 अभयवन",
+          "en": "50 National Parks, 100 Sanctuaries"
+        },
+        {
+          "hi": "89 नेशनल पार्क, 149 वन्य प्राणी अभयवन",
+          "en": "89 National Parks, 149 Wildlife Sanctuaries"
+        },
+        {
+          "hi": "120 नेशनल पार्क, 300 अभयवन",
+          "en": "120 National Parks, 300 Sanctuaries"
+        },
+        {
+          "hi": "40 नेशनल पार्क, 80 अभयवन",
+          "en": "40 National Parks, 80 Sanctuaries"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार 89 नेशनल पार्क और 149 वन्य प्राणी अभयवन पादप व जीव संरक्षण हेतु बनाए गए हैं।",
+        "en": "According to the textbook, 89 National Parks and 149 Wildlife Sanctuaries protect flora and fauna."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सरकार द्वारा पादप उद्यानों को वित्तीय व तकनीकी सहायता देने की योजना किस वर्ष से बनाई गई?",
+        "en": "Since which year has the government provided financial and technical aid to botanical gardens?"
+      },
+      "o": [
+        {
+          "hi": "1972",
+          "en": "1972"
+        },
+        {
+          "hi": "1985",
+          "en": "1985"
+        },
+        {
+          "hi": "1992",
+          "en": "1992"
+        },
+        {
+          "hi": "2002",
+          "en": "2002"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1992 से सरकार द्वारा पादप उद्यानों को वित्तीय तथा तकनीकी सहायता देने की योजना बनाई गई है।",
+        "en": "Since 1992, the government has provided financial and technical assistance to botanical gardens."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सिमलीपाल और नोक्रेक क्या हैं?",
+        "en": "What are Simlipal and Nokrek?"
+      },
+      "o": [
+        {
+          "hi": "पर्वत दर्रे",
+          "en": "Mountain passes"
+        },
+        {
+          "hi": "भारत के जीवमंडल निचय (आरक्षित क्षेत्र)",
+          "en": "Biosphere Reserves of India"
+        },
+        {
+          "hi": "खारे पानी की झीलें",
+          "en": "Saltwater lakes"
+        },
+        {
+          "hi": "तटीय मैदान",
+          "en": "Coastal plains"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सिमलीपाल (उड़ीसा) और नोक्रेक (मेघालय) भारत के 14 जीवमंडल निचयों में शामिल हैं।",
+        "en": "Simlipal (Odisha) and Nokrek (Meghalaya) are among India's 14 Biosphere Reserves."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "हिमालय के दक्षिणी ढलान पर उत्तरी ढलान की अपेक्षा अधिक सघन वन क्यों पाए जाते हैं?",
+        "en": "Why are forests denser on the southern slopes of the Himalayas than on the northern slopes?"
+      },
+      "o": [
+        {
+          "hi": "अधिक सूर्य प्रकाश और मॉनसूनी वर्षा मिलने के कारण",
+          "en": "Due to more sunlight and heavier monsoon rainfall"
+        },
+        {
+          "hi": "अधिक बर्फबारी के कारण",
+          "en": "Due to heavier snow"
+        },
+        {
+          "hi": "समुद्र के कारण",
+          "en": "Due to sea"
+        },
+        {
+          "hi": "वहाँ कोई पशु नहीं रहते",
+          "en": "No animals live there"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "दक्षिणी ढलान पर सूर्य का प्रकाश अधिक समय तक मिलता है और मॉनसूनी हवाएँ टकराकर भारी वर्षा करती हैं।",
+        "en": "Southern slopes receive longer sunlight and heavy monsoon rainfall, supporting dense vegetation."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "उष्ण कटिबंधीय सदाबहार वनों को 'सदाबहार जंगल' क्यों कहा जाता है?",
+        "en": "Why are Tropical Evergreen Forests called 'evergreen'?"
+      },
+      "o": [
+        {
+          "hi": "क्योंकि इनके पत्ते कभी नहीं गिरते",
+          "en": "Because their leaves never fall"
+        },
+        {
+          "hi": "क्योंकि सभी वृक्ष एक साथ पत्तियाँ नहीं गिराते बल्कि अलग-अलग समय पर गिराते हैं",
+          "en": "Because trees shed leaves at different times rather than all at once"
+        },
+        {
+          "hi": "क्योंकि यहाँ केवल घास उगती है",
+          "en": "Because only grass grows there"
+        },
+        {
+          "hi": "क्योंकि यहाँ ठंड पड़ती है",
+          "en": "Because it is cold there"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सदाबहार वनों में वृक्ष एक ही समय में सारी पत्तियाँ नहीं गिराते, बल्कि थोड़ा-थोड़ा अलग समय पर गिराते हैं जिससे वन साल भर हरे दिखते हैं।",
+        "en": "Different tree species shed leaves at different times, keeping the forest green throughout the year."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मोर (Peacock) मुख्यतः भारत के किस प्रकार के वनों में बहुतायत से पाया जाता है?",
+        "en": "In which type of Indian forest is the peacock abundantly found?"
+      },
+      "o": [
+        {
+          "hi": "कँटीले वन",
+          "en": "Thorny forests"
+        },
+        {
+          "hi": "उष्ण कटिबंधीय पर्णपाती वन",
+          "en": "Tropical Deciduous Forests"
+        },
+        {
+          "hi": "अल्पाइन वन",
+          "en": "Alpine forests"
+        },
+        {
+          "hi": "टुंड्रा वन",
+          "en": "Tundra forests"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उष्ण कटिबंधीय पर्णपाती वनों में हिरण, हाथी, सिंह, शेर के साथ-साथ मोर बहुतायत से पाए जाते हैं।",
+        "en": "Peacocks are abundantly found in India's Tropical Deciduous Forests."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "दंडकारण्य, वृंदावन और नंदनवन प्राचीन भारत में किसके लिए प्रसिद्ध रहे हैं?",
+        "en": "What were Dandakaranya, Vrindavan, and Nandanvan famous for in ancient India?"
+      },
+      "o": [
+        {
+          "hi": "रेगिस्तान",
+          "en": "Deserts"
+        },
+        {
+          "hi": "प्राचीन प्रसिद्ध वन एवं ऋषि-मुनियों की तपोभूमि",
+          "en": "Famous ancient forests and hermitages of sages"
+        },
+        {
+          "hi": "बंदरगाह",
+          "en": "Ports"
+        },
+        {
+          "hi": "कोयला खदानें",
+          "en": "Coal mines"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दंडकारण्य, वृंदावन, नंदनवन आदि प्राचीन काल से प्रसिद्ध वन और ऋषि-मुनियों की तपोभूमि रहे हैं।",
+        "en": "Dandakaranya, Vrindavan, and Nandanvan were famous ancient forests and spiritual retreats."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पर्यावरण में वन हमारे लिए क्यों अत्यंत उपयोगी हैं?",
+        "en": "Why are forests vital for our environment?"
+      },
+      "o": [
+        {
+          "hi": "CO₂ संतुलित करना, वर्षा आकर्षित करना, मृदा अपरदन रोकना व वन्यजीव आवास देना",
+          "en": "Balancing CO₂, attracting rain, checking soil erosion, and providing wildlife habitat"
+        },
+        {
+          "hi": "केवल सड़क बनाना",
+          "en": "Only building roads"
+        },
+        {
+          "hi": "केवल तापमान बढ़ाना",
+          "en": "Only raising temperature"
+        },
+        {
+          "hi": "केवल बाढ़ लाना",
+          "en": "Only causing floods"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "वन CO₂ को संतुलित करते हैं, वर्षा आकर्षित करते हैं, मृदा अपरदन रोकते हैं तथा लकड़ी, औषधि व वन्यजीव आवास देते हैं।",
+        "en": "Forests balance CO₂, attract rainfall, curb soil erosion, and supply timber, herbs, and wildlife habitats."
+      }
+    },
+    {
+      "id": "B9-SST-13-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पारिस्थितिक तंत्र में असंतुलन का प्रमुख कारण क्या है?",
+        "en": "What is the primary cause of ecological imbalance?"
+      },
+      "o": [
+        {
+          "hi": "वनों की अंधाधुंध कटाई, औद्योगिक प्रदूषण और लालची शिकार",
+          "en": "Indiscriminate deforestation, industrial pollution, and greedy poaching"
+        },
+        {
+          "hi": "वृक्षारोपण",
+          "en": "Afforestation"
+        },
+        {
+          "hi": "वन्यजीव संरक्षण अधिनियम",
+          "en": "Wildlife Protection Act"
+        },
+        {
+          "hi": "जीवमंडल निचय की स्थापना",
+          "en": "Setting up Biosphere Reserves"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "बढ़ती जनसंख्या, वनों की कटाई, रासायनिक/औद्योगिक प्रदूषण और अवैध शिकार पारिस्थितिक असंतुलन के प्रमुख कारण हैं।",
+        "en": "Population pressure, deforestation, industrial pollution, and poaching are the chief causes of ecological imbalance."
+      }
+    },
+    {
+      "id": "B9-SST-13-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "प्राकृतिक वनस्पति किसे कहते हैं? देशज और विदेशज वनस्पति में अंतर बताइए।",
+        "en": "What is natural vegetation? Distinguish between endemic and exotic flora."
+      },
+      "m": {
+        "hi": "बिना मानवीय हस्तक्षेप के प्राकृतिक वातावरण में स्वतः उगने वाले पेड़-पौधे प्राकृतिक वनस्पति कहलाते हैं। जन्म के आधार पर स्थानीय मूल की वनस्पति 'देशज' तथा बाहर से आई हुई वनस्पति 'विदेशज' कहलाती है।",
+        "en": "Plants growing naturally without human aid constitute natural vegetation. By origin, native local flora is called endemic (indigenous), while flora introduced from outside is called exotic."
+      },
+      "pts": [
+        {
+          "hi": "प्राकृतिक वनस्पति की परिभाषा (बिना मानवीय हस्तक्षेप)।",
+          "en": "Definition of natural vegetation."
+        },
+        {
+          "hi": "देशज (स्थानीय) बनाम विदेशज (बाहर से आई)।",
+          "en": "Endemic (native) vs. exotic (introduced)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "पारिस्थितिक तंत्र और जीवोम (Biome) में क्या अंतर है?",
+        "en": "What is the difference between an ecosystem and a biome?"
+      },
+      "m": {
+        "hi": "किसी स्थान के पेड़-पौधे, जीव-जंतु और भौतिक वातावरण आपस में अंतर्संबंधित होकर 'पारिस्थितिक तंत्र' बनाते हैं (मनुष्य इसका अभिन्न अंग है)। जब कोई विशेष वनस्पति व प्राणी-जगत वाला पारिस्थितिक तंत्र बहुत विशाल क्षेत्र में फैला हो, तो उसे 'जीवोम' कहते हैं (जैसे मॉनसून जीवोम)।",
+        "en": "Plants, animals, and physical environment interacting locally form an ecosystem (with humans as an integral part). A very large ecosystem with distinct flora and fauna is called a biome (e.g., Monsoon biome)."
+      },
+      "pts": [
+        {
+          "hi": "पारिस्थितिक तंत्र: पादप, जीव व भौतिक वातावरण का अंतर्संबंध।",
+          "en": "Ecosystem: interdependence of flora, fauna & environment."
+        },
+        {
+          "hi": "जीवोम: विशाल क्षेत्र का विशिष्ट पारिस्थितिक तंत्र।",
+          "en": "Biome: very large distinct ecosystem."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-SHT-003",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "हिमालय के दक्षिणी ढलान पर उत्तरी ढलान की अपेक्षा सघन वन क्यों पाए जाते हैं?",
+        "en": "Why are forests denser on the southern slopes of the Himalayas than on the northern slopes?"
+      },
+      "m": {
+        "hi": "हिमालय के दक्षिणी ढलान पर सूर्य का प्रकाश अधिक समय तक मिलता है और दक्षिण-पश्चिम मॉनसून की हवाएँ टकराकर भारी वर्षा करती हैं। इसके विपरीत उत्तरी ढलान वृष्टि छाया में पड़ने से शुष्क व अधिक ठंडा रहता है, इसलिए दक्षिणी ढलान पर वन अधिक सघन हैं।",
+        "en": "Southern slopes of the Himalayas receive longer sunlight and heavy monsoon rainfall, whereas northern slopes lie in the rain shadow and are colder and drier, resulting in denser forests on the south."
+      },
+      "pts": [
+        {
+          "hi": "दक्षिणी ढलान पर अधिक सूर्य प्रकाश व मॉनसूनी वर्षा।",
+          "en": "More sunlight and monsoon rain on southern slopes."
+        },
+        {
+          "hi": "उत्तरी ढलान का शुष्क व अधिक ठंडा होना।",
+          "en": "Northern slopes being drier and colder."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-SHT-004",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "उष्ण कटिबंधीय सदाबहार वनों में धरातल लता-वितानों से क्यों ढँका रहता है?",
+        "en": "Why is the forest floor densely covered with climbers and canopies in Tropical Evergreen Forests?"
+      },
+      "m": {
+        "hi": "200 सेमी से अधिक वर्षा व ऊँचे तापमान से यहाँ वृक्ष 60 मीटर से भी ऊँचे और अत्यंत सघन हो जाते हैं। सूर्य प्रकाश पाने की होड़ में लताएँ ऊँचे वृक्षों से लिपट जाती हैं और ऊपर घना वितान (Canopy) बन जाने से सूर्य की किरणें धरातल तक नहीं पहुँच पातीं।",
+        "en": "With over 200 cm rainfall and high heat, trees grow over 60 m tall and dense. Climbers twine upward seeking sunlight, creating a thick canopy that blocks sunlight from reaching the ground."
+      },
+      "pts": [
+        {
+          "hi": "अत्यधिक वर्षा (>200 सेमी) व तापमान से सघन ऊँचे वृक्ष (≥60 मी.)।",
+          "en": "Heavy rain & heat producing dense 60 m+ trees."
+        },
+        {
+          "hi": "सूर्य प्रकाश की होड़ में लताएँ व घना वितान।",
+          "en": "Climbers and dense canopy blocking ground sunlight."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "झाड़ी एवं कँटीले वन में पौधों की पत्तियाँ छोटी, मोटी व रोएँदार क्यों होती हैं?",
+        "en": "Why do plants in thorny forests and scrubs have small, thick, and waxy/fleshy leaves?"
+      },
+      "m": {
+        "hi": "50 सेमी से कम वर्षा वाले शुष्क क्षेत्रों (राजस्थान, गुजरात) में पानी की भारी कमी होती है। वाष्पोत्सर्जन द्वारा जल की हानि रोकने व नमी संचित रखने के लिए इन पौधों की जड़ें बहुत गहरी, तने मोटे तथा पत्तियाँ छोटी, मोटी, रोएँदार या काँटों में बदली होती हैं।",
+        "en": "In arid regions (<50 cm rain), water is scarce. To minimize water loss by transpiration and store moisture, plants develop deep roots, thick stems, and small, thick, waxy, or thorny leaves."
+      },
+      "pts": [
+        {
+          "hi": "कम वर्षा (<50 सेमी) वाले क्षेत्रों में जल संरक्षण हेतु अनुकूलन।",
+          "en": "Adaptation for water conservation in <50 cm rain areas."
+        },
+        {
+          "hi": "गहरी जड़ें, मोटे तने व छोटी मोमी/कँटीली पत्तियाँ।",
+          "en": "Deep roots, thick stems, and small waxy/thorny leaves."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "उष्ण कटिबंधीय सदाबहार वन और पर्णपाती वन में दो अंतर लिखिए।",
+        "en": "Write two differences between Tropical Evergreen and Tropical Deciduous forests."
+      },
+      "m": {
+        "hi": "(1) सदाबहार वन >200 सेमी वर्षा में होते हैं और साल भर हरे रहते हैं (रोजवुड, आबनूस, सिंकोना)। (2) पर्णपाती वन 50–200 सेमी वर्षा में भारत में सर्वाधिक क्षेत्र में फैले हैं और शुष्क ऋतु में 1.5–2 महीने पत्तियाँ गिरा देते हैं (सागवान, साल, चंदन, शीशम)।",
+        "en": "(1) Evergreen forests grow in >200 cm rain and stay green year-round (rosewood, ebony, cinchona). (2) Deciduous forests grow in 50–200 cm rain (widest spread in India) and shed leaves for 1.5–2 months (teak, sal, sandalwood, shisham)."
+      },
+      "pts": [
+        {
+          "hi": "वर्षा सीमा (>200 सेमी vs 50–200 सेमी) व पत्ती गिराने का स्वभाव।",
+          "en": "Rainfall limit & leaf-shedding habit."
+        },
+        {
+          "hi": "प्रमुख वृक्षों के उदाहरण।",
+          "en": "Examples of major trees."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "मैंग्रोव (डेल्टाई) वनों की दो विशेषताएँ लिखिए।",
+        "en": "Write two features of Mangrove (Deltaic) forests."
+      },
+      "m": {
+        "hi": "मैंग्रोव वन गंगा-ब्रह्मपुत्र, महानदी, गोदावरी, कृष्णा व कावेरी के डेल्टाई दलदली क्षेत्रों में उगते हैं जहाँ मीठा व खारा जल मिलता है। यहाँ के प्रमुख 'सुंदरी' वृक्ष की जड़ें पानी के ऊपर निकली रहती हैं और रॉयल बंगाल टाइगर यहाँ का प्रसिद्ध जंतु है।",
+        "en": "Mangroves thrive in coastal delta marshes (Ganga-Brahmaputra, Mahanadi, Godavari, Krishna, Kaveri) where fresh and salt waters mix. Sundari trees have aerial roots above water, and the Royal Bengal Tiger is its iconic animal."
+      },
+      "pts": [
+        {
+          "hi": "डेल्टाई दलदल में सुंदरी वृक्ष व पानी के ऊपर निकली जड़ें।",
+          "en": "Delta marshes, Sundari trees, aerial roots."
+        },
+        {
+          "hi": "रॉयल बंगाल टाइगर, मगरमच्छ व घड़ियाल।",
+          "en": "Royal Bengal Tiger, crocodile, and gharial."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-SHT-008",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "ट्रांसह्यूमन (Transhumance) किसे कहते हैं?",
+        "en": "What is Transhumance?"
+      },
+      "m": {
+        "hi": "पर्वतीय क्षेत्रों में तापमान परिवर्तन के साथ गुज्जर एवं बक्करवाल जैसी जनजातियाँ गर्मी में अपने पशुओं को लेकर ऊँचे अल्पाइन घास मैदानों में जाती हैं और जाड़े में ठंड बढ़ने पर निचली घाटियों में उतर आती हैं। इसी मौसमी पशुचारण को ट्रांसह्यूमन कहते हैं।",
+        "en": "Seasonal movement of mountain tribes like Gujjars and Bakarwals who take livestock to high alpine meadows in summer and descend to lower valleys in winter is called Transhumance."
+      },
+      "pts": [
+        {
+          "hi": "गर्मी में ऊँचे पर्वतों व जाड़े में निचली घाटियों में पशुचारण।",
+          "en": "Summer highland & winter valley grazing."
+        },
+        {
+          "hi": "प्रमुख जनजातियाँ: गुज्जर एवं बक्करवाल।",
+          "en": "Key tribes: Gujjars and Bakarwals."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-SHT-009",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "जैव विविधता में भारत बहुत धनी क्यों है?",
+        "en": "Why is India very rich in biodiversity?"
+      },
+      "m": {
+        "hi": "भारत के विशाल आकार, विविध भू-आकृतियों (हिमालय, मैदान, पठार, मरुस्थल, द्वीप), विभिन्न मिट्टियों और उष्ण से अल्पाइन तक विविध जलवायु के कारण यहाँ ~47,000 पादप व ~89,000 जीव प्रजातियाँ पाई जाती हैं (विश्व में 10वाँ स्थान)।",
+        "en": "India's vast size, varied landforms (mountains, plains, plateaus, desert, islands), diverse soils, and tropical-to-alpine climates support ~47,000 plant and ~89,000 animal species (10th in the world)."
+      },
+      "pts": [
+        {
+          "hi": "विविध भू-आकृति, मिट्टी व जलवायु।",
+          "en": "Diverse landforms, soils, and climates."
+        },
+        {
+          "hi": "~47,000 पादप व ~89,000 जीव प्रजातियाँ (विश्व में 10वाँ स्थान)।",
+          "en": "~47,000 plant & ~89,000 animal species (10th globally)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-SHT-010",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारत के चार विश्व-मान्यता प्राप्त जीवमंडल निचयों के नाम व राज्य लिखिए।",
+        "en": "Name the four Indian Biosphere Reserves included in the World Network with their states."
+      },
+      "m": {
+        "hi": "भारत के 14 जीवमंडल निचयों में से 4 विश्व के जीवमंडल निचयों में शामिल हैं: (1) सुंदरवन (पश्चिम बंगाल), (2) नंदा देवी (उत्तरांचल/उत्तराखंड), (3) मन्नार की खाड़ी (तमिलनाडु), और (4) नीलगिरी (केरल, कर्नाटक तथा तमिलनाडु)।",
+        "en": "Of India's 14 Biosphere Reserves, 4 are in the World Network: (1) Sundarbans (West Bengal), (2) Nanda Devi (Uttarakhand), (3) Gulf of Mannar (Tamil Nadu), and (4) Nilgiri (Kerala, Karnataka, Tamil Nadu)."
+      },
+      "pts": [
+        {
+          "hi": "चारों निचयों के सही नाम।",
+          "en": "Correct names of all four reserves."
+        },
+        {
+          "hi": "उनसे संबंधित राज्य।",
+          "en": "Respective states."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत में पाए जाने वाले पाँच प्रमुख प्राकृतिक वनस्पति प्रदेशों का विस्तार से वर्णन कीजिए।",
+        "en": "Describe in detail the five major natural vegetation regions of India."
+      },
+      "m": {
+        "hi": "तापमान, वर्षा व धरातल की विविधता के कारण भारत में 5 प्रकार के वन पाए जाते हैं: (1) उष्ण कटिबंधीय सदाबहार वन (>200 सेमी वर्षा — पश्चिमी घाट, अंडमान-निकोबार, ऊपरी असम): 60 मी.+ ऊँचे वृक्ष (रोजवुड, सिंकोना, आबनूस, बाँस), हाथी, लंगूर व असम का एक सींग वाला गैंडा। (2) उष्ण कटिबंधीय पर्णपाती/पतझड़ वन (50–200 सेमी, भारत में सर्वाधिक विस्तार): आर्द्र (चंदन, सागवान, साल, शीशम) व शुष्क (नीम, पीपल); सिंह, शेर, हिरण, हाथी, मोर। (3) कँटीले वन (<50 सेमी — राजस्थान, गुजरात): खजूर, बबूल, नागफनी (गहरी जड़ें, छोटी पत्तियाँ); ऊँट, जंगली गधा। (4) पर्वतीय वन: ऊँचाई के साथ ओक/चेस्टनट → शंकुधारी (चीड़, देवदार, स्प्रूस) → अल्पाइन (फूलों की घाटी); याक, हिम तेंदुआ। (5) मैंग्रोव/डेल्टाई वन (गंगा-ब्रह्मपुत्र आदि डेल्टा): सुंदरी वृक्ष व रॉयल बंगाल टाइगर।",
+        "en": "Due to varied rainfall, temperature, and relief, India has 5 forest types: (1) Tropical Evergreen (>200 cm — Western Ghats, Andaman-Nicobar, upper Assam): 60 m+ trees (rosewood, cinchona, ebony, bamboo), elephant, Assam one-horned rhino. (2) Tropical Deciduous (50–200 cm, largest extent): Moist (sandalwood, teak, sal, shisham) & Dry (neem, peepal); lion, tiger, deer, peacock. (3) Thorny Forests (<50 cm — Rajasthan, Gujarat): date palm, acacia, cactus; camel, wild ass. (4) Montane Forests: oak/chestnut → coniferous (pine, deodar, spruce) → alpine (Valley of Flowers); yak, snow leopard. (5) Mangrove Forests (coastal deltas): Sundari trees and Royal Bengal Tiger."
+      },
+      "pts": [
+        {
+          "hi": "सदाबहार वन (>200 सेमी, क्षेत्र, वृक्ष व जीव)।",
+          "en": "Evergreen (>200 cm, regions, trees & fauna)."
+        },
+        {
+          "hi": "पर्णपाती वन (सर्वाधिक विस्तार, आर्द्र व शुष्क उपभाग)।",
+          "en": "Deciduous (widest spread, moist & dry subtypes)."
+        },
+        {
+          "hi": "कँटीले वन (<50 सेमी, जल-संरक्षण अनुकूलन)।",
+          "en": "Thorny (<50 cm, water-saving adaptations)."
+        },
+        {
+          "hi": "पर्वतीय (ऊँचाई क्रम) व मैंग्रोव वन (सुंदरी, बंगाल टाइगर)।",
+          "en": "Montane (altitude zones) & Mangrove (Sundari, Bengal Tiger)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत में वन्य प्राणियों की विविधता का वर्णन करते हुए प्रमुख जीवों और उनके निवास स्थानों का उल्लेख कीजिए।",
+        "en": "Describe the wildlife diversity of India, naming major animals and their habitats."
+      },
+      "m": {
+        "hi": "भारत वन्य प्राणियों में अत्यंत समृद्ध है — यहाँ लगभग 89,000 जीव प्रजातियाँ, 1,200+ पक्षी (विश्व का 13%) और ~2,500 मछलियाँ (विश्व का 12%) पाई जाती हैं। प्रमुख वन्य जीव व निवास: (1) भारत विश्व का अकेला देश है जहाँ शेर (गुजरात का गिर जंगल) और बाघ (सुंदरवन, म.प्र., झारखंड, हिमालय) दोनों पाए जाते हैं। (2) हाथी उष्णार्द्र वनों में और एक सींग वाला गैंडा असम के दलदली क्षेत्रों में पाया जाता है। (3) कच्छ के रन में जंगली गधा, थार मरुस्थल में ऊँट तथा लद्दाख के ठंडे प्रदेश में याक मिलता है। (4) घड़ियाल पूरे विश्व में केवल भारत में पाया जाता है और दीघा तट (प. बंगाल) पर बड़े समुद्री कछुए मिलते हैं। (5) शीत ऋतु में साइबेरियन सारस जैसे प्रवासी पक्षी भरतपुर (राजस्थान), कच्छ का रन, कांवर झील (बेगूसराय) व मोकामा टाल में आते हैं।",
+        "en": "India has rich wildlife — ~89,000 animal species, 1,200+ birds (13% of world), and ~2,500 fish (12%). Key fauna & habitats: (1) India is the only country with both lions (Gir, Gujarat) and tigers (Sundarbans, MP, Jharkhand, Himalayas). (2) Elephants live in wet forests and one-horned rhinos in Assam's marshes. (3) Wild ass in Rann of Kutch, camel in Thar, and yak in Ladakh. (4) Gharials occur only in India globally, and large sea turtles nest at Digha beach (WB). (5) Winter migratory birds like Siberian Cranes visit Bharatpur (Rajasthan), Rann of Kutch, Kanwar Lake (Begusarai), and Mokama Tal."
+      },
+      "pts": [
+        {
+          "hi": "जैव विविधता आंकड़े (89,000 जीव, 1,200+ पक्षी, 2,500 मछलियाँ)।",
+          "en": "Biodiversity stats (89,000 fauna, 1,200+ birds, 2,500 fish)."
+        },
+        {
+          "hi": "शेर (गिर), बाघ (सुंदरवन/म.प्र.), हाथी व असम का गैंडा।",
+          "en": "Lion (Gir), tiger (Sundarbans/MP), elephant & Assam rhino."
+        },
+        {
+          "hi": "कच्छ (जंगली गधा), थार (ऊँट), लद्दाख (याक) व घड़ियाल।",
+          "en": "Kutch (wild ass), Thar (camel), Ladakh (yak) & gharial."
+        },
+        {
+          "hi": "प्रवासी पक्षी (साइबेरियन सारस — भरतपुर, कांवर झील, मोकामा टाल)।",
+          "en": "Migratory birds (Siberian Crane — Bharatpur, Kanwar Lake, Mokama Tal)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत में वनस्पति एवं वन्य प्राणियों के संरक्षण हेतु सरकार द्वारा उठाए गए प्रमुख कदमों का वर्णन कीजिए।",
+        "en": "Describe the major steps taken by the government to conserve flora and wildlife in India."
+      },
+      "m": {
+        "hi": "वनों की अंधाधुंध कटाई, औद्योगिक प्रदूषण और अवैध शिकार से लगभग 1,300 पादप संकटग्रस्त व 20 विलुप्त हो चुके हैं। इनके संरक्षण हेतु सरकार ने अनेक कदम उठाए हैं: (1) वन्यजीव संरक्षण अधिनियम 1972 लागू किया गया। (2) देश में 14 जीवमंडल निचय (आरक्षित क्षेत्र) स्थापित किए गए, जिनमें से 4 (सुंदरवन, नंदा देवी, मन्नार की खाड़ी, नीलगिरी) विश्व के जीवमंडल निचयों में शामिल हैं। (3) 1992 से पादप उद्यानों को वित्तीय व तकनीकी सहायता दी जा रही है। (4) शेर संरक्षण, गैंडा संरक्षण, भैंसा संरक्षण और घड़ियाल संरक्षण जैसी विशेष परियोजनाएँ चलाई जा रही हैं। (5) देश भर में 89 नेशनल पार्क, 149 वन्य प्राणी अभयवन और अनेक चिड़ियाघर स्थापित किए गए हैं।",
+        "en": "Deforestation, industrial pollution, and poaching have endangered ~1,300 plant species and caused 20 extinctions. Government conservation measures include: (1) Enacting the Wildlife Protection Act 1972. (2) Establishing 14 Biosphere Reserves, with 4 (Sundarbans, Nanda Devi, Gulf of Mannar, Nilgiri) in the World Network. (3) Providing financial and technical aid to botanical gardens since 1992. (4) Running targeted projects for lion, rhino, buffalo, and gharial conservation. (5) Setting up 89 National Parks, 149 Wildlife Sanctuaries, and zoos nationwide."
+      },
+      "pts": [
+        {
+          "hi": "वन्यजीव संरक्षण अधिनियम 1972।",
+          "en": "Wildlife Protection Act 1972."
+        },
+        {
+          "hi": "14 जीवमंडल निचय (4 विश्व नेटवर्क में — नाम सहित)।",
+          "en": "14 Biosphere Reserves (4 global — named)."
+        },
+        {
+          "hi": "1992 पादप उद्यान सहायता व शेर/गैंडा/घड़ियाल परियोजनाएँ।",
+          "en": "1992 botanical garden aid & species projects."
+        },
+        {
+          "hi": "89 नेशनल पार्क एवं 149 वन्य प्राणी अभयवन।",
+          "en": "89 National Parks and 149 Wildlife Sanctuaries."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "पर्वतीय वनों में ऊँचाई के साथ वनस्पति में किस प्रकार परिवर्तन आता है? स्पष्ट कीजिए।",
+        "en": "Explain how vegetation changes with altitude in Montane Forests."
+      },
+      "m": {
+        "hi": "जिस प्रकार धरातल पर अक्षांश बढ़ने से तापमान घटता है, उसी प्रकार पर्वतों पर ऊँचाई बढ़ने से तापमान घटता है और वनस्पति का प्रकार बदलता जाता है: (1) निचले ढालों पर उष्ण कटिबंधीय सदाबहार व पर्णपाती वन मिलते हैं। (2) 1,000 से 2,000 मीटर की ऊँचाई पर चौड़ी पत्ती वाले आर्द्र शीतोष्ण वन (ओक, लॉरेल, चेस्टनट) पाए जाते हैं। (3) 1,500 से 3,000 मीटर पर शंकुधारी वृक्ष (चीड़, देवदार, सिल्वर फर, स्प्रूस) उगते हैं। (4) 3,600 मीटर से अधिक ऊँचाई पर अल्पाइन वनस्पति (सिल्वर फर, जूनिपर, पाइन) तथा हिमरेखा व वनरेखा के बीच घास व फूलों के मैदान (जैसे गढ़वाल की फूलों की घाटी) मिलते हैं, जिनका उपयोग गुज्जर-बक्करवाल जनजातियाँ ट्रांसह्यूमन पशुचारण हेतु करती हैं।",
+        "en": "Just as temperature drops with latitude, it drops with altitude on mountains, creating vertical vegetation belts: (1) Lower foothills have tropical evergreen and deciduous forests. (2) 1,000–2,000 m has broad-leaved wet temperate trees (oak, laurel, chestnut). (3) 1,500–3,000 m has coniferous forests (pine, deodar, silver fir, spruce). (4) Above 3,600 m grows alpine vegetation (silver fir, juniper, pine) and meadows between snowline and treeline (e.g., Valley of Flowers in Garhwal), used by Gujjar and Bakarwal tribes for Transhumance."
+      },
+      "pts": [
+        {
+          "hi": "ऊँचाई के साथ तापमान घटने का सिद्धांत।",
+          "en": "Drop in temperature with increasing altitude."
+        },
+        {
+          "hi": "1,000–2,000 मी. (ओक, चेस्टनट) व 1,500–3,000 मी. (शंकुधारी)।",
+          "en": "1,000–2,000 m (oak, chestnut) & 1,500–3,000 m (coniferous)."
+        },
+        {
+          "hi": ">3,600 मी. अल्पाइन वनस्पति व गढ़वाल की फूलों की घाटी।",
+          "en": ">3,600 m alpine flora and Garhwal's Valley of Flowers."
+        },
+        {
+          "hi": "गुज्जर-बक्करवाल का ट्रांसह्यूमन व प्रमुख पर्वतीय जीव (याक, हिम तेंदुआ)।",
+          "en": "Gujjar-Bakarwal Transhumance and mountain fauna."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-13-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "प्राकृतिक वनस्पति को प्रभावित करने वाले भौगोलिक कारकों तथा वनों की उपयोगिता का वर्णन कीजिए।",
+        "en": "Describe the geographical factors affecting natural vegetation and the utility of forests."
+      },
+      "m": {
+        "hi": "भारत में वनस्पति विविधता के प्रमुख भौतिक कारक हैं: (1) भू-भाग का स्वरूप (पहाड़, पठार, मैदान — मैदानों में कृषि व बसाव से प्राकृतिक वनस्पति कम रह गई है)। (2) मिट्टी (बलुआही मिट्टी में कँटीली झाड़ियाँ, डेल्टा में सुंदरी वन)। (3) जलवायु — तापमान (उष्ण से अल्पाइन), सूर्य का प्रकाश और वर्षा की मात्रा (>200 सेमी में सदाबहार, <50 सेमी में कँटीले)। वनों की उपयोगिता: ये CO₂ को संतुलित कर ऑक्सीजन देते हैं, वर्षा आकर्षित करते हैं, मृदा अपरदन रोकते हैं, पत्तियों की खाद से मिट्टी उपजाऊ बनाते हैं, कीमती लकड़ी, जलावन, चारा, शहद, कत्था व 2,000+ आयुर्वेदिक औषधियाँ प्रदान करते हैं तथा वन्यजीवों को आश्रय देते हैं।",
+        "en": "Key geographical controls on India's vegetation are: (1) Landforms (mountains, plateaus, plains — farming and settlements reduced natural cover in plains). (2) Soil (thorny scrub in sandy soil, Sundari in delta silt). (3) Climate — temperature, sunlight, and rainfall (>200 cm evergreen, <50 cm thorny). Utility of forests: they balance CO₂, attract rain, prevent soil erosion, enrich soil with leaf litter, yield timber, fuel, fodder, honey, catechu, and 2,000+ Ayurvedic medicinal plants, and shelter wildlife."
+      },
+      "pts": [
+        {
+          "hi": "भू-भाग व मिट्टी का वनस्पति पर प्रभाव।",
+          "en": "Impact of landforms and soil on vegetation."
+        },
+        {
+          "hi": "जलवायु (तापमान, सूर्य प्रकाश व वर्षा) की भूमिका।",
+          "en": "Role of climate (temperature, sunlight, rainfall)."
+        },
+        {
+          "hi": "पर्यावरणीय लाभ (CO₂ संतुलन, वर्षा, मृदा संरक्षण)।",
+          "en": "Ecological benefits (CO₂ balance, rain, soil conservation)."
+        },
+        {
+          "hi": "आर्थिक लाभ (लकड़ी, औषधीय पादप, वन्यजीव आवास)।",
+          "en": "Economic benefits (timber, medicinal plants, wildlife habitat)."
+        }
+      ]
+    }
+  ]
+}

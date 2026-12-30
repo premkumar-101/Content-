@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-10",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "10",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-10-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सी चोटी भारत में स्थित नहीं है?",
+        "en": "Which of the following peaks is NOT located in India?"
+      },
+      "o": [
+        {
+          "hi": "के²",
+          "en": "K2"
+        },
+        {
+          "hi": "कामेट",
+          "en": "Kamet"
+        },
+        {
+          "hi": "माउण्ट एवरेस्ट",
+          "en": "Mount Everest"
+        },
+        {
+          "hi": "नंदा देवी",
+          "en": "Nanda Devi"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "माउंट एवरेस्ट (8,848 मी.) नेपाल में स्थित है, जबकि के², कामेट और नंदा देवी भारत में हैं।",
+        "en": "Mount Everest (8,848 m) is located in Nepal, whereas K2, Kamet, and Nanda Devi are in India."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बिहार के उत्तर-पश्चिमी किनारे पर हिमालय की कौन-सी श्रेणी है?",
+        "en": "Which range of the Himalayas lies along the north-western border of Bihar?"
+      },
+      "o": [
+        {
+          "hi": "महान हिमालय",
+          "en": "Great Himalayas"
+        },
+        {
+          "hi": "शिवालिक",
+          "en": "Shiwalik"
+        },
+        {
+          "hi": "मध्य हिमालय",
+          "en": "Middle Himalayas"
+        },
+        {
+          "hi": "पूर्वी हिमालय",
+          "en": "Eastern Himalayas"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बिहार के पश्चिमी चम्पारण का उत्तर-पश्चिमी पहाड़ी भाग (सोमेश्वर की पहाड़ियाँ) शिवालिक श्रेणी में आता है।",
+        "en": "The north-western hilly area of West Champaran in Bihar (Someshwar Hills) belongs to the Shiwalik range."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हिमालय के निर्माण में कौन-सा सिद्धांत सर्वमान्य है?",
+        "en": "Which theory is most widely accepted for the formation of the Himalayas?"
+      },
+      "o": [
+        {
+          "hi": "महाद्वीपीय विस्थापन सिद्धांत",
+          "en": "Continental Drift Theory"
+        },
+        {
+          "hi": "भूमंडलीय गतिशीलता सिद्धांत",
+          "en": "Global Mobility Theory"
+        },
+        {
+          "hi": "प्लेट विवर्तनिक सिद्धांत",
+          "en": "Plate Tectonic Theory"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अधिकतर भूगर्भशास्त्रियों ने हिमालय व भारत के भौतिक निर्माण हेतु 'प्लेट विवर्तनिक सिद्धांत' को सर्वमान्य माना है।",
+        "en": "Most geologists accept the Plate Tectonic Theory to explain the formation of the Himalayas and India's relief."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सैडल चोटी (Saddle Peak) की ऊँचाई कितनी है?",
+        "en": "What is the height of Saddle Peak?"
+      },
+      "o": [
+        {
+          "hi": "515 मी०",
+          "en": "515 m"
+        },
+        {
+          "hi": "460 मी०",
+          "en": "460 m"
+        },
+        {
+          "hi": "642 मी०",
+          "en": "642 m"
+        },
+        {
+          "hi": "738 मी०",
+          "en": "738 m"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "अंडमान और निकोबार द्वीप समूह की सबसे ऊँची चोटी सैडल चोटी की ऊँचाई 738 मीटर है।",
+        "en": "Saddle Peak, the highest peak of the Andaman & Nicobar Islands, is 738 metres high."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत का सबसे प्राचीन भूखण्ड कौन-सा है?",
+        "en": "Which is the oldest landmass of India?"
+      },
+      "o": [
+        {
+          "hi": "प्रायद्वीपीय पठार",
+          "en": "Peninsular Plateau"
+        },
+        {
+          "hi": "विशाल मैदान",
+          "en": "Great Plains"
+        },
+        {
+          "hi": "उत्तर का पर्वतीय भाग",
+          "en": "Northern Mountains"
+        },
+        {
+          "hi": "तटीय भाग",
+          "en": "Coastal Plains"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्रायद्वीपीय पठार गोंडवाना लैंड का अंश तथा भारत का सबसे प्राचीन, कठोर और मूल भूखण्ड है।",
+        "en": "The Peninsular Plateau is part of Gondwana Land and India's oldest, most rigid landmass."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-006",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "'प्लेट विवर्तनिक' (Plate Tectonic) शब्द का प्रयोग सर्वप्रथम किसने और कब किया?",
+        "en": "Who first used the term 'Plate Tectonic' and when?"
+      },
+      "o": [
+        {
+          "hi": "डब्ल्यू० जे० मॉर्गन (1967)",
+          "en": "W. J. Morgan (1967)"
+        },
+        {
+          "hi": "तुजो विल्सन (1965)",
+          "en": "Tuzo Wilson (1965)"
+        },
+        {
+          "hi": "अल्फ्रेड वेगनर (1912)",
+          "en": "Alfred Wegener (1912)"
+        },
+        {
+          "hi": "हट्टन (1785)",
+          "en": "Hutton (1785)"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तुजो विल्सन ने 1965 ई० में 'प्लेट विवर्तनिक' शब्द का प्रयोग किया और डब्ल्यू० जे० मॉर्गन ने 1967 में सिद्धांत प्रतिपादित किया।",
+        "en": "Tuzo Wilson coined the term in 1965, while W. J. Morgan propounded the theory in 1967."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-007",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "प्लेट विवर्तनिक सिद्धांत के अनुसार पृथ्वी की ऊपरी पर्पटी कितनी बड़ी और कितनी छोटी प्लेटों से बनी है?",
+        "en": "According to Plate Tectonic Theory, how many major and minor plates form Earth's crust?"
+      },
+      "o": [
+        {
+          "hi": "4 बड़ी, 6 छोटी",
+          "en": "4 major, 6 minor"
+        },
+        {
+          "hi": "6 बड़ी, 9 छोटी",
+          "en": "6 major, 9 minor"
+        },
+        {
+          "hi": "7 बड़ी, 12 छोटी",
+          "en": "7 major, 12 minor"
+        },
+        {
+          "hi": "5 बड़ी, 5 छोटी",
+          "en": "5 major, 5 minor"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार पृथ्वी की ऊपरी पर्पटी 6 बड़ी एवं 9 छोटी प्लेटों से बनी है।",
+        "en": "According to the textbook, Earth's upper crust consists of 6 major and 9 minor plates."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-008",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जब दो प्लेटें एक-दूसरे के करीब आकर टकराती हैं तो किस सीमांत का निर्माण होता है?",
+        "en": "Which boundary is formed when two tectonic plates move toward each other and collide?"
+      },
+      "o": [
+        {
+          "hi": "विनाशी प्लेट सीमांत",
+          "en": "Destructive plate boundary"
+        },
+        {
+          "hi": "निर्माणात्मक प्लेट सीमांत",
+          "en": "Constructive plate boundary"
+        },
+        {
+          "hi": "संरक्षी प्लेट सीमांत",
+          "en": "Conservative plate boundary"
+        },
+        {
+          "hi": "स्थिर सीमांत",
+          "en": "Static boundary"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "एक-दूसरे के करीब आने पर विनाशी, दूर जाने पर निर्माणात्मक तथा विपरीत दिशा में रगड़ने पर संरक्षी सीमांत बनता है।",
+        "en": "Converging plates form destructive boundaries, diverging form constructive, and sliding past form conservative boundaries."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्राचीन काल में पैंजिया के उत्तरी और दक्षिणी भाग क्रमशः क्या कहलाते थे?",
+        "en": "What were the northern and southern parts of ancient Pangaea called respectively?"
+      },
+      "o": [
+        {
+          "hi": "गोंडवाना लैंड और अंगारा लैंड",
+          "en": "Gondwana Land and Angara Land"
+        },
+        {
+          "hi": "अंगारा लैंड और गोंडवाना लैंड",
+          "en": "Angara Land and Gondwana Land"
+        },
+        {
+          "hi": "टेथिस और पैंथालासा",
+          "en": "Tethys and Panthalassa"
+        },
+        {
+          "hi": "हिमाद्रि और शिवालिक",
+          "en": "Himadri and Shiwalik"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पैंजिया के उत्तरी भाग को अंगारा लैंड, दक्षिणी भाग को गोंडवाना लैंड और मध्य सागर को टेथिस सागर कहा जाता था।",
+        "en": "Pangaea's northern part was Angara Land, southern part Gondwana Land, with Tethys Sea in between."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-010",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "हिमालय का निर्माण किस सागर के अवसादों में वलन पड़ने से हुआ?",
+        "en": "The Himalayas were formed by the folding of sediments of which ancient sea?"
+      },
+      "o": [
+        {
+          "hi": "अरब सागर",
+          "en": "Arabian Sea"
+        },
+        {
+          "hi": "टेथिस सागर",
+          "en": "Tethys Sea"
+        },
+        {
+          "hi": "लाल सागर",
+          "en": "Red Sea"
+        },
+        {
+          "hi": "भूमध्य सागर",
+          "en": "Mediterranean Sea"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारतीय प्लेट के यूरेशियन प्लेट से टकराने पर टेथिस भू-सन्नति के अवसादों में वलन से हिमालय बना।",
+        "en": "The Himalayas formed when sediments of the Tethys geosyncline folded during the India-Eurasia collision."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-011",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत के कुल क्षेत्रफल का कितना प्रतिशत भाग मैदानी और कितना प्रतिशत पर्वतीय है?",
+        "en": "What percentage of India's total area is plain and what percentage is mountainous?"
+      },
+      "o": [
+        {
+          "hi": "43% मैदानी, 11% पर्वतीय",
+          "en": "43% plain, 11% mountainous"
+        },
+        {
+          "hi": "28% मैदानी, 43% पर्वतीय",
+          "en": "28% plain, 43% mountainous"
+        },
+        {
+          "hi": "50% मैदानी, 20% पर्वतीय",
+          "en": "50% plain, 20% mountainous"
+        },
+        {
+          "hi": "18% मैदानी, 28% पर्वतीय",
+          "en": "18% plain, 28% mountainous"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भारत के संपूर्ण क्षेत्रफल का 43% मैदानी, 28% पठारी, 18% पहाड़ी और 11% पर्वतीय भाग है।",
+        "en": "India's area consists of 43% plains, 28% plateaus, 18% hills, and 11% mountains."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत को सामान्यतः कितने भौतिक विभागों में बाँटा गया है?",
+        "en": "Into how many physical divisions is India generally divided?"
+      },
+      "o": [
+        {
+          "hi": "4",
+          "en": "4"
+        },
+        {
+          "hi": "5",
+          "en": "5"
+        },
+        {
+          "hi": "6",
+          "en": "6"
+        },
+        {
+          "hi": "8",
+          "en": "8"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भारत को 6 भौतिक विभागों में बाँटा गया है: हिमालय, उत्तर का विशाल मैदान, दक्षिण का पठार, तटीय मैदान, भारतीय मरुस्थल व द्वीप समूह।",
+        "en": "India is divided into 6 physical divisions: Himalayas, Northern Plains, Peninsular Plateau, Coastal Plains, Desert, and Islands."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हिमालय पर्वत श्रेणी की पश्चिम से पूर्व लंबाई लगभग कितनी है?",
+        "en": "Approximately what is the west-to-east length of the Himalayan mountain range?"
+      },
+      "o": [
+        {
+          "hi": "1,600 किमी",
+          "en": "1,600 km"
+        },
+        {
+          "hi": "2,500 किमी",
+          "en": "2,500 km"
+        },
+        {
+          "hi": "3,200 किमी",
+          "en": "3,200 km"
+        },
+        {
+          "hi": "1,200 किमी",
+          "en": "1,200 km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "हिमालय सिंधु से ब्रह्मपुत्र तक चाप के रूप में लगभग 2,500 किमी की लंबाई में फैला है।",
+        "en": "The Himalayas stretch in an arc for about 2,500 km from the Indus to the Brahmaputra."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-014",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "हिमालय की चौड़ाई कश्मीर और अरुणाचल प्रदेश में क्रमशः कितनी है?",
+        "en": "What is the width of the Himalayas in Kashmir and Arunachal Pradesh respectively?"
+      },
+      "o": [
+        {
+          "hi": "160 किमी और 500 किमी",
+          "en": "160 km and 500 km"
+        },
+        {
+          "hi": "500 किमी और 160 किमी",
+          "en": "500 km and 160 km"
+        },
+        {
+          "hi": "300 किमी और 300 किमी",
+          "en": "300 km and 300 km"
+        },
+        {
+          "hi": "100 किमी और 400 किमी",
+          "en": "100 km and 400 km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "हिमालय की चौड़ाई पश्चिम (कश्मीर) में 500 किमी तथा पूर्व (अरुणाचल) में मात्र 160 किमी है।",
+        "en": "The Himalayas are 500 km wide in Kashmir and narrow to 160 km in Arunachal Pradesh."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हिमालय की सबसे उत्तरी और सबसे ऊँची श्रृंखला को क्या कहते हैं?",
+        "en": "What is the northernmost and highest range of the Himalayas called?"
+      },
+      "o": [
+        {
+          "hi": "शिवालिक",
+          "en": "Shiwalik"
+        },
+        {
+          "hi": "लघु हिमालय",
+          "en": "Lesser Himalayas"
+        },
+        {
+          "hi": "महान हिमालय (हिमाद्रि)",
+          "en": "Great Himalayas (Himadri)"
+        },
+        {
+          "hi": "पूर्वांचल",
+          "en": "Purvanchal"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "सबसे उत्तरी श्रृंखला को महान या आंतरिक हिमालय अथवा हिमाद्रि कहते हैं (औसत ऊँचाई 6,100 मीटर)।",
+        "en": "The northernmost range is called the Great/Inner Himalayas or Himadri (average height 6,100 m)."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत का सर्वोच्च पर्वत शिखर कौन-सा है और इसकी ऊँचाई कितनी है?",
+        "en": "Which is India's highest mountain peak and what is its height?"
+      },
+      "o": [
+        {
+          "hi": "कंचनजंगा (8,598 मी.)",
+          "en": "Kanchenjunga (8,598 m)"
+        },
+        {
+          "hi": "के² / गॉडविन ऑस्टिन (8,611 मी.)",
+          "en": "K2 / Godwin Austen (8,611 m)"
+        },
+        {
+          "hi": "नंगा पर्वत (8,124 मी.)",
+          "en": "Nanga Parbat (8,124 m)"
+        },
+        {
+          "hi": "कामेट (7,756 मी.)",
+          "en": "Kamet (7,756 m)"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "काराकोरम श्रेणी (ट्रांस हिमालय) का शिखर के² (गॉडविन ऑस्टिन / गौरीनन्दा, 8,611 मी.) भारत का सर्वोच्च व विश्व का दूसरा ऊँचा शिखर है।",
+        "en": "K2 (Godwin Austen / Gaurinanda, 8,611 m) in the Karakoram range is India's highest and the world's second-highest peak."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-017",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "माउंट एवरेस्ट की ऊँचाई कितनी है?",
+        "en": "What is the height of Mount Everest?"
+      },
+      "o": [
+        {
+          "hi": "8,611 मीटर",
+          "en": "8,611 m"
+        },
+        {
+          "hi": "8,598 मीटर",
+          "en": "8,598 m"
+        },
+        {
+          "hi": "8,848 मीटर",
+          "en": "8,848 m"
+        },
+        {
+          "hi": "8,481 मीटर",
+          "en": "8,481 m"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "माउंट एवरेस्ट (नेपाल) विश्व का सर्वोच्च शिखर है जिसकी ऊँचाई 8,848 मीटर है।",
+        "en": "Mount Everest (Nepal) is the world's highest peak at 8,848 metres."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कश्मीर की पीरपंजाल श्रेणी तथा शिमला, मसूरी, नैनीताल जैसे पर्यटन स्थल हिमालय के किस भाग में स्थित हैं?",
+        "en": "In which part of the Himalayas are the Pir Panjal range and hill stations like Shimla, Mussoorie, and Nainital located?"
+      },
+      "o": [
+        {
+          "hi": "महान हिमालय",
+          "en": "Great Himalayas"
+        },
+        {
+          "hi": "लघु या मध्य हिमालय",
+          "en": "Lesser or Middle Himalayas"
+        },
+        {
+          "hi": "शिवालिक",
+          "en": "Shiwalik"
+        },
+        {
+          "hi": "ट्रांस हिमालय",
+          "en": "Trans-Himalayas"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पीरपंजाल श्रेणी और प्रमुख हिल स्टेशन लघु/मध्य हिमालय (ऊँचाई 1,800–4,500 मी.) में स्थित हैं।",
+        "en": "The Pir Panjal range and famous hill stations lie in the Lesser/Middle Himalayas (1,800–4,500 m)."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-019",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कश्मीर में मध्य हिमालय के घास के मैदानों को क्या कहा जाता है?",
+        "en": "What are the alpine meadows of the Middle Himalayas in Kashmir called?"
+      },
+      "o": [
+        {
+          "hi": "दून",
+          "en": "Dun"
+        },
+        {
+          "hi": "मर्ग (गुलमर्ग, सोनमर्ग)",
+          "en": "Marg (Gulmarg, Sonmarg)"
+        },
+        {
+          "hi": "बुग्याल",
+          "en": "Bugyal"
+        },
+        {
+          "hi": "चौर",
+          "en": "Chaur"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कश्मीर में इन घास के मैदानों को मर्ग (जैसे गुलमर्ग, खिलनमर्ग, सोनमर्ग) कहते हैं।",
+        "en": "These meadows are called Marg in Kashmir (such as Gulmarg, Khilanmarg, Sonmarg)."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हिमालय की सबसे दक्षिणी और सबसे नवीन श्रृंखला कौन-सी है?",
+        "en": "Which is the southernmost and youngest range of the Himalayas?"
+      },
+      "o": [
+        {
+          "hi": "हिमाद्रि",
+          "en": "Himadri"
+        },
+        {
+          "hi": "लघु हिमालय",
+          "en": "Lesser Himalayas"
+        },
+        {
+          "hi": "शिवालिक (उपहिमालय)",
+          "en": "Shiwalik (Outer Himalayas)"
+        },
+        {
+          "hi": "काराकोरम",
+          "en": "Karakoram"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "शिवालिक हिमालय की सबसे दक्षिणी, निचली (900–1,500 मी.) और सबसे नवीन पर्वतीय श्रृंखला है।",
+        "en": "Shiwalik is the southernmost, lowest (900–1,500 m), and youngest range of the Himalayas."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "शिवालिक श्रेणी में स्थित विस्तृत घाटियों को क्या कहा जाता है?",
+        "en": "What are the broad longitudinal valleys in the Shiwalik range called?"
+      },
+      "o": [
+        {
+          "hi": "मर्ग",
+          "en": "Marg"
+        },
+        {
+          "hi": "दून या द्वार (जैसे देहरादून)",
+          "en": "Dun or Duar (e.g., Dehradun)"
+        },
+        {
+          "hi": "दोआब",
+          "en": "Doab"
+        },
+        {
+          "hi": "टाल",
+          "en": "Tal"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "शिवालिक की विस्तृत घाटियों को दून या द्वार (देहरादून, कोटलीदून, पाटलीदून, अलीपुरद्वार) कहते हैं।",
+        "en": "Broad valleys in the Shiwaliks are known as Duns or Duars (Dehradun, Kotli Dun, Patli Dun, Alipurduar)."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बिहार के पश्चिमी चम्पारण में फैली शिवालिक की पहाड़ियाँ किस नाम से जानी जाती हैं?",
+        "en": "By what name are the Shiwalik hills in Bihar's West Champaran known?"
+      },
+      "o": [
+        {
+          "hi": "राजगीर की पहाड़ियाँ",
+          "en": "Rajgir Hills"
+        },
+        {
+          "hi": "सोमेश्वर की पहाड़ियाँ",
+          "en": "Someshwar Hills"
+        },
+        {
+          "hi": "कैमूर की पहाड़ियाँ",
+          "en": "Kaimur Hills"
+        },
+        {
+          "hi": "बराबर की पहाड़ियाँ",
+          "en": "Barabar Hills"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बिहार के पश्चिमी चम्पारण में लगभग 856 वर्ग किमी पर फैली शिवालिक पहाड़ियाँ सोमेश्वर की पहाड़ियाँ कहलाती हैं।",
+        "en": "The Shiwalik hills covering ~856 sq km in West Champaran, Bihar are called the Someshwar Hills."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सिंधु और सतलुज नदी के बीच स्थित हिमालय का भाग क्या कहलाता है?",
+        "en": "What is the part of the Himalayas lying between the Indus and Sutlej rivers called?"
+      },
+      "o": [
+        {
+          "hi": "कुमायूँ हिमालय",
+          "en": "Kumaon Himalaya"
+        },
+        {
+          "hi": "पंजाब / कश्मीर हिमालय",
+          "en": "Punjab / Kashmir Himalaya"
+        },
+        {
+          "hi": "नेपाल हिमालय",
+          "en": "Nepal Himalaya"
+        },
+        {
+          "hi": "असम हिमालय",
+          "en": "Assam Himalaya"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सिंधु एवं सतलुज के बीच पंजाब/कश्मीर हिमालय, सतलुज–काली के बीच कुमायूँ, काली–तिस्ता के बीच नेपाल और तिस्ता–दिहांग के बीच असम हिमालय है।",
+        "en": "Indus–Sutlej is Punjab/Kashmir Himalaya; Sutlej–Kali is Kumaon; Kali–Teesta is Nepal; Teesta–Dihang is Assam."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "काली और तिस्ता नदियों के बीच स्थित हिमालय को क्या कहते हैं?",
+        "en": "What is the part of the Himalayas between the Kali and Teesta rivers called?"
+      },
+      "o": [
+        {
+          "hi": "पंजाब हिमालय",
+          "en": "Punjab Himalaya"
+        },
+        {
+          "hi": "कुमायूँ हिमालय",
+          "en": "Kumaon Himalaya"
+        },
+        {
+          "hi": "नेपाल हिमालय",
+          "en": "Nepal Himalaya"
+        },
+        {
+          "hi": "असम हिमालय",
+          "en": "Assam Himalaya"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "काली तथा तिस्ता नदियों के बीच स्थित भाग नेपाल हिमालय कहलाता है।",
+        "en": "The section between the Kali and Teesta rivers is the Nepal Himalaya."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सिक्किम राज्य में हिमालय के कौन-से दो प्रसिद्ध दर्रे स्थित हैं?",
+        "en": "Which two famous Himalayan passes are located in Sikkim?"
+      },
+      "o": [
+        {
+          "hi": "जोजिला और बुर्जिल",
+          "en": "Zoji La and Burzil"
+        },
+        {
+          "hi": "नाथुला और जेलेप्ला",
+          "en": "Nathu La and Jelep La"
+        },
+        {
+          "hi": "शिपकीला और बड़ालाचला",
+          "en": "Shipki La and Bara-lacha La"
+        },
+        {
+          "hi": "थालघाट और भोरघाट",
+          "en": "Thalghat and Bhorghat"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सिक्किम में नाथुला और जेलेप्ला, जम्मू-कश्मीर में जोजिला व बुर्जिल, हिमाचल में बड़ालाचला व शिपकीला तथा उत्तराखंड में थागला दर्रे हैं।",
+        "en": "Nathu La and Jelep La are in Sikkim; Zoji La & Burzil in J&K; Bara-lacha La & Shipki La in Himachal."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ब्रह्मपुत्र (दिहांग) गॉर्ज के बाद दक्षिण मुड़ने वाली हिमालय की पूर्वी पहाड़ियाँ क्या कहलाती हैं?",
+        "en": "What are the eastern hills of the Himalayas bending south beyond the Dihang Gorge called?"
+      },
+      "o": [
+        {
+          "hi": "हिमाद्रि",
+          "en": "Himadri"
+        },
+        {
+          "hi": "पूर्वांचल (पटकाई, नागा, लुसाई, मणिपुर)",
+          "en": "Purvanchal (Patkai, Naga, Lushai, Manipur)"
+        },
+        {
+          "hi": "विंध्याचल",
+          "en": "Vindhyachal"
+        },
+        {
+          "hi": "सह्याद्रि",
+          "en": "Sahyadri"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दिहांग महाखड्ड के बाद दक्षिण की ओर मुड़ी पहाड़ियाँ पूर्वांचल कहलाती हैं (पटकाई, नागा, लुसाई/मिजो, मणिपुर)।",
+        "en": "Southward-turning ranges past the Dihang Gorge are Purvanchal (Patkai, Naga, Lushai/Mizo, Manipur hills)."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'पंजाब' किस भाषा का शब्द है और इसका क्या अर्थ है?",
+        "en": "From which language does the word 'Punjab' come and what does it mean?"
+      },
+      "o": [
+        {
+          "hi": "संस्कृत — पाँच पर्वत",
+          "en": "Sanskrit — five mountains"
+        },
+        {
+          "hi": "फारसी — पाँच पानी वाला क्षेत्र",
+          "en": "Persian — land of five waters"
+        },
+        {
+          "hi": "अरबी — पाँच रेगिस्तान",
+          "en": "Arabic — five deserts"
+        },
+        {
+          "hi": "ग्रीक — पाँच द्वीप",
+          "en": "Greek — five islands"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "'पंजाब' फारसी शब्द (पंज = पाँच + आब = पानी) है, जिसका अर्थ पाँच पानी वाला क्षेत्र है।",
+        "en": "'Punjab' is a Persian word (Panj = five + Aab = water), meaning the land of five waters."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "उत्तर का विशाल मैदान किन तीन प्रमुख नदी प्रणालियों से बना है?",
+        "en": "Which three major river systems built the Northern Great Plains?"
+      },
+      "o": [
+        {
+          "hi": "नर्मदा, तापी, गोदावरी",
+          "en": "Narmada, Tapi, Godavari"
+        },
+        {
+          "hi": "सिंधु, गंगा एवं ब्रह्मपुत्र",
+          "en": "Indus, Ganga, and Brahmaputra"
+        },
+        {
+          "hi": "महानदी, कृष्णा, कावेरी",
+          "en": "Mahanadi, Krishna, Kaveri"
+        },
+        {
+          "hi": "चंबल, बेतवा, केन",
+          "en": "Chambal, Betwa, Ken"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उत्तर का विशाल मैदान सिंधु, गंगा एवं ब्रह्मपुत्र तथा उनकी सहायक नदियों के जलोढ़ निक्षेप से बना है।",
+        "en": "The Northern Great Plains were formed by alluvial deposits of the Indus, Ganga, and Brahmaputra systems."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सिंधु और गंगा नदी प्रणालियों के बीच कौन-सा पर्वत जल विभाजक का काम करता है?",
+        "en": "Which mountain range acts as a water divide between the Indus and Ganga river systems?"
+      },
+      "o": [
+        {
+          "hi": "विंध्याचल",
+          "en": "Vindhyachal"
+        },
+        {
+          "hi": "अरावली पर्वत",
+          "en": "Aravalli Range"
+        },
+        {
+          "hi": "सतपुड़ा",
+          "en": "Satpura"
+        },
+        {
+          "hi": "नीलगिरी",
+          "en": "Nilgiri"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उत्तरी मैदान के मध्य अरावली पर्वत सिंधु (पश्चिम) और गंगा (पूर्व) नदी प्रणालियों के बीच जल विभाजक है।",
+        "en": "The Aravalli Range acts as the water divide between the Indus (west) and Ganga (east) systems."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रावी और व्यास के बीच का दोआब तथा व्यास और सतलुज के बीच का दोआब क्रमशः क्या कहलाते हैं?",
+        "en": "What are the doabs between Ravi–Beas and Beas–Sutlej called respectively?"
+      },
+      "o": [
+        {
+          "hi": "बिस्त दोआब और बारी दोआब",
+          "en": "Bist Doab and Bari Doab"
+        },
+        {
+          "hi": "ऊपरी बारी दोआब और बिस्त दोआब",
+          "en": "Upper Bari Doab and Bist Doab"
+        },
+        {
+          "hi": "चाज दोआब और रचना दोआब",
+          "en": "Chaj Doab and Rachna Doab"
+        },
+        {
+          "hi": "सिंधु दोआब और गंगा दोआब",
+          "en": "Indus Doab and Ganga Doab"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रावी और व्यास के बीच ऊपरी बारी दोआब तथा व्यास और सतलुज के बीच बिस्त दोआब स्थित है।",
+        "en": "Between Ravi & Beas lies Upper Bari Doab, and between Beas & Sutlej lies Bist Doab."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-031",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विश्व का सबसे बड़ा नदी द्वीप 'माजुली' किस नदी में स्थित है?",
+        "en": "In which river is the world's largest river island 'Majuli' situated?"
+      },
+      "o": [
+        {
+          "hi": "गंगा",
+          "en": "Ganga"
+        },
+        {
+          "hi": "सिंधु",
+          "en": "Indus"
+        },
+        {
+          "hi": "ब्रह्मपुत्र",
+          "en": "Brahmaputra"
+        },
+        {
+          "hi": "गोदावरी",
+          "en": "Godavari"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "असम में ब्रह्मपुत्र नदी के मध्य स्थित माजुली द्वीप विश्व का सबसे बड़ा नदी द्वीप है।",
+        "en": "Majuli Island in the Brahmaputra River in Assam is the world's largest river island."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "शिवालिक की ढाल पर 8 से 16 किमी चौड़ी कंकड़-पत्थर की पट्टी जहाँ छोटी नदियाँ लुप्त हो जाती हैं, क्या कहलाती है?",
+        "en": "The 8–16 km wide pebble belt along the Shiwalik foothills where small streams disappear is called—"
+      },
+      "o": [
+        {
+          "hi": "तराई",
+          "en": "Terai"
+        },
+        {
+          "hi": "भाबर",
+          "en": "Bhabar"
+        },
+        {
+          "hi": "बांगर",
+          "en": "Bhangar"
+        },
+        {
+          "hi": "खादर",
+          "en": "Khadar"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इस कंकड़-पत्थर पट्टी को भाबर कहते हैं; इसके दक्षिण में नदियाँ पुनः प्रकट होकर नम व दलदली 'तराई' बनाती हैं।",
+        "en": "This pebble belt is Bhabar; south of it, streams re-emerge to create the wet, marshy Terai."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गंगा के मैदान में पुरानी जलोढ़ मिट्टी के ऊँचे मैदान और नई उपजाऊ जलोढ़ मिट्टी के निचले मैदान क्रमशः क्या कहलाते हैं?",
+        "en": "What are the elevated old alluvium and fertile low-lying new alluvium of the Ganga plains called respectively?"
+      },
+      "o": [
+        {
+          "hi": "खादर और बांगर",
+          "en": "Khadar and Bhangar"
+        },
+        {
+          "hi": "बांगर और खादर",
+          "en": "Bhangar and Khadar"
+        },
+        {
+          "hi": "भाबर और तराई",
+          "en": "Bhabar and Terai"
+        },
+        {
+          "hi": "टाल और चौर",
+          "en": "Tal and Chaur"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पुरानी जलोढ़ के ऊँचे मैदान 'बांगर' (चूनेदार निक्षेप) और नई जलोढ़ के निचले उपजाऊ मैदान 'खादर' कहलाते हैं।",
+        "en": "Elevated old alluvium is Bhangar, while annually renewed fertile new alluvium is Khadar."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बिहार में दक्षिणी गंगा के मैदान के निम्न जलोढ़ क्षेत्र को क्या कहा जाता है?",
+        "en": "What are the low-lying new alluvial tracts of the South Ganga plain in Bihar called?"
+      },
+      "o": [
+        {
+          "hi": "भाबर और तराई",
+          "en": "Bhabar and Terai"
+        },
+        {
+          "hi": "जल्ला और टाल",
+          "en": "Jalla and Tal"
+        },
+        {
+          "hi": "मर्ग और दून",
+          "en": "Marg and Dun"
+        },
+        {
+          "hi": "बरखान और टोर",
+          "en": "Barchan and Tor"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दक्षिणी बिहार में निम्न क्षेत्र को 'जल्ला' और 'टाल' कहते हैं, जबकि उत्तरी बिहार में छाड़न झील, दलदल और 'चौर' भूमि मिलती है।",
+        "en": "In South Bihar these lowlands are called Jalla and Tal, whereas North Bihar has oxbow lakes and Chaur lands."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "राजस्थान के मैदान में सांभर, डीडवाना, डेगाना और कुचामन किस प्रकार की झीलें हैं?",
+        "en": "What type of lakes are Sambhar, Didwana, Degana, and Kuchaman in the Rajasthan plain?"
+      },
+      "o": [
+        {
+          "hi": "मीठे पानी की झीलें",
+          "en": "Freshwater lakes"
+        },
+        {
+          "hi": "खारे पानी की झीलें",
+          "en": "Saltwater lakes"
+        },
+        {
+          "hi": "हिमानी झीलें",
+          "en": "Glacial lakes"
+        },
+        {
+          "hi": "लैगून झीलें",
+          "en": "Lagoon lakes"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सांभर, डेगाना, डीडवाना तथा कुचामन राजस्थान की प्रसिद्ध खारे पानी की झीलें हैं।",
+        "en": "Sambhar, Degana, Didwana, and Kuchaman are famous saltwater lakes of Rajasthan."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-036",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "छोटानागपुर पठार का सबसे ऊँचा पश्चिमी पठारी क्षेत्र (1,100 मी.) क्या कहलाता है?",
+        "en": "What is the highest western plateau area (1,100 m) of Chotanagpur Plateau called?"
+      },
+      "o": [
+        {
+          "hi": "दक्कन ट्रैप",
+          "en": "Deccan Trap"
+        },
+        {
+          "hi": "पात क्षेत्र (Pat Region)",
+          "en": "Pat Region"
+        },
+        {
+          "hi": "भाबर क्षेत्र",
+          "en": "Bhabar Region"
+        },
+        {
+          "hi": "मालवा क्षेत्र",
+          "en": "Malwa Region"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "छोटानागपुर (झारखंड) का सबसे ऊँचा पश्चिमी मध्यवर्ती पठारी क्षेत्र (1,100 मी.) 'पात क्षेत्र' कहलाता है।",
+        "en": "The highest western part (1,100 m) of the Chotanagpur Plateau is known as the 'Pat Region'."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निचले हजारीबाग पठार में स्थित पारसनाथ की पहाड़ी की ऊँचाई कितनी है?",
+        "en": "What is the height of Parasnath Hill in the lower Hazaribagh Plateau?"
+      },
+      "o": [
+        {
+          "hi": "1,100 मीटर",
+          "en": "1,100 m"
+        },
+        {
+          "hi": "1,365 मीटर",
+          "en": "1,365 m"
+        },
+        {
+          "hi": "1,722 मीटर",
+          "en": "1,722 m"
+        },
+        {
+          "hi": "1,350 मीटर",
+          "en": "1,350 m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "निचले हजारीबाग पठार में स्थित पारसनाथ की पहाड़ी 1,365 मीटर ऊँची है।",
+        "en": "Parasnath Hill in the lower Hazaribagh Plateau is 1,365 metres high."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सतपुड़ा पर्वत की सबसे ऊँची चोटी धूपगढ़ (1,350 मी.) किस पहाड़ी पर स्थित है?",
+        "en": "On which hill is Dhupgarh (1,350 m), the highest peak of the Satpura Range, situated?"
+      },
+      "o": [
+        {
+          "hi": "माउंट आबू",
+          "en": "Mount Abu"
+        },
+        {
+          "hi": "पंचमढ़ी पहाड़ी",
+          "en": "Pachmarhi Hill"
+        },
+        {
+          "hi": "नीलगिरी",
+          "en": "Nilgiri"
+        },
+        {
+          "hi": "अन्नामलाई",
+          "en": "Anaimalai"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सतपुड़ा की 1,350 मीटर ऊँची धूपगढ़ चोटी पंचमढ़ी पहाड़ी पर स्थित है।",
+        "en": "Dhupgarh (1,350 m) of the Satpura Range is located on Pachmarhi Hill."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अरावली पर्वत की सबसे ऊँची चोटी कौन-सी है?",
+        "en": "Which is the highest peak of the Aravalli Range?"
+      },
+      "o": [
+        {
+          "hi": "धूपगढ़ (1,350 मी.)",
+          "en": "Dhupgarh (1,350 m)"
+        },
+        {
+          "hi": "गुरुशिखर (1,722 मी., माउंट आबू)",
+          "en": "Guru Shikhar (1,722 m, Mount Abu)"
+        },
+        {
+          "hi": "पारसनाथ (1,365 मी.)",
+          "en": "Parasnath (1,365 m)"
+        },
+        {
+          "hi": "अनामुडी (2,695 मी.)",
+          "en": "Anamudi (2,695 m)"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "माउंट आबू के निकट स्थित गुरुशिखर (1,722 मी.) अरावली की सबसे ऊँची चोटी है।",
+        "en": "Guru Shikhar (1,722 m) near Mount Abu is the highest peak of the Aravallis."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कौन-सी दो नदियाँ प्रायद्वीपीय पठार में भ्रंश-घाटी (Rift Valley) से होकर बहती हैं?",
+        "en": "Which two rivers flow through rift valleys in the Peninsular Plateau?"
+      },
+      "o": [
+        {
+          "hi": "गंगा और यमुना",
+          "en": "Ganga and Yamuna"
+        },
+        {
+          "hi": "नर्मदा और तापी",
+          "en": "Narmada and Tapi"
+        },
+        {
+          "hi": "कृष्णा और कावेरी",
+          "en": "Krishna and Kaveri"
+        },
+        {
+          "hi": "गोदावरी और महानदी",
+          "en": "Godavari and Mahanadi"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नर्मदा और तापी दोनों नदियाँ भ्रंश-घाटी से होकर पश्चिम की ओर बहती हैं।",
+        "en": "Both Narmada and Tapi flow westward through rift valleys."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "लावा द्वारा निर्मित दक्कन के पठार को अन्य किस नाम से जाना जाता है?",
+        "en": "By what other name is the lava-formed Deccan Plateau known?"
+      },
+      "o": [
+        {
+          "hi": "पात क्षेत्र",
+          "en": "Pat Region"
+        },
+        {
+          "hi": "दक्कन ट्रैप (Deccan Trap)",
+          "en": "Deccan Trap"
+        },
+        {
+          "hi": "सह्याद्रि",
+          "en": "Sahyadri"
+        },
+        {
+          "hi": "कोरोमंडल",
+          "en": "Coromandel"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लावा से निर्मित ~5 लाख वर्ग किमी में फैले दक्कन के पठार को दक्कन ट्रैप भी कहा जाता है।",
+        "en": "The lava-built Deccan Plateau (~5 lakh sq km) is also called the Deccan Trap."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पश्चिमी घाट पर्वत को अन्य किस नाम से जाना जाता है?",
+        "en": "By what other name are the Western Ghats known?"
+      },
+      "o": [
+        {
+          "hi": "हिमाद्रि",
+          "en": "Himadri"
+        },
+        {
+          "hi": "सह्याद्रि (Sahyadri)",
+          "en": "Sahyadri"
+        },
+        {
+          "hi": "पूर्वांचल",
+          "en": "Purvanchal"
+        },
+        {
+          "hi": "शिवालिक",
+          "en": "Shiwalik"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तापी नदी के बाएँ तट से कन्याकुमारी तक 1,600 किमी लंबे पश्चिमी घाट को सह्याद्रि की पहाड़ियाँ भी कहते हैं।",
+        "en": "The 1,600 km long Western Ghats from the Tapi to Kanyakumari are also known as the Sahyadri hills."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दक्षिणी भारत का सर्वोच्च पर्वत शिखर कौन-सा है?",
+        "en": "Which is the highest mountain peak of South India?"
+      },
+      "o": [
+        {
+          "hi": "दोदाबेट्टा (2,670 मी.)",
+          "en": "Doddabetta (2,670 m)"
+        },
+        {
+          "hi": "अनामुडी (2,695 मी.)",
+          "en": "Anamudi (2,695 m)"
+        },
+        {
+          "hi": "महेन्द्रगिरि",
+          "en": "Mahendragiri"
+        },
+        {
+          "hi": "गुरुशिखर (1,722 मी.)",
+          "en": "Guru Shikhar (1,722 m)"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अन्नामलाई पहाड़ी पर स्थित अनामुडी (2,695 मी.) दक्षिण भारत का सर्वोच्च शिखर है, जबकि दोदाबेट्टा (2,670 मी.) नीलगिरी की सबसे ऊँची चोटी है।",
+        "en": "Anamudi (2,695 m) in Anaimalai hills is South India's highest peak, while Doddabetta (2,670 m) is the highest in the Nilgiris."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-044",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पश्चिमी तटीय मैदान के उत्तरी और दक्षिणी भाग को क्रमशः क्या कहते हैं?",
+        "en": "What are the northern and southern parts of the Western Coastal Plain called respectively?"
+      },
+      "o": [
+        {
+          "hi": "गोलकुंडा और कोरोमंडल",
+          "en": "Golconda and Coromandel"
+        },
+        {
+          "hi": "कोंकण और मालाबार",
+          "en": "Konkan and Malabar"
+        },
+        {
+          "hi": "उत्कल और सरकार",
+          "en": "Utkal and Circar"
+        },
+        {
+          "hi": "कच्छ और सौराष्ट्र",
+          "en": "Kutch and Saurashtra"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पश्चिमी तटीय मैदान के उत्तरी भाग को कोंकण और दक्षिणी भाग को मालाबार तट कहते हैं।",
+        "en": "The northern part of the Western Coastal Plain is the Konkan coast and the southern part is the Malabar coast."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-045",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पूर्वी तटीय मैदान के उत्तरी और दक्षिणी भाग को क्रमशः क्या कहते हैं?",
+        "en": "What are the northern and southern parts of the Eastern Coastal Plain called respectively?"
+      },
+      "o": [
+        {
+          "hi": "कोंकण और मालाबार",
+          "en": "Konkan and Malabar"
+        },
+        {
+          "hi": "गोलकुंडा तट और कोरोमंडल तट",
+          "en": "Golconda Coast and Coromandel Coast"
+        },
+        {
+          "hi": "भाबर और तराई",
+          "en": "Bhabar and Terai"
+        },
+        {
+          "hi": "दून और द्वार",
+          "en": "Dun and Duar"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार पूर्वी तटीय मैदान के उत्तरी भाग को गोलकुंडा तट तथा दक्षिणी भाग को कोरोमंडल तट कहते हैं।",
+        "en": "According to the textbook, the northern part of the Eastern Coastal Plain is Golconda Coast and the southern part is Coromandel Coast."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पश्चिमी तटीय मैदान की तीव्र नदियाँ अपने मुहाने पर क्या बनाती हैं?",
+        "en": "What do the swift rivers of the Western Coastal Plain form at their mouths?"
+      },
+      "o": [
+        {
+          "hi": "डेल्टा",
+          "en": "Delta"
+        },
+        {
+          "hi": "ज्वारनदमुख (Estuary)",
+          "en": "Estuary"
+        },
+        {
+          "hi": "बरखान",
+          "en": "Barchan"
+        },
+        {
+          "hi": "गॉर्ज",
+          "en": "Gorge"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तीव्र गति के कारण पश्चिमी तटीय नदियाँ डेल्टा के बजाय ज्वारनदमुख (Estuary) बनाती हैं।",
+        "en": "Due to their swift flow, Western Coastal rivers form estuaries rather than deltas."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारतीय मरुस्थल (थार) में वार्षिक वर्षा सामान्यतः कितनी होती है और यहाँ की एकमात्र बड़ी नदी कौन-सी है?",
+        "en": "What is the typical rainfall in the Thar Desert and which is its only major river?"
+      },
+      "o": [
+        {
+          "hi": "50 सेमी से अधिक; चंबल",
+          "en": "Over 50 cm; Chambal"
+        },
+        {
+          "hi": "15 सेमी से कम; लूनी",
+          "en": "Less than 15 cm; Luni"
+        },
+        {
+          "hi": "100 सेमी; साबरमती",
+          "en": "100 cm; Sabarmati"
+        },
+        {
+          "hi": "75 सेमी; बनास",
+          "en": "75 cm; Banas"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "थार मरुस्थल में वर्षा 15 सेमी से भी कम होती है और लूनी यहाँ की एकमात्र बड़ी (अन्तःप्रवाह की सबसे लंबी) नदी है।",
+        "en": "Rainfall in the Thar Desert is under 15 cm, and Luni is its only major river (longest inland drainage river)."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-048",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अंडमान और निकोबार द्वीप समूह को कौन-सा चैनल दो भागों में बाँटता है?",
+        "en": "Which channel divides the Andaman and Nicobar Islands into two parts?"
+      },
+      "o": [
+        {
+          "hi": "8° चैनल",
+          "en": "8° Channel"
+        },
+        {
+          "hi": "9° चैनल",
+          "en": "9° Channel"
+        },
+        {
+          "hi": "10° चैनल",
+          "en": "10° Channel"
+        },
+        {
+          "hi": "11° चैनल",
+          "en": "11° Channel"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अंडमान और निकोबार द्वीप समूह को 10° (दस डिग्री) चैनल दो भागों में बाँटता है।",
+        "en": "The 10° Channel divides the Andaman and Nicobar Islands into two parts."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-049",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "लक्षद्वीप और मिनिकाय द्वीप समूह का निर्माण किससे हुआ है और इसे कौन-सा चैनल दो भागों में बाँटता है?",
+        "en": "How were Lakshadweep and Minicoy formed and which channel divides them?"
+      },
+      "o": [
+        {
+          "hi": "ज्वालामुखी से; 10° चैनल",
+          "en": "Volcanic; 10° Channel"
+        },
+        {
+          "hi": "प्रवाल निक्षेप से; 11° चैनल",
+          "en": "Coral deposits; 11° Channel"
+        },
+        {
+          "hi": "जलोढ़ से; 8° चैनल",
+          "en": "Alluvium; 8° Channel"
+        },
+        {
+          "hi": "हिमानी से; 9° चैनल",
+          "en": "Glacial; 9° Channel"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अरब सागर के लक्षद्वीप व मिनिकाय समूह प्रवाल (Coral) निक्षेप से बने हैं और 11° चैनल द्वारा दो भागों में बँटे हैं।",
+        "en": "Lakshadweep and Minicoy in the Arabian Sea are built of coral deposits and divided by the 11° Channel."
+      }
+    },
+    {
+      "id": "B9-SST-10-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत का सबसे दक्षिणी बिंदु 'इंदिरा प्वाइंट' किस सुनामी में पूर्णतः डूब गया था?",
+        "en": "In which tsunami was India's southernmost point 'Indira Point' completely submerged?"
+      },
+      "o": [
+        {
+          "hi": "जनवरी 2001",
+          "en": "January 2001"
+        },
+        {
+          "hi": "दिसंबर 2004",
+          "en": "December 2004"
+        },
+        {
+          "hi": "अगस्त 2008",
+          "en": "August 2008"
+        },
+        {
+          "hi": "मार्च 2011",
+          "en": "March 2011"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इंदिरा प्वाइंट दिसंबर 2004 में आई सुनामी में पूर्णतः डूब गया था।",
+        "en": "Indira Point was completely submerged in the December 2004 tsunami."
+      }
+    },
+    {
+      "id": "B9-SST-10-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "हिमालय की तीन समानांतर श्रेणियों के नाम और औसत ऊँचाई लिखिए।",
+        "en": "Name the three parallel ranges of the Himalayas with their average heights."
+      },
+      "m": {
+        "hi": "हिमालय की तीन समानांतर श्रेणियाँ हैं: (1) महान हिमालय या हिमाद्रि (औसत ऊँचाई 6,100 मी.), (2) लघु या मध्य हिमालय (1,800 से 4,500 मी.), और (3) बाहरी हिमालय या शिवालिक (900 से 1,500 मी.)।",
+        "en": "The three parallel ranges of the Himalayas are: (1) Great Himalayas or Himadri (avg. 6,100 m), (2) Lesser or Middle Himalayas (1,800–4,500 m), and (3) Outer Himalayas or Shiwalik (900–1,500 m)."
+      },
+      "pts": [
+        {
+          "hi": "तीनों श्रेणियों के सही नाम (हिमाद्रि, मध्य, शिवालिक)।",
+          "en": "Correct names of all three ranges."
+        },
+        {
+          "hi": "प्रत्येक की औसत ऊँचाई।",
+          "en": "Average height of each range."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "काराकोरम के सबसे ऊँचे पर्वत शिखर का नाम और ऊँचाई लिखिए।",
+        "en": "Name the highest peak of the Karakoram range and its height."
+      },
+      "m": {
+        "hi": "हिमालय के उत्तर में ट्रांस-हिमालय की काराकोरम श्रेणी का सबसे ऊँचा शिखर के² (K2) है, जिसे गॉडविन ऑस्टिन तथा गौरीनन्दा पर्वत भी कहते हैं। इसकी ऊँचाई 8,611 मीटर है और यह भारत का सर्वोच्च व विश्व का दूसरा सबसे ऊँचा शिखर है।",
+        "en": "The highest peak of the Karakoram range (Trans-Himalaya) is K2, also called Godwin Austen or Gaurinanda. Its height is 8,611 metres, making it India's highest and the world's second-highest peak."
+      },
+      "pts": [
+        {
+          "hi": "नाम: के² (गॉडविन ऑस्टिन / गौरीनन्दा)।",
+          "en": "Name: K2 (Godwin Austen / Gaurinanda)."
+        },
+        {
+          "hi": "ऊँचाई: 8,611 मी. (भारत का सर्वोच्च)।",
+          "en": "Height: 8,611 m (India's highest)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "कौन-सा तटीय मैदान अपेक्षाकृत अधिक चौड़ा है और क्यों?",
+        "en": "Which coastal plain is comparatively wider and why?"
+      },
+      "m": {
+        "hi": "पूर्वी तटीय मैदान (चौड़ाई 160 से 350 किमी) पश्चिमी तटीय मैदान की अपेक्षा अधिक चौड़ा है, क्योंकि महानदी, गोदावरी, कृष्णा और कावेरी जैसी बड़ी नदियाँ यहाँ विशाल उपजाऊ डेल्टा और अवसादों का निक्षेप करती हैं।",
+        "en": "The Eastern Coastal Plain (160–350 km wide) is wider than the Western Coastal Plain because major rivers like Mahanadi, Godavari, Krishna, and Kaveri deposit vast alluvial deltas along it."
+      },
+      "pts": [
+        {
+          "hi": "पूर्वी तटीय मैदान अधिक चौड़ा (160–350 किमी)।",
+          "en": "Eastern Coastal Plain is wider (160–350 km)."
+        },
+        {
+          "hi": "कारण: महानदी, गोदावरी, कृष्णा, कावेरी द्वारा विशाल डेल्टा निर्माण।",
+          "en": "Reason: large deltas built by Mahanadi, Godavari, Krishna, Kaveri."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-SHT-004",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "प्लेट विवर्तनिक सिद्धांत के अनुसार प्लेटों की तीन गतियाँ कौन-सी हैं?",
+        "en": "What are the three types of plate movements according to Plate Tectonic Theory?"
+      },
+      "m": {
+        "hi": "(1) विनाशी सीमांत: जब दो प्लेटें एक-दूसरे के करीब आकर टकराती हैं (पर्वत व वलन निर्माण)। (2) निर्माणात्मक सीमांत: जब दो प्लेटें एक-दूसरे से दूर जाती हैं। (3) संरक्षी सीमांत: जब दो प्लेटें रगड़ते हुए विपरीत दिशा में खिसकती हैं।",
+        "en": "(1) Destructive boundary: two plates collide (folding/mountains). (2) Constructive boundary: two plates move apart. (3) Conservative boundary: two plates slide past each other in opposite directions."
+      },
+      "pts": [
+        {
+          "hi": "तीनों सीमांतों के नाम (विनाशी, निर्माणात्मक, संरक्षी)।",
+          "en": "Names of all three boundaries."
+        },
+        {
+          "hi": "प्रत्येक की गति की दिशा का संक्षिप्त विवरण।",
+          "en": "Brief description of each movement."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भाबर और तराई प्रदेश में क्या अंतर है?",
+        "en": "Distinguish between Bhabar and Terai regions."
+      },
+      "m": {
+        "hi": "शिवालिक की ढाल पर 8 से 16 किमी चौड़ी कंकड़-पत्थर की पट्टी 'भाबर' कहलाती है, जहाँ छोटी नदियाँ लुप्त हो जाती हैं। भाबर के दक्षिण में ये नदियाँ पुनः धरातल पर प्रकट होकर नम, दलदली व घने वन वाला क्षेत्र बनाती हैं, जिसे 'तराई' कहते हैं।",
+        "en": "Bhabar is an 8–16 km wide pebble belt along Shiwalik foothills where small streams disappear underground. South of Bhabar, streams re-emerge to form a wet, marshy, forested region called Terai."
+      },
+      "pts": [
+        {
+          "hi": "भाबर: 8–16 किमी कंकड़ पट्टी, नदियों का लुप्त होना।",
+          "en": "Bhabar: 8–16 km pebble belt, streams disappear."
+        },
+        {
+          "hi": "तराई: नदियों का पुनः प्रकट होना, नम व दलदली क्षेत्र।",
+          "en": "Terai: streams re-emerge, wet marshy region."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "बांगर और खादर में क्या अंतर है?",
+        "en": "Distinguish between Bhangar and Khadar."
+      },
+      "m": {
+        "hi": "गंगा के मैदान में पुरानी जलोढ़ मिट्टी के ऊँचे मैदान जहाँ बाढ़ का जल नहीं पहुँचता, 'बांगर' कहलाते हैं (चूनेदार निक्षेप)। निचले मैदान जहाँ प्रतिवर्ष बाढ़ से नई जलोढ़ मिट्टी जमा होती है, 'खादर' कहलाते हैं — ये अत्यंत उपजाऊ व गहन कृषि के लिए आदर्श हैं।",
+        "en": "Bhangar consists of higher plains of old alluvium above flood level with calcareous deposits. Khadar consists of low-lying plains renewed annually by fresh flood silt, making them highly fertile for intensive farming."
+      },
+      "pts": [
+        {
+          "hi": "बांगर: पुरानी जलोढ़, ऊँची भूमि, बाढ़ का जल नहीं पहुँचता।",
+          "en": "Bhangar: old alluvium, higher ground, beyond flood water."
+        },
+        {
+          "hi": "खादर: नई जलोढ़, प्रतिवर्ष नवीनीकरण, अधिक उपजाऊ।",
+          "en": "Khadar: new alluvium, renewed yearly, highly fertile."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "नदी घाटियों के आधार पर हिमालय का प्रादेशिक वर्गीकरण लिखिए।",
+        "en": "Write the regional classification of the Himalayas based on river valleys."
+      },
+      "m": {
+        "hi": "पश्चिम से पूर्व हिमालय को 4 भागों में बाँटा गया है: (1) पंजाब/कश्मीर हिमालय (सिंधु–सतलुज), (2) हिमाचल/कुमायूँ हिमालय (सतलुज–काली), (3) नेपाल हिमालय (काली–तिस्ता), और (4) असम हिमालय (तिस्ता–दिहांग/ब्रह्मपुत्र)।",
+        "en": "From west to east, the Himalayas have 4 regional divisions: (1) Punjab/Kashmir Himalaya (Indus–Sutlej), (2) Himachal/Kumaon Himalaya (Sutlej–Kali), (3) Nepal Himalaya (Kali–Teesta), and (4) Assam Himalaya (Teesta–Dihang/Brahmaputra)."
+      },
+      "pts": [
+        {
+          "hi": "चारों प्रादेशिक भागों के नाम।",
+          "en": "Names of all four regional divisions."
+        },
+        {
+          "hi": "प्रत्येक की नदी सीमा।",
+          "en": "River boundaries of each division."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "पश्चिमी घाट और पूर्वी घाट में कोई दो अंतर लिखिए।",
+        "en": "Write any two differences between the Western Ghats and Eastern Ghats."
+      },
+      "m": {
+        "hi": "(1) पश्चिमी घाट (सह्याद्रि, 1,600 किमी) सतत और अधिक ऊँचा है (अनामुडी 2,695 मी., दोदाबेट्टा 2,670 मी.) तथा इसे केवल दर्रों (थालघाट, भोरघाट, पालघाट, शिनकोटा) से पार किया जाता है। (2) पूर्वी घाट (1,800 किमी) कम ऊँचा और नदियों द्वारा अधिक कटा-छँटा है (महेन्द्रगिरि, नलामलाई, पालकोंडा)।",
+        "en": "(1) Western Ghats (Sahyadri, 1,600 km) are continuous and higher (Anamudi 2,695 m, Doddabetta 2,670 m), crossed only via passes (Thalghat, Bhorghat, Palghat, Shencottah). (2) Eastern Ghats (1,800 km) are lower and heavily dissected by rivers (Mahendragiri, Nallamala, Palkonda)."
+      },
+      "pts": [
+        {
+          "hi": "सततता व ऊँचाई का अंतर (पश्चिमी ऊँचा-सतत vs पूर्वी कटा-छँटा)।",
+          "en": "Continuity & height difference."
+        },
+        {
+          "hi": "प्रमुख चोटियों/दर्रों का उदाहरण।",
+          "en": "Examples of peaks/passes."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-SHT-009",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भारतीय मरुस्थल (थार) की दो मुख्य विशेषताएँ लिखिए।",
+        "en": "Write two main features of the Indian Desert (Thar)."
+      },
+      "m": {
+        "hi": "थार मरुस्थल राजस्थान के पश्चिम में 1,04,000 वर्ग किमी में फैला शुष्क प्रदेश है जहाँ वर्षा 15 सेमी से कम होती है। यहाँ बालू के टिब्बे व बरखान मिलते हैं और लूनी यहाँ की एकमात्र बड़ी (अन्तःप्रवाह) नदी है जो कच्छ के रन में समाप्त होती है।",
+        "en": "The Thar Desert covers 104,000 sq km in western Rajasthan with rainfall below 15 cm. It features sand dunes and barchans, and Luni is its only major (inland drainage) river ending in the Rann of Kutch."
+      },
+      "pts": [
+        {
+          "hi": "शुष्क जलवायु (<15 सेमी वर्षा) व बालू के टिब्बे/बरखान।",
+          "en": "Arid climate (<15 cm rain) and sand dunes/barchans."
+        },
+        {
+          "hi": "लूनी नदी (एकमात्र बड़ी अन्तःप्रवाह नदी, कच्छ के रन में अंत)।",
+          "en": "Luni river (only major inland river ending in Rann of Kutch)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-SHT-010",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अंडमान-निकोबार तथा लक्षद्वीप द्वीप समूह में दो अंतर लिखिए।",
+        "en": "Write two differences between the Andaman & Nicobar and Lakshadweep island groups."
+      },
+      "m": {
+        "hi": "(1) अंडमान-निकोबार बंगाल की खाड़ी में स्थित (~572 द्वीप) जलमग्न पर्वतों के ऊपरी भाग हैं, जिन्हें 10° चैनल बाँटता है (सैडल चोटी 738 मी.)। (2) लक्षद्वीप अरब सागर में स्थित प्रवाल (Coral) निक्षेप से बने द्वीप हैं, जिन्हें 11° चैनल बाँटता है।",
+        "en": "(1) Andaman & Nicobar lie in the Bay of Bengal (~572 islands), are tops of submerged mountains divided by the 10° Channel (Saddle Peak 738 m). (2) Lakshadweep lies in the Arabian Sea, is formed of coral deposits, and is divided by the 11° Channel."
+      },
+      "pts": [
+        {
+          "hi": "स्थिति (बंगाल की खाड़ी vs अरब सागर) व निर्माण (पर्वतीय vs प्रवाल)।",
+          "en": "Location (Bay of Bengal vs Arabian Sea) and origin (mountain vs coral)."
+        },
+        {
+          "hi": "विभाजक चैनल (10° चैनल vs 11° चैनल)।",
+          "en": "Dividing channels (10° vs 11° Channel)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "हिमालय पर्वत श्रेणी की उत्पत्ति तथा इसकी तीनों समानांतर श्रेणियों का वर्णन कीजिए।",
+        "en": "Describe the origin of the Himalayas and its three parallel mountain ranges."
+      },
+      "m": {
+        "hi": "प्लेट विवर्तनिक सिद्धांत के अनुसार ~7 करोड़ वर्ष पूर्व गोंडवाना लैंड से टूटकर उत्तर आए भारतीय प्लेट के यूरेशियन प्लेट से टकराने पर टेथिस सागर के अवसादों में वलन से हिमालय का निर्माण हुआ। यह सिंधु से ब्रह्मपुत्र तक 2,500 किमी लंबा (कश्मीर में 500 किमी व अरुणाचल में 160 किमी चौड़ा) नवीन वलित पर्वत है। इसकी 3 समानांतर श्रेणियाँ हैं: (1) महान हिमालय (हिमाद्रि): सबसे उत्तरी व सतत श्रृंखला, औसत ऊँचाई 6,100 मी.; माउंट एवरेस्ट (8,848 मी., नेपाल), कंचनजंगा (8,598 मी.), नंगा पर्वत यहीं हैं। (2) लघु/मध्य हिमालय: ऊँचाई 1,800–4,500 मी.; पीरपंजाल श्रेणी, कश्मीर घाटी, शिमला, मसूरी, नैनीताल व 'मर्ग' घास मैदान। (3) शिवालिक (उपहिमालय): सबसे नवीन व निचली (900–1,500 मी.); देहरादून जैसे 'दून' व बिहार के पश्चिमी चम्पारण में सोमेश्वर की पहाड़ियाँ।",
+        "en": "According to Plate Tectonic Theory, ~70 million years ago the northward-drifting Indian Plate collided with the Eurasian Plate, folding Tethys Sea sediments into the Himalayas. Stretching 2,500 km from Indus to Brahmaputra (500 km wide in Kashmir, 160 km in Arunachal), it has 3 parallel ranges: (1) Great Himalayas (Himadri): northernmost continuous range, avg. 6,100 m, with Everest (8,848 m, Nepal), Kanchenjunga (8,598 m), Nanga Parbat. (2) Lesser/Middle Himalayas: 1,800–4,500 m; Pir Panjal, Shimla, Mussoorie, Nainital, and Kashmir 'Margs'. (3) Shiwalik (Outer): youngest & lowest (900–1,500 m); 'Duns' like Dehradun and Someshwar Hills in Bihar's West Champaran."
+      },
+      "pts": [
+        {
+          "hi": "प्लेट विवर्तनिक से टेथिस सागर में वलन द्वारा उत्पत्ति।",
+          "en": "Origin via plate collision & folding of Tethys sediments."
+        },
+        {
+          "hi": "महान हिमालय (हिमाद्रि — 6,100 मी. व प्रमुख चोटियाँ)।",
+          "en": "Great Himalayas (Himadri — 6,100 m & key peaks)."
+        },
+        {
+          "hi": "लघु/मध्य हिमालय (1,800–4,500 मी., पीरपंजाल, हिल स्टेशन, मर्ग)।",
+          "en": "Lesser Himalayas (1,800–4,500 m, Pir Panjal, hill stations, Margs)."
+        },
+        {
+          "hi": "शिवालिक (900–1,500 मी., दून व बिहार की सोमेश्वर पहाड़ियाँ)।",
+          "en": "Shiwalik (900–1,500 m, Duns & Bihar's Someshwar Hills)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "उत्तर के विशाल मैदान का प्रादेशिक एवं भौतिक (भाबर, तराई, बांगर, खादर) विभाजन स्पष्ट कीजिए।",
+        "en": "Explain the regional and physical (Bhabar, Terai, Bhangar, Khadar) divisions of the Northern Great Plains."
+      },
+      "m": {
+        "hi": "सिंधु, गंगा और ब्रह्मपुत्र नदियों के जलोढ़ निक्षेप से बना उत्तर का विशाल मैदान 7 लाख वर्ग किमी से अधिक क्षेत्र (लंबाई 2,400 किमी) में फैला है। प्रादेशिक रूप से इसके 4 भाग हैं: (1) पंजाब का मैदान (ऊपरी बारी व बिस्त दोआब), (2) राजस्थान का मैदान (लूनी नदी, सांभर/डीडवाना झीलें), (3) गंगा का मैदान (घग्गर से तिस्ता तक 1,400 किमी; बिहार में उत्तरी गंगा में चौर व कोसी, दक्षिणी गंगा में जल्ला व टाल), और (4) ब्रह्मपुत्र का मैदान (असम में माजुली नदी द्वीप)। भौतिक आकृति के आधार पर इसके 4 भाग हैं: (क) भाबर — शिवालिक ढाल पर 8–16 किमी कंकड़ पट्टी जहाँ छोटी नदियाँ लुप्त होती हैं; (ख) तराई — भाबर के दक्षिण में नदियाँ पुनः प्रकट होकर दलदली वन क्षेत्र बनाती हैं; (ग) बांगर — पुरानी जलोढ़ के ऊँचे मैदान; (घ) खादर — प्रतिवर्ष बाढ़ से नवीनीकृत नई व अत्यंत उपजाऊ जलोढ़ भूमि।",
+        "en": "Formed by Indus–Ganga–Brahmaputra alluvium (>7 lakh sq km, 2,400 km long), the Northern Plain has 4 regional parts: (1) Punjab Plain (Upper Bari & Bist Doabs), (2) Rajasthan Plain (Luni river, Sambhar/Didwana lakes), (3) Ganga Plain (1,400 km Ghaggar to Teesta; Chaur/Kosi in North Bihar, Jalla/Tal in South Bihar), and (4) Brahmaputra Plain (Majuli river island in Assam). Physically it has 4 belts: (a) Bhabar — 8–16 km pebbly foothill belt where streams vanish; (b) Terai — marshy forested belt where streams re-emerge; (c) Bhangar — elevated old alluvium; (d) Khadar — low-lying fertile new alluvium renewed annually by floods."
+      },
+      "pts": [
+        {
+          "hi": "मैदान का निर्माण व विस्तार (2,400 किमी, >7 लाख वर्ग किमी)।",
+          "en": "Formation & extent (2,400 km, >7 lakh sq km)."
+        },
+        {
+          "hi": "चार प्रादेशिक उप-भाग (पंजाब, राजस्थान, गंगा, ब्रह्मपुत्र)।",
+          "en": "Four regional divisions (Punjab, Rajasthan, Ganga, Brahmaputra)."
+        },
+        {
+          "hi": "भाबर व तराई की विशेषताएँ।",
+          "en": "Features of Bhabar and Terai."
+        },
+        {
+          "hi": "बांगर व खादर का अंतर।",
+          "en": "Distinction between Bhangar and Khadar."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "दक्षिण के प्रायद्वीपीय पठार के प्रमुख भागों (मध्य उच्चभूमि, दक्कन का पठार, पश्चिमी व पूर्वी घाट) का वर्णन कीजिए।",
+        "en": "Describe the major parts of the Peninsular Plateau (Central Highlands, Deccan Plateau, Western & Eastern Ghats)."
+      },
+      "m": {
+        "hi": "प्रायद्वीपीय पठार गोंडवाना लैंड का सबसे प्राचीन, कठोर व त्रिभुजाकार भूखण्ड है (औसत ऊँचाई 600–900 मी.)। इसके दो मुख्य भाग हैं: (1) मध्य उच्चभूमि: मालवा पठार, बुंदेलखंड, बघेलखंड व छोटानागपुर पठार (बिहार के गया की दक्षिणी सीमा तक; पात क्षेत्र 1,100 मी., राँची पठार 600 मी., पारसनाथ 1,365 मी.)। सतपुड़ा की धूपगढ़ चोटी (1,350 मी.) और अरावली की गुरुशिखर (1,722 मी.) यहीं हैं। नर्मदा व तापी भ्रंश घाटियों में बहती हैं। (2) दक्कन का पठार (दक्कन ट्रैप): लावा निर्मित (~5 लाख वर्ग किमी)। इसके पश्चिम में 1,600 किमी लंबा सतत पश्चिमी घाट (सह्याद्रि — थालघाट, भोरघाट, पालघाट, शिनकोटा दर्रे; नीलगिरी में दोदाबेट्टा 2,670 मी.; अन्नामलाई में दक्षिण भारत की सर्वोच्च चोटी अनामुडी 2,695 मी.) तथा पूर्व में 1,800 किमी लंबा कटा-छँटा पूर्वी घाट (महेन्द्रगिरि, नलामलाई, पालकोंडा) स्थित है।",
+        "en": "The Peninsular Plateau is India's oldest rigid triangular block from Gondwana Land (600–900 m high). Its two main parts are: (1) Central Highlands: Malwa, Bundelkhand, Baghelkhand, and Chotanagpur Plateau (up to southern Gaya; Pat region 1,100 m, Ranchi 600 m, Parasnath 1,365 m), plus Satpura (Dhupgarh 1,350 m) and Aravalli (Guru Shikhar 1,722 m); Narmada and Tapi flow in rift valleys. (2) Deccan Plateau (Deccan Trap): lava-built (~5 lakh sq km). On its west runs the 1,600 km continuous Western Ghats (Sahyadri — 4 passes; Doddabetta 2,670 m; South India's highest peak Anamudi 2,695 m), and on its east runs the 1,800 km dissected Eastern Ghats (Mahendragiri, Nallamala, Palkonda)."
+      },
+      "pts": [
+        {
+          "hi": "प्रायद्वीपीय पठार की प्राचीनता व त्रिभुजाकार आकृति।",
+          "en": "Antiquity and triangular form of the plateau."
+        },
+        {
+          "hi": "मध्य उच्चभूमि (मालवा, छोटानागपुर, पारसनाथ, धूपगढ़, गुरुशिखर)।",
+          "en": "Central Highlands (Malwa, Chotanagpur, Parasnath, Dhupgarh, Guru Shikhar)."
+        },
+        {
+          "hi": "दक्कन का पठार (दक्कन ट्रैप, लावा निर्मित)।",
+          "en": "Deccan Plateau (Deccan Trap, lava-formed)."
+        },
+        {
+          "hi": "पश्चिमी घाट (सह्याद्रि, 4 दर्रे, अनामुडी) व पूर्वी घाट की तुलना।",
+          "en": "Comparison of Western Ghats (Sahyadri, 4 passes, Anamudi) & Eastern Ghats."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "पश्चिमी तटीय मैदान और पूर्वी तटीय मैदान की तुलना कीजिए।",
+        "en": "Compare the Western Coastal Plain and the Eastern Coastal Plain."
+      },
+      "m": {
+        "hi": "प्रायद्वीपीय पठार के दोनों किनारों पर तटीय मैदान फैले हैं: (1) विस्तार व चौड़ाई: पश्चिमी तटीय मैदान खम्भात की खाड़ी से कन्याकुमारी तक संकीर्ण व कटा-छँटा है, जबकि पूर्वी तटीय मैदान गंगा के मुहाने से कन्याकुमारी तक 160–350 किमी चौड़ा व समतल है। (2) उप-भाग: पश्चिमी तट के उत्तरी भाग को कोंकण व दक्षिणी को मालाबार तट कहते हैं; पूर्वी तट के उत्तरी भाग को गोलकुंडा तट व दक्षिणी को कोरोमंडल तट कहते हैं। (3) नदियाँ व आकृतियाँ: पश्चिमी तट की तीव्र नदियाँ ज्वारनदमुख (Estuary) बनाती हैं और दक्षिणी भाग में लैगून (न्यू मैंगलोर व कोची बंदरगाह) हैं। पूर्वी तट पर महानदी, गोदावरी, कृष्णा व कावेरी विशाल उपजाऊ डेल्टा बनाती हैं और छिछली लैगून झीलें मिलती हैं।",
+        "en": "Coastal plains flank both sides of the Peninsular Plateau: (1) Extent & width: The Western Coastal Plain (Gulf of Khambhat to Kanyakumari) is narrow and indented, while the Eastern Coastal Plain (Ganga mouth to Kanyakumari) is 160–350 km wide and level. (2) Sub-divisions: West has Konkan (north) and Malabar (south); East has Golconda Coast (north) and Coromandel Coast (south). (3) Rivers & landforms: Swift western rivers form estuaries with lagoons in the south (New Mangalore, Kochi ports); eastern rivers (Mahanadi, Godavari, Krishna, Kaveri) build vast fertile deltas with shallow coastal lagoons."
+      },
+      "pts": [
+        {
+          "hi": "विस्तार व चौड़ाई की तुलना (पश्चिमी संकीर्ण vs पूर्वी 160–350 किमी चौड़ा)।",
+          "en": "Extent & width comparison."
+        },
+        {
+          "hi": "उप-भाग (कोंकण-मालाबार vs गोलकुंडा-कोरोमंडल)।",
+          "en": "Sub-divisions (Konkan-Malabar vs Golconda-Coromandel)."
+        },
+        {
+          "hi": "ज्वारनदमुख (पश्चिमी) बनाम डेल्टा निर्माण (पूर्वी)।",
+          "en": "Estuaries (west) vs. deltas (east)."
+        },
+        {
+          "hi": "लैगून व प्रमुख बंदरगाह (न्यू मैंगलोर, कोची)।",
+          "en": "Lagoons and key ports (New Mangalore, Kochi)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-10-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "भारत के भौतिक विभाग किस प्रकार एक-दूसरे के पूरक हैं और देश के विकास में सहायक हैं?",
+        "en": "How do India's physical divisions complement each other and aid national development?"
+      },
+      "m": {
+        "hi": "भारत के 6 भौतिक विभागों में भारी विषमता होने के बावजूद वे एक-दूसरे के पूरक हैं और भारत की प्राकृतिक सम्पदा को समृद्ध बनाते हैं: (1) उत्तर का पर्वतीय भाग (हिमालय) जल, सदानीरा नदियों और वनों का विशाल स्रोत है तथा उत्तरी शीत लहरों से देश की रक्षा करता है। (2) उत्तर का विशाल मैदान अत्यंत उपजाऊ होने के कारण देश का 'अन्न का भंडार' और प्राचीन सभ्यताओं के विकास का आधार रहा है; बिहार के गंगा बेसिन में खनिज तेल के भंडार के संकेत भी मिले हैं। (3) दक्षिणी प्रायद्वीपीय पठार खनिज सम्पदा से भरा पड़ा है, जो देश के औद्योगिक विकास का आधार है। (4) तटीय मैदान व द्वीप समूह चावल की कृषि, मत्स्य पालन तथा अंतर्राष्ट्रीय व्यापार हेतु बंदरगाहों (पत्तनों) के लिए उपयुक्त हैं।",
+        "en": "Despite sharp contrasts, India's 6 physical divisions complement one another and enrich national resources: (1) The Northern Mountains (Himalayas) are a major source of water, perennial rivers, and forests. (2) The fertile Northern Plains serve as India's 'granary' and cradle of ancient civilizations, with mineral oil reserves also indicated in Bihar's Ganga basin. (3) The Peninsular Plateau is a storehouse of minerals powering industrial growth. (4) Coastal Plains and Islands support rice cultivation, fisheries, and ports vital for maritime trade."
+      },
+      "pts": [
+        {
+          "hi": "हिमालय: जल, नदियों और वनों का प्रमुख स्रोत।",
+          "en": "Himalayas: major source of water, rivers, and forests."
+        },
+        {
+          "hi": "विशाल मैदान: अन्न का भंडार व प्राचीन सभ्यताओं का आधार।",
+          "en": "Northern Plains: granary & cradle of civilizations."
+        },
+        {
+          "hi": "प्रायद्वीपीय पठार: खनिज सम्पदा व औद्योगिक विकास का आधार।",
+          "en": "Peninsular Plateau: mineral wealth & industrial base."
+        },
+        {
+          "hi": "तटीय मैदान व द्वीप: चावल कृषि, मत्स्य पालन व पत्तन।",
+          "en": "Coasts & Islands: rice farming, fisheries, and ports."
+        }
+      ]
+    }
+  ]
+}

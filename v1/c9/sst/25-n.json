@@ -1,0 +1,709 @@
+{
+  "schema": 1,
+  "id": "9-SST-25",
+  "cls": "9",
+  "sub": "sst",
+  "part": "civics",
+  "ch": "25",
+  "v": 1,
+  "lang": "both",
+  "icon": "🗳️",
+  "title": {
+    "hi": "चुनावी राजनीति",
+    "en": "Electoral Politics"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "चुनाव की जरूरत, लोकतांत्रिक चुनाव की 5 शर्तें व राजनीतिक प्रतिस्पर्धा",
+        "en": "Why Elections?, 5 Conditions of Democratic Elections & Political Competition"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "भारत में चुनाव प्रणाली — निर्वाचन क्षेत्र, आरक्षण, मतदाता सूची व नामांकन",
+        "en": "Indian Electoral System — Constituencies, Reservation, Voters' List & Nomination"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "चुनाव अभियान, प्रसिद्ध नारे, आदर्श आचार संहिता, मतदान (EVM) एवं मतगणना",
+        "en": "Election Campaign, Famous Slogans, Model Code of Conduct, Polling (EVM) & Counting"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "स्वतंत्र निर्वाचन आयोग, जनभागीदारी एवं स्वतंत्र-निष्पक्ष चुनाव की चुनौतियाँ",
+        "en": "Independent Election Commission, Popular Participation & Challenges to Free Elections"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "एक नजर में: चुनावी राजनीति",
+          "en": "At a Glance: Electoral Politics"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "आधुनिक प्रतिनिधि लोकतंत्र में जनता नियमित अंतराल पर ==चुनाव== के माध्यम से अपने प्रतिनिधि चुनती है। दुनिया के ==100 से अधिक देशों== में चुनाव होते हैं। भारत में ==स्वतंत्र निर्वाचन आयोग== की देखरेख में लोकसभा, विधानसभा व स्थानीय निकायों के चुनाव संपन्न होते हैं।",
+          "en": "In modern representative democracy, citizens choose representatives through regular ==elections==. Over ==100 countries== hold elections. In India, Lok Sabha, Vidhan Sabha, and local elections are conducted under an ==independent Election Commission==."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==चुनाव के प्रकार==: ==आम चुनाव== (हर 5 वर्ष), ==उपचुनाव== (मृत्यु/इस्तीफे से खाली 1 सीट पर), ==मध्यावधि चुनाव== (5 वर्ष से पहले सदन भंग होने पर)।",
+            "en": "==Types of Elections==: ==General Election== (every 5 yrs), ==By-election== (1 vacant seat due to death/resignation), ==Mid-term Election== (premature dissolution)."
+          },
+          {
+            "hi": "==निर्वाचन क्षेत्र एवं आरक्षण==: लोकसभा ==543 सीटें== (पाठ्यपुस्तक अनुसार ==79 SC, 41 ST==); बिहार विधानसभा ==243 सीटें== (37 SC); पंचायत व नगर निकायों में महिलाओं को 50% (आधी) सीटें आरक्षित करने वाला बिहार देश का पहला राज्य है।",
+            "en": "==Constituencies & Reservation==: Lok Sabha ==543 seats== (textbook: ==79 SC, 41 ST==); Bihar Assembly ==243 seats== (37 SC); Bihar is India's first state to reserve 50% seats for women in Panchayats & urban local bodies."
+          },
+          {
+            "hi": "==मतदाता व उम्मीदवार==: मतदाता न्यूनतम आयु ==18 वर्ष== (फोटो पहचान पत्र EPIC + 14 अन्य वैध प्रमाण); उम्मीदवार न्यूनतम आयु ==25 वर्ष==; सर्वोच्च न्यायालय के निर्देश पर अपराध, संपत्ति-देनदारी व शिक्षा का ब्यौरा अनिवार्य।",
+            "en": "==Voters & Candidates==: Minimum voter age ==18 years== (EPIC + 14 other valid IDs); candidate age ==25 years==; mandatory legal declaration of criminal cases, assets-liabilities, and education per Supreme Court."
+          },
+          {
+            "hi": "==अभियान, EVM व निर्वाचन आयोग==: प्रचार अवधि ==2 सप्ताह==; खर्च सीमा ==₹25 लाख (लोकसभा)== व ==₹10 लाख (विधानसभा)== (पाठ्यपुस्तक); EVM से मतदान; मुख्य चुनाव आयुक्त की नियुक्ति राष्ट्रपति करते हैं।",
+            "en": "==Campaign, EVM & Election Commission==: ==2-week== campaign; spending cap ==₹25 lakh (Lok Sabha)== & ==₹10 lakh (Assembly)== (textbook); polling via EVM; Chief Election Commissioner appointed by President."
+          }
+        ]
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "बोर्ड परीक्षा टिप: ==543 लोकसभा / 243 बिहार विधानसभा==, ==बिहार में महिलाओं को 50% पंचायत आरक्षण==, ==प्रसिद्ध चुनावी नारे (1971, 1977)==, ==आदर्श आचार संहिता== और निर्वाचन आयोग के अधिकार सबसे ज्यादा पूछे जाते हैं।",
+          "en": "Board Exam Tip: ==543 Lok Sabha / 243 Bihar Assembly==, ==50% women's reservation in Bihar Panchayats==, ==famous slogans (1971, 1977)==, ==Model Code of Conduct==, and powers of Election Commission are top exam topics."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. भारत में निर्वाचन क्षेत्र, आरक्षण और आयु सीमा",
+          "en": "1. Constituencies, Reservation & Age Limits in India"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "संस्था / बिंदु",
+            "en": "Institution / Aspect"
+          },
+          {
+            "hi": "प्रमुख संख्या / नियम (पाठ्यपुस्तक)",
+            "en": "Key Figure / Rule (Textbook)"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "लोकसभा निर्वाचन क्षेत्र",
+              "en": "Lok Sabha Constituencies"
+            },
+            {
+              "hi": "543 क्षेत्र (प्रत्येक से 1 सांसद / MP)",
+              "en": "543 constituencies (1 MP each)"
+            }
+          ],
+          [
+            {
+              "hi": "लोकसभा में आरक्षण",
+              "en": "Lok Sabha Reservation"
+            },
+            {
+              "hi": "79 सीटें अनुसूचित जाति (SC), 41 सीटें अनुसूचित जनजाति (ST)",
+              "en": "79 SC seats, 41 ST seats (as in textbook p. 63)"
+            }
+          ],
+          [
+            {
+              "hi": "बिहार विधानसभा क्षेत्र",
+              "en": "Bihar Vidhan Sabha"
+            },
+            {
+              "hi": "243 क्षेत्र (प्रत्येक से 1 विधायक / MLA); 37 सीटें SC आरक्षित",
+              "en": "243 constituencies (1 MLA each); 37 SC seats reserved"
+            }
+          ],
+          [
+            {
+              "hi": "बिहार स्थानीय निकाय (महिला आरक्षण)",
+              "en": "Bihar Local Bodies (Women)"
+            },
+            {
+              "hi": "50% (आधी) सीटें महिलाओं के लिए आरक्षित — भारत का पहला राज्य",
+              "en": "50% (half) seats reserved for women — first state in India"
+            }
+          ],
+          [
+            {
+              "hi": "मतदाता व उम्मीदवार की न्यूनतम आयु",
+              "en": "Voter & Candidate Min. Age"
+            },
+            {
+              "hi": "मतदाता: 18 वर्ष; उम्मीदवार: 25 वर्ष",
+              "en": "Voter: 18 years; Candidate: 25 years"
+            }
+          ],
+          [
+            {
+              "hi": "चुनाव खर्च की अधिकतम सीमा",
+              "en": "Campaign Spending Limit"
+            },
+            {
+              "hi": "लोकसभा: ₹25 लाख; विधानसभा: ₹10 लाख (पाठ्यपुस्तक)",
+              "en": "Lok Sabha: ₹25 lakh; Assembly: ₹10 lakh (textbook p. 69)"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. भारत के प्रसिद्ध चुनावी नारे (पाठ्यपुस्तक पृष्ठ 68)",
+          "en": "2. Famous Election Slogans in India (Textbook p. 68)"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "वर्ष / राज्य",
+            "en": "Year / State"
+          },
+          {
+            "hi": "राजनीतिक दल",
+            "en": "Political Party"
+          },
+          {
+            "hi": "प्रसिद्ध नारा",
+            "en": "Famous Slogan"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "1971 (लोकसभा)",
+              "en": "1971 (Lok Sabha)"
+            },
+            {
+              "hi": "कांग्रेस पार्टी",
+              "en": "Congress Party"
+            },
+            {
+              "hi": "'गरीबी हटाओ'",
+              "en": "'Garibi Hatao' (Remove Poverty)"
+            }
+          ],
+          [
+            {
+              "hi": "1977 (लोकसभा)",
+              "en": "1977 (Lok Sabha)"
+            },
+            {
+              "hi": "जनता पार्टी",
+              "en": "Janata Party"
+            },
+            {
+              "hi": "'लोकतंत्र बचाओ'",
+              "en": "'Save Democracy'"
+            }
+          ],
+          [
+            {
+              "hi": "पश्चिम बंगाल विधानसभा",
+              "en": "West Bengal Assembly"
+            },
+            {
+              "hi": "वाम मोर्चा",
+              "en": "Left Front"
+            },
+            {
+              "hi": "'जमीन जोतने वाले के हक का'",
+              "en": "'Land to the Tiller'"
+            }
+          ],
+          [
+            {
+              "hi": "आंध्र प्रदेश",
+              "en": "Andhra Pradesh"
+            },
+            {
+              "hi": "तेलुगु देशम",
+              "en": "Telugu Desam"
+            },
+            {
+              "hi": "'तेलगू स्वाभिमान'",
+              "en": "'Protect the Self-Respect of the Telugus'"
+            }
+          ],
+          [
+            {
+              "hi": "2000",
+              "en": "2000"
+            },
+            {
+              "hi": "क्षेत्रीय आंदोलन / दल",
+              "en": "Regional movement"
+            },
+            {
+              "hi": "'झारखंड बनाओ'",
+              "en": "'Create Jharkhand'"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. लोकतांत्रिक चुनाव की 5 न्यूनतम शर्तें",
+          "en": "3. Five Minimum Conditions of Democratic Elections"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "1. हर किसी को मत का अधिकार हो और हर मत का ==समान मूल्य== हो।",
+            "en": "1. Everyone has the right to vote and every vote has ==equal value==."
+          },
+          {
+            "hi": "2. चुनाव में ==विकल्प== हों — पार्टियों व उम्मीदवारों को लड़ने की आजादी हो।",
+            "en": "2. Real ==choice== — parties and candidates free to contest."
+          },
+          {
+            "hi": "3. चुनाव का अवसर ==नियमित अंतराल== (जैसे 5 वर्ष) पर मिलता रहे।",
+            "en": "3. Elections held at ==regular intervals== (e.g., every 5 years)."
+          },
+          {
+            "hi": "4. लोग जिसे चाहें, वास्तव में ==चुनाव उसी का हो==।",
+            "en": "4. Candidate ==preferred by people== should get elected."
+          },
+          {
+            "hi": "5. चुनाव ==स्वतंत्र एवं निष्पक्ष== ढंग से संपन्न हों।",
+            "en": "5. Elections conducted in a ==free and fair== manner."
+          }
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. चुनाव क्यों जरूरी हैं और राजनीतिक प्रतिस्पर्धा का औचित्य",
+          "en": "1. Why Elections Are Needed & Political Competition"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "विशाल आबादी वाले देश में सभी लोग एक साथ बैठकर फैसले नहीं ले सकते, इसलिए प्रतिनिधि चुनने हेतु ==चुनाव== अनिवार्य हैं। चुनाव में राजनीतिक दलों व उम्मीदवारों के बीच ==प्रतिस्पर्धा== होती है। इसके कुछ नुकसान हैं—गाँव-घर में 'पार्टी-पॉलिटिक्स' से बंटवारा, आरोप-प्रत्यारोप और अच्छे लोगों की निराशा। फिर भी यह लाभकारी है क्योंकि हारने के डर से नेता व दल जनता की सेवा करने और उनकी समस्याएँ सुलझाने के लिए बाध्य होते हैं।",
+          "en": "In a populous nation, everyone cannot sit together to decide, making ==elections== essential to pick representatives. Electoral ==competition== has demerits—factionalism ('party-politics'), mudslinging, and discouragement of good people. Yet it benefits democracy because the fear of losing compels parties and leaders to serve voters."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. भारत में चुनाव की संपूर्ण प्रक्रिया",
+          "en": "2. Complete Election Process in India"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==निर्वाचन क्षेत्र एवं आरक्षण==: लोकसभा के लिए देश को ==543 निर्वाचन क्षेत्रों== (सांसद/MP) और बिहार विधानसभा को ==243 क्षेत्रों== (विधायक/MLA) में बाँटा गया है; पंचायत/नगरपालिका को ==वार्ड== (वार्ड पार्षद) में। कमजोर वर्गों हेतु लोकसभा में 79 SC व 41 ST तथा बिहार विधानसभा में 37 SC सीटें आरक्षित हैं। बिहार पंचायतों व नगर निकायों में महिलाओं को 50% आरक्षण देने वाला भारत का पहला राज्य है।",
+            "en": "==Constituencies & Reservation==: India has ==543 Lok Sabha== constituencies (MP) and Bihar has ==243 Vidhan Sabha== constituencies (MLA); local bodies have ==Wards== (Ward Councillors). Lok Sabha reserves 79 SC & 41 ST seats (textbook) and Bihar Assembly reserves 37 SC seats. Bihar is India's first state with 50% reservation for women in Panchayats & urban local bodies."
+          },
+          {
+            "hi": "==मतदाता सूची (Voters' List)==: ==18 वर्ष== व अधिक के सभी नागरिक (अपराधी व दिमागी असंतुलन अपवाद) मतदाता हैं। हर 5 वर्ष पर पुनरीक्षण होता है। ==फोटो पहचान पत्र (EPIC)== लागू किया गया है; इसके अलावा ==14 अन्य पहचान पत्र== (राशन कार्ड, बिजली बिल, ड्राइविंग लाइसेंस आदि) भी वैध हैं।",
+            "en": "==Voters' List (Electoral Roll)==: Citizens aged ==18+== (except proven criminals/unsound mind) are enrolled; revised every 5 years. ==Photo ID (EPIC)== is used alongside ==14 other valid ID proofs== (ration card, electricity bill, driving licence, etc.)."
+          },
+          {
+            "hi": "==उम्मीदवारों का नामांकन==: न्यूनतम आयु ==25 वर्ष==। राजनीतिक दल के मनोनयन को '==टिकट==' कहते हैं। नामांकन पत्र व जमानत राशि के साथ ==सर्वोच्च न्यायालय== के निर्देशानुसार तीन ब्यौरे अनिवार्य हैं—(1) गंभीर आपराधिक मामले, (2) परिवार की संपत्ति व देनदारियाँ, (3) शैक्षिक योग्यता।",
+            "en": "==Nomination of Candidates==: Minimum age ==25 years==. Party nomination is called a =='Ticket'==. Along with nomination form and security deposit, candidates must declare (per ==Supreme Court==): (1) serious pending criminal cases, (2) family assets & liabilities, (3) educational qualification."
+          },
+          {
+            "hi": "==चुनाव अभियान व आदर्श आचार संहिता==: अंतिम सूची से मतदान तक प्रायः ==2 सप्ताह== प्रचार चलता है। कानूनन घूस/धमकी, सरकारी संसाधन का दुरुपयोग और सीमा (==₹25 लाख लोकसभा, ₹10 लाख विधानसभा==) से अधिक खर्च वर्जित है। ==आदर्श आचार संहिता== के तहत धर्म/धर्मस्थल, सरकारी वाहन-विमान-कर्मियों का उपयोग तथा अधिसूचना के बाद शिलान्यास व लोकलुभावन घोषणाएँ प्रतिबंधित हैं।",
+            "en": "==Campaign & Model Code of Conduct==: Campaigning lasts about ==2 weeks==. Election law bans bribery/threats, misuse of govt resources, and spending beyond ==₹25 lakh (Lok Sabha) / ₹10 lakh (Assembly)==. Under ==Model Code of Conduct==, using religion/worship places, govt vehicles/staff, or announcing big schemes after notification is forbidden."
+          },
+          {
+            "hi": "==मतदान एवं मतगणना==: ==पीठासीन पदाधिकारी== मतदान केंद्र संचालित करते हैं; मतदाता की उंगली पर ==अमिट स्याही== लगती है; ==ईवीएम (EVM)== से वोट पड़ता है; निर्धारित तिथि पर एजेंटों की मौजूदगी में मतगणना होकर सर्वाधिक मत पाने वाला विजयी घोषित होता है।",
+            "en": "==Polling & Counting==: Conducted by ==Presiding Officer==; ==indelible ink== is marked on finger; votes cast via ==EVM==; counted on a fixed date before candidate agents, and the highest vote-getter wins."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. भारत के चुनाव लोकतांत्रिक क्यों हैं? — निर्वाचन आयोग व चुनौतियाँ",
+          "en": "3. What Makes Indian Elections Democratic? — EC & Challenges"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==स्वतंत्र भारत निर्वाचन आयोग==: मुख्य चुनाव आयुक्त की नियुक्ति ==राष्ट्रपति== करते हैं, पर नियुक्ति के बाद वे सरकार या राष्ट्रपति के प्रति जवाबदेह नहीं होते। अधिसूचना से परिणाम तक हर निर्णय अंतिम है; आचार संहिता लागू करना, अधिकारियों का तबादला करना और गड़बड़ी पर ==री-पोलिंग (पुनर्मतदान)== कराना इसके अधिकार हैं (2005 बिहार चुनाव में सक्रिय भूमिका)।",
+            "en": "==Independent Election Commission==: Chief Election Commissioner is appointed by the ==President==, yet is not answerable to govt/President afterward. Its decisions from notification to results are final; it enforces the Code of Conduct, transfers officials, and orders ==Re-polling== (very active in 2005 Bihar elections)."
+          },
+          {
+            "hi": "==लोगों की भागीदारी व नतीजों की स्वीकार्यता==: पिछले 50 वर्षों में यूरोप-अमेरिका में मतदान गिरा, पर भारत में स्थिर रहा या बढ़ा। भारत में ==गरीब, निरक्षर व कमजोर वर्ग== अमीरों से ज्यादा मतदान करते हैं (अमेरिका के विपरीत)। ==राष्ट्रीय चुनाव अध्ययन 2004== में लोगों ने अपने वोट को प्रभावशाली माना। भारत में सत्ताधारी दल अक्सर हारते हैं और नतीजे स्वीकार करना संवैधानिक बाध्यता है।",
+            "en": "==Popular Participation & Acceptance==: Over 50 years turnout fell in Europe/North America but stayed stable or rose in India. In India, ==poor, illiterate & underprivileged== vote more than the rich (unlike USA). ==National Election Study 2004== confirmed voters' faith. Ruling parties routinely lose and accepting outcomes is a constitutional obligation."
+          },
+          {
+            "hi": "==स्वतंत्र-निष्पक्ष चुनाव की चुनौतियाँ==: धनबल, ==आपराधिक पृष्ठभूमि== वाले उम्मीदवारों को टिकट, दलों में ==परिवारवाद==, स्वस्थ विकल्प की कमी, तथा छोटे दलों व निर्दलीयों को होने वाली कठिनाइयाँ।",
+            "en": "==Challenges to Free & Fair Elections==: Money power, tickets to ==criminal-background== candidates, ==dynastic politics (familyism)==, lack of healthy choice, and hurdles for small parties & independent candidates."
+          }
+        ]
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र ==मतदाता की आयु (18 वर्ष)== और ==उम्मीदवार की आयु (25 वर्ष)== को आपस में मिला देते हैं। साथ ही ==उपचुनाव== (केवल 1 खाली सीट) और ==मध्यावधि चुनाव== (पूरा सदन 5 वर्ष से पहले भंग) का अंतर स्पष्ट याद रखें।",
+          "en": "Common Mistake: Students often mix up ==voter age (18 yrs)== and ==candidate age (25 yrs)==. Also distinguish ==By-election== (1 vacant seat) from ==Mid-term election== (entire house dissolved before 5 years)."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली (Key Terms)",
+          "en": "Key Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==निर्वाचन क्षेत्र (Constituency)==: चुनाव के उद्देश्य से जनसंख्या के आधार पर बाँटा गया भौगोलिक क्षेत्र, जहाँ के मतदाता एक प्रतिनिधि चुनते हैं।",
+            "en": "==Constituency==: A geographical area based on population whose voters elect one representative."
+          },
+          {
+            "hi": "==आम चुनाव (General Election)==: प्रत्येक 5 वर्ष बाद सभी निर्वाचन क्षेत्रों में एक साथ होने वाला चुनाव।",
+            "en": "==General Election==: Election held simultaneously in all constituencies every 5 years."
+          },
+          {
+            "hi": "==उपचुनाव (By-election)==: किसी सदस्य की मृत्यु या इस्तीफे से खाली हुई एक सीट को भरने हेतु चुनाव।",
+            "en": "==By-election==: Election held for one constituency vacated by death or resignation of a member."
+          },
+          {
+            "hi": "==मध्यावधि चुनाव (Mid-term Election)==: कार्यकाल पूरा होने से पहले लोकसभा या विधानसभा भंग होने पर होने वाला चुनाव।",
+            "en": "==Mid-term Election==: Election held if Lok Sabha or Assembly is dissolved before completing 5 years."
+          },
+          {
+            "hi": "==मतदाता सूची (Voters' List / Electoral Roll)==: चुनाव में मतदान की योग्यता रखने वाले 18+ नागरिकों की आधिकारिक सूची।",
+            "en": "==Voters' List / Electoral Roll==: Official list of eligible 18+ citizens entitled to vote."
+          },
+          {
+            "hi": "==टिकट (Ticket)==: किसी राजनीतिक दल द्वारा अपने उम्मीदवार का आधिकारिक मनोनयन एवं चुनाव चिह्न प्रदान करना।",
+            "en": "==Ticket==: Official nomination and party symbol granted by a political party to its candidate."
+          },
+          {
+            "hi": "==आदर्श आचार संहिता (Model Code of Conduct)==: चुनाव के दौरान दलों और उम्मीदवारों के लिए निर्वाचन आयोग द्वारा लागू मार्गदर्शक नियम।",
+            "en": "==Model Code of Conduct==: Set of norms enforced by the Election Commission for parties and candidates during elections."
+          },
+          {
+            "hi": "==ईवीएम (EVM)==: इलेक्ट्रॉनिक वोटिंग मशीन, जिससे बटन दबाकर मतदान किया जाता है।",
+            "en": "==EVM==: Electronic Voting Machine used to record votes electronically."
+          },
+          {
+            "hi": "==री-पोलिंग (Re-polling)==: किसी बूथ या क्षेत्र में गड़बड़ी प्रमाणित होने पर निर्वाचन आयोग द्वारा कराया जाने वाला पुनर्मतदान।",
+            "en": "==Re-polling==: Fresh polling ordered by the Election Commission when malpractice is proven at a booth or constituency."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-25-FC-001",
+      "f": {
+        "hi": "दुनिया के लगभग कितने देशों में जनप्रतिनिधि चुनने के लिए चुनाव होते हैं?",
+        "en": "Approximately how many countries hold elections to choose representatives?"
+      },
+      "b": {
+        "hi": "100 से अधिक देशों में।",
+        "en": "Over 100 countries."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-002",
+      "f": {
+        "hi": "आम चुनाव, उपचुनाव और मध्यावधि चुनाव में क्या अंतर है?",
+        "en": "What is the difference between General, By-election, and Mid-term election?"
+      },
+      "b": {
+        "hi": "आम चुनाव: हर 5 वर्ष सभी सीटों पर; उपचुनाव: मृत्यु/इस्तीफे से खाली 1 सीट पर; मध्यावधि: 5 वर्ष से पहले सदन भंग होने पर।",
+        "en": "General: all seats every 5 yrs; By-election: 1 vacant seat; Mid-term: house dissolved before 5 yrs."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-003",
+      "f": {
+        "hi": "भारत में लोकसभा के कुल कितने निर्वाचन क्षेत्र हैं?",
+        "en": "How many Lok Sabha constituencies are there in India?"
+      },
+      "b": {
+        "hi": "543 निर्वाचन क्षेत्र (चुने हुए प्रतिनिधि को सांसद/MP कहते हैं)।",
+        "en": "543 constituencies (elected representative is called MP)."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-004",
+      "f": {
+        "hi": "बिहार विधानसभा में कुल कितने निर्वाचन क्षेत्र हैं?",
+        "en": "How many Vidhan Sabha constituencies are there in Bihar?"
+      },
+      "b": {
+        "hi": "243 निर्वाचन क्षेत्र (चुने हुए प्रतिनिधि को विधायक/MLA कहते हैं)।",
+        "en": "243 constituencies (elected representative is called MLA)."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-005",
+      "f": {
+        "hi": "पंचायत और नगरपालिका के छोटे निर्वाचन क्षेत्रों को क्या कहते हैं?",
+        "en": "What are the smaller constituencies of Panchayats and Municipalities called?"
+      },
+      "b": {
+        "hi": "वार्ड (प्रतिनिधि को वार्ड पार्षद कहते हैं)।",
+        "en": "Wards (representative is called Ward Councillor)."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-006",
+      "f": {
+        "hi": "पाठ्यपुस्तक के अनुसार लोकसभा में SC और ST के लिए कितनी सीटें आरक्षित हैं?",
+        "en": "Per the textbook, how many Lok Sabha seats are reserved for SC and ST?"
+      },
+      "b": {
+        "hi": "79 सीटें अनुसूचित जाति (SC) और 41 सीटें अनुसूचित जनजाति (ST) के लिए।",
+        "en": "79 seats for Scheduled Castes (SC) and 41 seats for Scheduled Tribes (ST)."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-007",
+      "f": {
+        "hi": "बिहार विधानसभा में अनुसूचित जातियों (SC) के लिए कितनी सीटें आरक्षित हैं?",
+        "en": "How many seats are reserved for Scheduled Castes in Bihar Vidhan Sabha?"
+      },
+      "b": {
+        "hi": "37 सीटें (झारखंड अलग होने के बाद पाठ्यपुस्तक अनुसार ST सीट नहीं)।",
+        "en": "37 seats (per textbook, after Jharkhand's separation no ST seat)."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-008",
+      "f": {
+        "hi": "पंचायतों एवं नगर निकायों में महिलाओं को 50% आरक्षण देने वाला भारत का पहला राज्य कौन है?",
+        "en": "Which is the first state in India to reserve 50% seats for women in Panchayats and urban bodies?"
+      },
+      "b": {
+        "hi": "बिहार।",
+        "en": "Bihar."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-009",
+      "f": {
+        "hi": "भारत में मतदाता बनने और चुनाव में उम्मीदवार बनने की न्यूनतम आयु क्या है?",
+        "en": "What is the minimum age to be a voter and a candidate in India?"
+      },
+      "b": {
+        "hi": "मतदाता: 18 वर्ष; उम्मीदवार: 25 वर्ष।",
+        "en": "Voter: 18 years; Candidate: 25 years."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-010",
+      "f": {
+        "hi": "मतदाता सूची का पुनरीक्षण कितने वर्षों पर होता है?",
+        "en": "After how many years is the voters' list revised?"
+      },
+      "b": {
+        "hi": "हर पाँच वर्ष में (प्रत्येक चुनाव के पूर्व)।",
+        "en": "Every five years (before each election)."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-011",
+      "f": {
+        "hi": "मतदान के लिए फोटो पहचान पत्र के अलावा कितने अन्य प्रमाण वैध माने गए हैं?",
+        "en": "Besides EPIC, how many other ID proofs are accepted for voting (per textbook)?"
+      },
+      "b": {
+        "hi": "14 अन्य प्रमाण (जैसे राशन कार्ड, बिजली बिल, ड्राइविंग लाइसेंस)।",
+        "en": "14 other proofs (such as ration card, electricity bill, driving licence)."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-012",
+      "f": {
+        "hi": "राजनीतिक दल द्वारा उम्मीदवार के मनोनयन को बोलचाल में क्या कहते हैं?",
+        "en": "What is a political party's nomination of a candidate popularly called?"
+      },
+      "b": {
+        "hi": "टिकट (Ticket)।",
+        "en": "Ticket."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-013",
+      "f": {
+        "hi": "सर्वोच्च न्यायालय के निर्देश पर प्रत्येक उम्मीदवार को नामांकन में कौन-से 3 ब्यौरे देने होते हैं?",
+        "en": "Which 3 details must every candidate declare during nomination per Supreme Court?"
+      },
+      "b": {
+        "hi": "1. गंभीर आपराधिक मामले, 2. परिवार की संपत्ति व देनदारियाँ, 3. शैक्षिक योग्यता।",
+        "en": "1. Serious criminal cases, 2. Family assets & liabilities, 3. Educational qualification."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-014",
+      "f": {
+        "hi": "भारत में चुनाव प्रचार के लिए आमतौर पर कितना समय दिया जाता है?",
+        "en": "How much time is usually given for election campaigning in India?"
+      },
+      "b": {
+        "hi": "दो सप्ताह (उम्मीदवारों की अंतिम सूची से मतदान तिथि के बीच)।",
+        "en": "Two weeks (between final candidate list and polling date)."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-015",
+      "f": {
+        "hi": "1971 में कांग्रेस पार्टी और 1977 में जनता पार्टी ने कौन-से प्रसिद्ध नारे दिए?",
+        "en": "Which famous slogans were given by Congress (1971) and Janata Party (1977)?"
+      },
+      "b": {
+        "hi": "1971 कांग्रेस: 'गरीबी हटाओ'; 1977 जनता पार्टी: 'लोकतंत्र बचाओ'।",
+        "en": "1971 Congress: 'Garibi Hatao'; 1977 Janata Party: 'Save Democracy'."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-016",
+      "f": {
+        "hi": "'जमीन जोतने वाले के हक का' और 'तेलगू स्वाभिमान' नारे किन राज्यों से जुड़े हैं?",
+        "en": "Which states are linked to 'Land to the Tiller' and 'Telugu Self-Respect' slogans?"
+      },
+      "b": {
+        "hi": "पश्चिम बंगाल ('जमीन जोतने वाले के हक का') और आंध्र प्रदेश ('तेलगू स्वाभिमान')।",
+        "en": "West Bengal ('Land to the Tiller') and Andhra Pradesh ('Telugu Self-Respect')."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-017",
+      "f": {
+        "hi": "पाठ्यपुस्तक के अनुसार लोकसभा व विधानसभा चुनाव में खर्च की अधिकतम सीमा क्या है?",
+        "en": "Per the textbook, what are the campaign spending limits for Lok Sabha and Vidhan Sabha?"
+      },
+      "b": {
+        "hi": "लोकसभा: ₹25 लाख; विधानसभा: ₹10 लाख।",
+        "en": "Lok Sabha: ₹25 lakh; Vidhan Sabha: ₹10 lakh."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-018",
+      "f": {
+        "hi": "आदर्श आचार संहिता (Model Code of Conduct) की कोई दो बातें बताइए।",
+        "en": "State any two rules of the Model Code of Conduct."
+      },
+      "b": {
+        "hi": "1. प्रचार में धर्म/धर्मस्थल का उपयोग वर्जित; 2. सरकारी वाहन/कर्मियों का उपयोग व अधिसूचना बाद शिलान्यास वर्जित।",
+        "en": "1. No use of religion/places of worship; 2. No use of govt vehicles/staff or new scheme announcements after notification."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-019",
+      "f": {
+        "hi": "मतदान केंद्र पर चुनाव संपन्न कराने वाले प्रमुख अधिकारी को क्या कहते हैं?",
+        "en": "What is the head official conducting polling at a polling booth called?"
+      },
+      "b": {
+        "hi": "पीठासीन पदाधिकारी (Presiding Officer)।",
+        "en": "Presiding Officer."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-020",
+      "f": {
+        "hi": "मतदाता की उंगली पर अमिट स्याही क्यों लगाई जाती है?",
+        "en": "Why is indelible ink applied to a voter's finger?"
+      },
+      "b": {
+        "hi": "ताकि वह व्यक्ति दोबारा वोट न डाल सके और फर्जी मतदान रुके।",
+        "en": "So the person cannot vote twice and bogus voting is prevented."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-021",
+      "f": {
+        "hi": "ईवीएम (EVM) का पूरा नाम क्या है?",
+        "en": "What is the full form of EVM?"
+      },
+      "b": {
+        "hi": "इलेक्ट्रॉनिक वोटिंग मशीन (Electronic Voting Machine)।",
+        "en": "Electronic Voting Machine."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-022",
+      "f": {
+        "hi": "भारत के मुख्य चुनाव आयुक्त की नियुक्ति कौन करता है?",
+        "en": "Who appoints the Chief Election Commissioner of India?"
+      },
+      "b": {
+        "hi": "भारत के राष्ट्रपति (नियुक्ति के बाद वे सरकार या राष्ट्रपति के प्रति जवाबदेह नहीं होते)।",
+        "en": "The President of India (not answerable to government or President afterward)."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-023",
+      "f": {
+        "hi": "री-पोलिंग (पुनर्मतदान) किसे कहते हैं?",
+        "en": "What is Re-polling?"
+      },
+      "b": {
+        "hi": "किसी मतदान केंद्र या क्षेत्र में गड़बड़ी प्रमाणित होने पर निर्वाचन आयोग द्वारा दोबारा मतदान कराना।",
+        "en": "Fresh polling ordered by the Election Commission upon proof of malpractice at a booth/constituency."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-024",
+      "f": {
+        "hi": "भारत और अमेरिका में मतदान भागीदारी में क्या मुख्य अंतर है?",
+        "en": "What is the key difference in voter turnout patterns between India and the USA?"
+      },
+      "b": {
+        "hi": "भारत में गरीब व कमजोर वर्ग अमीरों से ज्यादा मतदान करते हैं, जबकि अमेरिका में गरीब व अफ्रीकी मूल के लोग कम मतदान करते हैं।",
+        "en": "In India, poor and underprivileged vote more than the rich, whereas in the USA poor and African-Americans vote less."
+      }
+    },
+    {
+      "id": "B9-SST-25-FC-025",
+      "f": {
+        "hi": "भारत में स्वतंत्र एवं निष्पक्ष चुनाव की कोई दो प्रमुख चुनौतियाँ बताइए।",
+        "en": "Name any two major challenges to free and fair elections in India."
+      },
+      "b": {
+        "hi": "1. आपराधिक पृष्ठभूमि के उम्मीदवारों को टिकट व धनबल; 2. पार्टियों में परिवारवाद व छोटे दलों की कठिनाइयाँ।",
+        "en": "1. Criminal-background candidates & money power; 2. Dynastic politics (familyism) & hurdles for small parties."
+      }
+    }
+  ]
+}

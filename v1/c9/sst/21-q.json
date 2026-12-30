@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-21",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "21",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-21-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आपदा प्रबंधन के तीन प्रमुख अंगों में कौन एक निम्नलिखित में शामिल नहीं है?",
+        "en": "Which of the following is NOT included among the three main components of disaster management?"
+      },
+      "o": [
+        {
+          "hi": "पूर्वानुमान, चेतावनी एवं प्रशिक्षण",
+          "en": "Forecast, warning and training"
+        },
+        {
+          "hi": "आपदा के समय प्रबंधन गतिविधियाँ",
+          "en": "Management activities during disaster"
+        },
+        {
+          "hi": "आपदा के बाद निश्चिंत रहना",
+          "en": "Remaining carefree after disaster"
+        },
+        {
+          "hi": "आपदा के बाद प्रबंधन कार्य करना",
+          "en": "Post-disaster management work"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "आपदा के बाद निश्चिंत रहना आपदा प्रबंधन का अंग नहीं है; बल्कि आपदा के बाद पुनर्वास व प्रबंधन कार्य करना आवश्यक है।",
+        "en": "Remaining carefree after a disaster is NOT a component; post-disaster recovery is essential."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्रत्येक ग्रीष्म ऋतु में कौन-सी आपदा लगभग निश्चित है?",
+        "en": "Which disaster is almost certain during every summer season?"
+      },
+      "o": [
+        {
+          "hi": "आगजनी",
+          "en": "Fire"
+        },
+        {
+          "hi": "वायु दुर्घटना",
+          "en": "Air accident"
+        },
+        {
+          "hi": "रेल दुर्घटना",
+          "en": "Rail accident"
+        },
+        {
+          "hi": "सड़क दुर्घटना",
+          "en": "Road accident"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्रत्येक गर्मी की ऋतु में आगजनी लगभग निश्चित होती है।",
+        "en": "Fires are almost certain every summer season."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सामुदायिक प्रबंधन के अंतर्गत निम्नलिखित में से कौन एक प्राथमिक क्रियाकलाप में शामिल नहीं है?",
+        "en": "Which of the following is NOT a primary activity of community management?"
+      },
+      "o": [
+        {
+          "hi": "निकटतम प्राथमिक चिकित्सा केंद्र को सूचित करना",
+          "en": "Informing the nearest Primary Health Centre"
+        },
+        {
+          "hi": "प्रभावित लोगों को स्वच्छ जल और भोजन की उपलब्धता की गारंटी करना",
+          "en": "Guaranteeing clean water and food to victims"
+        },
+        {
+          "hi": "आपदा की जानकारी प्रशासन तंत्र को नहीं देना",
+          "en": "Not informing the administration about the disaster"
+        },
+        {
+          "hi": "आपातकालीन राहत शिविर की व्यवस्था करना",
+          "en": "Arranging emergency relief camps"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "आपदा की जानकारी प्रशासन तंत्र को देना प्राथमिक क्रियाकलाप है; नहीं देना गलत है।",
+        "en": "Informing the administration is mandatory; NOT informing them is wrong."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ग्रामीण आपदा प्रबंधन समिति के प्रमुख कार्यों में निम्नलिखित में से कौन शामिल नहीं है?",
+        "en": "Which of the following is NOT a function of the Village Disaster Management Committee?"
+      },
+      "o": [
+        {
+          "hi": "प्राथमिक उपचार की व्यवस्था नहीं करना",
+          "en": "Not arranging first aid"
+        },
+        {
+          "hi": "सभी को सुरक्षा देना (महिला-बच्चों पर विशेष ध्यान)",
+          "en": "Ensuring safety for all (special care for women & children)"
+        },
+        {
+          "hi": "राहत शिविर का चयन एवं राहत पहुँचाने का कार्य करना",
+          "en": "Selecting relief camps and delivering relief"
+        },
+        {
+          "hi": "स्वच्छता का ख्याल रखना",
+          "en": "Maintaining cleanliness"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "ग्रामीण आपदा प्रबंधन समिति प्राथमिक उपचार, सुरक्षा, राहत शिविर व स्वच्छता सभी की व्यवस्था करती है; 'प्राथमिक उपचार की व्यवस्था नहीं करना' गलत है।",
+        "en": "The committee arranges first aid, safety, relief camps, and hygiene; NOT arranging first aid is wrong."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ग्रामीण स्तर पर गठित आपदा प्रबंधन समिति में कुल कितने सदस्य होते हैं?",
+        "en": "How many total members are in the Village Disaster Management Committee?"
+      },
+      "o": [
+        {
+          "hi": "5",
+          "en": "5"
+        },
+        {
+          "hi": "7",
+          "en": "7"
+        },
+        {
+          "hi": "9",
+          "en": "9"
+        },
+        {
+          "hi": "12",
+          "en": "12"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "राष्ट्रीय स्तर के निर्णय के अनुसार ग्रामीण आपदा प्रबंधन समिति में 9 सदस्य होते हैं।",
+        "en": "The Village Disaster Management Committee has 9 members."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ग्रामीण आपदा प्रबंधन समिति में स्वयं सहायता समूह (SHG) की कितनी महिलाएँ शामिल होती हैं?",
+        "en": "How many women from Self-Help Groups (SHGs) are members of the Village Disaster Management Committee?"
+      },
+      "o": [
+        {
+          "hi": "एक",
+          "en": "One"
+        },
+        {
+          "hi": "दो",
+          "en": "Two"
+        },
+        {
+          "hi": "चार",
+          "en": "Four"
+        },
+        {
+          "hi": "पाँच",
+          "en": "Five"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इस समिति में स्वयं सहायता समूह की दो महिलाएँ शामिल होती हैं।",
+        "en": "Two women from Self-Help Groups are included in the committee."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत की संस्कृति का सबसे बड़ा आधार क्या है?",
+        "en": "What is the greatest foundation of Indian culture?"
+      },
+      "o": [
+        {
+          "hi": "सामुदायिकता",
+          "en": "Community spirit"
+        },
+        {
+          "hi": "एकाकीपन",
+          "en": "Isolation"
+        },
+        {
+          "hi": "स्वार्थ",
+          "en": "Selfishness"
+        },
+        {
+          "hi": "प्रतिस्पर्धा",
+          "en": "Rivalry"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भारत की संस्कृति का सबसे बड़ा आधार सामुदायिकता (मिलजुलकर रहना) है।",
+        "en": "Community spirit is the greatest foundation of Indian culture."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्रत्येक वर्षा ऋतु में किस आपदा से मरने वालों की संख्या अधिक होती है?",
+        "en": "Deaths from which hazard increase every rainy season per the textbook?"
+      },
+      "o": [
+        {
+          "hi": "साँप के डँसने (सर्पदंश) से",
+          "en": "Snakebites"
+        },
+        {
+          "hi": "बर्फबारी से",
+          "en": "Snowfall"
+        },
+        {
+          "hi": "लू लगने से",
+          "en": "Heatwave"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "वर्षा ऋतु में साँप के डँसने से मरने वालों की संख्या अधिक होती है।",
+        "en": "Snakebite fatalities rise significantly during the rainy season."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आग से जलने पर प्राथमिक उपचार के लिए ठंडे पानी के अलावा क्या लगाना लाभदायक है?",
+        "en": "Besides cold water, what helps relieve burns during first aid?"
+      },
+      "o": [
+        {
+          "hi": "बर्फ, चंदन का लेप या बरनॉल",
+          "en": "Ice, sandalwood paste, or Burnol"
+        },
+        {
+          "hi": "नमक",
+          "en": "Salt"
+        },
+        {
+          "hi": "गरम तेल",
+          "en": "Hot oil"
+        },
+        {
+          "hi": "मिट्टी",
+          "en": "Mud"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "ठंडा पानी, बर्फ, चंदन का लेप या बरनॉल लगाने से जले भाग में राहत मिलती है।",
+        "en": "Ice, sandalwood paste, or Burnol soothes burnt skin."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-010",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अग्निशमन दस्ता आने से पहले समुदाय को कितने भागों में बंटकर कार्य करना चाहिए?",
+        "en": "Into how many groups should the community divide before the fire brigade arrives?"
+      },
+      "o": [
+        {
+          "hi": "एक",
+          "en": "One"
+        },
+        {
+          "hi": "दो",
+          "en": "Two"
+        },
+        {
+          "hi": "पाँच",
+          "en": "Five"
+        },
+        {
+          "hi": "दस",
+          "en": "Ten"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दो भागों में: पहला झुलसे लोगों के उपचार/एम्बुलेंस हेतु और दूसरा आग बुझाने व फसल हटाने हेतु।",
+        "en": "Two groups: one for victim first aid/ambulance, and one for dousing fire and saving crops."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "महात्मा गांधी ने भारत की स्वतंत्रता के समय कहाँ की सांप्रदायिक हिंसा को सामुदायिक संदेश से रोका था?",
+        "en": "Where did Mahatma Gandhi stop communal violence during independence through community appeal?"
+      },
+      "o": [
+        {
+          "hi": "नोआखाली",
+          "en": "Noakhali"
+        },
+        {
+          "hi": "शिमला",
+          "en": "Shimla"
+        },
+        {
+          "hi": "जयपुर",
+          "en": "Jaipur"
+        },
+        {
+          "hi": "कन्याकुमारी",
+          "en": "Kanyakumari"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "महात्मा गांधी ने नोआखाली की हिंसा को भाईचारे के सामुदायिक संदेश से रोका था।",
+        "en": "Mahatma Gandhi halted communal violence in Noakhali with his brotherhood message."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'आपदा में मकान जल सकते हैं, घर गिर सकते हैं, किंतु क्या नहीं टूटता?'",
+        "en": "'Houses may burn or collapse in a disaster, but what never breaks?'"
+      },
+      "o": [
+        {
+          "hi": "समुदाय",
+          "en": "The community"
+        },
+        {
+          "hi": "केवल दीवार",
+          "en": "Only walls"
+        },
+        {
+          "hi": "केवल खिड़की",
+          "en": "Only windows"
+        },
+        {
+          "hi": "कुछ नहीं",
+          "en": "Nothing"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "समुदाय सुख-दुःख का साथी है और आपदा में भी कभी नहीं टूटता।",
+        "en": "The community stands together through joy and sorrow and never breaks."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-013",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन ग्रामीण आपदा प्रबंधन समिति का सदस्य होता है?",
+        "en": "Who among the following is a member of the Village Disaster Management Committee?"
+      },
+      "o": [
+        {
+          "hi": "विद्यालय के प्रधानाचार्य, मुखिया, सरपंच व PHC डॉक्टर",
+          "en": "School Principal, Mukhiya, Sarpanch & PHC Doctor"
+        },
+        {
+          "hi": "केवल विदेशी पर्यटक",
+          "en": "Only foreign tourists"
+        },
+        {
+          "hi": "केवल दुकानदार",
+          "en": "Only shopkeepers"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्रधानाचार्य, मुखिया, सरपंच, सम्मानित लोग, PHC डॉक्टर, NSS सदस्य, ग्राम सेवक व SHG की दो महिलाएँ इसके सदस्य हैं।",
+        "en": "Principal, Mukhiya, Sarpanch, villagers, PHC Doctor, NSS, Gram Sevak & SHG women are members."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-014",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "NSS का पूरा नाम (पाठ्यपुस्तक के संदर्भ में) क्या है?",
+        "en": "In the textbook's Village Committee list, which youth service member is included?"
+      },
+      "o": [
+        {
+          "hi": "राष्ट्रीय सुरक्षा/सेवा योजना (NSS) के सदस्य",
+          "en": "NSS member"
+        },
+        {
+          "hi": "केवल खेल क्लब",
+          "en": "Only sports club"
+        },
+        {
+          "hi": "केवल व्यापार संघ",
+          "en": "Only trade union"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "समिति के सदस्यों में NSS (राष्ट्रीय सेवा/सुरक्षा सेवा) के सदस्य शामिल होते हैं।",
+        "en": "An NSS member is included in the 9-member Village Disaster Management Committee."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-015",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "राहत कार्य में गड़बड़ी न हो, इसके लिए किसका गठन आवश्यक है?",
+        "en": "What must be formed to prevent mismanagement in relief distribution?"
+      },
+      "o": [
+        {
+          "hi": "समन्वय टीम (Coordination Team)",
+          "en": "Coordination Team"
+        },
+        {
+          "hi": "विरोध टीम",
+          "en": "Protest team"
+        },
+        {
+          "hi": "केवल एक व्यक्ति",
+          "en": "Only one person"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "समन्वय टीम के गठन से राहत सामग्री का पारदर्शी व समान वितरण होता है।",
+        "en": "A Coordination Team ensures fair, transparent distribution of relief."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-016",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा के समय किन लोगों के विस्थापन (सुरक्षित निकासी) हेतु विशेष दल बनाना चाहिए?",
+        "en": "A special evacuation team should be formed for which vulnerable people?"
+      },
+      "o": [
+        {
+          "hi": "अत्यधिक वृद्ध, गर्भवती महिलाएँ, बीमार व विकलांग लोग",
+          "en": "Very elderly, pregnant women, sick & disabled persons"
+        },
+        {
+          "hi": "केवल खिलाड़ी",
+          "en": "Only athletes"
+        },
+        {
+          "hi": "केवल व्यापारी",
+          "en": "Only traders"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "वृद्ध, गर्भवती महिलाएँ, बीमार और विकलांग लोगों की सूची बनाकर विशेष दल गठित करना चाहिए।",
+        "en": "Listing elderly, pregnant women, sick, and disabled people ensures priority evacuation."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-017",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आगजनी की स्थिति में झुलसे लोगों को किस सुरक्षित स्थान पर ले जाना महत्वपूर्ण है?",
+        "en": "Where is it important to move burnt victims during a village fire?"
+      },
+      "o": [
+        {
+          "hi": "पंचायत भवन या विद्यालय भवन",
+          "en": "Panchayat bhawan or school building"
+        },
+        {
+          "hi": "खलिहान के बीच",
+          "en": "Middle of threshing floor"
+        },
+        {
+          "hi": "जंगल में",
+          "en": "Inside forest"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पंचायत भवन या विद्यालय भवन में ले जाकर तुरंत प्राथमिक उपचार देना महत्वपूर्ण है।",
+        "en": "Moving victims to Panchayat bhawan or school enables safe first aid."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "खलिहान की फसल को आग से बचाने के लिए समुदाय के दूसरे समूह को क्या करना चाहिए?",
+        "en": "What should the second community team do to stop fire spreading in a threshing floor?"
+      },
+      "o": [
+        {
+          "hi": "आग पर जल व मिट्टी डालना तथा खलिहान की फसल हटाना",
+          "en": "Pour water & soil on fire and clear away crops"
+        },
+        {
+          "hi": "फसल पर तेल डालना",
+          "en": "Pour oil"
+        },
+        {
+          "hi": "खड़े होकर देखना",
+          "en": "Just watch"
+        },
+        {
+          "hi": "भाग जाना",
+          "en": "Run away"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "फसल हटाने और जल-मिट्टी डालने से आग का फैलाव कम हो जाता है।",
+        "en": "Clearing crops and throwing water/soil restricts fire spread."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कौन-सी कहावत बताती है कि अकेला व्यक्ति आपदा का सामना नहीं कर सकता?",
+        "en": "Which proverb shows that a single person alone cannot face a disaster?"
+      },
+      "o": [
+        {
+          "hi": "अकेला चना भाड़ नहीं फोड़ता",
+          "en": "Akela chana bhaad nahi phodta"
+        },
+        {
+          "hi": "जैसी करनी वैसी भरनी",
+          "en": "As you sow so shall you reap"
+        },
+        {
+          "hi": "नाच न जाने आँगन टेढ़ा",
+          "en": "Bad workman blames tools"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "एक व्यक्ति अकेले सफल नहीं हो सकता, पर समुदाय के एकजुट होने से आपदा का सफल सामना होता है।",
+        "en": "One person alone fails, but a united community overcomes disasters."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "समुदाय द्वारा सामूहिक टीम गठित करते समय कैसे लोगों से बचना चाहिए?",
+        "en": "Whom should be avoided when forming a community disaster team?"
+      },
+      "o": [
+        {
+          "hi": "कामचोर लोगों से",
+          "en": "Shirkers / lazy people"
+        },
+        {
+          "hi": "परिश्रमी लोगों से",
+          "en": "Hardworking people"
+        },
+        {
+          "hi": "साहसी लोगों से",
+          "en": "Brave people"
+        },
+        {
+          "hi": "शिक्षकों से",
+          "en": "Teachers"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "टीम में कामचोर लोगों के बजाय परिश्रमी और साहसी लोगों को रखना चाहिए।",
+        "en": "Teams must avoid shirkers and include hardworking, courageous members."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "क्या आपदा सामाजिक या आर्थिक रूप से असमान परिवारों में कोई भेदभाव करती है?",
+        "en": "Does a disaster discriminate between rich and poor families?"
+      },
+      "o": [
+        {
+          "hi": "हाँ, केवल अमीरों पर आती है",
+          "en": "Yes, only hits the rich"
+        },
+        {
+          "hi": "नहीं, आपदा कोई भेदभाव नहीं करती",
+          "en": "No, disasters do not discriminate"
+        },
+        {
+          "hi": "केवल शहरों में आती है",
+          "en": "Only in cities"
+        },
+        {
+          "hi": "केवल गाँवों में",
+          "en": "Only in villages"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आपदा अमीर-गरीब, जाति या धर्म में कोई भेदभाव नहीं करती, अतः सबको एकजुट होकर लड़ना चाहिए।",
+        "en": "Disasters make no distinction of class, caste, or religion."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गाँव के अल्पसंख्यक धर्म और जाति के लोगों में आपदा के समय क्या बढ़ाना प्राथमिक कार्य है?",
+        "en": "What primary step should be taken for minority communities during a disaster?"
+      },
+      "o": [
+        {
+          "hi": "सद्भावना और आत्मविश्वास बढ़ाना",
+          "en": "Building goodwill and confidence"
+        },
+        {
+          "hi": "उनकी उपेक्षा करना",
+          "en": "Ignoring them"
+        },
+        {
+          "hi": "अफवाह फैलाना",
+          "en": "Spreading rumours"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अल्पसंख्यकों में सद्भावना और आत्मविश्वास बढ़ाना सामुदायिक प्रबंधन का प्राथमिक क्रियाकलाप है।",
+        "en": "Fostering goodwill and confidence among minorities is a core primary activity."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पंचायत भवन और विद्यालय के राहत शिविर में खान-पान के अतिरिक्त क्या रखना चाहिए?",
+        "en": "Besides food and water, what should be kept ready at village relief camps?"
+      },
+      "o": [
+        {
+          "hi": "नाव, तैरने वाले जैकेट, चिकित्सक और अग्निशामक",
+          "en": "Boats, life jackets, doctors, and fire extinguishers"
+        },
+        {
+          "hi": "केवल टेलीविजन",
+          "en": "Only television"
+        },
+        {
+          "hi": "केवल संगीत यंत्र",
+          "en": "Only musical instruments"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "नाव, लाइफ जैकेट, चिकित्सक और अग्निशामक की व्यवस्था बाढ़ व आगजनी में जान बचाती है।",
+        "en": "Boats, life jackets, doctors, and fire extinguishers save lives in floods and fires."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा में मोबाइल या फोन बंद हो जाने की स्थिति में प्रशासन तक सूचना कैसे पहुँचाएँ?",
+        "en": "How should alerts reach officials if mobile/phone networks fail?"
+      },
+      "o": [
+        {
+          "hi": "आपातकालीन परिवहन (वाहन) की पूर्व व्यवस्था रखकर",
+          "en": "By keeping emergency local transport ready"
+        },
+        {
+          "hi": "अगले सप्ताह प्रतीक्षा करके",
+          "en": "Waiting a week"
+        },
+        {
+          "hi": "कुछ न करके",
+          "en": "Doing nothing"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "परिवहन की व्यवस्था रखने से फोन खराब होने पर भी अधिकारी तक तुरंत सूचना पहुँच जाती है।",
+        "en": "Standby transport ensures messages reach officials even when phones fail."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गाँव में स्वच्छता का ख्याल रखने से आपदा के बाद क्या लाभ होता है?",
+        "en": "What is the main benefit of maintaining hygiene after a disaster?"
+      },
+      "o": [
+        {
+          "hi": "विभिन्न प्रकार की संक्रामक बीमारियाँ नहीं फैलतीं",
+          "en": "Various infectious diseases do not spread"
+        },
+        {
+          "hi": "केवल सुंदरता बढ़ती है",
+          "en": "Only beauty increases"
+        },
+        {
+          "hi": "खर्च बढ़ता है",
+          "en": "Costs rise"
+        },
+        {
+          "hi": "कोई लाभ नहीं",
+          "en": "No benefit"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "स्वच्छता बनाए रखने से हैजा, दस्त व अन्य महामारियाँ नहीं फैलतीं।",
+        "en": "Cleanliness prevents outbreaks of cholera, diarrhoea, and epidemics."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा के समय पीड़ित परिवार के बच्चों के साथ कुछ घंटे बिताना क्या कहलाता है?",
+        "en": "Spending time with children of an affected family provides:"
+      },
+      "o": [
+        {
+          "hi": "भावनात्मक राहत",
+          "en": "Emotional relief"
+        },
+        {
+          "hi": "केवल समय की बर्बादी",
+          "en": "Waste of time"
+        },
+        {
+          "hi": "आर्थिक कर",
+          "en": "Economic tax"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पीड़ितों के हमउम्र भाई-बहनों के साथ समय बिताने से उन्हें मानसिक व भावनात्मक राहत मिलती है।",
+        "en": "Spending time with affected peers brings deep emotional relief."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा की सूचना सबसे अधिक लोगों तक पहुँचाने हेतु किन स्थलों का उपयोग उचित है?",
+        "en": "Which places are most effective for alerting maximum people about a disaster?"
+      },
+      "o": [
+        {
+          "hi": "मंदिर, मस्जिद, गिरजाघर (प्रार्थना के समय) व विद्यालय",
+          "en": "Temples, mosques, churches (during prayers) & schools"
+        },
+        {
+          "hi": "केवल बंद कमरे",
+          "en": "Closed rooms"
+        },
+        {
+          "hi": "केवल जंगल",
+          "en": "Forests"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "धार्मिक स्थलों पर प्रार्थना के समय और विद्यालयों में बच्चों द्वारा सूचना घर-घर पहुँच जाती है।",
+        "en": "Announcements during prayers and through schoolchildren reach every household."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-028",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत जैसे ग्रामीण देश में आपदा प्रबंधन की सबसे बड़ी जिम्मेदारी किसकी होती है?",
+        "en": "In a predominantly rural country like India, who bears the biggest responsibility in disaster management?"
+      },
+      "o": [
+        {
+          "hi": "समुदाय की",
+          "en": "The community"
+        },
+        {
+          "hi": "केवल विदेशी एजेंसियों की",
+          "en": "Only foreign agencies"
+        },
+        {
+          "hi": "केवल शहरों की",
+          "en": "Only cities"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "समुदाय सबसे पहले आपदा झेलता है, अतः ग्रामीण भारत में सबसे बड़ी जिम्मेदारी समुदाय की है।",
+        "en": "The community faces disasters first and bears the primary responsibility."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ग्रामीण आपदा प्रबंधन समिति जिला मुख्यालय से प्राप्त सूचनाओं का क्या करती है?",
+        "en": "What does the Village Disaster Management Committee do with warnings from district headquarters?"
+      },
+      "o": [
+        {
+          "hi": "तत्काल गाँव के हर परिवार तक पहुँचाती है",
+          "en": "Immediately relays them to every village family"
+        },
+        {
+          "hi": "उन्हें छिपा लेती है",
+          "en": "Hides them"
+        },
+        {
+          "hi": "अगले महीने बताती है",
+          "en": "Shares next month"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "समिति जिला मुख्यालय की चेतावनी को हर परिवार तक तुरंत पहुँचाती है।",
+        "en": "The committee swiftly relays district warnings to every household."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ग्रामीण आपदा प्रबंधन समिति आगजनी होने पर जिला प्रशासन के साथ किसे सूचित करती है?",
+        "en": "In case of fire, whom does the Village Committee alert besides district administration?"
+      },
+      "o": [
+        {
+          "hi": "दमकल (Fire Brigade) को",
+          "en": "Fire Brigade"
+        },
+        {
+          "hi": "डाकघर को",
+          "en": "Post office"
+        },
+        {
+          "hi": "बैंक को",
+          "en": "Bank"
+        },
+        {
+          "hi": "न्यायालय को",
+          "en": "Court"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आगजनी होने पर जिला प्रशासन के साथ तुरंत दमकल को सूचित किया जाता है।",
+        "en": "Both district administration and the Fire Brigade are immediately alerted."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सामुदायिक आपदा के समय व्यक्ति को अपने निजी कार्य को कैसा समझना चाहिए?",
+        "en": "During a community disaster, how should individuals treat their personal tasks?"
+      },
+      "o": [
+        {
+          "hi": "गौण (कम महत्वपूर्ण) समझकर सामुदायिक बचाव हेतु आगे आना चाहिए",
+          "en": "Secondary, stepping forward for collective rescue"
+        },
+        {
+          "hi": "सबसे पहले निजी कार्य",
+          "en": "Personal work first"
+        },
+        {
+          "hi": "घर में छिपना चाहिए",
+          "en": "Hide at home"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सामुदायिक आपदा में निजी कार्यों को गौण मानकर सबके बचाव हेतु आगे आना चाहिए।",
+        "en": "Personal tasks must be treated as secondary to collective safety."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-032",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "समाज में किस कुप्रथा ने हमारी पारंपरिक सामुदायिक व्यवस्था को कमजोर किया है (पाठ्यपुस्तक अनुसार)?",
+        "en": "According to the textbook, which social evil has weakened our traditional community system?"
+      },
+      "o": [
+        {
+          "hi": "जाति की प्रथा व आपसी भेदभाव",
+          "en": "Casteism and social discrimination"
+        },
+        {
+          "hi": "वृक्षारोपण",
+          "en": "Tree plantation"
+        },
+        {
+          "hi": "शिक्षा",
+          "en": "Education"
+        },
+        {
+          "hi": "खेलकूद",
+          "en": "Sports"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "जातिगत भेदभाव और शहरी व्यक्तिवाद ने हमारी सामुदायिक व्यवस्था को नुकसान पहुँचाया है।",
+        "en": "Caste discrimination has weakened traditional community bonds."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "खेत-खलिहान में आग किस मानवीय लापरवाही से लग जाती है?",
+        "en": "Which human carelessness causes fires in fields and threshing floors?"
+      },
+      "o": [
+        {
+          "hi": "बीड़ी-सिगरेट के जलते टुकड़े फेंकने से",
+          "en": "Throwing burning beedi/cigarette butts"
+        },
+        {
+          "hi": "पानी सींचने से",
+          "en": "Irrigating"
+        },
+        {
+          "hi": "हल चलाने से",
+          "en": "Ploughing"
+        },
+        {
+          "hi": "खाद डालने से",
+          "en": "Adding manure"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "बीड़ी-सिगरेट के जलते टुकड़ों से सूखी फसल में आग लग जाती है।",
+        "en": "Burning beedi/cigarette butts easily ignite dry harvested crops."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-034",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गाँव में आपदा से होने वाली वास्तविक हानि का सबसे सही अनुमान कौन लगा सकता है?",
+        "en": "Who can best assess the actual losses caused by a disaster in a village?"
+      },
+      "o": [
+        {
+          "hi": "स्थानीय समुदाय",
+          "en": "The local community"
+        },
+        {
+          "hi": "दूर बैठा व्यक्ति",
+          "en": "Someone far away"
+        },
+        {
+          "hi": "केवल विज्ञापन",
+          "en": "Only ads"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "स्थानीय समुदाय हर परिवार को जानता है, अतः वास्तविक हानि का सही अनुमान वही लगा सकता है।",
+        "en": "The local community knows every household and can accurately assess losses."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गाँव में किस संस्था की बैठक में विकास व समस्याओं के समाधान पर सामूहिक चिंतन होता है?",
+        "en": "Which village body meets regularly to collectively solve village problems?"
+      },
+      "o": [
+        {
+          "hi": "ग्राम सभा",
+          "en": "Gram Sabha"
+        },
+        {
+          "hi": "विश्व बैंक",
+          "en": "World Bank"
+        },
+        {
+          "hi": "संसद",
+          "en": "Parliament"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "ग्राम सभा की बैठक में मिलजुलकर गाँव की समस्याओं का समाधान व विकास तय होता है।",
+        "en": "Gram Sabha meetings allow villagers to collectively solve problems and plan growth."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-036",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "राहत शिविर में प्रभावित लोगों को मुख्य रूप से किन दो बुनियादी चीजों की गारंटी होनी चाहिए?",
+        "en": "Which two basic essentials must be guaranteed to victims in relief camps?"
+      },
+      "o": [
+        {
+          "hi": "स्वच्छ जल एवं स्वच्छ भोजन",
+          "en": "Clean drinking water and clean food"
+        },
+        {
+          "hi": "गहने व कपड़े केवल",
+          "en": "Only jewellery"
+        },
+        {
+          "hi": "केवल खिलौने",
+          "en": "Only toys"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्रभावितों को कम-से-कम स्वच्छ जल व स्वच्छ भोजन की उपलब्धता सुनिश्चित करनी चाहिए।",
+        "en": "Clean water and clean food must be guaranteed as a minimum."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ग्रामीण आपदा प्रबंधन समिति में चिकित्सा व्यवस्था का प्रतिनिधित्व कौन करता है?",
+        "en": "Who represents healthcare in the Village Disaster Management Committee?"
+      },
+      "o": [
+        {
+          "hi": "प्राथमिक स्वास्थ्य केंद्र (PHC) का एक डॉक्टर",
+          "en": "A doctor from the Primary Health Centre (PHC)"
+        },
+        {
+          "hi": "केवल सरपंच",
+          "en": "Only Sarpanch"
+        },
+        {
+          "hi": "केवल छात्र",
+          "en": "Only student"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "PHC का एक डॉक्टर समिति का अनिवार्य सदस्य होता है।",
+        "en": "A doctor from the local PHC is a core member of the committee."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आगजनी में गंभीर रूप से घायल या अर्ध-जले लोगों को अस्पताल पहुँचाने का सबसे उपयुक्त साधन क्या है?",
+        "en": "What is the best vehicle to transport burnt victims to a hospital?"
+      },
+      "o": [
+        {
+          "hi": "एम्बुलेंस (या उपलब्ध कार/जीप)",
+          "en": "Ambulance (or available car/jeep)"
+        },
+        {
+          "hi": "बैलगाड़ी",
+          "en": "Bullock cart"
+        },
+        {
+          "hi": "साइकिल",
+          "en": "Bicycle"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "टेलीफोन/मोबाइल से निकटतम अस्पताल से एम्बुलेंस मँगानी चाहिए।",
+        "en": "Call an ambulance immediately from the nearest hospital via phone."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अफवाहों का खंडन किस स्थान से करना सबसे प्रभावी होता है?",
+        "en": "From where is countering rumours most effective?"
+      },
+      "o": [
+        {
+          "hi": "सामुदायिक व सार्वजनिक स्थलों से",
+          "en": "From community and public venues"
+        },
+        {
+          "hi": "बंद कमरे से",
+          "en": "From a locked room"
+        },
+        {
+          "hi": "किसी से न कहकर",
+          "en": "Saying nothing"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सामुदायिक स्थलों से सही सूचना देकर अफवाहों का तुरंत खंडन किया जाता है।",
+        "en": "Verified announcements from community centers quickly stop rumours."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "शहरों में किन त्योहारों पर शांति हेतु शांति समिति का गठन देखा जाता है?",
+        "en": "During which festivals in towns are Peace Committees commonly formed?"
+      },
+      "o": [
+        {
+          "hi": "होली, ईद एवं दशहरा",
+          "en": "Holi, Eid, and Dussehra"
+        },
+        {
+          "hi": "केवल जन्मदिन",
+          "en": "Only birthdays"
+        },
+        {
+          "hi": "केवल रविवार",
+          "en": "Only Sundays"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "होली, ईद और दशहरा जैसे त्योहारों पर मोहल्लों में शांति समिति सामुदायिक प्रबंधन का अंग है।",
+        "en": "Peace Committees during Holi, Eid, and Dussehra reflect community management."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "प्रशासनिक प्रबंधन और NGOs के राहत कार्य किसके माध्यम से सफल होते हैं?",
+        "en": "Administrative and NGO relief works succeed only through:"
+      },
+      "o": [
+        {
+          "hi": "सामुदायिक नेतृत्व के माध्यम से",
+          "en": "Community leadership"
+        },
+        {
+          "hi": "अकेले कागजी आदेश से",
+          "en": "Paper orders alone"
+        },
+        {
+          "hi": "बिना स्थानीय लोगों के",
+          "en": "Without locals"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सामुदायिक नेतृत्व के सहयोग से ही प्रशासन व NGOs के कार्य सफल होते हैं।",
+        "en": "Community leadership makes administrative and NGO relief truly effective."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गाँव स्वयं एक क्या होता है जो सक्रिय होने पर आपदा का डटकर सामना कर सकता है?",
+        "en": "A village itself is a ____ that can face disasters effectively when active:"
+      },
+      "o": [
+        {
+          "hi": "समुदाय (Community)",
+          "en": "Community"
+        },
+        {
+          "hi": "कारखाना",
+          "en": "Factory"
+        },
+        {
+          "hi": "बैंक",
+          "en": "Bank"
+        },
+        {
+          "hi": "बाजार केवल",
+          "en": "Only market"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "गाँव स्वयं एक समुदाय है; यदि वह क्रियाशील हो तो हर आपदा का सामना कर सकता है।",
+        "en": "A village is itself a community capable of overcoming disasters when mobilized."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "यदि कोई समुदाय क्रियाशील नहीं हो, तो वह आपदा के समय किसकी भाँति रह सकता है?",
+        "en": "If a community is inactive, what does it remain during a disaster (per textbook)?"
+      },
+      "o": [
+        {
+          "hi": "दर्शक (Spectator) की भाँति",
+          "en": "Like a mere spectator"
+        },
+        {
+          "hi": "नायक की भाँति",
+          "en": "Like a hero"
+        },
+        {
+          "hi": "रक्षक की भाँति",
+          "en": "Like a protector"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सक्रिय न होने पर समुदाय केवल दर्शक बनकर रह जाता है और हानि बढ़ जाती है।",
+        "en": "An inactive community stays a mere spectator while losses mount."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सामुदायिक प्रबंधन में किसके द्वारा राहत कार्य के लिए बाहरी सहायता आमंत्रित की जाती है?",
+        "en": "Whom does the community invite to support relief operations?"
+      },
+      "o": [
+        {
+          "hi": "स्वयंसेवी संस्थाओं (NGOs) को",
+          "en": "NGOs (Voluntary organizations)"
+        },
+        {
+          "hi": "अफवाह फैलाने वालों को",
+          "en": "Rumour-mongers"
+        },
+        {
+          "hi": "कामचोर लोगों को",
+          "en": "Shirkers"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "राहत कार्य के लिए स्वयंसेवी संस्थाओं को आमंत्रित करना प्राथमिक क्रियाकलाप है।",
+        "en": "Inviting NGOs to assist relief is a primary community activity."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "विद्यालय में विद्यार्थियों के बीच आपदा की संभावना घोषित करने का क्या लाभ है?",
+        "en": "What is the benefit of announcing probable disasters among schoolchildren?"
+      },
+      "o": [
+        {
+          "hi": "बच्चे घर जाकर परिवार के सभी लोगों को सचेत कर देते हैं",
+          "en": "Children alert all their family members at home"
+        },
+        {
+          "hi": "बच्चे डर जाते हैं",
+          "en": "Children only get scared"
+        },
+        {
+          "hi": "कोई लाभ नहीं",
+          "en": "No benefit"
+        },
+        {
+          "hi": "स्कूल बंद हो जाता है",
+          "en": "School stays closed"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "विद्यार्थियों के माध्यम से चेतावनी तेजी से हर घर तक पहुँच जाती है।",
+        "en": "Students rapidly carry warnings home to every family."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ग्रामीण आपदा प्रबंधन समिति में पंचायत के कौन दो निर्वाचित प्रतिनिधि शामिल होते हैं?",
+        "en": "Which two elected Panchayat representatives sit on the Village Disaster Management Committee?"
+      },
+      "o": [
+        {
+          "hi": "मुखिया और सरपंच",
+          "en": "Mukhiya and Sarpanch"
+        },
+        {
+          "hi": "केवल विधायक",
+          "en": "Only MLA"
+        },
+        {
+          "hi": "केवल सांसद",
+          "en": "Only MP"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "गाँव के मुखिया और सरपंच दोनों इस 9 सदस्यीय समिति के सदस्य हैं।",
+        "en": "Both the village Mukhiya and Sarpanch are members."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा प्रबंधन में समुदाय के सदस्यों में किन दो गुणों का होना अनिवार्य है?",
+        "en": "Which two qualities are essential in community disaster-team members?"
+      },
+      "o": [
+        {
+          "hi": "उत्साह, साहस और अवसरानुसार सख्ती",
+          "en": "Enthusiasm, courage & firmness as needed"
+        },
+        {
+          "hi": "आलस्य और डर",
+          "en": "Laziness and fear"
+        },
+        {
+          "hi": "भेदभाव और स्वार्थ",
+          "en": "Bias and selfishness"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "उत्साह, साहस व अवसरानुसार सख्ती से आपदा प्रबंधन सफल होता है।",
+        "en": "Enthusiasm, courage, and timely firmness ensure successful response."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आपदा के समय राहत सामग्री हर परिवार तक निष्पक्ष पहुँचाने में किसकी केंद्रीय भूमिका होती है?",
+        "en": "Who plays the central role in ensuring relief reaches every family fairly?"
+      },
+      "o": [
+        {
+          "hi": "समुदाय की",
+          "en": "The community"
+        },
+        {
+          "hi": "केवल विज्ञापन की",
+          "en": "Only advertisements"
+        },
+        {
+          "hi": "केवल अजनबियों की",
+          "en": "Only strangers"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आकस्मिक सुविधाओं के निष्पक्ष वितरण में स्थानीय समुदाय की केंद्रीय भूमिका होती है।",
+        "en": "The local community plays the central role in equitable relief distribution."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-049",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आपदा के समय सबसे पहले आपदा का झटका किसे लगता है?",
+        "en": "Who receives the first blow of any disaster?"
+      },
+      "o": [
+        {
+          "hi": "मनुष्य (स्थानीय समुदाय) को",
+          "en": "Humans (the local community)"
+        },
+        {
+          "hi": "दूर के देशों को",
+          "en": "Distant countries"
+        },
+        {
+          "hi": "अंतरिक्ष को",
+          "en": "Space"
+        },
+        {
+          "hi": "कोई नहीं",
+          "en": "None"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आपदा का पहला झटका मनुष्य को लगता है और मनुष्य ही आपदा को पहला झटका भी देता है।",
+        "en": "Humans face the first blow and deliver the first collective resistance."
+      }
+    },
+    {
+      "id": "B9-SST-21-MCQ-050",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मानवजनित आपदा (जैसे सांप्रदायिक तनाव) पर कौन भारी पड़ता है?",
+        "en": "What effectively overcomes man-made disasters like communal tension?"
+      },
+      "o": [
+        {
+          "hi": "सक्रिय सामुदायिक प्रबंधन व जागरूकता",
+          "en": "Active community management & awareness"
+        },
+        {
+          "hi": "अफवाहें",
+          "en": "Rumours"
+        },
+        {
+          "hi": "डर",
+          "en": "Fear"
+        },
+        {
+          "hi": "चुप्पी",
+          "en": "Silence"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सजग समुदाय के एकजुट होने से अफवाहें रुकती हैं और मानवजनित आपदा पर प्रबंधन भारी पड़ता है।",
+        "en": "An alert, united community stops rumours and defeats man-made crises."
+      }
+    },
+    {
+      "id": "B9-SST-21-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "आपदा प्रबंधन के तीन प्रमुख सामुदायिक अंग कौन-से हैं?",
+        "en": "What are the three main community components of disaster management?"
+      },
+      "m": {
+        "hi": "आपदा प्रबंधन के तीन प्रमुख सामुदायिक अंग हैं: (1) पूर्वानुमान, चेतावनी एवं प्रशिक्षण, (2) आपदा के समय प्रबंधन गतिविधियाँ, और (3) आपदा के बाद प्रबंधन कार्य। तीनों की सफलता में समुदाय की सहभागिता अनिवार्य है।",
+        "en": "The three main community components are: (1) Forecast, warning, and training, (2) Management activities during a disaster, and (3) Post-disaster management. Community participation is essential in all three."
+      },
+      "pts": [
+        {
+          "hi": "1. पूर्वानुमान, चेतावनी एवं प्रशिक्षण।",
+          "en": "1. Forecast, warning, and training."
+        },
+        {
+          "hi": "2. आपदा के समय तथा 3. आपदा के बाद प्रबंधन कार्य।",
+          "en": "2. During-disaster and 3. Post-disaster management."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "ग्रामीण स्तर पर गठित आपदा प्रबंधन समिति के सदस्यों के नाम लिखें।",
+        "en": "Name the members of the Village Disaster Management Committee."
+      },
+      "m": {
+        "hi": "ग्रामीण आपदा प्रबंधन समिति में 9 सदस्य होते हैं: (1) विद्यालय के प्रधानाचार्य, (2) मुखिया, (3) सरपंच, (4) गाँव के सम्मानित लोग, (5) PHC का एक डॉक्टर, (6) NSS सदस्य, (7) ग्राम सेवक, और (8) स्वयं सहायता समूह की दो महिलाएँ।",
+        "en": "The 9-member committee comprises: (1) School Principal, (2) Mukhiya, (3) Sarpanch, (4) Respected villagers, (5) PHC Doctor, (6) NSS member, (7) Gram Sevak, and (8) Two women from Self-Help Groups."
+      },
+      "pts": [
+        {
+          "hi": "कुल 9 सदस्य: प्रधानाचार्य, मुखिया, सरपंच, सम्मानित लोग।",
+          "en": "Total 9 members: Principal, Mukhiya, Sarpanch, respected villagers."
+        },
+        {
+          "hi": "PHC डॉक्टर, NSS सदस्य, ग्राम सेवक व SHG की दो महिलाएँ।",
+          "en": "PHC Doctor, NSS member, Gram Sevak & two SHG women."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "ग्रामीण आपदा प्रबंधन समिति के चार प्रमुख कार्य लिखें।",
+        "en": "Write four major functions of the Village Disaster Management Committee."
+      },
+      "m": {
+        "hi": "1. जिला मुख्यालय से प्राप्त चेतावनी तुरंत लोगों तक पहुँचाना।\n2. राहत शिविर का चयन, जिला प्रशासन व दमकल को सूचित करना।\n3. भोजन, स्वच्छ पेयजल व प्राथमिक उपचार की व्यवस्था करना।\n4. महिला-बच्चों की विशेष सुरक्षा तथा स्वच्छता बनाए रखना।",
+        "en": "1. Relaying warnings from district headquarters immediately.\n2. Selecting relief camps and alerting district administration/fire brigade.\n3. Arranging food, clean water, and first aid.\n4. Ensuring special safety for women/children and maintaining hygiene."
+      },
+      "pts": [
+        {
+          "hi": "चेतावनी प्रसारण व राहत शिविर चयन/प्रशासन को सूचना।",
+          "en": "Relaying warnings, selecting relief camps & alerting officials."
+        },
+        {
+          "hi": "भोजन-पेयजल, प्राथमिक उपचार, महिला-बच्चों की सुरक्षा व स्वच्छता।",
+          "en": "Food/water, first aid, women/children safety & hygiene."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "आगजनी की स्थिति में अग्निशमन दस्ता आने से पहले समुदाय को क्या करना चाहिए?",
+        "en": "What should the community do during a fire before the fire brigade arrives?"
+      },
+      "m": {
+        "hi": "समुदाय को दो समूहों में बंटकर कार्य करना चाहिए: पहला समूह झुलसे लोगों को सुरक्षित स्थान पर ले जाकर ठंडा पानी, बर्फ, चंदन का लेप या बरनॉल से प्राथमिक उपचार दे व एम्बुलेंस बुलाए; दूसरा समूह आग पर जल-मिट्टी डाले व फसल हटाए।",
+        "en": "The community should work in two teams: Team 1 moves burnt victims to safety, applies cold water, ice, sandalwood paste, or Burnol, and calls an ambulance; Team 2 throws water/soil on fire and removes nearby crops."
+      },
+      "pts": [
+        {
+          "hi": "पहला समूह: झुलसे लोगों का प्राथमिक उपचार (ठंडा पानी/बर्फ/बरनॉल) व एम्बुलेंस।",
+          "en": "Team 1: First aid (cold water/ice/Burnol) & ambulance."
+        },
+        {
+          "hi": "दूसरा समूह: आग पर जल-मिट्टी डालना व खलिहान की फसल हटाना।",
+          "en": "Team 2: Throwing water/soil & clearing crops."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "आपदा प्रबंधन में समुदाय की केंद्रीय भूमिका क्यों होती है?",
+        "en": "Why does the community play the central role in disaster management?"
+      },
+      "m": {
+        "hi": "क्योंकि आपदा का सामना सबसे पहले स्थानीय समुदाय करता है और वही वास्तविक हानि का सही अनुमान लगा सकता है। प्रशासन व NGOs द्वारा दी गई राहत सामग्री हर परिवार तक निष्पक्ष पहुँचाने में समुदाय की भूमिका सर्वाधिक महत्वपूर्ण है।",
+        "en": "Because the local community faces disasters first and can accurately assess real losses. It is also essential for ensuring equitable distribution of relief provided by the administration and NGOs."
+      },
+      "pts": [
+        {
+          "hi": "आपदा का प्रथम सामना और वास्तविक हानि का सटीक आकलन।",
+          "en": "First responder & accurate local loss assessment."
+        },
+        {
+          "hi": "हर परिवार तक राहत सामग्री का निष्पक्ष वितरण सुनिश्चित करना।",
+          "en": "Ensuring fair distribution of relief to every household."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "सामुदायिक प्रबंधन के किन्हीं चार प्राथमिक क्रियाकलापों को लिखें।",
+        "en": "Write any four primary activities of community disaster management."
+      },
+      "m": {
+        "hi": "1. सार्वजनिक केंद्रों से सूचना देना व अफवाह का खंडन करना।\n2. प्रशासन तंत्र और निकटतम प्राथमिक चिकित्सा केंद्र को सूचित करना।\n3. प्रभावित लोगों को स्वच्छ जल व भोजन की गारंटी देना।\n4. समन्वय टीम बनाना व आपातकालीन राहत शिविर की व्यवस्था करना।",
+        "en": "1. Public alerting and countering rumours.\n2. Informing local administration and nearest PHC.\n3. Guaranteeing clean water and food to victims.\n4. Forming a coordination team and running emergency relief camps."
+      },
+      "pts": [
+        {
+          "hi": "सूचना प्रसारण, अफवाह खंडन व प्रशासन/PHC को सूचना।",
+          "en": "Alerting, countering rumours & informing administration/PHC."
+        },
+        {
+          "hi": "स्वच्छ जल-भोजन की गारंटी, समन्वय टीम व राहत शिविर।",
+          "en": "Clean water/food guarantee, coordination team & relief camps."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "आपदा प्रबंधन हेतु सक्रिय समुदाय के किन्हीं चार अच्छे गुणों को लिखें।",
+        "en": "Write any four essential qualities of an active disaster-response community."
+      },
+      "m": {
+        "hi": "1. सदैव समुदाय की भलाई सोचना और जात-पात का भेदभाव न रखना।\n2. टीम में कामचोर के बजाय परिश्रमी व साहसी लोगों को रखना।\n3. संभावित आपदा की सही जानकारी तुरंत साझा कर अफवाह रोकना।\n4. सामुदायिक संकट में निजी कार्य को गौण मानकर आगे आना।",
+        "en": "1. Prioritizing collective welfare without caste/religious bias.\n2. Choosing hardworking, brave members over shirkers.\n3. Sharing accurate alerts quickly to stop rumours.\n4. Treating personal work as secondary during community crises."
+      },
+      "pts": [
+        {
+          "hi": "सामूहिक भलाई, भेदभाव रहित एकता व परिश्रमी-साहसी टीम।",
+          "en": "Collective welfare, unity without bias & hardworking team."
+        },
+        {
+          "hi": "अफवाह रोकना व निजी कार्य को गौण मानकर सहयोग।",
+          "en": "Stopping rumours & putting community before self."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-SHT-008",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "आपदा से संबंधित चार मूलभूत सत्य क्या हैं?",
+        "en": "What are the four basic truths about disasters?"
+      },
+      "m": {
+        "hi": "1. कोई आपदा सूचना देकर नहीं आती, अतः पूर्वानुमान जरूरी है।\n2. आपदा अमीर-गरीब या जाति में भेदभाव नहीं करती।\n3. आपदा प्रबंधन में समुदाय का सहयोग अनिवार्य है।\n4. समुचित तैयारी के अभाव में यह बड़ा हादसा बन सकती है।",
+        "en": "1. Disasters never arrive with notice, so forecasting is vital.\n2. Disasters do not discriminate between families.\n3. Community cooperation is mandatory.\n4. Without proper preparedness, they turn into major tragedies."
+      },
+      "pts": [
+        {
+          "hi": "बिना सूचना आगमन व सामाजिक-आर्थिक भेदभाव का न होना।",
+          "en": "Sudden arrival & no social/economic discrimination."
+        },
+        {
+          "hi": "समुदाय सहयोग की अनिवार्यता व तैयारी का महत्व।",
+          "en": "Mandatory community cooperation & preparedness."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "आपदा प्रबंधन में समुदाय की भागीदारी कैसे सुनिश्चित की जा सकती है?",
+        "en": "How can community participation be ensured in disaster management?"
+      },
+      "m": {
+        "hi": "विद्यालयों में बच्चों को सचेत करके, मंदिर-मस्जिद-गिरजाघर में प्रार्थना के समय घोषणा करके, वृद्ध-गर्भवती-विकलांग परिवारों की सूची बनाकर तथा पंचायत भवन व विद्यालय में राहत शिविर तैयार रखकर समुदाय की भागीदारी सुनिश्चित की जा सकती है।",
+        "en": "By alerting schoolchildren, making announcements at religious places during prayers, listing vulnerable families (elderly, pregnant, disabled), and preparing relief camps at Panchayat bhawans and schools."
+      },
+      "pts": [
+        {
+          "hi": "विद्यालयों व धार्मिक स्थलों से सार्वजनिक जागरूकता व चेतावनी।",
+          "en": "Public awareness & alerts via schools and religious places."
+        },
+        {
+          "hi": "असुरक्षित परिवारों की सूची व पंचायत/विद्यालय में राहत शिविर।",
+          "en": "Listing vulnerable families & preparing Panchayat/school camps."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "भावनात्मक राहत (Emotional Relief) क्या है और बच्चे इसमें कैसे मदद कर सकते हैं?",
+        "en": "What is Emotional Relief and how can children help provide it?"
+      },
+      "m": {
+        "hi": "आपदा से आहत परिवारों व बच्चों का दुःख बाँटने हेतु उनके साथ समय बिताना, दिलासा देना और उन्हें सामान्य महसूस कराना भावनात्मक राहत कहलाता है। विद्यार्थी पीड़ित परिवार के हमउम्र बच्चों के साथ समय बिताकर व उनके परिवार की मदद कर यह कार्य कर सकते हैं।",
+        "en": "Spending time with affected families and children to console them and share their grief is Emotional Relief. Students can spend time with peers from affected families and help them recover mentally."
+      },
+      "pts": [
+        {
+          "hi": "पीड़ितों को मानसिक संबल व दिलासा देना।",
+          "en": "Providing mental comfort and consolation to victims."
+        },
+        {
+          "hi": "हमउम्र बच्चों संग समय बिताकर दुःख बाँटना।",
+          "en": "Spending time with affected peers to ease trauma."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "समुदाय आधारित आपदा प्रबंधन क्या है? इसके तीनों प्रमुख अंगों तथा समुदाय की केंद्रीय भूमिका का वर्णन करें।",
+        "en": "What is Community Based Disaster Management? Describe its three main components and the central role of the community."
+      },
+      "m": {
+        "hi": "स्थानीय समुदाय की सक्रिय भागीदारी व नेतृत्व से आपदा पूर्व तैयारी, बचाव और पुनर्वास करना 'समुदाय आधारित आपदा प्रबंधन' कहलाता है।\nतीन प्रमुख अंग:\n1. पूर्वानुमान, चेतावनी एवं प्रशिक्षण: परिवार, ग्राम सभा, NGO व विद्यालय मिलकर मौसमी आपदाओं (गर्मी में आगजनी, वर्षा में सर्पदंश) की पूर्व तैयारी करते हैं।\n2. आपदा के समय प्रबंधन: तुरंत राहत, प्राथमिक उपचार, एम्बुलेंस, आग बुझाना व सुरक्षित निकासी।\n3. आपदा के बाद प्रबंधन: स्वच्छ जल-भोजन, भावनात्मक राहत, राहत शिविर और पुनर्निर्माण।\nसमुदाय की केंद्रीय भूमिका: आपदा का पहला झटका समुदाय झेलता है; मकान गिर सकते हैं पर समुदाय नहीं टूटता। वास्तविक हानि का सटीक आकलन और प्रशासन/NGOs की राहत सामग्री का हर परिवार तक निष्पक्ष वितरण केवल समुदाय ही कर सकता है।",
+        "en": "Conducting disaster preparedness, rescue, and recovery through active local community leadership is Community Based Disaster Management.\nThree Core Components:\n1. Forecast, Warning & Training: Family, Gram Sabha, NGOs, and schools prepare for seasonal hazards (summer fires, monsoon snakebites).\n2. During-Disaster Management: Immediate rescue, first aid, ambulance, firefighting, and evacuation.\n3. Post-Disaster Management: Clean water/food, emotional support, relief camps, and rebuilding.\nCentral Role: The community faces the first blow; houses may fall, but the community never breaks. Only the community can accurately assess local losses and ensure fair distribution of official/NGO relief."
+      },
+      "pts": [
+        {
+          "hi": "परिभाषा व भारतीय संस्कृति में सामुदायिकता की परंपरा।",
+          "en": "Definition & India's tradition of community solidarity."
+        },
+        {
+          "hi": "तीन अंग: पूर्वानुमान/प्रशिक्षण, आपदा के समय व आपदा के बाद प्रबंधन।",
+          "en": "Three components: forecast/training, during & post-disaster."
+        },
+        {
+          "hi": "समुदाय प्रथम उत्तरदाता व वास्तविक हानि का सटीक आकलनकर्ता।",
+          "en": "Community as first responder & accurate loss assessor."
+        },
+        {
+          "hi": "राहत सामग्री का निष्पक्ष वितरण व प्रशासन-NGOs से समन्वय।",
+          "en": "Fair relief distribution & coordination with administration/NGOs."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "ग्रामीण स्तर पर आपदा प्रबंधन समिति की संरचना (9 सदस्य) तथा इसके प्रमुख कार्यों का विस्तृत वर्णन करें।",
+        "en": "Describe in detail the composition (9 members) and key functions of the Village Disaster Management Committee."
+      },
+      "m": {
+        "hi": "राष्ट्रीय स्तर के निर्णय के अनुसार ग्रामीण स्तर पर 9 सदस्यीय आपदा प्रबंधन समिति गठित की गई है:\nसदस्य (9): (1) विद्यालय के प्रधानाचार्य, (2) गाँव के मुखिया, (3) गाँव के सरपंच, (4) गाँव के सम्मानित लोग, (5) प्राथमिक स्वास्थ्य केंद्र (PHC) का एक डॉक्टर, (6) राष्ट्रीय सुरक्षा/सेवा (NSS) के सदस्य, (7) ग्राम सेवक, और (8) स्वयं सहायता समूह (SHG) की दो महिलाएँ।\nप्रमुख कार्य:\n1. चेतावनी प्रसारण: जिला मुख्यालय से प्राप्त पूर्वानुमान व चेतावनी तुरंत हर परिवार तक पहुँचाना।\n2. राहत शिविर व समन्वय: राहत शिविर का चयन, जिला प्रशासन तथा आगजनी में दमकल को सूचित करना।\n3. राहत व उपचार: प्रभावितों को भोजन, स्वच्छ पेयजल और प्राथमिक उपचार उपलब्ध कराना।\n4. सुरक्षा व स्वच्छता: महिलाओं व बच्चों पर विशेष ध्यान देना और स्वच्छता बनाए रखकर महामारियाँ रोकना।",
+        "en": "By national decision, a 9-member Village Disaster Management Committee is formed at village level:\nComposition (9): (1) School Principal, (2) Mukhiya, (3) Sarpanch, (4) Respected villagers, (5) PHC Doctor, (6) NSS member, (7) Gram Sevak, and (8) Two women from Self-Help Groups (SHGs).\nMain Functions:\n1. Warning Relay: Immediately delivering forecasts from district headquarters to every household.\n2. Relief Camps & Alerts: Selecting camps and alerting district administration and Fire Brigade.\n3. Relief & First Aid: Supplying food, clean drinking water, and primary medical care.\n4. Safety & Hygiene: Prioritizing women & children and maintaining sanitation to prevent epidemics."
+      },
+      "pts": [
+        {
+          "hi": "कुल 9 सदस्यों की संपूर्ण व सटीक सूची (SHG की 2 महिलाएँ सहित)।",
+          "en": "Complete list of all 9 members including 2 SHG women."
+        },
+        {
+          "hi": "जिला मुख्यालय से प्राप्त चेतावनी का त्वरित प्रसारण।",
+          "en": "Swift relay of warnings from district headquarters."
+        },
+        {
+          "hi": "राहत शिविर चयन, प्रशासन/दमकल सूचना, भोजन-पेयजल व प्राथमिक उपचार।",
+          "en": "Relief camp selection, alerting officials, food/water & first aid."
+        },
+        {
+          "hi": "महिला-बच्चों की विशेष सुरक्षा व महामारी रोकने हेतु स्वच्छता।",
+          "en": "Special care for women/children & hygiene against epidemics."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "आपदा प्रबंधन में समुदाय की सक्रिय भागीदारी सुनिश्चित करने के प्रमुख तरीकों का वर्णन करें।",
+        "en": "Describe the key methods to ensure active community participation in disaster management."
+      },
+      "m": {
+        "hi": "पंचायत प्रशासन, स्वयंसेवी संस्थाएँ और जागरूक नागरिक निम्नलिखित पाँच तरीकों से समुदाय की भागीदारी सुनिश्चित कर सकते हैं:\n1. विद्यालयों के माध्यम से: विद्यार्थियों के बीच संभावित बाढ़/आँधी की सूचना घोषित करना ताकि वे घर जाकर परिवार को सचेत करें।\n2. धार्मिक स्थलों से घोषणा: मंदिर, मस्जिद या गिरजाघर में प्रार्थना के समय अधिक लोगों के सामने सार्वजनिक उद्घोषणा करना।\n3. असुरक्षित परिवारों की सूची: वृद्ध, गर्भवती महिलाएँ, बीमार व विकलांग व्यक्तियों की सूची बनाकर उनके विस्थापन हेतु विशेष दल बनाना।\n4. राहत शिविर की पूर्व तैयारी: पंचायत भवन व विद्यालय में खान-पान के अतिरिक्त नाव, लाइफ जैकेट, चिकित्सक और अग्निशामक तैयार रखना।\n5. वैकल्पिक परिवहन: आगजनी, महामारी या तनाव में फोन न चलने पर सूचना पहुँचाने हेतु परिवहन की व्यवस्था रखना।",
+        "en": "Panchayats, NGOs, and active citizens can ensure community participation in five ways:\n1. Through Schools: Announce probable floods/storms to students so they alert their families at home.\n2. Religious Venues: Make public announcements at temples, mosques, or churches during prayer hours.\n3. Vulnerable Lists: List families with elderly, pregnant women, sick, or disabled members and form a special evacuation team.\n4. Camp Readiness: Equip Panchayat bhawans and schools with food, boats, life jackets, doctors, and fire extinguishers.\n5. Backup Transport: Keep transport ready to reach officials if phone networks fail."
+      },
+      "pts": [
+        {
+          "hi": "विद्यालयों व धार्मिक स्थलों से व्यापक चेतावनी प्रसारण।",
+          "en": "Broad warning outreach via schools and religious sites."
+        },
+        {
+          "hi": "वृद्ध, गर्भवती, बीमार व विकलांग लोगों हेतु विशेष विस्थापन दल।",
+          "en": "Special evacuation team for elderly, pregnant, sick & disabled."
+        },
+        {
+          "hi": "पंचायत भवन/विद्यालय में नाव, लाइफ जैकेट, डॉक्टर व अग्निशामक।",
+          "en": "Boats, life jackets, doctors & extinguishers at camps."
+        },
+        {
+          "hi": "फोन बंद होने पर सूचना हेतु वैकल्पिक परिवहन व्यवस्था।",
+          "en": "Backup transport for alerting officials if phones fail."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "सामुदायिक आपदा प्रबंधन के अंतर्गत आने वाले प्रमुख प्राथमिक क्रियाकलापों तथा सक्रिय समुदाय के आवश्यक गुणों की व्याख्या करें।",
+        "en": "Explain the major primary activities of community disaster management and the essential qualities of an active community."
+      },
+      "m": {
+        "hi": "प्राथमिक क्रियाकलाप:\n1. सार्वजनिक केंद्रों से सूचना देना व अफवाह का खंडन करना।\n2. अल्पसंख्यक वर्गों में सद्भावना व आत्मविश्वास बढ़ाना।\n3. प्रशासन तंत्र और निकटतम PHC को सूचित करना, पंचायत से राहत लेना व NGOs को आमंत्रित करना।\n4. समन्वय टीम बनाना, स्वच्छ जल-भोजन की गारंटी करना और आपातकालीन राहत शिविर चलाना।\nसक्रिय समुदाय के गुण:\n1. सदैव सामूहिक भलाई सोचना और जात-पात का भेदभाव न रखना।\n2. टीम में कामचोर के बजाय परिश्रमी व साहसी लोगों को रखना।\n3. सही जानकारी तुरंत साझा कर अफवाह फैलाने वालों को भगाना।\n4. उत्साह, साहस व अवसरानुसार सख्ती रखना तथा निजी कार्य को गौण मानकर आगे आना।",
+        "en": "Primary Activities:\n1. Alerting via public centers and countering rumours.\n2. Building goodwill and confidence among minority communities.\n3. Informing administration & nearest PHC, seeking Panchayat relief, and inviting NGOs.\n4. Forming a coordination team, guaranteeing clean water/food, and running relief camps.\nQualities of an Active Community:\n1. Prioritizing collective welfare without caste or religious bias.\n2. Selecting hardworking, courageous members over shirkers.\n3. Rapidly sharing verified updates to drive away rumour-mongers.\n4. Showing enthusiasm, courage, firmness, and placing community above self."
+      },
+      "pts": [
+        {
+          "hi": "सूचना प्रसारण, अफवाह खंडन, प्रशासन/PHC को सूचना व अल्पसंख्यक सद्भावना।",
+          "en": "Alerts, countering rumours, alerting officials/PHC & minority harmony."
+        },
+        {
+          "hi": "समन्वय टीम, NGOs आमंत्रण, स्वच्छ जल-भोजन व राहत शिविर।",
+          "en": "Coordination team, inviting NGOs, clean water/food & relief camps."
+        },
+        {
+          "hi": "समुदाय के गुण: भेदभाव रहित एकता, परिश्रमी-साहसी टीम।",
+          "en": "Community qualities: unity without bias, hardworking/brave team."
+        },
+        {
+          "hi": "उत्साह, साहस, सख्ती व निजी कार्य से ऊपर सामुदायिक हित।",
+          "en": "Enthusiasm, courage, firmness & collective welfare first."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-21-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "गाँव में आगजनी होने पर समुदाय द्वारा किए जाने वाले दो-स्तरीय बचाव एवं प्राथमिक उपचार कार्यों का वर्णन करें।",
+        "en": "Describe the two-team rescue and first-aid actions a village community should take during a fire."
+      },
+      "m": {
+        "hi": "प्रत्येक ग्रीष्म ऋतु में आगजनी लगभग निश्चित होती है। अग्निशमन दस्ता आने से पहले ही समुदाय को दो भागों में बंटकर कार्य करना चाहिए:\n1. पहला समूह (बचाव व प्राथमिक उपचार): झुलसे या फँसे लोगों को तुरंत सुरक्षित स्थान (पंचायत भवन या विद्यालय भवन) पर ले जाए। जले हुए भाग पर ठंडा पानी डाले तथा बर्फ, चंदन का लेप या बरनॉल लगाकर राहत दे। फोन से निकटतम अस्पताल से एम्बुलेंस मँगाए या गाँव के वाहन से घायलों को अस्पताल पहुँचाए। विद्यार्थी पीड़ित परिवार के हमउम्र बच्चों के साथ समय बिताकर भावनात्मक राहत दें।\n2. दूसरा समूह (अग्नि नियंत्रण): आग लगे क्षेत्र व आसपास जल छिड़काव करे, मिट्टी डाले और खलिहान से सूखी फसल को तुरंत हटाए ताकि आग का फैलाव रुक सके।",
+        "en": "Fires are almost certain every summer. Before the fire brigade arrives, the village community should divide into two teams:\n1. Team 1 (Rescue & First Aid): Move trapped or burnt people to safety (Panchayat bhawan or school). Apply cold water, ice, sandalwood paste, or Burnol to burns. Phone for an ambulance or use a village vehicle to rush serious victims to hospital. Students can offer emotional support to affected peers.\n2. Team 2 (Fire Containment): Spray water and throw soil onto flames, and quickly remove dry crops from threshing floors to halt fire spread."
+      },
+      "pts": [
+        {
+          "hi": "अग्निशमन दस्ता आने से पहले दो समूहों में त्वरित विभाजन।",
+          "en": "Rapid split into two teams before fire brigade arrives."
+        },
+        {
+          "hi": "पहला समूह: सुरक्षित स्थान, ठंडा पानी/बर्फ/चंदन/बरनॉल व एम्बुलेंस।",
+          "en": "Team 1: Safe shelter, cold water/ice/sandalwood/Burnol & ambulance."
+        },
+        {
+          "hi": "दूसरा समूह: जल व मिट्टी डालना तथा खलिहान की फसल हटाना।",
+          "en": "Team 2: Throwing water/soil & clearing harvested crops."
+        },
+        {
+          "hi": "पीड़ित परिवार के बच्चों को भावनात्मक राहत प्रदान करना।",
+          "en": "Providing emotional relief to affected families and peers."
+        }
+      ]
+    }
+  ]
+}

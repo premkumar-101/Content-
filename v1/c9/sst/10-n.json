@@ -1,0 +1,829 @@
+{
+  "schema": 1,
+  "id": "9-SST-10",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "10",
+  "v": 1,
+  "lang": "both",
+  "icon": "⛰️",
+  "title": {
+    "hi": "भौतिक स्वरूप : संरचना एवं उच्चावच",
+    "en": "Physical Features: Structure and Relief"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "प्लेट विवर्तनिक सिद्धांत एवं भूगर्भीय इतिहास",
+        "en": "Plate Tectonic Theory & Geological History"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "हिमालय पर्वत श्रेणी एवं प्रादेशिक वर्गीकरण",
+        "en": "Himalayan Mountain Range & Regional Division"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "उत्तर का विशाल मैदान (भाबर, तराई, बांगर, खादर)",
+        "en": "Northern Great Plains (Bhabar, Terai, Bhangar, Khadar)"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "दक्षिण का प्रायद्वीपीय पठार (पश्चिमी व पूर्वी घाट)",
+        "en": "Peninsular Plateau (Western & Eastern Ghats)"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "तटीय मैदान, भारतीय मरुस्थल एवं द्वीप समूह",
+        "en": "Coastal Plains, Indian Desert & Island Groups"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "एक नजर में: भारत का भौतिक स्वरूप",
+          "en": "At a Glance: Physical Features of India"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "भारत के भौतिक स्वरूप के निर्माण में ==प्लेट विवर्तनिक सिद्धांत== सर्वमान्य है (शब्द: तुजो विल्सन 1965; प्रतिपादन: डब्ल्यू० जे० मॉर्गन 1967)। भारत का ==प्रायद्वीपीय पठार== सबसे प्राचीन व कठोर भूखण्ड (गोंडवाना लैंड का अंश) है, जबकि ==हिमालय== टेथिस सागर के अवसादों के वलन से बना नवीन मोड़दार पर्वत है।",
+          "en": "The ==Plate Tectonic Theory== (term: Tuzo Wilson 1965; propounded: W. J. Morgan 1967) is the most accepted explanation for India's landforms. The ==Peninsular Plateau== is India's oldest rigid landmass (part of Gondwana Land), while the ==Himalayas== are young fold mountains formed from Tethys Sea sediments."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "भारत के संपूर्ण क्षेत्रफल का ==43% मैदानी==, ==28% पठारी==, ==18% पहाड़ी== और ==11% पर्वतीय== भाग है।",
+            "en": "Of India's total area, ==43% is plain==, ==28% plateau==, ==18% hilly==, and ==11% mountainous==."
+          },
+          {
+            "hi": "भारत के ==6 भौतिक विभाग==: (1) हिमालय पर्वत श्रेणी, (2) उत्तर का विशाल मैदान, (3) दक्षिण का पठार, (4) तटीय मैदान, (5) भारतीय मरुस्थल, (6) द्वीप समूह।",
+            "en": "==6 Physical Divisions== of India: (1) Himalayas, (2) Northern Plains, (3) Peninsular Plateau, (4) Coastal Plains, (5) Indian Desert, (6) Islands."
+          },
+          {
+            "hi": "हिमालय की ==3 समानांतर श्रेणियाँ==: महान हिमालय/हिमाद्रि (6,100 मी.), लघु/मध्य हिमालय (1,800–4,500 मी.), तथा ==शिवालिक== (900–1,500 मी. — बिहार के पश्चिमी चम्पारण में सोमेश्वर की पहाड़ियाँ)।",
+            "en": "==3 parallel Himalayan ranges==: Great Himalayas/Himadri (6,100 m), Lesser/Middle Himalayas (1,800–4,500 m), and ==Shiwalik== (900–1,500 m — Someshwar Hills in West Champaran, Bihar)."
+          },
+          {
+            "hi": "उत्तर का विशाल मैदान (सिंधु–गंगा–ब्रह्मपुत्र, 2,400 किमी लंबा) चार भौतिक पट्टियों में बँटा है: ==भाबर==, ==तराई==, ==बांगर== (पुरानी जलोढ़) और ==खादर== (नई उपजाऊ जलोढ़)।",
+            "en": "The Northern Plain (Indus–Ganga–Brahmaputra, 2,400 km long) has four relief belts: ==Bhabar==, ==Terai==, ==Bhangar== (old alluvium), and ==Khadar== (fertile new alluvium)."
+          },
+          {
+            "hi": "प्रायद्वीपीय पठार के दो भाग हैं — ==मध्य उच्चभूमि== व ==दक्कन का पठार==। दक्षिण भारत का सर्वोच्च शिखर ==अनामुडी (2,695 मी.)== और अरावली का ==गुरुशिखर (1,722 मी.)== है।",
+            "en": "The Peninsular Plateau has two parts — ==Central Highlands== and ==Deccan Plateau==. South India's highest peak is ==Anamudi (2,695 m)== and Aravalli's is ==Guru Shikhar (1,722 m)==."
+          },
+          {
+            "hi": "पूर्वी तटीय मैदान (160–350 किमी) पश्चिमी तटीय मैदान से चौड़ा है। थार मरुस्थल की प्रमुख नदी ==लूनी== है। ==अंडमान-निकोबार== (10° चैनल, सैडल चोटी 738 मी.) व ==लक्षद्वीप== (प्रवाल निर्मित, 11° चैनल) प्रमुख द्वीप समूह हैं।",
+            "en": "The Eastern Coastal Plain (160–350 km) is wider than the Western. ==Luni== is the main river of the Thar Desert. ==Andaman & Nicobar== (10° Channel, Saddle Peak 738 m) and ==Lakshadweep== (coral-built, 11° Channel) are the main island groups."
+          }
+        ]
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. प्लेट विवर्तनिक एवं भारत के 6 भौतिक विभाग",
+          "en": "1. Plate Tectonics & 6 Physical Divisions"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==6 बड़ी प्लेटें== (इंडो-ऑस्ट्रेलियाई, अफ्रीकी, अमेरिकी, यूरेशियाई, प्रशांत, अंटार्कटिक) और ==9 छोटी प्लेटें==। तीन गतियाँ: विनाशी, निर्माणात्मक व संरक्षी सीमांत।",
+            "en": "==6 major plates== (Indo-Australian, African, American, Eurasian, Pacific, Antarctic) and ==9 minor plates==. Three boundary types: convergent (destructive), divergent (constructive), and transform (conservative)."
+          },
+          {
+            "hi": "पैंजिया के उत्तरी भाग को ==अंगारा लैंड==, दक्षिणी भाग को ==गोंडवाना लैंड== और मध्य सागर को ==टेथिस सागर== कहा जाता था।",
+            "en": "Pangaea's northern part was ==Angara Land==, southern part ==Gondwana Land==, with the ==Tethys Sea== in between."
+          },
+          {
+            "hi": "7 करोड़ वर्ष पूर्व भारतीय प्लेट के यूरेशियन प्लेट से टकराने पर टेथिस के अवसादों में वलन से हिमालय बना।",
+            "en": "About 70 million years ago, the Indian Plate collided with the Eurasian Plate, folding Tethys sediments into the Himalayas."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. हिमालय की प्रमुख चोटियाँ एवं प्रादेशिक विभाजन",
+          "en": "2. Major Himalayan Peaks & Regional Divisions"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "शिखर / भाग",
+            "en": "Peak / Division"
+          },
+          {
+            "hi": "देश / नदी सीमा",
+            "en": "Country / River Boundary"
+          },
+          {
+            "hi": "ऊँचाई / विशेषता",
+            "en": "Height / Feature"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "माउंट एवरेस्ट",
+              "en": "Mount Everest"
+            },
+            {
+              "hi": "नेपाल",
+              "en": "Nepal"
+            },
+            {
+              "hi": "8,848 मीटर (विश्व का सर्वोच्च)",
+              "en": "8,848 m (World's highest)"
+            }
+          ],
+          [
+            {
+              "hi": "के² (गॉडविन ऑस्टिन)",
+              "en": "K2 (Godwin Austen)"
+            },
+            {
+              "hi": "भारत (काराकोरम)",
+              "en": "India (Karakoram)"
+            },
+            {
+              "hi": "8,611 मीटर (भारत का सर्वोच्च)",
+              "en": "8,611 m (India's highest)"
+            }
+          ],
+          [
+            {
+              "hi": "कंचनजंगा",
+              "en": "Kanchenjunga"
+            },
+            {
+              "hi": "भारत",
+              "en": "India"
+            },
+            {
+              "hi": "8,598 मीटर",
+              "en": "8,598 m"
+            }
+          ],
+          [
+            {
+              "hi": "पंजाब / कश्मीर हिमालय",
+              "en": "Punjab / Kashmir Himalaya"
+            },
+            {
+              "hi": "सिंधु एवं सतलुज के बीच",
+              "en": "Between Indus & Sutlej"
+            },
+            {
+              "hi": "पश्चिमी हिमालय",
+              "en": "Western Himalaya"
+            }
+          ],
+          [
+            {
+              "hi": "हिमाचल / कुमायूँ हिमालय",
+              "en": "Himachal / Kumaon Himalaya"
+            },
+            {
+              "hi": "सतलुज एवं काली के बीच",
+              "en": "Between Sutlej & Kali"
+            },
+            {
+              "hi": "मध्य-पश्चिम भाग",
+              "en": "West-central section"
+            }
+          ],
+          [
+            {
+              "hi": "नेपाल एवं असम हिमालय",
+              "en": "Nepal & Assam Himalaya"
+            },
+            {
+              "hi": "काली–तिस्ता (नेपाल); तिस्ता–दिहांग (असम)",
+              "en": "Kali–Teesta (Nepal); Teesta–Dihang (Assam)"
+            },
+            {
+              "hi": "पूर्वी विस्तार",
+              "en": "Eastern extension"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. मैदान, पठार, तट, मरुस्थल व द्वीप (त्वरित तुलना)",
+          "en": "3. Plains, Plateau, Coasts, Desert & Islands (Quick Table)"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "भौतिक विभाग",
+            "en": "Physical Division"
+          },
+          {
+            "hi": "प्रमुख उपभाग / आकृतियाँ",
+            "en": "Key Sub-divisions / Features"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "उत्तर का विशाल मैदान",
+              "en": "Northern Plains"
+            },
+            {
+              "hi": "भाबर (8–16 किमी), तराई (दलदली), बांगर (पुरानी जलोढ़), खादर (नई जलोढ़); माजुली (सबसे बड़ा नदी द्वीप)।",
+              "en": "Bhabar (8–16 km), Terai (marshy), Bhangar (old alluvium), Khadar (new alluvium); Majuli (largest river island)."
+            }
+          ],
+          [
+            {
+              "hi": "प्रायद्वीपीय पठार",
+              "en": "Peninsular Plateau"
+            },
+            {
+              "hi": "मध्य उच्चभूमि (मालवा, छोटानागपुर — पारसनाथ 1,365 मी.) + दक्कन ट्रैप; पश्चिमी घाट (सह्याद्रि, 4 दर्रे), अनामुडी (2,695 मी.), दोदाबेट्टा (2,670 मी.)।",
+              "en": "Central Highlands (Malwa, Chotanagpur — Parasnath 1,365 m) + Deccan Trap; Western Ghats (Sahyadri, 4 passes), Anamudi (2,695 m), Doddabetta (2,670 m)."
+            }
+          ],
+          [
+            {
+              "hi": "तटीय मैदान",
+              "en": "Coastal Plains"
+            },
+            {
+              "hi": "पश्चिमी (संकीर्ण: कोंकण व मालाबार, ज्वारनदमुख) | पूर्वी (चौड़ा: गोलकुंडा व कोरोमंडल, डेल्टा)।",
+              "en": "Western (narrow: Konkan & Malabar, estuaries) | Eastern (wide: Golconda & Coromandel, deltas)."
+            }
+          ],
+          [
+            {
+              "hi": "मरुस्थल व द्वीप",
+              "en": "Desert & Islands"
+            },
+            {
+              "hi": "थार (1,04,000 वर्ग किमी, वर्षा <15 सेमी, लूनी नदी, बरखान) | अंडमान-निकोबार (10° चैनल, सैडल चोटी 738 मी.) व लक्षद्वीप (प्रवाल, 11° चैनल)।",
+              "en": "Thar (104,000 sq km, rain <15 cm, Luni river, barchans) | Andaman-Nicobar (10° Channel, Saddle Peak 738 m) & Lakshadweep (coral, 11° Channel)."
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. प्लेट विवर्तनिक सिद्धांत एवं भारत का भूगर्भीय निर्माण",
+          "en": "1. Plate Tectonic Theory & Geological Evolution of India"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "भारत के वर्तमान भौतिक स्वरूप के निर्माण में करोड़ों वर्ष लगे हैं। भूगर्भशास्त्रियों में ==प्लेट विवर्तनिक सिद्धांत (Plate Tectonic Theory)== सर्वमान्य है। 'प्लेट विवर्तनिक' शब्द का प्रयोग ==तुजो विल्सन (1965)== ने किया, जबकि सिद्धांत का प्रतिपादन ==डब्ल्यू० जे० मॉर्गन (1967)== ने किया। इसके अनुसार पृथ्वी की ऊपरी पर्पटी 6 बड़ी और 9 छोटी प्लेटों से बनी है।",
+          "en": "India's relief took millions of years to evolve. The ==Plate Tectonic Theory== is the most accepted explanation: the term was coined by ==Tuzo Wilson (1965)== and the theory propounded by ==W. J. Morgan (1967)==. Earth's upper crust consists of 6 major and 9 minor plates."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "प्लेटों की तीन गतियाँ: (1) एक-दूसरे के करीब आना — ==विनाशी सीमांत== (वलन व पर्वत निर्माण), (2) दूर जाना — ==निर्माणात्मक सीमांत==, (3) रगड़ते हुए विपरीत दिशा — ==संरक्षी सीमांत==।",
+            "en": "Three plate movements: (1) converging — ==destructive boundary== (folding/mountains), (2) diverging — ==constructive boundary==, (3) sliding past — ==conservative boundary==."
+          },
+          {
+            "hi": "प्राचीन महाद्वीप ==पैंजिया== का उत्तरी भाग ==अंगारा लैंड== और दक्षिणी भाग ==गोंडवाना लैंड== था; बीच में ==टेथिस सागर== था। भारत का प्रायद्वीपीय पठार गोंडवाना लैंड का सबसे प्राचीन, कठोर व मूल भूखण्ड है।",
+            "en": "Ancient supercontinent ==Pangaea== had ==Angara Land== (north), ==Gondwana Land== (south), and the ==Tethys Sea== between them. India's Peninsular Plateau is the oldest, rigid remnant of Gondwana Land."
+          },
+          {
+            "hi": "लगभग 20 करोड़ वर्ष पूर्व भारत गोंडवाना लैंड से टूटकर उत्तर की ओर प्रवाहित हुआ और ~7 करोड़ वर्ष पूर्व (ओलिगोसीन कल्प) ==यूरेशियन प्लेट== से टकराया, जिससे टेथिस के अवसादों में वलन होकर ==हिमालय== का निर्माण हुआ।",
+            "en": "Around 200 million years ago, India broke from Gondwana Land, drifted north, and collided with the ==Eurasian Plate== ~70 million years ago (Oligocene), folding Tethys sediments into the ==Himalayas==."
+          },
+          {
+            "hi": "भारत के कुल क्षेत्रफल में ==43% मैदान==, ==28% पठार==, ==18% पहाड़ी== और ==11% पर्वतीय== भाग हैं।",
+            "en": "India's total area comprises ==43% plains==, ==28% plateaus==, ==18% hills==, and ==11% mountains==."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. हिमालय पर्वत श्रेणी (Himalayan Mountain Range)",
+          "en": "2. The Himalayan Mountain Range"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "हिमालय सिंधु से ब्रह्मपुत्र तक अर्धवृत्त (चाप) के रूप में ==2,500 किमी== लंबा और ~5 लाख वर्ग किमी क्षेत्र में फैला नवीन वलित पर्वत है। इसकी चौड़ाई कश्मीर में ==500 किमी== और अरुणाचल में मात्र ==160 किमी== है।",
+          "en": "The Himalayas form a young fold-mountain arc stretching ==2,500 km== from the Indus to the Brahmaputra (~5 lakh sq km), widening to ==500 km== in Kashmir and narrowing to ==160 km== in Arunachal Pradesh."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==महान हिमालय (हिमाद्रि)==: सबसे उत्तरी व सतत श्रृंखला, औसत ऊँचाई ==6,100 मी.==। इसमें माउंट एवरेस्ट (8,848 मी., नेपाल), कंचनजंगा (8,598 मी.), नंगा पर्वत (8,124 मी.), कामेट व नामचा बरूआ (7,756 मी.) हैं। उत्तर में ट्रांस-हिमालय की काराकोरम श्रेणी में भारत का सर्वोच्च शिखर ==के² / गॉडविन ऑस्टिन (8,611 मी.)== है।",
+            "en": "==Great Himalayas (Himadri)==: northernmost continuous range, average height ==6,100 m==, housing Mt. Everest (8,848 m, Nepal), Kanchenjunga (8,598 m), Nanga Parbat (8,124 m), Kamet & Namcha Barwa (7,756 m). To its north in Karakoram (Trans-Himalaya) stands India's highest peak ==K2 / Godwin Austen (8,611 m)==."
+          },
+          {
+            "hi": "==लघु या मध्य हिमालय==: ऊँचाई 1,800–4,500 मी., चौड़ाई ~50 किमी। ==पीरपंजाल== श्रेणी यहीं है; प्रमुख पर्यटन स्थल: कश्मीर घाटी, शिमला, मसूरी, नैनीताल, दार्जिलिंग; घास के मैदान कश्मीर में ==मर्ग== (गुलमर्ग, सोनमर्ग, खिलनमर्ग) कहलाते हैं।",
+            "en": "==Lesser / Middle Himalayas==: height 1,800–4,500 m, width ~50 km. Includes ==Pir Panjal== range; hill stations: Kashmir Valley, Shimla, Mussoorie, Nainital, Darjeeling; alpine meadows called ==Marg== (Gulmarg, Sonmarg, Khilanmarg)."
+          },
+          {
+            "hi": "==शिवालिक (बाहरी/उपहिमालय)==: सबसे नवीन व निचली श्रृंखला (ऊँचाई 900–1,500 मी., चौड़ाई 10–50 किमी)। इसकी विस्तृत घाटियाँ ==दून== (देहरादून, कोटलीदून, पाटलीदून) व द्वार कहलाती हैं। बिहार के पश्चिमी चम्पारण का उत्तर-पश्चिमी भाग (~856 वर्ग किमी, ==सोमेश्वर की पहाड़ियाँ==) इसी में आता है।",
+            "en": "==Shiwalik (Outer Himalayas)==: youngest and lowest range (900–1,500 m high, 10–50 km wide), with broad valleys called ==Duns== (Dehradun, Kotli Dun, Patli Dun) and Duars. West Champaran's NW hilly tract in Bihar (~856 sq km, ==Someshwar Hills==) belongs to Shiwalik."
+          },
+          {
+            "hi": "==प्रादेशिक विभाजन व पूर्वांचल==: पंजाब हिमालय (सिंधु–सतलुज), कुमायूँ हिमालय (सतलुज–काली), नेपाल हिमालय (काली–तिस्ता), असम हिमालय (तिस्ता–दिहांग)। दिहांग गॉर्ज के बाद दक्षिण मुड़ी पहाड़ियाँ ==पूर्वांचल== (पटकाई, नागा, लुसाई/मिजो, मणिपुर) कहलाती हैं।",
+            "en": "==Regional Divisions & Purvanchal==: Punjab Himalaya (Indus–Sutlej), Kumaon (Sutlej–Kali), Nepal (Kali–Teesta), Assam (Teesta–Dihang). Beyond the Dihang Gorge, southward-bending hills form ==Purvanchal== (Patkai, Naga, Lushai/Mizo, Manipur)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. उत्तर का विशाल मैदान एवं दक्षिण का प्रायद्वीपीय पठार",
+          "en": "3. Northern Great Plains & Peninsular Plateau"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==उत्तर का विशाल मैदान==: सिंधु–गंगा–ब्रह्मपुत्र की जलोढ़ मिट्टी से बना (क्षेत्रफल >7 लाख वर्ग किमी, लंबाई 2,400 किमी)। चार उप-भाग: पंजाब मैदान (ऊपरी बारी व बिस्त दोआब; ==पंजाब (पंज + आब)== फारसी शब्द), राजस्थान मैदान (लूनी नदी, सांभर/डीडवाना खारी झीलें), गंगा मैदान (बिहार में उत्तरी गंगा में चौर/छाड़न झील व कोसी 'बिहार का शोक'; दक्षिणी गंगा में ==जल्ला व टाल==), और ब्रह्मपुत्र मैदान (==माजुली== विश्व का सबसे बड़ा नदी द्वीप)।",
+            "en": "==Northern Plains==: built by Indus–Ganga–Brahmaputra alluvium (>7 lakh sq km, 2,400 km long). Four sub-parts: Punjab Plain (Upper Bari & Bist Doabs; ==Punjab (Panj + Aab)==, Persian), Rajasthan Plain (Luni river, Sambhar/Didwana salt lakes), Ganga Plain (in Bihar: Chaur/oxbow lakes & Kosi in north; ==Jalla & Tal== in south), and Brahmaputra Plain (==Majuli==, world's largest river island)."
+          },
+          {
+            "hi": "मैदान के चार भौतिक भाग: ==भाबर== (शिवालिक ढाल पर 8–16 किमी कंकड़ पट्टी जहाँ छोटी नदियाँ लुप्त होती हैं), ==तराई== (नदियाँ पुनः प्रकट, दलदली वन क्षेत्र), ==बांगर== (पुरानी जलोढ़ के ऊँचे मैदान, चूनेदार निक्षेप) और ==खादर== (नई जलोढ़ के निचले अत्यंत उपजाऊ मैदान)।",
+            "en": "Four relief zones of the plains: ==Bhabar== (8–16 km pebble belt below Shiwaliks where streams disappear), ==Terai== (streams re-emerge, marshy forest), ==Bhangar== (higher old alluvium with calcareous deposits), and ==Khadar== (lower fertile new alluvium renewed annually)."
+          },
+          {
+            "hi": "==प्रायद्वीपीय पठार==: त्रिभुजाकार, औसत ऊँचाई 600–900 मी.। (क) ==मध्य उच्चभूमि==: मालवा, बुंदेलखंड, बघेलखंड, छोटानागपुर पठार (बिहार के गया की दक्षिणी सीमा तक; पात क्षेत्र 1,100 मी., राँची 600 मी., पारसनाथ 1,365 मी.), सतपुड़ा (धूपगढ़ 1,350 मी.), अरावली (==गुरुशिखर 1,722 मी.==; सिंधु-गंगा जल विभाजक)। नर्मदा व तापी भ्रंश घाटियों में बहती हैं।",
+            "en": "==Peninsular Plateau==: triangular, 600–900 m high. (a) ==Central Highlands==: Malwa, Bundelkhand, Baghelkhand, Chotanagpur Plateau (up to southern Gaya border; Pat region 1,100 m, Ranchi 600 m, Parasnath 1,365 m), Satpura (Dhupgarh 1,350 m), Aravalli (==Guru Shikhar 1,722 m==; Indus-Ganga water divide). Narmada & Tapi flow in rift valleys."
+          },
+          {
+            "hi": "(ख) ==दक्कन का पठार (दक्कन ट्रैप)==: लावा निर्मित (~5 लाख वर्ग किमी)। ==पश्चिमी घाट (सह्याद्रि)== 1,600 किमी लंबा (4 दर्रे: थालघाट, भोरघाट, पालघाट, शिनकोटा); नीलगिरी पर दोदाबेट्टा (2,670 मी.) और अन्नामलाई पर दक्षिण भारत का सर्वोच्च शिखर ==अनामुडी (2,695 मी.)==। ==पूर्वी घाट== (1,800 किमी) कटा-छँटा है (महेन्द्रगिरि, नलामलाई, पालकोंडा, शिवराय)।",
+            "en": "(b) ==Deccan Plateau (Deccan Trap)==: lava-formed (~5 lakh sq km). ==Western Ghats (Sahyadri)== run 1,600 km (4 passes: Thalghat, Bhorghat, Palghat, Shencottah); Doddabetta (2,670 m) in Nilgiris and South India's highest peak ==Anamudi (2,695 m)== in Anaimalai. ==Eastern Ghats== (1,800 km) are dissected (Mahendragiri, Nallamala, Palkonda, Shevaroy)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. तटीय मैदान, भारतीय मरुस्थल एवं द्वीप समूह",
+          "en": "4. Coastal Plains, Indian Desert & Island Groups"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "तटीय मैदान: पश्चिमी तटीय मैदान संकीर्ण (उत्तरी भाग ==कोंकण==, दक्षिणी ==मालाबार==; न्यू मैंगलोर व कोची लैगून बंदरगाह; नदियाँ ज्वारनदमुख बनाती हैं)। पूर्वी तटीय मैदान अधिक चौड़ा (160–350 किमी; उत्तरी ==गोलकुंडा तट==, दक्षिणी ==कोरोमंडल तट==; महानदी, गोदावरी, कृष्णा, कावेरी के डेल्टा)।",
+            "en": "Coastal Plains: Western plain is narrow (north ==Konkan==, south ==Malabar==; New Mangalore & Kochi lagoon ports; rivers form estuaries). Eastern plain is wider (160–350 km; north ==Golconda Coast==, south ==Coromandel Coast==; deltas of Mahanadi, Godavari, Krishna, Kaveri)."
+          },
+          {
+            "hi": "==भारतीय मरुस्थल (थार)==: राजस्थान के पश्चिम में 644 किमी लंबा, 160 किमी चौड़ा (1,04,000 वर्ग किमी); वर्षा 15 सेमी से कम; बालू के टिब्बे व ==बरखान==; एकमात्र बड़ी नदी ==लूनी== (भारत की सबसे लंबी अन्तःप्रवाह नदी, कच्छ के रन में अंत)।",
+            "en": "==Indian Desert (Thar)==: west of Rajasthan, 644 km × 160 km (104,000 sq km); rainfall <15 cm; sand dunes and ==barchans==; only large river ==Luni== (India's longest inland drainage river, ends in Rann of Kutch)."
+          },
+          {
+            "hi": "==द्वीप समूह==: कुल 1,256 द्वीप। ==अंडमान-निकोबार== (बंगाल की खाड़ी, ~572 द्वीप, 10° चैनल द्वारा विभाजित, ==सैडल चोटी 738 मी.==, इंदिरा प्वाइंट दिसंबर 2004 की सुनामी में डूब गया था)। ==लक्षद्वीप व मिनिकाय== (अरब सागर, प्रवाल निक्षेप से निर्मित, 11° चैनल द्वारा विभाजित)।",
+            "en": "==Island Groups==: 1,256 islands total. ==Andaman & Nicobar== (Bay of Bengal, ~572 islands, split by 10° Channel, ==Saddle Peak 738 m==, Indira Point submerged in Dec 2004 tsunami). ==Lakshadweep & Minicoy== (Arabian Sea, coral-built, split by 11° Channel)."
+          }
+        ]
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: ==माउंट एवरेस्ट नेपाल में है== (भारत में नहीं), भारत का सर्वोच्च शिखर ==के² (8,611 मी.)== और बिहार के पश्चिमी चम्पारण में ==शिवालिक (सोमेश्वर की पहाड़ियाँ)== है — ये तीनों BSEB में सबसे अधिक पूछे जाते हैं।",
+          "en": "Exam Tip: ==Mount Everest is in Nepal== (not India), India's highest peak is ==K2 (8,611 m)==, and Bihar's West Champaran has the ==Shiwalik (Someshwar Hills)== — all three are top BSEB favourites."
+        }
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: !!बांगर और खादर को उल्टा न लिखें!! — ==बांगर== पुरानी जलोढ़ (ऊँची भूमि) है, जबकि ==खादर== नई और अधिक उपजाऊ जलोढ़ (निचली भूमि) है। इसी तरह !!पूर्वी तटीय मैदान पश्चिमी तटीय मैदान से अधिक चौड़ा है!!।",
+          "en": "Common Mistake: !!Do not swap Bhangar and Khadar!! — ==Bhangar== is old alluvium (upland), whereas ==Khadar== is fertile new alluvium (lowland). Also remember !!the Eastern Coastal Plain is wider than the Western Coastal Plain!!."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "महत्वपूर्ण शब्द",
+            "en": "Key Term"
+          },
+          {
+            "hi": "अर्थ / विवरण",
+            "en": "Meaning / Explanation"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "प्लेट विवर्तनिक सिद्धांत",
+              "en": "Plate Tectonic Theory"
+            },
+            {
+              "hi": "पृथ्वी की ऊपरी पर्पटी की 6 बड़ी व 9 छोटी प्लेटों की गति से स्थलाकृति निर्माण का सिद्धांत (विल्सन 1965, मॉर्गन 1967)।",
+              "en": "Theory explaining landforms via movement of 6 major & 9 minor crustal plates (Wilson 1965, Morgan 1967)."
+            }
+          ],
+          [
+            {
+              "hi": "पैंजिया, गोंडवाना व टेथिस",
+              "en": "Pangaea, Gondwana & Tethys"
+            },
+            {
+              "hi": "प्राचीन विशाल महाद्वीप पैंजिया का दक्षिणी भाग गोंडवाना लैंड था; अंगारा व गोंडवाना के बीच टेथिस सागर था।",
+              "en": "Gondwana Land was the southern part of supercontinent Pangaea; Tethys Sea lay between Angara & Gondwana."
+            }
+          ],
+          [
+            {
+              "hi": "दून एवं मर्ग",
+              "en": "Duns & Margs"
+            },
+            {
+              "hi": "शिवालिक की विस्तृत घाटियाँ दून (देहरादून) तथा मध्य हिमालय (कश्मीर) के घास मैदान मर्ग (गुलमर्ग, सोनमर्ग) कहलाते हैं।",
+              "en": "Broad valleys in Shiwaliks are Duns (Dehradun); alpine meadows in Kashmir are Margs (Gulmarg, Sonmarg)."
+            }
+          ],
+          [
+            {
+              "hi": "दोआब (Doab)",
+              "en": "Doab"
+            },
+            {
+              "hi": "दो नदियों के बीच का उपजाऊ मैदानी क्षेत्र (जैसे रावी–व्यास के बीच ऊपरी बारी दोआब)।",
+              "en": "Fertile land lying between two rivers (e.g., Upper Bari Doab between Ravi & Beas)."
+            }
+          ],
+          [
+            {
+              "hi": "भाबर एवं तराई",
+              "en": "Bhabar & Terai"
+            },
+            {
+              "hi": "भाबर: शिवालिक ढाल की 8–16 किमी कंकड़ पट्टी जहाँ नदियाँ लुप्त होती हैं; तराई: दक्षिण में नदियाँ पुनः प्रकट होकर दलदल बनाती हैं।",
+              "en": "Bhabar: 8–16 km pebble belt where streams vanish; Terai: marshy belt south of Bhabar where streams re-emerge."
+            }
+          ],
+          [
+            {
+              "hi": "बांगर एवं खादर",
+              "en": "Bhangar & Khadar"
+            },
+            {
+              "hi": "बांगर: पुरानी जलोढ़ के ऊँचे मैदान; खादर: प्रतिवर्ष बाढ़ से नवीनीकृत नई उपजाऊ जलोढ़ के निचले मैदान।",
+              "en": "Bhangar: elevated old alluvium; Khadar: low-lying fertile new alluvium renewed by annual floods."
+            }
+          ],
+          [
+            {
+              "hi": "जल्ला एवं टाल",
+              "en": "Jalla & Tal"
+            },
+            {
+              "hi": "दक्षिणी बिहार (गंगा के दक्षिण) के निम्न जलोढ़ मैदानी क्षेत्र।",
+              "en": "Low-lying new alluvial plain areas of South Bihar (south of the Ganga)."
+            }
+          ],
+          [
+            {
+              "hi": "ज्वारनदमुख (Estuary)",
+              "en": "Estuary"
+            },
+            {
+              "hi": "तीव्र गति से बहने वाली पश्चिमी तटीय नदियों द्वारा मुहाने पर बनाई गई कीपनुमा आकृति।",
+              "en": "Funnel-shaped mouth formed by swift-flowing rivers on the western coast."
+            }
+          ],
+          [
+            {
+              "hi": "बरखान (Barchan)",
+              "en": "Barchan"
+            },
+            {
+              "hi": "थार मरुस्थल में पवन द्वारा निर्मित अर्धचंद्राकार बालू के टीले।",
+              "en": "Crescent-shaped sand dunes formed by wind in the Thar Desert."
+            }
+          ],
+          [
+            {
+              "hi": "प्रवाल (Coral)",
+              "en": "Coral"
+            },
+            {
+              "hi": "समुद्री जीवों के कंकाल के निक्षेप से बने द्वीप (जैसे लक्षद्वीप समूह)।",
+              "en": "Marine polyp skeletal deposits forming islands such as Lakshadweep."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-10-FC-001",
+      "f": {
+        "hi": "'प्लेट विवर्तनिक' शब्द किसने और कब दिया? सिद्धांत का प्रतिपादन किसने किया?",
+        "en": "Who coined 'Plate Tectonic' and who propounded the theory?"
+      },
+      "b": {
+        "hi": "शब्द: तुजो विल्सन (1965); सिद्धांत प्रतिपादन: डब्ल्यू० जे० मॉर्गन (1967)।",
+        "en": "Term: Tuzo Wilson (1965); Theory propounded by: W. J. Morgan (1967)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-002",
+      "f": {
+        "hi": "पृथ्वी की ऊपरी पर्पटी कितनी बड़ी और कितनी छोटी प्लेटों से बनी है?",
+        "en": "How many major and minor plates make up Earth's upper crust?"
+      },
+      "b": {
+        "hi": "6 बड़ी प्लेटें और 9 छोटी प्लेटें।",
+        "en": "6 major plates and 9 minor plates."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-003",
+      "f": {
+        "hi": "भारत का सबसे प्राचीन और कठोर भूखण्ड कौन-सा है?",
+        "en": "Which is the oldest and most rigid landmass of India?"
+      },
+      "b": {
+        "hi": "प्रायद्वीपीय पठार (जो प्राचीन गोंडवाना लैंड का अंश है)।",
+        "en": "The Peninsular Plateau (a remnant of ancient Gondwana Land)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-004",
+      "f": {
+        "hi": "भारत के कुल क्षेत्रफल में मैदान, पठार, पहाड़ी और पर्वत का प्रतिशत कितना है?",
+        "en": "What are the percentages of plains, plateaus, hills, and mountains in India?"
+      },
+      "b": {
+        "hi": "43% मैदान, 28% पठार, 18% पहाड़ी और 11% पर्वत।",
+        "en": "43% plains, 28% plateaus, 18% hills, and 11% mountains."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-005",
+      "f": {
+        "hi": "हिमालय का निर्माण कैसे हुआ?",
+        "en": "How were the Himalayas formed?"
+      },
+      "b": {
+        "hi": "भारतीय प्लेट के यूरेशियन प्लेट से टकराने पर टेथिस सागर के अवसादों में वलन (मोड़) पड़ने से।",
+        "en": "By folding of Tethys Sea sediments when the Indian Plate collided with the Eurasian Plate."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-006",
+      "f": {
+        "hi": "हिमालय की तीन समानांतर श्रेणियों के नाम लिखें।",
+        "en": "Name the three parallel ranges of the Himalayas."
+      },
+      "b": {
+        "hi": "महान हिमालय (हिमाद्रि), लघु/मध्य हिमालय, तथा बाहरी हिमालय (शिवालिक)।",
+        "en": "Great Himalayas (Himadri), Lesser/Middle Himalayas, and Outer Himalayas (Shiwalik)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-007",
+      "f": {
+        "hi": "हिमालय की कुल लंबाई और कश्मीर व अरुणाचल में चौड़ाई कितनी है?",
+        "en": "What is the length of the Himalayas and its width in Kashmir vs. Arunachal?"
+      },
+      "b": {
+        "hi": "लंबाई: 2,500 किमी; चौड़ाई: कश्मीर में 500 किमी और अरुणाचल में 160 किमी।",
+        "en": "Length: 2,500 km; Width: 500 km in Kashmir and 160 km in Arunachal Pradesh."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-008",
+      "f": {
+        "hi": "विश्व की सबसे ऊँची और भारत की सबसे ऊँची चोटी कौन-सी हैं?",
+        "en": "Which are the highest peaks of the world and of India?"
+      },
+      "b": {
+        "hi": "विश्व: माउंट एवरेस्ट (8,848 मी., नेपाल); भारत: के² / गॉडविन ऑस्टिन (8,611 मी., काराकोरम)।",
+        "en": "World: Mount Everest (8,848 m, Nepal); India: K2 / Godwin Austen (8,611 m, Karakoram)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-009",
+      "f": {
+        "hi": "कंचनजंगा की ऊँचाई कितनी है और यह किस देश में है?",
+        "en": "What is the height of Kanchenjunga and in which country is it?"
+      },
+      "b": {
+        "hi": "8,598 मीटर, भारत में।",
+        "en": "8,598 metres, in India."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-010",
+      "f": {
+        "hi": "कश्मीर में मध्य हिमालय के घास मैदानों को क्या कहते हैं?",
+        "en": "What are the alpine meadows of Middle Himalayas in Kashmir called?"
+      },
+      "b": {
+        "hi": "मर्ग (जैसे गुलमर्ग, खिलनमर्ग, सोनमर्ग)।",
+        "en": "Marg (e.g., Gulmarg, Khilanmarg, Sonmarg)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-011",
+      "f": {
+        "hi": "बिहार के उत्तर-पश्चिमी किनारे (पश्चिमी चम्पारण) में हिमालय की कौन-सी श्रेणी है?",
+        "en": "Which Himalayan range lies along the NW edge of Bihar (West Champaran)?"
+      },
+      "b": {
+        "hi": "शिवालिक श्रेणी (~856 वर्ग किमी, सोमेश्वर की पहाड़ियाँ)।",
+        "en": "Shiwalik range (~856 sq km, Someshwar Hills)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-012",
+      "f": {
+        "hi": "नदी घाटियों के आधार पर हिमालय के 4 प्रादेशिक भाग कौन-से हैं?",
+        "en": "What are the 4 regional divisions of the Himalayas based on river valleys?"
+      },
+      "b": {
+        "hi": "पंजाब (सिंधु–सतलुज), कुमायूँ (सतलुज–काली), नेपाल (काली–तिस्ता), असम (तिस्ता–दिहांग)।",
+        "en": "Punjab (Indus–Sutlej), Kumaon (Sutlej–Kali), Nepal (Kali–Teesta), Assam (Teesta–Dihang)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-013",
+      "f": {
+        "hi": "सिंधु और गंगा नदी प्रणालियों के बीच जल विभाजक का काम कौन-सा पर्वत करता है?",
+        "en": "Which mountain acts as the water divide between the Indus and Ganga river systems?"
+      },
+      "b": {
+        "hi": "अरावली पर्वत (सर्वोच्च चोटी: गुरुशिखर 1,722 मी.)।",
+        "en": "Aravalli Range (highest peak: Guru Shikhar, 1,722 m)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-014",
+      "f": {
+        "hi": "विश्व का सबसे बड़ा नदी द्वीप कौन-सा है और किस नदी में स्थित है?",
+        "en": "Which is the world's largest river island and in which river is it located?"
+      },
+      "b": {
+        "hi": "माजुली द्वीप, ब्रह्मपुत्र नदी (असम) में।",
+        "en": "Majuli Island, in the Brahmaputra River (Assam)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-015",
+      "f": {
+        "hi": "भाबर और तराई में क्या अंतर है?",
+        "en": "What is the difference between Bhabar and Terai?"
+      },
+      "b": {
+        "hi": "भाबर (8–16 किमी कंकड़ पट्टी) में छोटी नदियाँ लुप्त होती हैं; तराई (दक्षिण में) में वे पुनः प्रकट होकर दलदली क्षेत्र बनाती हैं।",
+        "en": "Streams disappear in the 8–16 km pebbly Bhabar belt and re-emerge in the marshy Terai belt to its south."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-016",
+      "f": {
+        "hi": "बांगर और खादर में क्या अंतर है?",
+        "en": "What is the difference between Bhangar and Khadar?"
+      },
+      "b": {
+        "hi": "बांगर पुरानी जलोढ़ के ऊँचे मैदान हैं; खादर प्रतिवर्ष बाढ़ से नवीनीकृत नई उपजाऊ जलोढ़ के निचले मैदान हैं।",
+        "en": "Bhangar is elevated old alluvium; Khadar is fertile low-lying new alluvium renewed yearly by floods."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-017",
+      "f": {
+        "hi": "बिहार में दक्षिणी गंगा के निम्न जलोढ़ क्षेत्र को क्या कहा जाता है?",
+        "en": "What are the low-lying alluvial areas of South Ganga in Bihar called?"
+      },
+      "b": {
+        "hi": "जल्ला और टाल।",
+        "en": "Jalla and Tal."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-018",
+      "f": {
+        "hi": "सतपुड़ा और छोटानागपुर पठार की प्रमुख ऊँची चोटियाँ कौन-सी हैं?",
+        "en": "Name the prominent high peaks of Satpura and Chotanagpur Plateau."
+      },
+      "b": {
+        "hi": "सतपुड़ा: धूपगढ़ (1,350 मी., पंचमढ़ी); छोटानागपुर (हजारीबाग): पारसनाथ (1,365 मी.)।",
+        "en": "Satpura: Dhupgarh (1,350 m, Pachmarhi); Chotanagpur: Parasnath (1,365 m)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-019",
+      "f": {
+        "hi": "पश्चिमी घाट के 4 प्रमुख दर्रे (उत्तर से दक्षिण) कौन-से हैं?",
+        "en": "Name the 4 major passes of the Western Ghats from north to south."
+      },
+      "b": {
+        "hi": "थालघाट, भोरघाट, पालघाट और शिनकोटा।",
+        "en": "Thalghat, Bhorghat, Palghat, and Shencottah."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-020",
+      "f": {
+        "hi": "दक्षिण भारत का सर्वोच्च शिखर और नीलगिरी की सबसे ऊँची चोटी कौन-सी हैं?",
+        "en": "Which are the highest peaks of South India and the Nilgiris?"
+      },
+      "b": {
+        "hi": "दक्षिण भारत: अनामुडी (2,695 मी., अन्नामलाई); नीलगिरी: दोदाबेट्टा (2,670 मी.)।",
+        "en": "South India: Anamudi (2,695 m, Anaimalai); Nilgiris: Doddabetta (2,670 m)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-021",
+      "f": {
+        "hi": "पश्चिमी और पूर्वी तटीय मैदानों के उत्तरी व दक्षिणी भागों के नाम लिखें।",
+        "en": "Name the northern and southern parts of the Western and Eastern Coastal Plains."
+      },
+      "b": {
+        "hi": "पश्चिमी: कोंकण (उत्तर) व मालाबार (दक्षिण); पूर्वी: गोलकुंडा तट (उत्तर) व कोरोमंडल तट (दक्षिण)।",
+        "en": "Western: Konkan (north) & Malabar (south); Eastern: Golconda Coast (north) & Coromandel Coast (south)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-022",
+      "f": {
+        "hi": "थार मरुस्थल की एकमात्र बड़ी नदी कौन-सी है और इसका अंत कहाँ होता है?",
+        "en": "Which is the only major river of the Thar Desert and where does it end?"
+      },
+      "b": {
+        "hi": "लूनी नदी (भारत की सबसे लंबी अन्तःप्रवाह नदी), जिसका अंत कच्छ के रन में होता है।",
+        "en": "Luni River (India's longest inland drainage river), which ends in the Rann of Kutch."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-023",
+      "f": {
+        "hi": "अंडमान और निकोबार द्वीप समूह को कौन-सा चैनल अलग करता है? इसकी सबसे ऊँची चोटी?",
+        "en": "Which channel separates Andaman and Nicobar? Name its highest peak."
+      },
+      "b": {
+        "hi": "10° चैनल; सबसे ऊँची चोटी सैडल चोटी (738 मीटर)।",
+        "en": "10° Channel; highest peak is Saddle Peak (738 m)."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-024",
+      "f": {
+        "hi": "लक्षद्वीप का निर्माण कैसे हुआ और इसे कौन-सा चैनल दो भागों में बाँटता है?",
+        "en": "How was Lakshadweep formed and which channel divides it?"
+      },
+      "b": {
+        "hi": "प्रवाल (Coral) निक्षेप से निर्मित; 11° चैनल इसे दो भागों में बाँटता है।",
+        "en": "Formed by coral deposits; divided into two parts by the 11° Channel."
+      }
+    },
+    {
+      "id": "B9-SST-10-FC-025",
+      "f": {
+        "hi": "इंदिरा प्वाइंट किस सुनामी में पूर्णतः डूब गया था?",
+        "en": "In which tsunami was Indira Point completely submerged?"
+      },
+      "b": {
+        "hi": "दिसंबर 2004 की सुनामी में।",
+        "en": "In the December 2004 tsunami."
+      }
+    }
+  ]
+}

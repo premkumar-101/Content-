@@ -1,0 +1,872 @@
+{
+  "schema": 1,
+  "id": "9-SST-08",
+  "cls": "9",
+  "sub": "sst",
+  "part": "history",
+  "ch": "08",
+  "v": 1,
+  "lang": "both",
+  "icon": "🌾",
+  "title": {
+    "hi": "कृषि और खेतिहर समाज",
+    "en": "Agriculture and Agrarian Society"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "कृषि का अर्थ एवं प्राचीन इतिहास",
+        "en": "Meaning & Ancient History of Agriculture"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "भारत और बिहार में कृषि व फसल चक्र",
+        "en": "Agriculture & Cropping Seasons in India and Bihar"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "बिहार की प्रमुख फसलें (खाद्यान्न व नकदी)",
+        "en": "Major Crops of Bihar (Food & Cash Crops)"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "विभिन्न प्रकार की खेतियाँ (झूम से बागानी तक)",
+        "en": "Types of Farming (Shifting to Plantation)"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "ग्रामीण अर्थव्यवस्था एवं कृषि में वैज्ञानिक दृष्टिकोण",
+        "en": "Rural Economy & Scientific Approach in Agriculture"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "एक नजर में: कृषि और खेतिहर समाज",
+          "en": "At a Glance: Agriculture and Agrarian Society"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==एग्रीकल्चर (कृषि)== लैटिन भाषा के दो शब्दों ==एग्रोस (भूमि)== तथा ==कल्चर (जुताई)== से बना है। कृषि की शुरुआत नवपाषाण काल में हुई, जबकि नियोजित विकास सिन्धु घाटी सभ्यता से दिखता है। विश्व में सबसे पहले ==कपास== उगाने का श्रेय सिन्धु घाटी के लोगों को है, जिसे यूनानी 'सिंडन (Sindon)' कहते थे।",
+          "en": "==Agriculture== comes from two Latin words: ==Ager/Agros (land)== and ==Culture (cultivation)==. Agriculture began in the Neolithic Age, with planned development visible from the Indus Valley Civilization. The Indus Valley people were the first to grow ==cotton==, which the Greeks called 'Sindon'."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "भारत की ==51% भूमि== कृषि योग्य है (विश्व में 11%) और कृषि राष्ट्रीय आय में लगभग ==35%== योगदान करती है।",
+            "en": "==51% of India's land== is arable (vs. 11% globally), and agriculture contributes about ==35%== to national income."
+          },
+          {
+            "hi": "बिहार की ==80% आबादी== कृषि पर निर्भर है; ==70% भूमि== कृषि योग्य और 60% शुद्ध बोया गया क्षेत्र है। मानसून पर निर्भरता के कारण इसे =='मानसून के साथ जुआ'== कहा जाता है।",
+            "en": "==80% of Bihar's population== depends on agriculture; ==70% land== is arable and 60% is net sown area. Due to monsoon dependence, it is called a =='gamble with the monsoon'==."
+          },
+          {
+            "hi": "बिहार में वर्ष में ==चार फसलें== उगाई जाती हैं — भदई, अगहनी, रबी और गरमा। चावल (रोहतास शीर्ष), गेहूँ और मकई बिहार के तीन प्रमुख खाद्यान्न हैं।",
+            "en": "==Four cropping seasons== are grown in Bihar — Bhadai, Aghani, Rabi, and Garma. Rice (Rohtas leads), wheat, and maize are Bihar's three main foodgrains."
+          },
+          {
+            "hi": "बिहार की प्रमुख व्यावसायिक फसलें: ==केला== (हाजीपुर व नवगछिया), ==शाही लीची== (मुजफ्फरपुर), ==गन्ना== (पूर्णिया, सहरसा, पश्चिमी चम्पारण) और ==चाय== (किशनगंज)।",
+            "en": "Major commercial crops of Bihar: ==Banana== (Hajipur & Naugachia), ==Shahi Litchi== (Muzaffarpur), ==Sugarcane== (Purnia, Saharsa, West Champaran), and ==Tea== (Kishanganj)."
+          },
+          {
+            "hi": "खेती के प्रमुख प्रकार: झूम खेती, पारम्परिक खेती, गहन खेती, फसल चक्र (दलहनी पौधों से नाइट्रोजन स्थिरीकरण), मिश्रित खेती तथा 19वीं सदी में अंग्रेजों द्वारा शुरू रोपण/बागानी खेती।",
+            "en": "Major farming types: Jhum (shifting), traditional, intensive, crop rotation (nitrogen fixation via legumes), mixed farming, and plantation agriculture started by the British in the 19th century."
+          },
+          {
+            "hi": "==1960 के दशक की हरित क्रांति== और वैज्ञानिक दृष्टिकोण (पादप-संकरण, उन्नत बीज, उर्वरक, सिंचाई, यंत्रीकरण) ने खाद्यान्न उत्पादन में क्रांतिकारी वृद्धि की।",
+            "en": "The ==Green Revolution of the 1960s== and scientific methods (plant hybridization, HYV seeds, fertilizers, irrigation, mechanization) revolutionized foodgrain output."
+          }
+        ]
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. कृषि की उत्पत्ति एवं सिन्धु घाटी की कृषि",
+          "en": "1. Origin of Agriculture & Indus Valley Farming"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "लैटिन शब्द: ==एग्रोस (भूमि)== + ==कल्चर (जुताई)==। कृषि में पशुपालन, वानिकी और मत्स्यन भी शामिल हैं।",
+            "en": "Latin words: ==Agros (land)== + ==Culture (tilling)==. Agriculture also includes animal husbandry, forestry, and fisheries."
+          },
+          {
+            "hi": "सिन्धु घाटी सभ्यता: राजस्थान (कालीबंगा) में हल के प्रमाण; बनावली में उत्तम किस्म का जौ; ==लोथल में 1800 ई०पू० में चावल== के अवशेष।",
+            "en": "Indus Valley Civilization: Evidence of plough in Rajasthan (Kalibangan); fine barley at Banawali; ==rice remains at Lothal (1800 BCE)==."
+          },
+          {
+            "hi": "अनाज को मोहनजोदड़ो व हड़प्पा के बड़े ==कोठारों (अन्नागारों)== में राजस्व व संकट काल के लिए जमा किया जाता था। सबसे पहले कपास उत्पादन सिन्धु क्षेत्र में हुआ (यूनानी नाम: ==सिंडन==)।",
+            "en": "Grain was stored in large ==granaries== at Mohenjo-daro and Harappa as revenue and emergency reserves. Cotton was first grown in the Indus region (Greek name: ==Sindon==)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. बिहार की चार फसल ऋतुएँ",
+          "en": "2. Four Cropping Seasons of Bihar"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "फसल ऋतु",
+            "en": "Season"
+          },
+          {
+            "hi": "बुआई",
+            "en": "Sowing"
+          },
+          {
+            "hi": "कटाई",
+            "en": "Harvest"
+          },
+          {
+            "hi": "प्रमुख फसलें",
+            "en": "Major Crops"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "भदई (Bhadai)",
+              "en": "Bhadai"
+            },
+            {
+              "hi": "मई–जून",
+              "en": "May–June"
+            },
+            {
+              "hi": "अगस्त–सितंबर",
+              "en": "Aug–Sept"
+            },
+            {
+              "hi": "मक्का, ज्वार, बाजरा, जूट, उड़द, सनई, मड़ुआ",
+              "en": "Maize, jowar, bajra, jute, urad, sunhemp, ragi"
+            }
+          ],
+          [
+            {
+              "hi": "अगहनी (Aghani)",
+              "en": "Aghani"
+            },
+            {
+              "hi": "जुलाई–अगस्त",
+              "en": "July–Aug"
+            },
+            {
+              "hi": "नवंबर–दिसंबर",
+              "en": "Nov–Dec"
+            },
+            {
+              "hi": "धान (चावल), कुलथी, तिल, आलू, कपास, गन्ना, पटसन",
+              "en": "Paddy (rice), horsegram, sesame, potato, cotton, sugarcane, jute"
+            }
+          ],
+          [
+            {
+              "hi": "रबी (Rabi)",
+              "en": "Rabi"
+            },
+            {
+              "hi": "अक्टूबर–नवंबर",
+              "en": "Oct–Nov"
+            },
+            {
+              "hi": "मार्च–अप्रैल",
+              "en": "Mar–Apr"
+            },
+            {
+              "hi": "गेहूँ, जौ, चना, मटर, सरसों, मसूर, खेसारी, अरहर",
+              "en": "Wheat, barley, gram, pea, mustard, lentil, khesari, arhar"
+            }
+          ],
+          [
+            {
+              "hi": "गरमा (Garma)",
+              "en": "Garma"
+            },
+            {
+              "hi": "मार्च–अप्रैल",
+              "en": "Mar–Apr"
+            },
+            {
+              "hi": "जून",
+              "en": "June"
+            },
+            {
+              "hi": "गरमा धान, मकई, मूँग, आम, केला, तरबूज, ककड़ी, प्याज",
+              "en": "Summer paddy, maize, moong, mango, banana, watermelon, cucumber, onion"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. बिहार की तीन प्रमुख खाद्यान्न फसलें",
+          "en": "3. Three Major Foodgrain Crops of Bihar"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "फसल",
+            "en": "Crop"
+          },
+          {
+            "hi": "जलवायु व तापमान",
+            "en": "Climate & Temp"
+          },
+          {
+            "hi": "वर्षा व मिट्टी",
+            "en": "Rain & Soil"
+          },
+          {
+            "hi": "प्रमुख जिले",
+            "en": "Key Districts"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "चावल / धान (1st)",
+              "en": "Rice / Paddy (1st)"
+            },
+            {
+              "hi": "उष्णार्द्र; 20°C से अधिक",
+              "en": "Hot & humid; >20°C"
+            },
+            {
+              "hi": "दोमट (केवाल या चीका)",
+              "en": "Loamy (Kewal or clay)"
+            },
+            {
+              "hi": "रोहतास (सर्वाधिक क्षेत्र, 1999–2000 आंकड़े)",
+              "en": "Rohtas (highest area, 1999–2000 data)"
+            }
+          ],
+          [
+            {
+              "hi": "गेहूँ (2nd)",
+              "en": "Wheat (2nd)"
+            },
+            {
+              "hi": "शीतोष्ण; 10–15°C (बुआई), 20–30°C (पकते समय)",
+              "en": "Temperate; 10–15°C (sowing), 20–30°C (ripening)"
+            },
+            {
+              "hi": "50–75 सेमी; हल्की दोमट",
+              "en": "50–75 cm; light loamy"
+            },
+            {
+              "hi": "रोहतास, पूर्वी चम्पारण, सिवान",
+              "en": "Rohtas, East Champaran, Siwan"
+            }
+          ],
+          [
+            {
+              "hi": "मकई (3rd)",
+              "en": "Maize (3rd)"
+            },
+            {
+              "hi": "गर्म एवं आर्द्र; 25–30°C",
+              "en": "Warm & humid; 25–30°C"
+            },
+            {
+              "hi": "50–100 सेमी; नाइट्रोजन युक्त गहरी दोमट",
+              "en": "50–100 cm; nitrogen-rich deep loam"
+            },
+            {
+              "hi": "सारण, सिवान, गोपालगंज, मुजफ्फरपुर, वैशाली, समस्तीपुर, बेगूसराय, खगड़िया, सहरसा, मधेपुरा, पूर्णिया, कटिहार",
+              "en": "Saran, Siwan, Gopalganj, Muzaffarpur, Vaishali, Samastipur, Begusarai, Khagaria, Saharsa, Madhepura, Purnia, Katihar"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. खेती के प्रकार एवं वैज्ञानिक कृषि",
+          "en": "4. Types of Farming & Scientific Agriculture"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==झूम खेती==: जंगल काटकर व जलाकर राख पर बीज छिड़कना (आदिवासी समाज धरती को माता मानकर हल नहीं चलाते)।",
+            "en": "==Jhum Cultivation==: Clearing and burning forest patches and scattering seeds on ash (tribal communities view Earth as mother and avoid ploughing)."
+          },
+          {
+            "hi": "==गहन खेती==: सिंचित क्षेत्रों में उर्वरक, कीटनाशी व मशीनों से एक ही खेत में अधिक उपज।",
+            "en": "==Intensive Farming==: Maximizing per-hectare yield in irrigated areas using fertilizers, pesticides, and machines."
+          },
+          {
+            "hi": "==फसल चक्र==: दो खाद्यान्न फसलों के बीच दलहनी फसल उगाना — इनकी जड़ की गाँठों में ==नाइट्रोजन स्थिरीकरण जीवाणु== मिट्टी की उर्वरता बढ़ाते हैं।",
+            "en": "==Crop Rotation==: Growing a leguminous crop between two cereals — ==nitrogen-fixing bacteria== in their root nodules restore soil fertility."
+          },
+          {
+            "hi": "==मिश्रित खेती==: एक ही खेत में एक साथ दो या तीन फसलें उगाना। ==रोपण/बागानी खेती==: 19वीं सदी में अंग्रेजों द्वारा शुरू एकल फसल कृषि (चाय, कहवा, रबर, मसाले, नारियल)।",
+            "en": "==Mixed Farming==: Growing two or three crops simultaneously on the same field. ==Plantation Farming==: Single-crop commercial farming started by the British in the 19th century (tea, coffee, rubber, spices, coconut)."
+          }
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. कृषि का अर्थ एवं सिन्धु घाटी सभ्यता की कृषि व्यवस्था",
+          "en": "1. Meaning of Agriculture & Indus Valley Farming System"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==एग्रीकल्चर (Agriculture)== शब्द लैटिन भाषा के दो शब्दों — एग्रोस (भूमि) और कल्चर (जुताई) से बना है। व्यापक अर्थ में कृषि के अंतर्गत पशुपालन, वानिकी और मत्स्यन भी शामिल हैं। मानव इतिहास में कृषि की शुरुआत ==नवपाषाण काल== में हुई, लेकिन ==कांस्य युग== में सिन्धु घाटी सभ्यता के दौरान इसका नियोजित विकास देखने को मिलता है।",
+          "en": "The word ==Agriculture== derives from two Latin words — Agros (land) and Culture (tilling). Broadly, agriculture also encompasses animal husbandry, forestry, and fisheries. Farming began in the ==Neolithic Age==, while planned agricultural development appeared during the ==Bronze Age== Indus Valley Civilization."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "सिन्धु नदी मिस्र की नील नदी की अपेक्षा अधिक जलोढ़ मिट्टी बहाकर लाती थी, जिससे बाढ़ के मैदानों में पैदावार बहुत बढ़ जाती थी।",
+            "en": "The Indus carried even more alluvial silt than the Nile in Egypt, greatly boosting crop yields on floodplains."
+          },
+          {
+            "hi": "हड़प्पा काल में राजस्थान में ==हल के प्रयोग== का प्रमाण मिला है (संभवतः लकड़ी के हल)। फसल काटने के लिए पत्थर के हँसियों का प्रयोग होता था; नहरों या नालों से सिंचाई की परिपाटी नहीं थी।",
+            "en": "Evidence of ==plough use== (likely wooden ploughs) comes from Harappan Rajasthan. Stone sickles were probably used for harvesting; canal irrigation was not practiced."
+          },
+          {
+            "hi": "प्रमुख फसलें: दो किस्म के गेहूँ व जौ, राई, कपास, मटर, तिल, सरसों। ==बनावली== में उत्तम किस्म का जौ और ==लोथल== में ==1800 ई०पू०== में चावल के अवशेष मिले हैं।",
+            "en": "Main crops: two varieties of wheat and barley, mustard, cotton, peas, sesame. Fine barley was found at ==Banawali== and rice remains dated ==1800 BCE== at ==Lothal==."
+          },
+          {
+            "hi": "राजस्व के रूप में अनाज को मोहनजोदड़ो, हड़प्पा व कालीबंगा के बड़े कोठारों में रखा जाता था (मेसोपोटामिया में भी मजदूरी जौ में दी जाती थी)। विश्व में सबसे पहले ==कपास== उगाने का श्रेय सिन्धु वासियों को है; यूनानी इसे =='सिंडन (Sindon)'== कहते थे।",
+            "en": "Grain collected as revenue was stored in large granaries at Mohenjo-daro, Harappa, and Kalibangan (as in Mesopotamia, where wages were paid in barley). The Indus people were the first to grow ==cotton==, called =='Sindon'== by the Greeks."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. भारत और बिहार में कृषि की स्थिति व समस्याएँ",
+          "en": "2. Status & Problems of Agriculture in India and Bihar"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "भारत एक कृषि प्रधान देश है, जहाँ लगभग दो-तिहाई जनसंख्या कृषि पर निर्भर है। जहाँ विश्व की केवल 11% भूमि कृषि योग्य है, वहीं भारत की ==51% भूमि== कृषि योग्य है। कृषि भारत की राष्ट्रीय आय में लगभग ==35%== योगदान करती है। बिहार में ==80% आबादी== कृषि पर निर्भर है, ==70% भूमि== कृषि योग्य है और 60% शुद्ध बोया गया क्षेत्र है।",
+          "en": "India is an agrarian country where nearly two-thirds of the population depends on farming. While only 11% of world land is arable, ==51% of India's land== is arable, contributing roughly ==35%== to national income. In Bihar, ==80% of the population== depends on agriculture, with ==70% arable land== and 60% net sown area."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "बिहार में कृषि के पिछड़ेपन के कारण: जनसंख्या का अत्यधिक बोझ, छोटे व बिखरे खेत, अनुपस्थित भू-स्वामित्व, सिंचाई व उन्नत बीज की कमी, पुराने ढंग और दोषपूर्ण कृषि-विपणन व्यवस्था।",
+            "en": "Causes of agricultural backwardness in Bihar: heavy population pressure, small fragmented holdings, absentee landlordism, lack of irrigation and HYV seeds, traditional methods, and defective agricultural marketing."
+          },
+          {
+            "hi": "मानसूनी वर्षा पर अत्यधिक निर्भरता के कारण बिहार की कृषि को =='मानसून के साथ जुआ'== कहा गया है। उचित कीमत न मिलने से कई किसान आजीविका हेतु दूसरे राज्यों में पलायन को बाध्य होते हैं।",
+            "en": "Due to heavy reliance on monsoon rains, Bihar's agriculture is called a =='gamble with the monsoon'==. Poor returns force many farmers to migrate to other states for livelihood."
+          },
+          {
+            "hi": "प्रकृति के आधार पर बिहार की फसलों के ==6 वर्ग==: (1) खाद्य फसलें (धान, गेहूँ, मक्का, दलहन, तेलहन), (2) व्यावसायिक/नकदी (गन्ना, पटसन, कपास, तम्बाकू, आलू), (3) पेय (चाय — किशनगंज), (4) रेशेदार (कपास, जूट, रेशम), (5) फल (आम, केला, लीची, अमरूद), (6) मसाले (लालमिर्च, लहसुन, हल्दी, धनिया, मेथी)।",
+            "en": "==6 categories== of crops in Bihar by nature: (1) Food crops (paddy, wheat, maize, pulses, oilseeds), (2) Commercial/cash (sugarcane, jute, cotton, tobacco, potato), (3) Beverage (tea — Kishanganj), (4) Fibrous (cotton, jute, silk), (5) Fruits (mango, banana, litchi, guava), (6) Spices (red chilli, garlic, turmeric, coriander, fenugreek)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. विभिन्न प्रकार की खेतियों का इतिहास",
+          "en": "3. History of Different Types of Farming"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==झूम खेती (Jhum Cultivation)==: पहाड़ी आदिवासी क्षेत्रों में जंगल काटकर वर्षा से पहले जलाते थे और राख पर बीज छिड़कते थे। वे धरती को माता मानकर हल नहीं चलाते। इससे पर्यावरण व वनों पर असर पड़ता है।",
+            "en": "==Jhum Cultivation==: In hilly tribal regions, forests were cleared and burned before rains and seeds scattered on ash; tribes avoided ploughing out of reverence for Mother Earth. It impacts the forest environment."
+          },
+          {
+            "hi": "==पारम्परिक खेती==: किसान पिछले उत्पादन से ही बीज बचाते, मानसून पर निर्भर रहते और जानवरों से खेती करते थे। एक ही बीज बार-बार बोने से गुणवत्ता व मिट्टी की उर्वरता घटती थी। ब्रिटिश नीति व नील की खेती से जमीन बंजर हुई और अकाल पड़े।",
+            "en": "==Traditional Farming==: Farmers saved seeds from previous harvests, depended on monsoons, and used animal labour. Reusing the same seed degraded quality and soil fertility; British policies and indigo cultivation caused barrenness and famines."
+          },
+          {
+            "hi": "==गहन खेती (Intensive Farming)==: सिंचित क्षेत्रों में उर्वरक, कीटनाशी व आधुनिक मशीनों से एक ही खेत में अधिक फसल व प्रति हेक्टेयर ऊँची उपज लेना।",
+            "en": "==Intensive Farming==: Growing multiple crops and achieving higher per-hectare yield in irrigated areas using fertilizers, pesticides, and modern machinery."
+          },
+          {
+            "hi": "==फसल चक्र (Crop Rotation)==: दो खाद्यान्न फसलों के बीच एक दलहनी फसल लगाना। दलहन की जड़ों की गाँठों में ==नाइट्रोजन स्थिरीकरण जीवाणु== वायुमंडलीय नाइट्रोजन को स्थिरीकृत कर भूमि की उर्वरता बढ़ाते हैं।",
+            "en": "==Crop Rotation==: Growing a leguminous crop between two foodgrain crops. ==Nitrogen-fixing bacteria== in legume root nodules fix atmospheric nitrogen to enrich the soil."
+          },
+          {
+            "hi": "==मिश्रित खेती (Mixed Farming)==: एक ही खेत में एक ही समय में दो या तीन फसलें उगाना, जिससे विविध उपज प्राप्त होती है।",
+            "en": "==Mixed Farming==: Growing two or three crops simultaneously in the same field to obtain varied produce."
+          },
+          {
+            "hi": "==रोपण या बागानी खेती (Plantation Farming)==: 19वीं सदी में अंग्रेजों द्वारा शुरू एकल फसल व अधिक पूँजी वाली झाड़ी/वृक्ष कृषि — रबर, चाय, कहवा, कोको, मसाले, नारियल, फल। उत्तर-पूर्वी पहाड़ियाँ, पश्चिम बंगाल के उप-हिमालयी क्षेत्र और प्रायद्वीपीय भारत की नीलगिरी, अन्नामलाई व इलायची की पहाड़ियों में की जाती है।",
+            "en": "==Plantation Farming==: Capital-intensive single-crop bush/tree farming started by the British in the 19th century — rubber, tea, coffee, cocoa, spices, coconut, fruits. Practiced in NE hills, sub-Himalayan West Bengal, and Nilgiri, Anaimalai, and Cardamom hills."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. ग्रामीण अर्थव्यवस्था में परिवर्तन एवं वैज्ञानिक दृष्टिकोण",
+          "en": "4. Changes in Rural Economy & Scientific Approach"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "आधुनिक तकनीक, सरकारी ऋण व फसल बीमा के कारण ग्रामीण किसान अब नकदी व व्यावसायिक फसलों की ओर बढ़ रहे हैं। बिहार में ==हाजीपुर व नवगछिया का केला==, ==मुजफ्फरपुर की शाही लीची== (अंतर्राष्ट्रीय माँग व खाद्य प्रसंस्करण) तथा ==पूर्णिया, सहरसा व पश्चिमी चम्पारण का गन्ना== (चीनी व गुड़ कुटीर उद्योग) ग्रामीण आय बढ़ा रहे हैं।",
+          "en": "With modern technology, government credit, and crop insurance, rural farmers are shifting toward commercial crops. In Bihar, ==bananas of Hajipur & Naugachia==, ==Shahi Litchi of Muzaffarpur== (international demand & food processing), and ==sugarcane of Purnia, Saharsa & West Champaran== (sugar & jaggery cottage industries) boost rural incomes."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==1960 के दशक की हरित क्रांति== ने कृषि में वैज्ञानिक दृष्टिकोण को बढ़ावा दिया: ==पादप-संकरण== से उन्नत किस्म के बीज, रासायनिक उर्वरक, कीटनाशी व खरपतवारनाशी, बहुउद्देश्यीय सिंचाई परियोजनाएँ और कृषि यंत्रीकरण। इससे कृषि एक लाभकारी व्यवसाय व सामाजिक परिवर्तन का माध्यम बन रही है।",
+          "en": "The ==Green Revolution of the 1960s== promoted a scientific approach: ==plant hybridization== for HYV seeds, chemical fertilizers, pesticides and weedicides, multipurpose irrigation projects, and mechanization. This is turning agriculture into a profitable enterprise and catalyst for social change."
+        }
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: बिहार के 4 फसल मौसम (भदई, अगहनी, रबी, गरमा) और प्रमुख जिले एकदम पक्के याद रखें — चावल: ==रोहतास==, शाही लीची: ==मुजफ्फरपुर==, केला: ==हाजीपुर व नवगछिया==, चाय: ==किशनगंज==।",
+          "en": "Exam Tip: Memorize Bihar's 4 cropping seasons (Bhadai, Aghani, Rabi, Garma) and leading districts — Rice: ==Rohtas==, Shahi Litchi: ==Muzaffarpur==, Banana: ==Hajipur & Naugachia==, Tea: ==Kishanganj==."
+        }
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: !!चावल (धान) को रबी फसल न लिखें!! — धान मुख्यतः ==अगहनी== (और गरमा) फसल है, जबकि गेहूँ, चना, सरसों ==रबी== फसलें हैं। इसी तरह दलहन की जड़ों में !!पोटाशियम नहीं, नाइट्रोजन स्थिरीकरण जीवाणु!! पाए जाते हैं।",
+          "en": "Common Mistake: !!Do not classify rice (paddy) as a Rabi crop!! — paddy is mainly an ==Aghani== (and Garma) crop, whereas wheat, gram, and mustard are ==Rabi== crops. Similarly, legume roots contain !!nitrogen-fixing bacteria, not potassium-fixing bacteria!!."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "महत्वपूर्ण शब्द",
+            "en": "Key Term"
+          },
+          {
+            "hi": "अर्थ / विवरण",
+            "en": "Meaning / Explanation"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "एग्रीकल्चर (Agriculture)",
+              "en": "Agriculture"
+            },
+            {
+              "hi": "लैटिन शब्द 'एग्रोस' (भूमि) + 'कल्चर' (जुताई) से बना; इसमें खेती, पशुपालन, वानिकी व मत्स्यन शामिल हैं।",
+              "en": "From Latin 'Agros' (land) + 'Culture' (tilling); includes farming, livestock, forestry, and fisheries."
+            }
+          ],
+          [
+            {
+              "hi": "सिंडन (Sindon)",
+              "en": "Sindon"
+            },
+            {
+              "hi": "यूनानियों द्वारा सिन्धु घाटी क्षेत्र के कपास को दिया गया नाम।",
+              "en": "Name given by ancient Greeks to cotton grown in the Indus Valley region."
+            }
+          ],
+          [
+            {
+              "hi": "भदई एवं अगहनी फसल",
+              "en": "Bhadai & Aghani Crops"
+            },
+            {
+              "hi": "भदई: मई–जून में बुआई (मक्का, ज्वार, जूट); अगहनी: जुलाई–अगस्त में बुआई, नवंबर–दिसंबर में कटाई (धान, गन्ना)।",
+              "en": "Bhadai: sown May–June (maize, jowar, jute); Aghani: sown July–Aug, harvested Nov–Dec (paddy, sugarcane)."
+            }
+          ],
+          [
+            {
+              "hi": "रबी एवं गरमा फसल",
+              "en": "Rabi & Garma Crops"
+            },
+            {
+              "hi": "रबी: अक्टूबर–नवंबर में बुआई, वसंत की फसल (गेहूँ, चना); गरमा: मार्च–अप्रैल में बुआई, ग्रीष्मकालीन फसल (मूँग, तरबूज)।",
+              "en": "Rabi: sown Oct–Nov, spring harvest (wheat, gram); Garma: sown Mar–Apr, summer crop (moong, watermelon)."
+            }
+          ],
+          [
+            {
+              "hi": "झूम खेती (Jhum Cultivation)",
+              "en": "Jhum Cultivation"
+            },
+            {
+              "hi": "जंगल काटकर और जलाकर राख में बीज छिड़ककर की जाने वाली स्थानांतरित आदिवासी खेती।",
+              "en": "Shifting tribal cultivation done by slashing and burning forests and scattering seeds in ash."
+            }
+          ],
+          [
+            {
+              "hi": "फसल चक्र (Crop Rotation)",
+              "en": "Crop Rotation"
+            },
+            {
+              "hi": "दो खाद्यान्न फसलों के बीच दलहनी फसल उगाना ताकि मिट्टी की नाइट्रोजन उर्वरता बनी रहे।",
+              "en": "Growing a leguminous crop between two cereals to restore soil nitrogen fertility."
+            }
+          ],
+          [
+            {
+              "hi": "मिश्रित खेती (Mixed Farming)",
+              "en": "Mixed Farming"
+            },
+            {
+              "hi": "एक ही खेत में एक ही समय में दो या तीन फसलें साथ-साथ उगाना।",
+              "en": "Growing two or three crops simultaneously on the same field."
+            }
+          ],
+          [
+            {
+              "hi": "रोपण/बागानी खेती",
+              "en": "Plantation Farming"
+            },
+            {
+              "hi": "19वीं सदी में अंग्रेजों द्वारा शुरू अधिक पूँजी वाली एकल फसल कृषि (चाय, रबर, कहवा, मसाले)।",
+              "en": "Capital-intensive single-crop farming introduced by the British in the 19th century (tea, rubber, coffee, spices)."
+            }
+          ],
+          [
+            {
+              "hi": "पादप-संकरण (Plant Hybridization)",
+              "en": "Plant Hybridization"
+            },
+            {
+              "hi": "वांछित गुणों वाले पौधों का परागण कराकर उन्नत किस्म के बीज विकसित करने की वैज्ञानिक विधि।",
+              "en": "Scientific cross-pollination of plants with desirable traits to produce improved high-yielding seeds."
+            }
+          ],
+          [
+            {
+              "hi": "हरित क्रांति (Green Revolution)",
+              "en": "Green Revolution"
+            },
+            {
+              "hi": "1960 के दशक में उन्नत बीज, उर्वरक, सिंचाई व आधुनिक यंत्रों से खाद्यान्न उत्पादन में आई तीव्र वृद्धि।",
+              "en": "Rapid rise in foodgrain output during the 1960s via HYV seeds, fertilizers, irrigation, and modern machinery."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-08-FC-001",
+      "f": {
+        "hi": "एग्रीकल्चर शब्द किन दो लैटिन शब्दों से बना है?",
+        "en": "What two Latin words form the word Agriculture?"
+      },
+      "b": {
+        "hi": "एग्रोस (भूमि) तथा कल्चर (जुताई)।",
+        "en": "Agros (land) and Culture (cultivation/tilling)."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-002",
+      "f": {
+        "hi": "कृषि की शुरुआत किस काल में हुई थी?",
+        "en": "In which age did agriculture begin?"
+      },
+      "b": {
+        "hi": "नवपाषाण काल में (नियोजित विकास कांस्य युग की सिन्धु घाटी सभ्यता से)।",
+        "en": "In the Neolithic Age (planned development from the Bronze Age Indus Valley Civilization)."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-003",
+      "f": {
+        "hi": "विश्व में सबसे पहले कपास उगाने का श्रेय किसे जाता है?",
+        "en": "Who is credited with growing cotton first in the world?"
+      },
+      "b": {
+        "hi": "सिन्धु घाटी सभ्यता के लोगों को (यूनानी इसे 'सिंडन' कहते थे)।",
+        "en": "People of the Indus Valley Civilization (Greeks called it 'Sindon')."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-004",
+      "f": {
+        "hi": "हड़प्पा काल में चावल के अवशेष कहाँ से मिले हैं?",
+        "en": "Where were rice remains found in the Harappan period?"
+      },
+      "b": {
+        "hi": "लोथल में (लगभग 1800 ई०पू० के)।",
+        "en": "At Lothal (dated around 1800 BCE)."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-005",
+      "f": {
+        "hi": "बनावली से किस फसल का उत्तम किस्म का प्रमाण मिला है?",
+        "en": "Which crop's superior variety was found at Banawali?"
+      },
+      "b": {
+        "hi": "जौ (Barley) का।",
+        "en": "Barley."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-006",
+      "f": {
+        "hi": "भारत की कुल भूमि का कितना प्रतिशत कृषि योग्य है?",
+        "en": "What percentage of India's total land is arable?"
+      },
+      "b": {
+        "hi": "51% (जबकि विश्व में केवल 11% भूमि कृषि योग्य है)।",
+        "en": "51% (compared to only 11% globally)."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-007",
+      "f": {
+        "hi": "भारत की राष्ट्रीय आय में कृषि का योगदान लगभग कितना है?",
+        "en": "What is agriculture's approximate share in India's national income?"
+      },
+      "b": {
+        "hi": "लगभग 35%।",
+        "en": "About 35%."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-008",
+      "f": {
+        "hi": "बिहार की कितनी आबादी कृषि पर निर्भर है और कितनी भूमि कृषि योग्य है?",
+        "en": "What share of Bihar's population depends on farming and how much land is arable?"
+      },
+      "b": {
+        "hi": "80% आबादी कृषि पर निर्भर है, 70% भूमि कृषि योग्य है और 60% शुद्ध बोया गया क्षेत्र है।",
+        "en": "80% population depends on farming, 70% land is arable, and 60% is net sown area."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-009",
+      "f": {
+        "hi": "बिहार की कृषि को 'मानसून के साथ जुआ' क्यों कहा जाता है?",
+        "en": "Why is Bihar's agriculture called a 'gamble with the monsoon'?"
+      },
+      "b": {
+        "hi": "क्योंकि सिंचाई साधनों की कमी के कारण खेती मुख्यतः अनिश्चित मानसूनी वर्षा पर निर्भर है।",
+        "en": "Because due to inadequate irrigation, farming heavily depends on uncertain monsoon rainfall."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-010",
+      "f": {
+        "hi": "बिहार में वर्ष में कितनी फसल ऋतुएँ होती हैं? नाम लिखें।",
+        "en": "How many cropping seasons are there in Bihar? Name them."
+      },
+      "b": {
+        "hi": "चार — भदई, अगहनी, रबी और गरमा।",
+        "en": "Four — Bhadai, Aghani, Rabi, and Garma."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-011",
+      "f": {
+        "hi": "भदई फसल की बुआई और कटाई कब होती है?",
+        "en": "When are Bhadai crops sown and harvested?"
+      },
+      "b": {
+        "hi": "बुआई मई–जून में और कटाई अगस्त–सितंबर में (मक्का, ज्वार, बाजरा, जूट, उड़द)।",
+        "en": "Sown in May–June and harvested in August–September (maize, jowar, bajra, jute, urad)."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-012",
+      "f": {
+        "hi": "अगहनी फसल की बुआई और कटाई कब होती है?",
+        "en": "When are Aghani crops sown and harvested?"
+      },
+      "b": {
+        "hi": "बुआई जुलाई–अगस्त में और कटाई नवंबर–दिसंबर में (धान, गन्ना, आलू, कपास, पटसन)।",
+        "en": "Sown in July–August and harvested in November–December (paddy, sugarcane, potato, cotton, jute)."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-013",
+      "f": {
+        "hi": "रबी फसल कब बोई और काटी जाती है? प्रमुख फसल कौन है?",
+        "en": "When are Rabi crops sown and harvested? Which is the main crop?"
+      },
+      "b": {
+        "hi": "अक्टूबर–नवंबर में बुआई, मार्च–अप्रैल में कटाई; सर्वप्रमुख रबी फसल गेहूँ है।",
+        "en": "Sown in Oct–Nov, harvested in Mar–Apr; wheat is the foremost Rabi crop."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-014",
+      "f": {
+        "hi": "गरमा फसल किस ऋतु की फसल है?",
+        "en": "Which season does the Garma crop belong to?"
+      },
+      "b": {
+        "hi": "ग्रीष्म ऋतु की (मार्च–अप्रैल में बुआई, जून में कटाई — मूँग, तरबूज, ककड़ी, गरमा धान)।",
+        "en": "Summer season (sown Mar–Apr, harvested in June — moong, watermelon, cucumber, summer paddy)."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-015",
+      "f": {
+        "hi": "1999–2000 के आंकड़ों के अनुसार बिहार में धान के अंतर्गत सर्वाधिक भूमि किस जिले में है?",
+        "en": "Per 1999–2000 data, which Bihar district has the highest area under paddy?"
+      },
+      "b": {
+        "hi": "रोहतास जिला।",
+        "en": "Rohtas district."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-016",
+      "f": {
+        "hi": "बिहार में चाय (पेय फसल) की खेती मुख्यतः किस जिले में होती है?",
+        "en": "In which Bihar district is tea (beverage crop) mainly grown?"
+      },
+      "b": {
+        "hi": "किशनगंज जिले में।",
+        "en": "In Kishanganj district."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-017",
+      "f": {
+        "hi": "गेहूँ की खेती के लिए उपयुक्त तापमान और वर्षा कितनी है?",
+        "en": "What temperature and rainfall suit wheat cultivation?"
+      },
+      "b": {
+        "hi": "बुआई में 10°C–15°C, पकते समय 20°C–30°C और वर्षा 50–75 सेमी।",
+        "en": "10°C–15°C at sowing, 20°C–30°C at ripening, and 50–75 cm rainfall."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-018",
+      "f": {
+        "hi": "बिहार में चावल और गेहूँ के बाद तीसरा प्रमुख खाद्यान्न कौन-सा है?",
+        "en": "Which is Bihar's third major foodgrain after rice and wheat?"
+      },
+      "b": {
+        "hi": "मकई (मक्का), जिसे 25°C–30°C तापमान और 50–100 सेमी वर्षा चाहिए।",
+        "en": "Maize (corn), requiring 25°C–30°C temperature and 50–100 cm rainfall."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-019",
+      "f": {
+        "hi": "बिहार में केला और शाही लीची के लिए कौन-से इलाके प्रसिद्ध हैं?",
+        "en": "Which places in Bihar are famous for banana and Shahi Litchi?"
+      },
+      "b": {
+        "hi": "केला: हाजीपुर एवं नवगछिया; शाही लीची: मुजफ्फरपुर।",
+        "en": "Banana: Hajipur and Naugachia; Shahi Litchi: Muzaffarpur."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-020",
+      "f": {
+        "hi": "बिहार में गन्ना की खेती मुख्यतः किन इलाकों में होती है?",
+        "en": "In which regions of Bihar is sugarcane mainly cultivated?"
+      },
+      "b": {
+        "hi": "पूर्णिया, सहरसा और पश्चिमी चम्पारण।",
+        "en": "Purnia, Saharsa, and West Champaran."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-021",
+      "f": {
+        "hi": "दलहनी फसलों की जड़ों की गाँठों में क्या पाया जाता है?",
+        "en": "What is found in the root nodules of leguminous crops?"
+      },
+      "b": {
+        "hi": "नाइट्रोजन स्थिरीकरण जीवाणु, जो मिट्टी की उर्वरा शक्ति बढ़ाते हैं।",
+        "en": "Nitrogen-fixing bacteria, which enhance soil fertility."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-022",
+      "f": {
+        "hi": "झूम खेती में आदिवासी समाज हल क्यों नहीं चलाता?",
+        "en": "Why do tribal communities avoid ploughing in Jhum cultivation?"
+      },
+      "b": {
+        "hi": "क्योंकि वे पृथ्वी को अपनी माता मानते हैं और उस पर हल नहीं चलाना चाहते।",
+        "en": "Because they revere the Earth as their mother and do not wish to plough her."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-023",
+      "f": {
+        "hi": "रोपण (बागानी) खेती भारत में कब और किसने प्रारंभ की?",
+        "en": "When and by whom was plantation farming started in India?"
+      },
+      "b": {
+        "hi": "19वीं शताब्दी में अंग्रेजों ने प्रारंभ की थी (चाय, कहवा, रबर, मसाले)।",
+        "en": "Started by the British in the 19th century (tea, coffee, rubber, spices)."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-024",
+      "f": {
+        "hi": "फसल चक्र और मिश्रित खेती में क्या अंतर है?",
+        "en": "What is the difference between crop rotation and mixed farming?"
+      },
+      "b": {
+        "hi": "फसल चक्र: दो खाद्यान्नों के बीच बारी-बारी दलहन बोना; मिश्रित खेती: एक ही समय एक खेत में 2–3 फसलें साथ बोना।",
+        "en": "Crop rotation: alternating a legume between cereals; Mixed farming: growing 2–3 crops together at once."
+      }
+    },
+    {
+      "id": "B9-SST-08-FC-025",
+      "f": {
+        "hi": "भारत में हरित क्रांति किस दशक में आई?",
+        "en": "In which decade did the Green Revolution take place in India?"
+      },
+      "b": {
+        "hi": "1960 के दशक में।",
+        "en": "In the 1960s."
+      }
+    }
+  ]
+}

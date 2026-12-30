@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-02",
+  "cls": "9",
+  "sub": "sst",
+  "part": "history",
+  "ch": "02",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-02-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिका की राजधानी कहाँ है?",
+        "en": "Where is the capital of the United States located?"
+      },
+      "o": [
+        {
+          "hi": "न्यूयॉर्क",
+          "en": "New York"
+        },
+        {
+          "hi": "कैलिफोर्निया",
+          "en": "California"
+        },
+        {
+          "hi": "वाशिंगटन",
+          "en": "Washington"
+        },
+        {
+          "hi": "शिकागो",
+          "en": "Chicago"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "संयुक्त राज्य अमेरिका की राजधानी वाशिंगटन (Washington, D.C.) है।",
+        "en": "The capital of the United States of America is Washington, D.C."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'कॉमनसेंस' (Common Sense) की रचना किसने की थी?",
+        "en": "Who wrote the pamphlet 'Common Sense'?"
+      },
+      "o": [
+        {
+          "hi": "जेफरसन",
+          "en": "Jefferson"
+        },
+        {
+          "hi": "टॉमस पेन",
+          "en": "Thomas Paine"
+        },
+        {
+          "hi": "वाशिंगटन",
+          "en": "Washington"
+        },
+        {
+          "hi": "लफायते",
+          "en": "Lafayette"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1776 ई० में टॉमस पेन की लघु पत्रिका 'कॉमनसेंस' प्रकाशित हुई, जिसने स्वतंत्रता की आवश्यकता पर बल दिया।",
+        "en": "Thomas Paine published 'Common Sense' in 1776 CE advocating American independence."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "स्टांप एक्ट किस वर्ष पारित हुआ था?",
+        "en": "In which year was the Stamp Act passed?"
+      },
+      "o": [
+        {
+          "hi": "1765 ई०",
+          "en": "1765 CE"
+        },
+        {
+          "hi": "1764 ई०",
+          "en": "1764 CE"
+        },
+        {
+          "hi": "1766 ई०",
+          "en": "1766 CE"
+        },
+        {
+          "hi": "1767 ई०",
+          "en": "1767 CE"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "ब्रिटिश प्रधानमंत्री ग्रेनविले ने 1765 ई० में स्टांप एक्ट पारित किया था।",
+        "en": "British PM Grenville passed the Stamp Act in 1765 CE."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम में अंग्रेजों का सेनापति कौन था?",
+        "en": "Who was the British Commander in the American War of Independence?"
+      },
+      "o": [
+        {
+          "hi": "वाशिंगटन",
+          "en": "Washington"
+        },
+        {
+          "hi": "वेलेजली",
+          "en": "Wellesley"
+        },
+        {
+          "hi": "कार्नवालिस",
+          "en": "Cornwallis"
+        },
+        {
+          "hi": "कर्जन",
+          "en": "Curzon"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम में अंग्रेजी सेना के सेनापति लॉर्ड कार्नवालिस थे।",
+        "en": "Lord Cornwallis commanded the British forces in the American War of Independence."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिकी संविधान कब लागू हुआ?",
+        "en": "When was the American Constitution implemented?"
+      },
+      "o": [
+        {
+          "hi": "1787 ई०",
+          "en": "1787 CE"
+        },
+        {
+          "hi": "1789 ई०",
+          "en": "1789 CE"
+        },
+        {
+          "hi": "1791 ई०",
+          "en": "1791 CE"
+        },
+        {
+          "hi": "1793 ई०",
+          "en": "1793 CE"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अमेरिकी संविधान का निर्माण 1787 ई० में हुआ और इसे 1789 ई० में लागू किया गया।",
+        "en": "The US Constitution was drafted in 1787 CE and implemented in 1789 CE."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विश्व में प्रथम लिखित संविधान किस देश में लागू हुआ?",
+        "en": "In which country was the world's first written Constitution implemented?"
+      },
+      "o": [
+        {
+          "hi": "इंग्लैंड",
+          "en": "England"
+        },
+        {
+          "hi": "फ्रांस",
+          "en": "France"
+        },
+        {
+          "hi": "अमेरिका",
+          "en": "America"
+        },
+        {
+          "hi": "स्पेन",
+          "en": "Spain"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "विश्व का प्रथम लिखित संविधान संयुक्त राज्य अमेरिका में 1789 ई० में लागू हुआ।",
+        "en": "The world's first written Constitution was implemented in America in 1789 CE."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस संधि के द्वारा अमेरिकी स्वतंत्रता संग्राम को मान्यता मिली?",
+        "en": "By which treaty was American independence formally recognized?"
+      },
+      "o": [
+        {
+          "hi": "पेरिस की संधि",
+          "en": "Treaty of Paris"
+        },
+        {
+          "hi": "विलाफ्रैंका की संधि",
+          "en": "Treaty of Villafranca"
+        },
+        {
+          "hi": "न्यूली की संधि",
+          "en": "Treaty of Neuilly"
+        },
+        {
+          "hi": "सेब्रे की संधि",
+          "en": "Treaty of Sèvres"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "1783 ई० की पेरिस की संधि द्वारा अमेरिकी स्वतंत्रता संग्राम समाप्त हुआ और अमेरिका को मान्यता मिली।",
+        "en": "The Treaty of Paris (1783) ended the war and formally recognized US independence."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम में अमेरिका का सेनापति कौन था?",
+        "en": "Who was the Commander-in-Chief of the American forces?"
+      },
+      "o": [
+        {
+          "hi": "ग्रेनविले",
+          "en": "Grenville"
+        },
+        {
+          "hi": "जेफरसन",
+          "en": "Jefferson"
+        },
+        {
+          "hi": "लफायते",
+          "en": "Lafayette"
+        },
+        {
+          "hi": "जॉर्ज वाशिंगटन",
+          "en": "George Washington"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "दूसरे महादेशीय सम्मेलन में जॉर्ज वाशिंगटन को अमेरिकी उपनिवेशों का सेनापति नियुक्त किया गया।",
+        "en": "George Washington was appointed Commander-in-Chief of the American colonial army."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिका के प्रथम राष्ट्रपति कौन थे?",
+        "en": "Who was the first President of the United States?"
+      },
+      "o": [
+        {
+          "hi": "जॉर्ज वाशिंगटन",
+          "en": "George Washington"
+        },
+        {
+          "hi": "अब्राहम लिंकन",
+          "en": "Abraham Lincoln"
+        },
+        {
+          "hi": "रूजवेल्ट",
+          "en": "Roosevelt"
+        },
+        {
+          "hi": "अलगोर",
+          "en": "Al Gore"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अमेरिकी संविधान लागू होने के बाद जॉर्ज वाशिंगटन अमेरिका के प्रथम राष्ट्रपति बने।",
+        "en": "George Washington became the first President of the United States."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सप्तवर्षीय युद्ध किन दो देशों के बीच हुआ था?",
+        "en": "Between which two countries was the Seven Years' War fought?"
+      },
+      "o": [
+        {
+          "hi": "ब्रिटेन–अमेरिका",
+          "en": "Britain–America"
+        },
+        {
+          "hi": "फ्रांस–कनाडा",
+          "en": "France–Canada"
+        },
+        {
+          "hi": "ब्रिटेन–फ्रांस",
+          "en": "Britain–France"
+        },
+        {
+          "hi": "अमेरिका–कनाडा",
+          "en": "America–Canada"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "सप्तवर्षीय युद्ध 1756 से 1763 ई० के बीच इंग्लैंड (ब्रिटेन) और फ्रांस के बीच हुआ था।",
+        "en": "The Seven Years' War (1756–1763) was fought between Britain and France."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'लेसेज-फेयर' (मुक्त व्यापार) का सिद्धांत किसने दिया था?",
+        "en": "Who gave the principle of 'Laissez-Faire' (free trade)?"
+      },
+      "o": [
+        {
+          "hi": "मॉन्टेस्क्यू",
+          "en": "Montesquieu"
+        },
+        {
+          "hi": "एडम स्मिथ",
+          "en": "Adam Smith"
+        },
+        {
+          "hi": "टॉमस पेन",
+          "en": "Thomas Paine"
+        },
+        {
+          "hi": "रूसो",
+          "en": "Rousseau"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम ने एडम स्मिथ के 'लेसेज-फेयर' (मुक्त व्यापार) सिद्धांत को मजबूत किया।",
+        "en": "Adam Smith propounded the 'Laissez-Faire' free-trade principle."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'शक्ति के पृथक्करण' (Separation of Powers) का सिद्धांत किसने दिया था?",
+        "en": "Who gave the theory of 'Separation of Powers'?"
+      },
+      "o": [
+        {
+          "hi": "एडम स्मिथ",
+          "en": "Adam Smith"
+        },
+        {
+          "hi": "मॉन्टेस्क्यू",
+          "en": "Montesquieu"
+        },
+        {
+          "hi": "जॉन लॉक",
+          "en": "John Locke"
+        },
+        {
+          "hi": "वाल्तेयर",
+          "en": "Voltaire"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अमेरिकी गणतंत्र में मॉन्टेस्क्यू के 'शक्ति पृथक्करण सिद्धांत' को संवैधानिक मान्यता मिली।",
+        "en": "Montesquieu's theory of Separation of Powers was adopted in the US Constitution."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सेनापति लफायते किस देश के रहने वाले थे?",
+        "en": "Which country did General Lafayette belong to?"
+      },
+      "o": [
+        {
+          "hi": "इंग्लैंड",
+          "en": "England"
+        },
+        {
+          "hi": "स्पेन",
+          "en": "Spain"
+        },
+        {
+          "hi": "फ्रांस",
+          "en": "France"
+        },
+        {
+          "hi": "जर्मनी",
+          "en": "Germany"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "फ्रांसीसी सेनापति लफायते के नेतृत्व में फ्रांसीसी सैनिकों ने अमेरिकी स्वतंत्रता संग्राम में भाग लिया।",
+        "en": "General Lafayette was from France and led French troops supporting America."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम के समय इंग्लैंड का राजा कौन था?",
+        "en": "Who was the King of England during the American War of Independence?"
+      },
+      "o": [
+        {
+          "hi": "जॉर्ज प्रथम",
+          "en": "George I"
+        },
+        {
+          "hi": "जॉर्ज द्वितीय",
+          "en": "George II"
+        },
+        {
+          "hi": "जॉर्ज तृतीय",
+          "en": "George III"
+        },
+        {
+          "hi": "चार्ल्स प्रथम",
+          "en": "Charles I"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "इंग्लैंड के शासक जॉर्ज तृतीय की निरंकुश नीति ने शांतिपूर्ण समाधान की संभावना खत्म कर दी।",
+        "en": "King George III's autocratic policy ruled out peaceful compromise with the colonies."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "धर्मनिरपेक्ष राज्य की स्थापना सर्वप्रथम किस देश में हुई?",
+        "en": "In which country was a secular state first established?"
+      },
+      "o": [
+        {
+          "hi": "इंग्लैंड",
+          "en": "England"
+        },
+        {
+          "hi": "फ्रांस",
+          "en": "France"
+        },
+        {
+          "hi": "अमेरिका",
+          "en": "America"
+        },
+        {
+          "hi": "इटली",
+          "en": "Italy"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "संयुक्त राज्य अमेरिका में सर्वप्रथम धर्मनिरपेक्ष राज्य की स्थापना हुई और धार्मिक स्वतंत्रता मिली।",
+        "en": "A secular state guaranteeing religious freedom was first established in the USA."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिका में अंग्रेजों के कुल कितने उपनिवेश थे?",
+        "en": "How many British colonies were there in America?"
+      },
+      "o": [
+        {
+          "hi": "10",
+          "en": "10"
+        },
+        {
+          "hi": "12",
+          "en": "12"
+        },
+        {
+          "hi": "13",
+          "en": "13"
+        },
+        {
+          "hi": "15",
+          "en": "15"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "उत्तरी अमेरिका के पूर्वी तट पर अंग्रेजों के कुल 13 उपनिवेश थे।",
+        "en": "There were 13 British colonies along the eastern coast of North America."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सर्वप्रथम आधुनिक गणतंत्रात्मक शासन की स्थापना किस देश में हुई?",
+        "en": "Where was the first modern republican government established?"
+      },
+      "o": [
+        {
+          "hi": "फ्रांस",
+          "en": "France"
+        },
+        {
+          "hi": "अमेरिका",
+          "en": "America"
+        },
+        {
+          "hi": "ब्रिटेन",
+          "en": "Britain"
+        },
+        {
+          "hi": "रूस",
+          "en": "Russia"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्वतंत्रता के बाद अमेरिका में विश्व का पहला आधुनिक गणतंत्रात्मक शासन स्थापित हुआ।",
+        "en": "The first modern republic was established in the United States of America."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम का तात्कालिक कारण क्या था?",
+        "en": "What was the immediate cause of the American War of Independence?"
+      },
+      "o": [
+        {
+          "hi": "स्टांप एक्ट",
+          "en": "Stamp Act"
+        },
+        {
+          "hi": "बोस्टन चाय पार्टी",
+          "en": "Boston Tea Party"
+        },
+        {
+          "hi": "सप्तवर्षीय युद्ध",
+          "en": "Seven Years' War"
+        },
+        {
+          "hi": "पेरिस की संधि",
+          "en": "Treaty of Paris"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1773 ई० की 'बोस्टन चाय पार्टी' की घटना अमेरिकी स्वतंत्रता संग्राम का तात्कालिक कारण थी।",
+        "en": "The Boston Tea Party of 1773 CE was the immediate cause of the War of Independence."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-019",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "'राइट्स ऑफ मैन' (Rights of Man) की रचना किसने की थी?",
+        "en": "Who authored 'Rights of Man'?"
+      },
+      "o": [
+        {
+          "hi": "टॉमस पेन",
+          "en": "Thomas Paine"
+        },
+        {
+          "hi": "अब्राहम लिंकन",
+          "en": "Abraham Lincoln"
+        },
+        {
+          "hi": "जॉर्ज वाशिंगटन",
+          "en": "George Washington"
+        },
+        {
+          "hi": "टॉमस जेफरसन",
+          "en": "Thomas Jefferson"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "'कॉमनसेंस' और 'राइट्स ऑफ मैन' दोनों प्रसिद्ध पुस्तकों की रचना टॉमस पेन ने की थी।",
+        "en": "Both 'Common Sense' and 'Rights of Man' were written by Thomas Paine."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सप्तवर्षीय युद्ध किस अवधि में लड़ा गया था?",
+        "en": "During which years was the Seven Years' War fought?"
+      },
+      "o": [
+        {
+          "hi": "1740–1747 ई०",
+          "en": "1740–1747 CE"
+        },
+        {
+          "hi": "1756–1763 ई०",
+          "en": "1756–1763 CE"
+        },
+        {
+          "hi": "1765–1772 ई०",
+          "en": "1765–1772 CE"
+        },
+        {
+          "hi": "1776–1783 ई०",
+          "en": "1776–1783 CE"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सप्तवर्षीय युद्ध इंग्लैंड और फ्रांस के बीच 1756 से 1763 ई० तक चला।",
+        "en": "The Seven Years' War lasted from 1756 to 1763 CE between England and France."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "स्टांप एक्ट (1765) किस ब्रिटिश प्रधानमंत्री ने पारित किया था?",
+        "en": "Which British Prime Minister passed the Stamp Act (1765)?"
+      },
+      "o": [
+        {
+          "hi": "लॉर्ड नार्थ",
+          "en": "Lord North"
+        },
+        {
+          "hi": "ग्रेनविले",
+          "en": "Grenville"
+        },
+        {
+          "hi": "विलियम पिट",
+          "en": "William Pitt"
+        },
+        {
+          "hi": "रॉबर्ट वालपोल",
+          "en": "Robert Walpole"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सप्तवर्षीय युद्ध की आर्थिक क्षतिपूर्ति हेतु प्रधानमंत्री ग्रेनविले ने 1765 ई० में स्टांप एक्ट पारित किया।",
+        "en": "PM Grenville passed the Stamp Act in 1765 CE to recover Seven Years' War losses."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-022",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "स्टांप एक्ट के तहत अदालती कागजों व अखबारों पर कितने शिलिंग का स्टांप लगाना अनिवार्य था?",
+        "en": "Under the Stamp Act, how many shillings' stamp was mandatory on legal papers and newspapers?"
+      },
+      "o": [
+        {
+          "hi": "5 शिलिंग",
+          "en": "5 shillings"
+        },
+        {
+          "hi": "10 शिलिंग",
+          "en": "10 shillings"
+        },
+        {
+          "hi": "20 शिलिंग",
+          "en": "20 shillings"
+        },
+        {
+          "hi": "50 शिलिंग",
+          "en": "50 shillings"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1765 के स्टांप एक्ट के अनुसार सभी अदालती कागजों, अखबारों आदि पर 20 शिलिंग का स्टांप अनिवार्य था।",
+        "en": "The 1765 Stamp Act mandated a 20-shilling stamp on court papers and newspapers."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'प्रतिनिधित्व नहीं तो कर नहीं' का प्रसिद्ध नारा किसने दिया था?",
+        "en": "Who raised the famous slogan 'No Taxation Without Representation'?"
+      },
+      "o": [
+        {
+          "hi": "सैमुअल एडम्स",
+          "en": "Samuel Adams"
+        },
+        {
+          "hi": "टॉमस जेफरसन",
+          "en": "Thomas Jefferson"
+        },
+        {
+          "hi": "बेंजामिन फ्रैंकलिन",
+          "en": "Benjamin Franklin"
+        },
+        {
+          "hi": "जॉर्ज वाशिंगटन",
+          "en": "George Washington"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "1767 के करों के विरोध में सैमुअल एडम्स ने 'प्रतिनिधित्व नहीं तो कर नहीं' का नारा दिया।",
+        "en": "Samuel Adams gave the slogan 'No Taxation Without Representation' against British taxes."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ब्रिटिश सरकार की कार्रवाइयों का विरोध करने के लिए उपनिवेशवासियों ने कौन-से संगठन स्थापित किए?",
+        "en": "Which organizations did American colonists establish to resist British policies?"
+      },
+      "o": [
+        {
+          "hi": "यंग अमेरिका और यंग यूरोप",
+          "en": "Young America and Young Europe"
+        },
+        {
+          "hi": "स्वाधीनता के पुत्र एवं स्वाधीनता की पुत्रियाँ",
+          "en": "Sons of Liberty and Daughters of Liberty"
+        },
+        {
+          "hi": "आजाद हिंद और गदर पार्टी",
+          "en": "Azad Hind and Ghadar Party"
+        },
+        {
+          "hi": "जैकोबिन और गिरोंदिस्त",
+          "en": "Jacobins and Girondins"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उपनिवेशवासियों ने ब्रिटिश करों के विरोध में 'स्वाधीनता के पुत्र' व 'स्वाधीनता की पुत्रियाँ' संस्थाएँ बनाईं।",
+        "en": "Colonists formed 'Sons of Liberty' and 'Daughters of Liberty' to oppose British actions."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1767 ई० में ब्रिटिश संसद ने किन उपभोक्ता वस्तुओं पर कर लगाया था?",
+        "en": "On which consumer goods did the British Parliament impose taxes in 1767 CE?"
+      },
+      "o": [
+        {
+          "hi": "नमक, चीनी, गेहूँ और कपड़ा",
+          "en": "Salt, sugar, wheat, and cloth"
+        },
+        {
+          "hi": "कागज, शीशा, चाय और रोगन",
+          "en": "Paper, glass, tea, and lead/paint"
+        },
+        {
+          "hi": "लोहा, कोयला, सोना और चाँदी",
+          "en": "Iron, coal, gold, and silver"
+        },
+        {
+          "hi": "कपास, जूट, नील और अफीम",
+          "en": "Cotton, jute, indigo, and opium"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1767 ई० में ब्रिटिश संसद ने कागज, शीशा, चाय एवं रोगन जैसी उपभोक्ता वस्तुओं पर कर लगाया था।",
+        "en": "In 1767 CE, Parliament taxed consumer items including paper, glass, tea, and lead/paint."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "चाय कानून (Tea Act) किस वर्ष पारित हुआ जिसके विरोध में बोस्टन चाय पार्टी हुई?",
+        "en": "In which year was the Tea Act passed, leading to the Boston Tea Party?"
+      },
+      "o": [
+        {
+          "hi": "1765 ई०",
+          "en": "1765 CE"
+        },
+        {
+          "hi": "1770 ई०",
+          "en": "1770 CE"
+        },
+        {
+          "hi": "1773 ई०",
+          "en": "1773 CE"
+        },
+        {
+          "hi": "1776 ई०",
+          "en": "1776 CE"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1773 ई० के चाय कानून द्वारा ईस्ट इंडिया कंपनी को भारत से सीधे अमेरिका चाय भेजने का एकाधिकार मिला।",
+        "en": "The 1773 Tea Act gave the East India Company a monopoly to export tea directly from India to America."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बोस्टन चाय पार्टी की घटना में नागरिकों ने किसका वेश धारण किया था?",
+        "en": "In the Boston Tea Party, how did the protesting citizens disguise themselves?"
+      },
+      "o": [
+        {
+          "hi": "ब्रिटिश सैनिकों का",
+          "en": "As British soldiers"
+        },
+        {
+          "hi": "आदिवासियों (रेड इंडियन) का",
+          "en": "As Native Americans (Red Indians)"
+        },
+        {
+          "hi": "फ्रांसीसी नाविकों का",
+          "en": "As French sailors"
+        },
+        {
+          "hi": "पुजारियों का",
+          "en": "As priests"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बोस्टन बंदरगाह पर कुछ नागरिकों ने आदिवासियों (रेड इंडियन) जैसे कपड़े पहनकर चाय की पेटियाँ समुद्र में फेंक दीं।",
+        "en": "Citizens dressed as Red Indians boarded the tea ship at Boston harbor and threw tea chests into the sea."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-028",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "13 उपनिवेशों के प्रतिनिधियों का प्रथम महादेशीय सम्मेलन कब और कहाँ हुआ?",
+        "en": "When and where was the First Continental Congress of the 13 colonies held?"
+      },
+      "o": [
+        {
+          "hi": "5 सितम्बर 1774, फिलाडेल्फिया",
+          "en": "5 Sept 1774, Philadelphia"
+        },
+        {
+          "hi": "4 जुलाई 1776, न्यूयॉर्क",
+          "en": "4 July 1776, New York"
+        },
+        {
+          "hi": "18 अप्रैल 1775, बोस्टन",
+          "en": "18 April 1775, Boston"
+        },
+        {
+          "hi": "3 फरवरी 1783, पेरिस",
+          "en": "3 Feb 1783, Paris"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "5 सितम्बर 1774 को फिलाडेल्फिया में प्रथम महादेशीय सम्मेलन हुआ जिसमें ब्रिटिश व्यापार बहिष्कार का निर्णय लिया गया।",
+        "en": "On 5 Sept 1774 at Philadelphia, the First Continental Congress resolved to boycott British trade."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ब्रिटिश सेना और अमेरिकी उपनिवेशवासियों के बीच प्रथम सशस्त्र संघर्ष कब और कहाँ हुआ?",
+        "en": "When and where did the first armed clash take place?"
+      },
+      "o": [
+        {
+          "hi": "5 सितम्बर 1774, फिलाडेल्फिया",
+          "en": "5 Sept 1774, Philadelphia"
+        },
+        {
+          "hi": "18 अप्रैल 1775, लेक्सिंगटन",
+          "en": "18 April 1775, Lexington"
+        },
+        {
+          "hi": "4 जुलाई 1776, बोस्टन",
+          "en": "4 July 1776, Boston"
+        },
+        {
+          "hi": "14 जुलाई 1789, पेरिस",
+          "en": "14 July 1789, Paris"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "18 अप्रैल 1775 को ब्रिटिश सेना और उपनिवेशवासियों के बीच लेक्सिंगटन में प्रथम संघर्ष हुआ।",
+        "en": "The first armed clash took place at Lexington on 18 April 1775."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-030",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता का घोषणा-पत्र किस तिथि को जारी किया गया था?",
+        "en": "On which date was the American Declaration of Independence issued?"
+      },
+      "o": [
+        {
+          "hi": "5 सितम्बर 1774",
+          "en": "5 Sept 1774"
+        },
+        {
+          "hi": "18 अप्रैल 1775",
+          "en": "18 April 1775"
+        },
+        {
+          "hi": "4 जुलाई 1776",
+          "en": "4 July 1776"
+        },
+        {
+          "hi": "26 जनवरी 1789",
+          "en": "26 Jan 1789"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "4 जुलाई 1776 को फिलाडेल्फिया के दूसरे महादेशीय सम्मेलन में स्वतंत्रता का घोषणा-पत्र जारी हुआ।",
+        "en": "The Declaration of Independence was issued on 4 July 1776 at the Second Continental Congress."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-031",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता का घोषणा-पत्र किसने तैयार किया था?",
+        "en": "Who drafted the American Declaration of Independence?"
+      },
+      "o": [
+        {
+          "hi": "जॉर्ज वाशिंगटन",
+          "en": "George Washington"
+        },
+        {
+          "hi": "टॉमस जेफरसन",
+          "en": "Thomas Jefferson"
+        },
+        {
+          "hi": "सैमुअल एडम्स",
+          "en": "Samuel Adams"
+        },
+        {
+          "hi": "टॉमस पेन",
+          "en": "Thomas Paine"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "टॉमस जेफरसन द्वारा तैयार किया गया 'स्वतंत्रता का घोषणा-पत्र' 4 जुलाई 1776 को जारी किया गया।",
+        "en": "Thomas Jefferson drafted the Declaration of Independence issued on 4 July 1776."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-032",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "'फ्रांस की पराजय ने अमेरिकावासियों की स्वतंत्रता की इच्छा को भड़काया' — यह कथन किसका है?",
+        "en": "Who stated: 'The defeat of France ignited the American colonists' desire for independence'?"
+      },
+      "o": [
+        {
+          "hi": "प्रो० पोलार्ड",
+          "en": "Prof. Pollard"
+        },
+        {
+          "hi": "एडम स्मिथ",
+          "en": "Adam Smith"
+        },
+        {
+          "hi": "मॉन्टेस्क्यू",
+          "en": "Montesquieu"
+        },
+        {
+          "hi": "कार्ल मार्क्स",
+          "en": "Karl Marx"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सप्तवर्षीय युद्ध के प्रभाव पर टिप्पणी करते हुए प्रो० पोलार्ड ने यह प्रसिद्ध कथन कहा था।",
+        "en": "Commenting on the Seven Years' War, Prof. Pollard made this famous remark."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ब्रिटेनवासी किस धार्मिक मत को मानते थे जबकि अमेरिकी जनता मुख्यतः किस मत की अनुयायी थी?",
+        "en": "Which faiths did the British and American colonists mainly follow respectively?"
+      },
+      "o": [
+        {
+          "hi": "कैथोलिक और बौद्ध",
+          "en": "Catholic and Buddhist"
+        },
+        {
+          "hi": "एंग्लिकन और प्यूरिटन",
+          "en": "Anglican and Puritan"
+        },
+        {
+          "hi": "ऑर्थोडॉक्स और जैन",
+          "en": "Orthodox and Jain"
+        },
+        {
+          "hi": "यहूदी और सिख",
+          "en": "Jewish and Sikh"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ब्रिटेनवासी एंग्लिकन मत को मानते थे जबकि अधिकांश अमेरिकी जनता इंग्लैंड से भागे प्यूरिटन मतावलंबी थे।",
+        "en": "The British followed the Anglican faith, while Americans were predominantly Puritans."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अमेरिकी उपनिवेश अटलांटिक महासागर के पार इंग्लैंड से लगभग कितनी दूरी पर स्थित थे?",
+        "en": "Approximately how far across the Atlantic were the American colonies from England?"
+      },
+      "o": [
+        {
+          "hi": "500 मील",
+          "en": "500 miles"
+        },
+        {
+          "hi": "1,000 मील",
+          "en": "1,000 miles"
+        },
+        {
+          "hi": "3,000 मील",
+          "en": "3,000 miles"
+        },
+        {
+          "hi": "10,000 मील",
+          "en": "10,000 miles"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अमेरिकी उपनिवेश अटलांटिक महासागर के पार लगभग 3,000 मील की दूरी पर स्थित थे।",
+        "en": "The colonies lay roughly 3,000 miles across the Atlantic Ocean from England."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-035",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "अमेरिकी युद्ध में हार के बाद इंग्लैंड में किस प्रधानमंत्री का मंत्रिमंडल बर्खास्त कर दिया गया?",
+        "en": "After Britain's defeat in America, whose cabinet was dismissed in England?"
+      },
+      "o": [
+        {
+          "hi": "ग्रेनविले",
+          "en": "Grenville"
+        },
+        {
+          "hi": "लॉर्ड नार्थ",
+          "en": "Lord North"
+        },
+        {
+          "hi": "चर्चिल",
+          "en": "Churchill"
+        },
+        {
+          "hi": "ग्लैडस्टोन",
+          "en": "Gladstone"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ब्रिटेन की हार के बाद लॉर्ड नार्थ का मंत्रिमंडल बर्खास्त कर अधिक उदार मंत्रिमंडल नियुक्त किया गया।",
+        "en": "Following Britain's defeat, Lord North's cabinet was dismissed and replaced by a more liberal ministry."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-036",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम के बाद आयरलैंड की संसद को लगभग स्वतंत्र स्थान कब प्राप्त हुआ?",
+        "en": "When did the Parliament of Ireland gain near-independent status after the American war?"
+      },
+      "o": [
+        {
+          "hi": "1776 ई०",
+          "en": "1776 CE"
+        },
+        {
+          "hi": "1782 ई०",
+          "en": "1782 CE"
+        },
+        {
+          "hi": "1789 ई०",
+          "en": "1789 CE"
+        },
+        {
+          "hi": "1800 ई०",
+          "en": "1800 CE"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इंग्लैंड में हुए सुधारों के तहत 1782 ई० में आयरलैंड की संसद को लगभग स्वतंत्र स्थान मिला।",
+        "en": "As part of British reforms, Ireland's Parliament gained near-independence in 1782 CE."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-037",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "कैथोलिक आयरिश लोगों को मताधिकार कब मिला तथा आयरिश संसद वेस्टमिंस्टर संसद से कब जुड़ी?",
+        "en": "When did Catholic Irish get voting rights and when did the Irish Parliament merge with Westminster?"
+      },
+      "o": [
+        {
+          "hi": "1782 और 1789",
+          "en": "1782 and 1789"
+        },
+        {
+          "hi": "1793 और 1800",
+          "en": "1793 and 1800"
+        },
+        {
+          "hi": "1776 और 1783",
+          "en": "1776 and 1783"
+        },
+        {
+          "hi": "1765 और 1773",
+          "en": "1765 and 1773"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कैथोलिक आयरिश लोगों को 1793 ई० में मताधिकार मिला तथा 1800 ई० में आयरिश संसद वेस्टमिंस्टर संसद से जुड़ी।",
+        "en": "Catholic Irish got voting rights in 1793 CE, and the Irish Parliament joined Westminster in 1800 CE."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-038",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम में किस यूरोपीय देश ने अमेरिका को धन-जन से सबसे बड़ी विदेशी सहायता दी?",
+        "en": "Which European country gave major financial and military aid to the American colonies?"
+      },
+      "o": [
+        {
+          "hi": "जर्मनी",
+          "en": "Germany"
+        },
+        {
+          "hi": "फ्रांस",
+          "en": "France"
+        },
+        {
+          "hi": "रूस",
+          "en": "Russia"
+        },
+        {
+          "hi": "इटली",
+          "en": "Italy"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "फ्रांस ने सेनापति लफायते सहित धन-जन से अमेरिकी उपनिवेशवासियों को बड़ी मदद पहुँचाई।",
+        "en": "France provided major financial and military aid to the American colonists, including General Lafayette."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1789 के अमेरिकी संविधान में महिलाओं को कौन-सा अधिकार मिला और किससे वे वंचित रहीं?",
+        "en": "Under the 1789 US Constitution, what did women gain and what were they denied?"
+      },
+      "o": [
+        {
+          "hi": "मताधिकार मिला, शिक्षा नहीं",
+          "en": "Got voting rights, not education"
+        },
+        {
+          "hi": "संपत्ति का अधिकार मिला, मताधिकार से वंचित रहीं",
+          "en": "Got property rights, denied voting rights"
+        },
+        {
+          "hi": "दोनों अधिकार मिले",
+          "en": "Got both rights"
+        },
+        {
+          "hi": "कोई अधिकार नहीं मिला",
+          "en": "Got no rights"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1789 के संविधान से महिलाओं को संपत्ति व न्यायसंगत उत्तराधिकार का अधिकार मिला, पर वयस्क व स्त्री मताधिकार लागू नहीं हुआ।",
+        "en": "Women received property and fairer inheritance rights, but were excluded from voting rights."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1789 के अमेरिकी संविधान में प्रारंभिक मताधिकार का आधार क्या बनाया गया था?",
+        "en": "What was the initial basis of voting rights under the 1789 US Constitution?"
+      },
+      "o": [
+        {
+          "hi": "शिक्षा",
+          "en": "Education"
+        },
+        {
+          "hi": "संपत्ति",
+          "en": "Property"
+        },
+        {
+          "hi": "आयु मात्र",
+          "en": "Age only"
+        },
+        {
+          "hi": "धर्म",
+          "en": "Religion"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रारंभ में वयस्क मताधिकार लागू नहीं हुआ बल्कि मताधिकार का आधार संपत्ति को बनाया गया था।",
+        "en": "Initially, universal adult suffrage was absent and voting rights were based on property."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन अमेरिका के 13 मूल उपनिवेशों में शामिल था?",
+        "en": "Which of the following was among the original 13 American colonies?"
+      },
+      "o": [
+        {
+          "hi": "कैलिफोर्निया",
+          "en": "California"
+        },
+        {
+          "hi": "वर्जीनिया",
+          "en": "Virginia"
+        },
+        {
+          "hi": "अलास्का",
+          "en": "Alaska"
+        },
+        {
+          "hi": "टेक्सास",
+          "en": "Texas"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वर्जीनिया (तथा न्यूयॉर्क, मैसाचुसेट्स, पेनसिल्वेनिया, जॉर्जिया आदि) अमेरिका के 13 मूल उपनिवेशों में से एक था।",
+        "en": "Virginia was one of the original 13 British colonies in America."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-042",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "निम्नलिखित में से कौन अमेरिका के 13 मूल उपनिवेशों में शामिल नहीं था?",
+        "en": "Which of the following was NOT one of the original 13 American colonies?"
+      },
+      "o": [
+        {
+          "hi": "मेरीलैंड",
+          "en": "Maryland"
+        },
+        {
+          "hi": "डेलावेयर",
+          "en": "Delaware"
+        },
+        {
+          "hi": "फ्लोरिडा",
+          "en": "Florida"
+        },
+        {
+          "hi": "रोड आइलैंड",
+          "en": "Rhode Island"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "13 मूल उपनिवेशों में न्यू हैंपशायर, मैसाचुसेट्स, रोड आइलैंड, कनेक्टिकट, न्यूयॉर्क, न्यूजर्सी, पेनसिल्वेनिया, डेलावेयर, मेरीलैंड, वर्जीनिया, उत्तरी-दक्षिणी कैरोलाइना और जॉर्जिया शामिल थे — फ्लोरिडा नहीं।",
+        "en": "Florida was not among the original 13 colonies."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अमेरिकी संविधान का निर्माण किस वर्ष पूरा हुआ था?",
+        "en": "In which year was the drafting of the US Constitution completed?"
+      },
+      "o": [
+        {
+          "hi": "1776 ई०",
+          "en": "1776 CE"
+        },
+        {
+          "hi": "1783 ई०",
+          "en": "1783 CE"
+        },
+        {
+          "hi": "1787 ई०",
+          "en": "1787 CE"
+        },
+        {
+          "hi": "1789 ई०",
+          "en": "1789 CE"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अमेरिकी संविधान का निर्माण 1787 ई० में हुआ और यह 1789 ई० में लागू हुआ।",
+        "en": "The US Constitution was framed in 1787 CE and took effect in 1789 CE."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-044",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "चाय कानून (1773) के द्वारा किस कंपनी को भारत से सीधे अमेरिका चाय भेजने का एकाधिकार दिया गया?",
+        "en": "Under the Tea Act (1773), which company got the monopoly to ship tea directly from India to America?"
+      },
+      "o": [
+        {
+          "hi": "डच कंपनी",
+          "en": "Dutch Company"
+        },
+        {
+          "hi": "ईस्ट इंडिया कंपनी",
+          "en": "East India Company"
+        },
+        {
+          "hi": "फ्रांसीसी कंपनी",
+          "en": "French Company"
+        },
+        {
+          "hi": "स्वीडिश कंपनी",
+          "en": "Swedish Company"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1773 के चाय कानून ने ब्रिटिश ईस्ट इंडिया कंपनी को भारत से सीधे अमेरिका चाय बेचने का एकाधिकार दिया।",
+        "en": "The 1773 Tea Act granted the British East India Company a direct tea-shipping monopoly to America."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-045",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पेरिस की संधि किस वर्ष हुई थी जिससे अमेरिकी स्वतंत्रता संग्राम समाप्त हुआ?",
+        "en": "In which year was the Treaty of Paris signed ending the American War of Independence?"
+      },
+      "o": [
+        {
+          "hi": "1776 ई०",
+          "en": "1776 CE"
+        },
+        {
+          "hi": "1781 ई०",
+          "en": "1781 CE"
+        },
+        {
+          "hi": "1783 ई०",
+          "en": "1783 CE"
+        },
+        {
+          "hi": "1789 ई०",
+          "en": "1789 CE"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1783 ई० की पेरिस की संधि द्वारा अमेरिकी स्वतंत्रता संग्राम समाप्त हुआ।",
+        "en": "The American War of Independence formally ended with the Treaty of Paris in 1783 CE."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-046",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा कथन सही है?",
+        "en": "Which of the following statements is TRUE?"
+      },
+      "o": [
+        {
+          "hi": "जॉर्ज वाशिंगटन अमेरिका के प्रथम प्रधानमंत्री थे",
+          "en": "George Washington was the first Prime Minister of USA"
+        },
+        {
+          "hi": "अमेरिका यूरोप महादेश में स्थित है",
+          "en": "America is located in Europe"
+        },
+        {
+          "hi": "अमेरिकी स्वतंत्रता संग्राम के दौरान 'स्वाधीनता के पुत्र एवं पुत्री' संगठन बने",
+          "en": "'Sons of Liberty' and 'Daughters of Liberty' were formed during the struggle"
+        },
+        {
+          "hi": "अमेरिका की खोज कोलंबस ने नहीं की थी",
+          "en": "Columbus did not discover America"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "'स्वाधीनता के पुत्र' एवं 'स्वाधीनता की पुत्रियाँ' संगठन ब्रिटिश करों के विरोध में बनाए गए थे; शेष तीनों कथन असत्य हैं।",
+        "en": "'Sons of Liberty' and 'Daughters of Liberty' were formed against British taxes; the other three statements are false."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम ने किस देश की 1789 ई० की क्रांति को प्रत्यक्ष रूप से प्रभावित किया?",
+        "en": "The American War of Independence directly inspired the 1789 revolution of which country?"
+      },
+      "o": [
+        {
+          "hi": "रूस",
+          "en": "Russia"
+        },
+        {
+          "hi": "फ्रांस",
+          "en": "France"
+        },
+        {
+          "hi": "चीन",
+          "en": "China"
+        },
+        {
+          "hi": "जर्मनी",
+          "en": "Germany"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लफायते के नेतृत्व में लड़े फ्रांसीसी सैनिकों ने लौटकर निरंकुश राजतंत्र का विरोध किया, जिससे 1789 की फ्रांसीसी क्रांति को बल मिला।",
+        "en": "Returning French troops led by Lafayette spread revolutionary ideas, directly fueling the 1789 French Revolution."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बोस्टन चाय पार्टी के बाद ब्रिटिश सरकार ने क्या कठोर कदम उठाया?",
+        "en": "What harsh step did the British government take after the Boston Tea Party?"
+      },
+      "o": [
+        {
+          "hi": "स्टांप एक्ट वापस लिया",
+          "en": "Repealed the Stamp Act"
+        },
+        {
+          "hi": "बोस्टन बंदरगाह पर व्यापारिक प्रतिबंध लगा दिया",
+          "en": "Imposed a trade blockade on Boston harbor"
+        },
+        {
+          "hi": "अमेरिका को तुरंत आजाद कर दिया",
+          "en": "Immediately freed America"
+        },
+        {
+          "hi": "फ्रांस से संधि कर ली",
+          "en": "Signed a treaty with France"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बोस्टन चाय पार्टी के बाद ब्रिटिश सरकार ने बोस्टन बंदरगाह पर व्यापारिक प्रतिबंध लगा दिया, जिससे विद्रोह भड़क उठा।",
+        "en": "Britain closed Boston harbor to trade after the Boston Tea Party, igniting full-scale rebellion."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-049",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "उपनिवेशों के गवर्नर किसके द्वारा नियुक्त किए जाते थे?",
+        "en": "Who appointed the governors of the American colonies?"
+      },
+      "o": [
+        {
+          "hi": "अमेरिकी जनता द्वारा",
+          "en": "By the American people"
+        },
+        {
+          "hi": "इंग्लैंड के राजा द्वारा",
+          "en": "By the King of England"
+        },
+        {
+          "hi": "फ्रांस के सम्राट द्वारा",
+          "en": "By the Emperor of France"
+        },
+        {
+          "hi": "फिलाडेल्फिया सम्मेलन द्वारा",
+          "en": "By the Philadelphia Congress"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उपनिवेशों के गवर्नर इंग्लैंड के राजा द्वारा मनोनीत होते थे और उपनिवेशवासियों के प्रति उत्तरदायी नहीं थे।",
+        "en": "Colonial governors were nominated by the King of England and were not accountable to the colonists."
+      }
+    },
+    {
+      "id": "B9-SST-02-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम किस आर्थिक नीति के विरुद्ध एक विद्रोह था?",
+        "en": "Against which economic policy was the American War of Independence a rebellion?"
+      },
+      "o": [
+        {
+          "hi": "वाणिज्यवादी प्रतिबंधों (Mercantilism)",
+          "en": "Mercantilist restrictions"
+        },
+        {
+          "hi": "समाजवाद",
+          "en": "Socialism"
+        },
+        {
+          "hi": "मुक्त व्यापार",
+          "en": "Free trade"
+        },
+        {
+          "hi": "सहकारिता",
+          "en": "Cooperatives"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम वाणिज्यवादी प्रतिबंधों के विरुद्ध विद्रोह था जिसने एडम स्मिथ के मुक्त व्यापार (लेसेज-फेयर) को बल दिया।",
+        "en": "It was a rebellion against mercantilist restrictions that strengthened Adam Smith's free-trade principle."
+      }
+    },
+    {
+      "id": "B9-SST-02-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "बोस्टन चाय पार्टी (1773 ई०) क्या थी? इसका क्या परिणाम हुआ?",
+        "en": "What was the Boston Tea Party (1773 CE) and what was its outcome?"
+      },
+      "m": {
+        "hi": "1773 ई० के चाय कानून द्वारा ईस्ट इंडिया कंपनी को भारत से सीधे अमेरिका चाय बेचने का एकाधिकार दिया गया। इसके विरोध में बोस्टन बंदरगाह पर कुछ अमेरिकी नागरिकों ने आदिवासियों (रेड इंडियन) का वेश धारण कर जहाज से चाय की सभी पेटियाँ समुद्र में फेंक दीं। इसे 'बोस्टन चाय पार्टी' कहा जाता है। ब्रिटिश सरकार ने बोस्टन बंदरगाह बंद कर दिया और यही घटना संग्राम का तात्कालिक कारण बनी।",
+        "en": "Under the 1773 Tea Act, the East India Company received a monopoly to ship tea directly from India to America. In protest, colonists disguised as Red Indians boarded the ship at Boston harbor and dumped all tea chests into the sea—known as the Boston Tea Party. Britain blockaded Boston port, triggering the War of Independence."
+      },
+      "pts": [
+        {
+          "hi": "1773 के चाय कानून का विरोध और चाय की पेटियाँ समुद्र में फेंकना",
+          "en": "Protest against 1773 Tea Act by dumping tea into Boston harbor"
+        },
+        {
+          "hi": "बोस्टन बंदरगाह पर प्रतिबंध व संग्राम का तात्कालिक कारण",
+          "en": "British blockade of Boston port; immediate cause of war"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "स्टांप एक्ट (1765 ई०) क्या था? इसका विरोध कैसे हुआ?",
+        "en": "What was the Stamp Act (1765 CE) and how was it opposed?"
+      },
+      "m": {
+        "hi": "सप्तवर्षीय युद्ध की आर्थिक क्षतिपूर्ति के लिए ब्रिटिश प्रधानमंत्री ग्रेनविले ने 1765 ई० में स्टांप एक्ट पारित किया, जिसके तहत सभी अदालती कागजों और अखबारों पर 20 शिलिंग का स्टांप अनिवार्य था। उपनिवेशवासियों ने ब्रिटिश वस्तुओं का बहिष्कार किया, सैमुअल एडम्स ने 'प्रतिनिधित्व नहीं तो कर नहीं' का नारा दिया तथा 'स्वाधीनता के पुत्र' व 'स्वाधीनता की पुत्रियाँ' संगठन बने।",
+        "en": "To recover Seven Years' War costs, PM Grenville passed the Stamp Act (1765) requiring a 20-shilling stamp on legal documents and newspapers. Colonists boycotted British goods, Samuel Adams raised 'No Taxation Without Representation', and 'Sons of Liberty' & 'Daughters of Liberty' were formed."
+      },
+      "pts": [
+        {
+          "hi": "ग्रेनविले द्वारा 1765 में 20 शिलिंग का अनिवार्य स्टांप कर",
+          "en": "Grenville's 1765 mandatory 20-shilling stamp tax"
+        },
+        {
+          "hi": "बहिष्कार, सैमुअल एडम्स का नारा व स्वाधीनता के पुत्र/पुत्रियाँ संगठन",
+          "en": "Boycott, Samuel Adams's slogan, and Sons/Daughters of Liberty"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-SHT-003",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम में सप्तवर्षीय युद्ध (1756–63) का क्या प्रभाव पड़ा?",
+        "en": "How did the Seven Years' War (1756–63) impact the American War of Independence?"
+      },
+      "m": {
+        "hi": "1756–63 का सप्तवर्षीय युद्ध इंग्लैंड और फ्रांस के बीच हुआ। पहले अमेरिकी उपनिवेश कनाडा में फ्रांसीसियों के डर से इंग्लैंड से जुड़े थे, परंतु फ्रांस की हार से यह भय समाप्त हो गया। साथ ही युद्ध का खर्च निकालने के लिए इंग्लैंड ने अमेरिका पर नए कर लगाए। प्रो० पोलार्ड ने कहा — 'फ्रांस की पराजय ने अमेरिकावासियों की स्वतंत्रता की इच्छा को भड़काया।' ",
+        "en": "Fought between England and France (1756–63), the war ended in France's defeat, removing the French threat from Canada so colonists no longer needed British protection. Meanwhile, Britain taxed America to cover war expenses. Prof. Pollard observed that France's defeat ignited America's desire for freedom."
+      },
+      "pts": [
+        {
+          "hi": "फ्रांस की पराजय से कनाडा का फ्रांसीसी भय समाप्त",
+          "en": "France's defeat removed fear of French Canada"
+        },
+        {
+          "hi": "युद्ध खर्च के लिए ब्रिटिश कर और प्रो० पोलार्ड का कथन",
+          "en": "British war taxes and Prof. Pollard's quote"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम में लेखकों और विचारकों की भूमिका लिखिए।",
+        "en": "Describe the role of writers and thinkers in the American War of Independence."
+      },
+      "m": {
+        "hi": "लेखकों ने उपनिवेशवासियों में स्वतंत्रता की चेतना जगाई। 1776 ई० में टॉमस पेन ने 'कॉमनसेंस' लिखकर राजतंत्र पर प्रहार किया और स्वतंत्रता की आवश्यकता पर बल दिया। टॉमस जेफरसन ने विद्रोह के अधिकार का समर्थन किया तथा 4 जुलाई 1776 को 'स्वतंत्रता का घोषणा-पत्र' तैयार किया।",
+        "en": "Writers awakened the spirit of liberty among colonists. In 1776, Thomas Paine's 'Common Sense' attacked monarchy and urged independence. Thomas Jefferson defended the right to rebel and drafted the Declaration of Independence on 4 July 1776."
+      },
+      "pts": [
+        {
+          "hi": "टॉमस पेन की 'कॉमनसेंस' (1776) द्वारा राजतंत्र का विरोध",
+          "en": "Thomas Paine's 'Common Sense' (1776) attacking monarchy"
+        },
+        {
+          "hi": "टॉमस जेफरसन द्वारा स्वतंत्रता के घोषणा-पत्र की रचना",
+          "en": "Thomas Jefferson drafting the Declaration of Independence"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-SHT-005",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "फिलाडेल्फिया के प्रथम एवं द्वितीय महादेशीय सम्मेलन का महत्व बताइए।",
+        "en": "State the significance of the First and Second Continental Congresses at Philadelphia."
+      },
+      "m": {
+        "hi": "5 सितम्बर 1774 को फिलाडेल्फिया के प्रथम महादेशीय सम्मेलन में 13 उपनिवेशों ने ब्रिटिश कानूनों के विरोध व व्यापार बहिष्कार का निर्णय लिया। 4 जुलाई 1776 को द्वितीय महादेशीय सम्मेलन में टॉमस जेफरसन द्वारा रचित स्वतंत्रता का घोषणा-पत्र जारी हुआ और जॉर्ज वाशिंगटन को सेनापति नियुक्त किया गया।",
+        "en": "On 5 Sept 1774, the First Continental Congress at Philadelphia resolved to oppose British laws and boycott trade. On 4 July 1776, the Second Continental Congress issued Jefferson's Declaration of Independence and appointed George Washington as Commander-in-Chief."
+      },
+      "pts": [
+        {
+          "hi": "प्रथम सम्मेलन (5 सितम्बर 1774): ब्रिटिश व्यापार बहिष्कार",
+          "en": "First Congress (5 Sept 1774): boycott of British trade"
+        },
+        {
+          "hi": "द्वितीय सम्मेलन (4 जुलाई 1776): स्वतंत्रता घोषणा-पत्र व जॉर्ज वाशिंगटन सेनापति",
+          "en": "Second Congress (4 July 1776): Declaration of Independence & Washington as Commander"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम का फ्रांस पर क्या प्रभाव पड़ा?",
+        "en": "What was the impact of the American War of Independence on France?"
+      },
+      "m": {
+        "hi": "इस संग्राम में सेनापति लफायते के नेतृत्व में फ्रांसीसी सैनिकों ने अमेरिका की ओर से युद्ध किया। स्वदेश लौटने पर उन्होंने फ्रांस की जनता को निरंकुश राजतंत्र के विरुद्ध जागरूक किया। दूसरी ओर युद्ध में हुए भारी खर्च से फ्रांस की अर्थव्यवस्था चरमरा गई, जिसने 1789 की फ्रांसीसी क्रांति का मार्ग प्रशस्त किया।",
+        "en": "French troops under General Lafayette fought alongside America. Returning home, they inspired French citizens against absolute monarchy. Meanwhile, war expenses severely drained the French treasury, paving the way for the 1789 French Revolution."
+      },
+      "pts": [
+        {
+          "hi": "लफायते व फ्रांसीसी सैनिकों द्वारा स्वदेश में स्वतंत्रता चेतना का प्रसार",
+          "en": "Lafayette and returning French soldiers spreading liberty ideals"
+        },
+        {
+          "hi": "युद्ध खर्च से फ्रांसीसी अर्थव्यवस्था पर बुरा प्रभाव व 1789 की क्रांति",
+          "en": "Economic strain on France leading to the 1789 Revolution"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-SHT-007",
+      "t": "short",
+      "d": 3,
+      "marks": 2,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम के बाद इंग्लैंड में कौन-से राजनीतिक सुधार हुए?",
+        "en": "What political reforms took place in England after the American War of Independence?"
+      },
+      "m": {
+        "hi": "ब्रिटेन की हार के बाद जॉर्ज तृतीय का तानाशाह बनने का सपना टूट गया और लॉर्ड नार्थ का मंत्रिमंडल बर्खास्त हुआ। 1782 में आयरलैंड की संसद को लगभग स्वतंत्र स्थान मिला, 1793 में कैथोलिक आयरिश लोगों को मताधिकार मिला और 1800 में आयरिश संसद वेस्टमिंस्टर संसद से जुड़ गई।",
+        "en": "After defeat, George III's autocratic ambitions ended and Lord North's cabinet was dismissed. Ireland's Parliament gained near-independence (1782), Catholic Irish received voting rights (1793), and the Irish Parliament merged with Westminster (1800)."
+      },
+      "pts": [
+        {
+          "hi": "जॉर्ज तृतीय की निरंकुशता का अंत व लॉर्ड नार्थ मंत्रिमंडल बर्खास्त",
+          "en": "End of George III's autocracy & fall of Lord North's cabinet"
+        },
+        {
+          "hi": "आयरलैंड सुधार (1782 संसद, 1793 मताधिकार, 1800 विलय)",
+          "en": "Irish reforms (1782 autonomy, 1793 franchise, 1800 union)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "अमेरिकी संविधान (1789 ई०) की दो प्रमुख विशेषताएँ और एक सीमा लिखिए।",
+        "en": "Write two key features and one limitation of the US Constitution (1789 CE)."
+      },
+      "m": {
+        "hi": "विशेषताएँ: (1) यह विश्व का प्रथम लिखित संविधान था जिसने धर्मनिरपेक्ष गणतंत्र व मौलिक अधिकार स्थापित किए। (2) इसमें मॉन्टेस्क्यू के 'शक्ति पृथक्करण सिद्धांत' को अपनाया गया और महिलाओं को संपत्ति का अधिकार मिला। सीमा: प्रारंभ में वयस्क व स्त्री मताधिकार लागू नहीं था — मताधिकार संपत्ति पर आधारित था।",
+        "en": "Features: (1) World's first written Constitution establishing a secular republic with fundamental rights. (2) Adopted Montesquieu's Separation of Powers and gave women property rights. Limitation: Universal adult suffrage and women's voting rights were not granted—voting was property-based."
+      },
+      "pts": [
+        {
+          "hi": "प्रथम लिखित संविधान, धर्मनिरपेक्ष गणतंत्र व शक्ति पृथक्करण",
+          "en": "First written Constitution, secular republic & Separation of Powers"
+        },
+        {
+          "hi": "सीमा: संपत्ति-आधारित मताधिकार, स्त्रियों को मताधिकार नहीं",
+          "en": "Limitation: property-based franchise excluding women"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "इंग्लैंड और अमेरिकी उपनिवेशों के बीच धार्मिक एवं सामाजिक मतभेद क्या थे?",
+        "en": "What were the religious and social differences between England and the American colonies?"
+      },
+      "m": {
+        "hi": "ब्रिटिश समाज सामंतवादी व कुलीन व्यवस्था पर आधारित था और वहाँ के लोग एंग्लिकन मत मानते थे। इसके विपरीत अधिकांश अमेरिकी जनता इंग्लैंड के धार्मिक उत्पीड़न से बचकर आए प्यूरिटन व प्रोटेस्टेंट थे, जिनका समाज समतामूलक, स्वतंत्र और प्रजातांत्रिक था।",
+        "en": "British society was feudal, aristocratic, and followed the Anglican faith. In contrast, most Americans were Puritans and Protestants who had fled British persecution, creating an egalitarian and democratic society."
+      },
+      "pts": [
+        {
+          "hi": "ब्रिटेन: सामंती समाज व एंग्लिकन मत",
+          "en": "Britain: feudal society and Anglican faith"
+        },
+        {
+          "hi": "अमेरिका: समतामूलक प्रजातांत्रिक समाज व प्यूरिटन/प्रोटेस्टेंट मत",
+          "en": "America: egalitarian democratic society and Puritan/Protestant faith"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "'लेसेज-फेयर' और 'शक्ति पृथक्करण सिद्धांत' का अमेरिकी क्रांति से क्या संबंध है?",
+        "en": "How are 'Laissez-Faire' and 'Separation of Powers' related to the American Revolution?"
+      },
+      "m": {
+        "hi": "अमेरिकी क्रांति ब्रिटिश वाणिज्यवादी प्रतिबंधों के विरुद्ध थी, जिससे एडम स्मिथ के 'लेसेज-फेयर' (मुक्त व्यापार) सिद्धांत को मजबूती मिली। वहीं स्वतंत्र अमेरिका के संविधान में मॉन्टेस्क्यू के 'शक्ति पृथक्करण सिद्धांत' (विधायिका, कार्यपालिका, न्यायपालिका का विभाजन) को पहली बार संवैधानिक मान्यता मिली।",
+        "en": "Opposing British mercantilism strengthened Adam Smith's 'Laissez-Faire' (free trade) theory. Meanwhile, the US Constitution became the first to formally adopt Montesquieu's 'Separation of Powers' among legislature, executive, and judiciary."
+      },
+      "pts": [
+        {
+          "hi": "वाणिज्यवाद विरोध से एडम स्मिथ के लेसेज-फेयर को बल",
+          "en": "Opposition to mercantilism boosted Adam Smith's Laissez-Faire"
+        },
+        {
+          "hi": "संविधान में मॉन्टेस्क्यू के शक्ति पृथक्करण को मान्यता",
+          "en": "US Constitution adopted Montesquieu's Separation of Powers"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम के प्रमुख कारणों की विवेचना कीजिए।",
+        "en": "Discuss the major causes of the American War of Independence."
+      },
+      "m": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम के प्रमुख कारण निम्नलिखित थे:\n1. **राजनीतिक स्वायत्तता का अभाव**: उपनिवेशों के गवर्नर इंग्लैंड के राजा द्वारा नियुक्त होते थे और उपनिवेशवासियों के प्रति उत्तरदायी नहीं थे।\n2. **भौगोलिक दूरी और सामाजिक-धार्मिक मतभेद**: अटलांटिक पार 3,000 मील की दूरी तथा सामंती/एंग्लिकन ब्रिटेन बनाम प्रजातांत्रिक/प्यूरिटन अमेरिका के बीच गहरी खाई थी।\n3. **सप्तवर्षीय युद्ध (1756–63) व आर्थिक शोषण**: फ्रांस की हार से कनाडा का भय खत्म हुआ और ब्रिटिश वाणिज्यवादी नीति व 1765 के स्टांप एक्ट (ग्रेनविले) एवं 1767 के करों के विरुद्ध सैमुअल एडम्स ने 'प्रतिनिधित्व नहीं तो कर नहीं' का नारा दिया।\n4. **लेखक, जॉर्ज तृतीय व बोस्टन चाय पार्टी (1773)**: टॉमस पेन की 'कॉमनसेंस' (1776), जॉर्ज तृतीय की निरंकुशता तथा 1773 की बोस्टन चाय पार्टी ने विद्रोह की चिंगारी को महासंग्राम में बदल दिया।",
+        "en": "The American War of Independence stemmed from several major causes:\n1. **Lack of Political Autonomy**: Governors appointed by the British King were unaccountable to colonists.\n2. **Distance & Social-Religious Divide**: 3,000 miles of ocean and the contrast between feudal/Anglican Britain and egalitarian/Puritan America widened the rift.\n3. **Seven Years' War (1756–63) & Taxes**: France's defeat removed colonial need for British defense, while Grenville's Stamp Act (1765) and 1767 taxes sparked Samuel Adams's slogan 'No Taxation Without Representation'.\n4. **Writers, George III & Boston Tea Party (1773)**: Paine's 'Common Sense', George III's stubborn autocracy, and the 1773 Boston Tea Party ignited open war."
+      },
+      "pts": [
+        {
+          "hi": "राजनीतिक स्वायत्तता का अभाव व 3,000 मील की दूरी",
+          "en": "Lack of political autonomy and 3,000-mile distance"
+        },
+        {
+          "hi": "धार्मिक-सामाजिक मतभेद (एंग्लिकन बनाम प्यूरिटन) व सप्तवर्षीय युद्ध",
+          "en": "Religious-social divide and Seven Years' War (1756–63)"
+        },
+        {
+          "hi": "स्टांप एक्ट (1765), 1767 के कर व 'प्रतिनिधित्व नहीं तो कर नहीं'",
+          "en": "Stamp Act (1765), 1767 taxes & 'No Taxation Without Representation'"
+        },
+        {
+          "hi": "टॉमस पेन, जॉर्ज तृतीय की नीति व बोस्टन चाय पार्टी (1773)",
+          "en": "Writers, George III's policy & Boston Tea Party (1773)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम के विश्वव्यापी परिणामों का वर्णन कीजिए।",
+        "en": "Describe the far-reaching outcomes of the American War of Independence."
+      },
+      "m": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम विश्व इतिहास की निर्णायक घटना थी:\n1. **संयुक्त राज्य अमेरिका का उदय और संविधान**: 1783 की पेरिस संधि से अमेरिका स्वतंत्र हुआ। 1789 में विश्व का प्रथम लिखित संविधान लागू हुआ, जॉर्ज वाशिंगटन प्रथम राष्ट्रपति बने तथा धर्मनिरपेक्ष गणतंत्र व मॉन्टेस्क्यू का शक्ति-पृथक्करण लागू हुआ।\n2. **आर्थिक प्रभाव और औद्योगीकरण**: एडम स्मिथ के 'लेसेज-फेयर' (मुक्त व्यापार) को बल मिला और औद्योगीकरण से अमेरिका विकसित राष्ट्र बना।\n3. **इंग्लैंड में सुधार**: जॉर्ज तृतीय की निरंकुशता टूटी, लॉर्ड नार्थ का मंत्रिमंडल बर्खास्त हुआ तथा आयरलैंड संसद (1782), कैथोलिक मताधिकार (1793) व वेस्टमिंस्टर विलय (1800) जैसे सुधार हुए।\n4. **फ्रांस की क्रांति को प्रेरणा**: लफायते के नेतृत्व में लड़े फ्रांसीसी सैनिकों ने लौटकर निरंकुश राजतंत्र का विरोध किया, जिससे 1789 की फ्रांसीसी क्रांति का मार्ग प्रशस्त हुआ।",
+        "en": "The American War of Independence produced historic global outcomes:\n1. **Birth of the USA & Written Constitution**: Recognized by the 1783 Treaty of Paris, USA implemented the world's first written Constitution (1789) with George Washington as President, establishing a secular republic and Montesquieu's Separation of Powers.\n2. **Economic Growth & Laissez-Faire**: Adam Smith's free-trade principle gained prominence and industrialization boosted the US economy.\n3. **Reforms in Britain**: George III's autocracy collapsed, Lord North's cabinet fell, and Irish reforms (1782, 1793, 1800) followed.\n4. **Inspiration for France**: Returning French soldiers under Lafayette and war debt accelerated the 1789 French Revolution."
+      },
+      "pts": [
+        {
+          "hi": "पेरिस संधि (1783), प्रथम लिखित संविधान (1789) व धर्मनिरपेक्ष गणतंत्र",
+          "en": "Treaty of Paris (1783), first written Constitution (1789) & secular republic"
+        },
+        {
+          "hi": "एडम स्मिथ का लेसेज-फेयर व अमेरिकी औद्योगीकरण",
+          "en": "Adam Smith's Laissez-Faire and US industrialization"
+        },
+        {
+          "hi": "इंग्लैंड में जॉर्ज तृतीय की हार व आयरलैंड सुधार",
+          "en": "Political reforms in Britain & Ireland"
+        },
+        {
+          "hi": "लफायते के माध्यम से 1789 की फ्रांसीसी क्रांति को प्रेरणा",
+          "en": "Inspiration for the 1789 French Revolution via Lafayette"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-LNG-003",
+      "t": "lng",
+      "d": 1,
+      "marks": 4,
+      "q": {
+        "hi": "शक्तिशाली होते हुए भी अमेरिकी स्वतंत्रता संग्राम में इंग्लैंड की असफलता के क्या कारण थे?",
+        "en": "Why did a powerful England fail in the American War of Independence?"
+      },
+      "m": {
+        "hi": "विश्व का सबसे शक्तिशाली औपनिवेशिक देश होते हुए भी इंग्लैंड निम्न कारणों से हार गया:\n1. **भौगोलिक दूरी और अपरिचित क्षेत्र**: अमेरिकी उपनिवेश अटलांटिक पार 3,000 मील दूर थे, जिससे समय पर सेना व रसद पहुँचाना कठिन था और अंग्रेजी सैनिक वहाँ के भूगोल से अपरिचित थे।\n2. **अमेरिकी शक्ति को कम आँकना और एकता**: अंग्रेज इसे केवल गृहयुद्ध समझते रहे, जबकि उपनिवेशवासियों में गहरी एकता और स्वतंत्रता का प्रबल उत्साह था।\n3. **ब्रिटिश नेतृत्व की कमजोरियाँ**: ब्रिटिश सेनापतियों ने सामरिक भूलें कीं और जॉर्ज तृतीय की हठधर्मिता के कारण योग्य ब्रिटिश राजनेता सरकार से अलग हो गए।\n4. **विदेशी सहायता और जॉर्ज वाशिंगटन का नेतृत्व**: ब्रिटेन को कोई विदेशी मदद नहीं मिली जबकि फ्रांस ने अमेरिका को भरपूर धन-जन से सहायता दी। साथ ही जॉर्ज वाशिंगटन के धैर्य, साहस व कुशल नेतृत्व ने अंग्रेजी सेना (कार्नवालिस) को पराजित कर दिया।",
+        "en": "Despite its immense power, England lost the war for key reasons:\n1. **3,000-Mile Distance & Terrain**: Transporting troops and supplies across the Atlantic was difficult, and British soldiers did not know American geography.\n2. **Underestimation & Colonial Unity**: Britain dismissed the revolt as a minor civil war, while colonists showed remarkable unity and determination.\n3. **British Blunders & Political Split**: British generals made strategic mistakes, and George III's stubbornness alienated capable British statesmen.\n4. **Foreign Aid & Washington's Leadership**: France aided America with troops and funds while Britain stood isolated, and George Washington's courage and strategy defeated Cornwallis."
+      },
+      "pts": [
+        {
+          "hi": "3,000 मील की दूरी, रसद कठिनाई व अपरिचित भूगोल",
+          "en": "3,000-mile distance, supply issues & unfamiliar geography"
+        },
+        {
+          "hi": "अमेरिकी शक्ति को कम आँकना व उपनिवेशवासियों की एकता",
+          "en": "Underestimating colonists & American unity"
+        },
+        {
+          "hi": "ब्रिटिश सेनापतियों की भूलें व जॉर्ज तृतीय की हठधर्मिता",
+          "en": "British strategic blunders & George III's stubbornness"
+        },
+        {
+          "hi": "फ्रांस की विदेशी सहायता व जॉर्ज वाशिंगटन का कुशल नेतृत्व",
+          "en": "French foreign aid & George Washington's leadership"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम के प्रमुख घटनाक्रम (1773 से 1789 ई० तक) का विवरण दीजिए।",
+        "en": "Trace the major course of events of the American War of Independence from 1773 to 1789 CE."
+      },
+      "m": {
+        "hi": "1773 से 1789 ई० के बीच अमेरिकी स्वतंत्रता संग्राम निम्नलिखित चरणों में संपन्न हुआ:\n1. **बोस्टन चाय पार्टी (1773)**: चाय कानून के विरोध में बोस्टन बंदरगाह पर चाय की पेटियाँ समुद्र में फेंकी गईं, जिसके जवाब में ब्रिटेन ने बंदरगाह बंद कर दिया।\n2. **प्रथम सम्मेलन (1774) व लेक्सिंगटन संघर्ष (1775)**: 5 सितम्बर 1774 को फिलाडेल्फिया में 13 उपनिवेशों ने ब्रिटिश व्यापार बहिष्कार तय किया और 18 अप्रैल 1775 को लेक्सिंगटन में पहला सशस्त्र संघर्ष हुआ।\n3. **स्वतंत्रता की घोषणा (4 जुलाई 1776)**: फिलाडेल्फिया के दूसरे महादेशीय सम्मेलन में टॉमस जेफरसन का स्वतंत्रता घोषणा-पत्र जारी हुआ और जॉर्ज वाशिंगटन सेनापति बने। टॉमस पेन की 'कॉमनसेंस' ने जोश भरा।\n4. **पेरिस की संधि (1783) व संविधान (1789)**: 1783 की पेरिस संधि से युद्ध समाप्त हुआ, 1787 में संविधान बना और 1789 में लागू हुआ, तथा जॉर्ज वाशिंगटन अमेरिका के प्रथम राष्ट्रपति बने।",
+        "en": "The struggle unfolded through four decisive phases between 1773 and 1789:\n1. **Boston Tea Party (1773)**: Colonists dumped tea chests into Boston harbor against the Tea Act, prompting a British blockade.\n2. **First Congress (1774) & Lexington (1775)**: On 5 Sept 1774 at Philadelphia, 13 colonies boycotted British trade; armed fighting began at Lexington on 18 April 1775.\n3. **Declaration of Independence (4 July 1776)**: The Second Continental Congress adopted Jefferson's Declaration and made George Washington Commander-in-Chief, energized by Paine's 'Common Sense'.\n4. **Treaty of Paris (1783) & Constitution (1789)**: The 1783 Treaty of Paris recognized US freedom; the world's first written Constitution was drafted in 1787 and enforced in 1789 under President George Washington."
+      },
+      "pts": [
+        {
+          "hi": "1773 बोस्टन चाय पार्टी व बंदरगाह प्रतिबंध",
+          "en": "1773 Boston Tea Party & port blockade"
+        },
+        {
+          "hi": "5 सितम्बर 1774 प्रथम सम्मेलन व 18 अप्रैल 1775 लेक्सिंगटन संघर्ष",
+          "en": "5 Sept 1774 First Congress & 18 April 1775 Lexington clash"
+        },
+        {
+          "hi": "4 जुलाई 1776 स्वतंत्रता घोषणा-पत्र (जेफरसन) व वाशिंगटन सेनापति",
+          "en": "4 July 1776 Declaration of Independence & Washington as Commander"
+        },
+        {
+          "hi": "1783 पेरिस की संधि, 1787–89 संविधान व वाशिंगटन प्रथम राष्ट्रपति",
+          "en": "1783 Treaty of Paris, 1787–89 Constitution & President Washington"
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-02-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम ने लोकतंत्र, संविधानवाद और विश्व इतिहास को कैसे नई दिशा दी?",
+        "en": "How did the American War of Independence give a new direction to democracy, constitutionalism, and world history?"
+      },
+      "m": {
+        "hi": "अमेरिकी स्वतंत्रता संग्राम को विश्व इतिहास में एक विभाजन रेखा माना जाता है:\n1. **लिखित संविधान और गणतंत्र**: 1789 में पहली बार एक लिखित संविधान लागू हुआ और राजतंत्र के स्थान पर आधुनिक गणतंत्रात्मक शासन स्थापित हुआ।\n2. **मौलिक अधिकार और धर्मनिरपेक्षता**: जनता को धार्मिक व अंतःकरण की स्वतंत्रता तथा मौलिक अधिकार मिले और विश्व का पहला धर्मनिरपेक्ष राज्य बना।\n3. **शक्ति पृथक्करण व मुक्त व्यापार**: मॉन्टेस्क्यू के शक्ति पृथक्करण सिद्धांत ने शासन में संतुलन दिया, जबकि एडम स्मिथ के लेसेज-फेयर ने औपनिवेशिक वाणिज्यवाद को तोड़ा।\n4. **अन्य देशों के लिए प्रेरणा**: इसी के आदर्शों (स्वतंत्रता, समानता, संवैधानिक शासन) ने 1789 की फ्रांसीसी क्रांति और बाद के विश्व भर के स्वतंत्रता आंदोलनों को प्रेरित किया।",
+        "en": "The American War of Independence stands as a watershed in world history:\n1. **Written Constitution & Republic**: Implemented the world's first written Constitution (1789) and replaced monarchy with a modern republic.\n2. **Fundamental Rights & Secularism**: Guaranteed religious freedom and fundamental rights in the world's first secular state.\n3. **Separation of Powers & Free Trade**: Institutionalized Montesquieu's Separation of Powers and boosted Adam Smith's Laissez-Faire against mercantilism.\n4. **Global Inspiration**: Its ideals of liberty and constitutional rule inspired the 1789 French Revolution and later anti-colonial movements worldwide."
+      },
+      "pts": [
+        {
+          "hi": "विश्व का प्रथम लिखित संविधान व आधुनिक गणतंत्र",
+          "en": "World's first written Constitution & modern republic"
+        },
+        {
+          "hi": "मौलिक अधिकार और धर्मनिरपेक्ष राज्य की स्थापना",
+          "en": "Fundamental rights & first secular state"
+        },
+        {
+          "hi": "मॉन्टेस्क्यू का शक्ति पृथक्करण व एडम स्मिथ का लेसेज-फेयर",
+          "en": "Montesquieu's Separation of Powers & Adam Smith's Laissez-Faire"
+        },
+        {
+          "hi": "1789 की फ्रांसीसी क्रांति व वैश्विक स्वतंत्रता आंदोलनों को प्रेरणा",
+          "en": "Inspiration for the 1789 French Revolution & global freedom struggles"
+        }
+      ]
+    }
+  ]
+}

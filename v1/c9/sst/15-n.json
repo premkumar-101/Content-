@@ -1,0 +1,767 @@
+{
+  "schema": 1,
+  "id": "9-SST-15",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "15",
+  "v": 1,
+  "lang": "both",
+  "icon": "🌏",
+  "title": {
+    "hi": "भारत के पड़ोसी देश",
+    "en": "Neighbouring Countries of India"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "नेपाल — स्थिति, स्थलाकृति, जलवायु, नदियाँ व अर्थव्यवस्था",
+        "en": "Nepal — Location, Relief, Climate, Rivers & Economy"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "भूटान — स्थलाकृति (द्वार), जलवायु, वन, कृषि व जनसंख्या",
+        "en": "Bhutan — Relief (Duars), Climate, Forests, Agriculture & Population"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "बांग्लादेश — डेल्टा, नदियाँ (पद्मा-जमुना), कृषि व उद्योग",
+        "en": "Bangladesh — Delta, Rivers (Padma-Jamuna), Agriculture & Industry"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "श्रीलंका — 'पूर्व का मोती', स्थलाकृति, जलवायु व चाय निर्यात",
+        "en": "Sri Lanka — 'Pearl of the East', Relief, Climate & Tea Exports"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "पाकिस्तान — 'सिंधु की देन', पंचनद, खनिज व उद्योग",
+        "en": "Pakistan — 'Gift of the Indus', Panchnad, Minerals & Industry"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "एक नजर में: भारत के पाँच प्रमुख पड़ोसी देश",
+          "en": "At a Glance: Five Major Neighbouring Countries of India"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "इस अध्याय में भारत के पाँच निकटतम पड़ोसी देशों — ==नेपाल==, ==भूटान==, ==बांग्लादेश==, ==श्रीलंका== और पाकिस्तान — की भौगोलिक स्थिति, स्थलाकृति, जलवायु, नदियों, कृषि, खनिज एवं उद्योगों का विस्तृत अध्ययन किया गया है।",
+          "en": "This chapter studies the geographical location, relief, climate, rivers, agriculture, minerals, and industries of India's five immediate neighbours — ==Nepal==, ==Bhutan==, ==Bangladesh==, ==Sri Lanka==, and Pakistan."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==नेपाल== (राजधानी: काठमांडू, क्षेत्रफल: 1,40,797 वर्ग किमी): मध्यस्थ/भू-आबद्ध देश; विश्व का सर्वोच्च शिखर ==माउंट एवरेस्ट (8,848 मी०, 'सागर माथा')==; तीन प्रमुख नदियाँ कोसी, गंडक (नारायणी), घाघरा (करनाली); ==2008== में लोकतांत्रिक गणराज्य।",
+            "en": "==Nepal== (Capital: Kathmandu, Area: 1,40,797 sq km): Landlocked country; world's highest peak ==Mount Everest (8,848 m, 'Sagarmatha')==; major rivers Kosi, Gandak (Narayani), Ghaghara (Karnali); democratic republic in ==2008==."
+          },
+          {
+            "hi": "==भूटान== (राजधानी: थिम्फू, क्षेत्रफल: 46,500 वर्ग किमी): पूर्वी हिमालय का पर्वतीय देश; दक्षिणी मैदानी पट्टी =='द्वार'==; औसत वर्षा ==250 सेमी==; ==68%== (लगभग 70%) वन; साक्षरता 42%; भारत के सहयोग से जलविद्युत केंद्र।",
+            "en": "==Bhutan== (Capital: Thimphu, Area: 46,500 sq km): Eastern Himalayan nation; southern plain strip called =='Duars'==; avg rainfall ==250 cm==; ==68%== (~70%) forest cover; literacy 42%; hydropower developed with India's help."
+          },
+          {
+            "hi": "==बांग्लादेश== (राजधानी: ढाका, क्षेत्रफल: 1,48,393 वर्ग किमी): ==17 दिसम्बर 1971== को स्वतंत्र; भारत से ==4,096 किमी== लंबी सीमा; विश्व का सबसे बड़ा डेल्टा (सुन्दरवन); ब्रह्मपुत्र को =='जमुना'== व संयुक्त धारा को 'पद्मा' कहते हैं; विश्व का 50% जूट निर्यात।",
+            "en": "==Bangladesh== (Capital: Dhaka, Area: 1,48,393 sq km): Independent on ==17 Dec 1971==; ==4,096 km== border with India; world's largest delta (Sundarban); Brahmaputra called =='Jamuna'== and combined stream 'Padma'; 50% of world jute exports."
+          },
+          {
+            "hi": "==श्रीलंका== (राजधानी: कोलम्बो, क्षेत्रफल: 66,000 वर्ग किमी): ==अंडाकार== द्वीप; भारत से ==पाक-जलसंधि== व आदम पुल द्वारा अलग; =='पूर्व का मोती'==; सर्वोच्च चोटी पिदुरतालगला (2,527 मी०); 1956 में लोकतंत्र; विश्व का सबसे बड़ा चाय निर्यातक।",
+            "en": "==Sri Lanka== (Capital: Colombo, Area: 66,000 sq km): ==Oval-shaped== island; separated from India by ==Palk Strait== & Adam's Bridge; =='Pearl of the East'==; highest peak Pidurutalagala (2,527 m); democracy in 1956; world's largest tea exporter."
+          },
+          {
+            "hi": "==पाकिस्तान== (राजधानी: इस्लामाबाद, क्षेत्रफल: 8,03,943 वर्ग किमी): ==14 अगस्त 1947== को विभाजन; =='सिंधु की देन'== (उत्तर से दक्षिण प्रवाह, पंचनद); प्रसिद्ध चोटी ==तख्त सुलेमान (3,770 मी०)==; जैकोबाबाद (55°C) एशिया का सबसे गर्म स्थान; स्यालकोट खेल के सामान में विश्व प्रसिद्ध।",
+            "en": "==Pakistan== (Capital: Islamabad, Area: 8,03,943 sq km): Formed ==14 Aug 1947==; =='Gift of the Indus'== (flows north to south, Panchnad); famous peak ==Takht-e-Sulaiman (3,770 m)==; Jacobabad (55°C) Asia's hottest place; Sialkot world-famous for sports goods."
+          }
+        ]
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. पाँच पड़ोसी देशों का तुलनात्मक चार्ट",
+          "en": "1. Comparative Chart of Five Neighbouring Countries"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "देश",
+            "en": "Country"
+          },
+          {
+            "hi": "राजधानी व क्षेत्रफल",
+            "en": "Capital & Area"
+          },
+          {
+            "hi": "सर्वोच्च शिखर / प्रमुख नदी",
+            "en": "Highest Peak / Main River"
+          },
+          {
+            "hi": "प्रमुख विशेषता",
+            "en": "Key Highlight"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "नेपाल",
+              "en": "Nepal"
+            },
+            {
+              "hi": "काठमांडू | 1,40,797 वर्ग किमी",
+              "en": "Kathmandu | 1,40,797 sq km"
+            },
+            {
+              "hi": "माउंट एवरेस्ट (8,848 मी०) | कोसी, गंडक (नारायणी), करनाली",
+              "en": "Mt Everest (8,848 m) | Kosi, Gandak (Narayani), Karnali"
+            },
+            {
+              "hi": "वीजा मुक्त; लुम्बिनी व पशुपतिनाथ; 2008 में गणराज्य",
+              "en": "Visa-free; Lumbini & Pashupatinath; republic in 2008"
+            }
+          ],
+          [
+            {
+              "hi": "भूटान",
+              "en": "Bhutan"
+            },
+            {
+              "hi": "थिम्फू | 46,500 वर्ग किमी",
+              "en": "Thimphu | 46,500 sq km"
+            },
+            {
+              "hi": "ग्रेटर हिमालय (7,574 मी० / अभ्यास 7,554 मी०)",
+              "en": "Greater Himalaya (7,574 m / ex. 7,554 m)"
+            },
+            {
+              "hi": "दक्षिणी मैदान 'द्वार'; 68% वन; 250 सेमी वर्षा; 42% साक्षरता",
+              "en": "Southern 'Duars' plain; 68% forest; 250 cm rain; 42% literacy"
+            }
+          ],
+          [
+            {
+              "hi": "बांग्लादेश",
+              "en": "Bangladesh"
+            },
+            {
+              "hi": "ढाका | 1,48,393 वर्ग किमी",
+              "en": "Dhaka | 1,48,393 sq km"
+            },
+            {
+              "hi": "पद्मा, जमुना (ब्रह्मपुत्र), मेघना, सुरमा",
+              "en": "Padma, Jamuna (Brahmaputra), Meghna, Surma"
+            },
+            {
+              "hi": "भारत से 4,096 किमी सीमा; कॉक्स बाजार बीच; सुन्दरवन व जूट",
+              "en": "4,096 km border with India; Cox's Bazar beach; Sundarban & jute"
+            }
+          ],
+          [
+            {
+              "hi": "श्रीलंका",
+              "en": "Sri Lanka"
+            },
+            {
+              "hi": "कोलम्बो | 66,000 वर्ग किमी",
+              "en": "Colombo | 66,000 sq km"
+            },
+            {
+              "hi": "पिदुरतालगला (2,527 मी०) | महावली गंगा",
+              "en": "Pidurutalagala (2,527 m) | Mahaweli Ganga"
+            },
+            {
+              "hi": "'पूर्व का मोती'; अंडाकार; पाक-जलसंधि; सर्वाधिक चाय निर्यात",
+              "en": "'Pearl of the East'; oval; Palk Strait; top tea exporter"
+            }
+          ],
+          [
+            {
+              "hi": "पाकिस्तान",
+              "en": "Pakistan"
+            },
+            {
+              "hi": "इस्लामाबाद | 8,03,943 वर्ग किमी",
+              "en": "Islamabad | 8,03,943 sq km"
+            },
+            {
+              "hi": "तख्त सुलेमान (3,770 मी०) | सिंधु (उत्तर→दक्षिण) व पंचनद",
+              "en": "Takht-e-Sulaiman (3,770 m) | Indus (N→S) & Panchnad"
+            },
+            {
+              "hi": "'सिंधु की देन'; जैकोबाबाद (55°C); स्यालकोट खेल सामग्री; कराची बड़ा नगर",
+              "en": "'Gift of Indus'; Jacobabad (55°C); Sialkot sports; Karachi largest city"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. परीक्षा में बार-बार पूछे जाने वाले तथ्य",
+          "en": "2. High-Frequency Exam Facts"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "नेपाल की सीमा भारत के 5 राज्यों — ==उत्तराखंड, उत्तर प्रदेश, बिहार, पश्चिम बंगाल, सिक्किम== से लगती है। ==महाभारत लेख== नेपाल की एक पर्वत श्रृंखला है।",
+            "en": "Nepal borders 5 Indian states: ==Uttarakhand, UP, Bihar, West Bengal, Sikkim==. ==Mahabharat Lekh== is a mountain range in Nepal."
+          },
+          {
+            "hi": "बांग्लादेश का पूर्व नाम ==पूर्वी पाकिस्तान== था। यहाँ धान की तीन फसलें ==अमन (67%), औस (25%), बोरो (3.5%)== होती हैं।",
+            "en": "Bangladesh was formerly ==East Pakistan==. Its three rice crops are ==Aman (67%), Aus (25%), and Boro (3.5%)==."
+          },
+          {
+            "hi": "पाकिस्तान में दो नदियों के बीच की भूमि को ==दोआब== और झेलम, चिनाब, रावी, सतलज, व्यास को ==पंचनद== कहते हैं।",
+            "en": "In Pakistan, land between two rivers is called ==Doab==, and Jhelum, Chenab, Ravi, Sutlej, Beas are called ==Panchnad==."
+          }
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. नेपाल (Nepal)",
+          "en": "1. Nepal"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "नेपाल भारत के उत्तर में स्थित एक ==मध्यस्थ (भू-आबद्ध) देश== है जहाँ भारतीयों को जाने के लिए वीजा की आवश्यकता नहीं पड़ती। इसका विस्तार ==26°20' से 30°10' उत्तरी अक्षांश== तथा ==80°15' से 88°10' पूर्वी देशांतर== है। कुल क्षेत्रफल ==1,40,797 वर्ग किमी== और जनसंख्या 2.76 करोड़ (2005) है। उत्तर में तिब्बत (चीन), पूर्व में सिक्किम व प. बंगाल, पश्चिम में उत्तराखंड तथा दक्षिण में बिहार व उत्तर प्रदेश स्थित हैं। गौतम बुद्ध का जन्मस्थान लुम्बिनी तथा प्रसिद्ध भगवान पशुपतिनाथ मंदिर (काठमांडू) यहीं हैं।",
+          "en": "Nepal is a ==landlocked country== north of India where Indians need no visa. It extends from ==26°20' to 30°10' N== and ==80°15' to 88°10' E==, with area ==1,40,797 sq km== and population 2.76 crore (2005). North lies Tibet (China); east Sikkim & WB; west Uttarakhand; south Bihar & UP. Lumbini (birthplace of Gautam Buddha) and Pashupatinath Temple (Kathmandu) are in Nepal."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==स्थलाकृति (3 भाग)==: (1) दक्षिण का उपजाऊ ==तराई प्रदेश== (औसत ऊँचाई 300 मी०), (2) मध्य पहाड़ी प्रदेश (500–1,500 मी०, ==महाभारत लेख== व चूरे पहाड़ियाँ, काठमांडू घाटी), (3) उत्तरी ==हिमालय श्रेणी== — विश्व का सर्वोच्च शिखर माउंट एवरेस्ट (8,848 मी०, स्थानीय नाम 'सागर माथा'), मकाऊ (8,463 मी०), मेजून (7,139 मी०), गौरीशंकर (7,134 मी०), अन्नपूर्णा व धौलागिरी।",
+            "en": "==Relief (3 divisions)==: (1) Southern fertile ==Terai== (avg 300 m), (2) Middle Hilly Region (500–1,500 m, ==Mahabharat Lekh== & Chure hills, Kathmandu Valley), (3) Northern ==Himalayan Region== — world's highest peak Mount Everest (8,848 m, locally 'Sagarmatha'), Makalu (8,463 m), Mejun (7,139 m), Gaurishankar (7,134 m), Annapurna, Dhaulagiri."
+          },
+          {
+            "hi": "==जलवायु, नदियाँ व वन==: शीत प्रधान जलवायु (काठमांडू औसत 10°C; पूर्व में 200 सेमी व पश्चिम में 100 सेमी वर्षा)। पूर्व से पश्चिम तीन प्रमुख नदी तंत्र: ==कोसी (सप्तकोसी)==, ==गंडक (नारायणी)== और ==घाघरा (सबसे लंबी नदी करनाली)==। 25.4% वन, 13% चारागाह, 18% कृषि भूमि (70% कृषि उपज पूर्वी तराई से)।",
+            "en": "==Climate, Rivers & Forests==: Cold-dominated climate (Kathmandu avg 10°C; 200 cm rain in east, 100 cm in west). East-to-west river systems: ==Kosi (Saptakosi)==, ==Gandak (Narayani)==, and ==Ghaghara (longest river Karnali)==. 25.4% forest, 13% pasture, 18% cultivated land (70% output from eastern Terai)."
+          },
+          {
+            "hi": "==अर्थव्यवस्था व राजनीति==: मुख्य खनिज ==अभ्रक==; भारत के सहयोग से ==देवी घाट जलविद्युत परियोजना==; व्यापार हेतु ==कोलकाता बंदरगाह== पर निर्भर। काठमांडू के बाद पोखरा दूसरा बड़ा नगर (पर्यटन केंद्र); बीरगंज व जनकपुर प्रमुख व्यापारिक नगर। 240 वर्षों के राजतंत्र के बाद 2008 में लोकतांत्रिक गणराज्य बना।",
+            "en": "==Economy & Polity==: Main mineral ==mica==; ==Devighat Hydropower Project== built with India's aid; relies on ==Kolkata port== for foreign trade. Pokhara is the 2nd largest city (tourism); Birganj & Janakpur are trade hubs. Ended 240-year monarchy in 2008 to become a republic."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. भूटान (Bhutan)",
+          "en": "2. Bhutan"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "पूर्वी हिमालय में स्थित भूटान का विस्तार ==26°45' से 28°20' उत्तरी अक्षांश== व ==89°45' से 92°05' पूर्वी देशांतर== है। क्षेत्रफल ==46,500 वर्ग किमी== और राजधानी ==थिम्फू== है। उत्तर में चीन, पूर्व में अरुणाचल प्रदेश, दक्षिण में असम तथा पश्चिम में सिक्किम है। इसके दक्षिणी किनारे पर 16 किमी चौड़ी मैदानी पट्टी को द्वार (Duars) कहते हैं; इसके उत्तर में निचले हिमालय (1,500–3,000 मी०) और फिर ग्रेटर हिमालय (सर्वाधिक ऊँचाई 7,574 मी०; अभ्यास विकल्प में 7,554 मी०) हैं।",
+          "en": "Located in the Eastern Himalayas, Bhutan spans ==26°45' to 28°20' N== and ==89°45' to 92°05' E==, with area ==46,500 sq km== and capital ==Thimphu==. Bordered by China (N), Arunachal (E), Assam (S), and Sikkim (W). Its 16 km wide southern plain strip is called Duars; north lie Lower Himalayas (1,500–3,000 m) and Greater Himalayas (max height 7,574 m; exercise option 7,554 m)."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==जलवायु, वन व कृषि==: पर्वतीय मानसूनी जलवायु (जनवरी 4°C, जुलाई 17°C); औसत वार्षिक वर्षा ==250 सेमी== (दक्षिणी ढलानों पर 500–750 सेमी)। कुल क्षेत्रफल के ==68%== (अभ्यास में 70%) पर वन हैं। 10% से कम भूमि पर कृषि होती है; पूर्वी भाग में ==स्थानान्तरण कृषि== प्रचलित है।",
+            "en": "==Climate, Forests & Agriculture==: Mountainous monsoon climate (Jan 4°C, July 17°C); avg annual rainfall ==250 cm== (500–750 cm on southern slopes). ==68%== (exercise option 70%) forest cover. Under 10% land cultivated; ==shifting cultivation== in the east."
+          },
+          {
+            "hi": "==जनसंख्या व उद्योग==: जनसंख्या 23.28 लाख (2007), घनत्व 42 व्यक्ति/वर्ग किमी, नगरीय 11%, साक्षरता ==42%==, मानव विकास सूचकांक 133वाँ (2008)। प्रमुख नगर थिम्फू व पुनाखा। प्लाईवुड, दियासलाई, रेजिन, तारपीन तेल व ==भारत की मदद से जलविद्युत केंद्र== (जो भारत को भी बिजली देते हैं)।",
+            "en": "==Population & Industry==: Population 23.28 lakh (2007), density 42/sq km, urban 11%, literacy ==42%==, HDI rank 133 (2008). Towns: Thimphu & Punakha. Plywood, matches, resin, turpentine oil, and ==hydropower centers built with India's help== (also supplying India)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. बांग्लादेश (Bangladesh)",
+          "en": "3. Bangladesh"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "1947 के विभाजन में यह =='पूर्वी पाकिस्तान'== बना था और ==17 दिसम्बर 1971== को स्वतंत्र राष्ट्र बांग्लादेश के रूप में उभरा। भारत से इसकी स्थलीय सीमा ==4,096 किमी== लंबी है (असम, मेघालय, त्रिपुरा, मिजोरम और पश्चिम बंगाल)। क्षेत्रफल ==1,48,393 वर्ग किमी==, जनसंख्या ~15 करोड़ (एशिया का 5वाँ बड़ा राष्ट्र, घनत्व 880/वर्ग किमी, 98% बंगाली, 83% मुस्लिम)। यह विश्व के सबसे बड़े डेल्टा (गंगा-ब्रह्मपुत्र डेल्टा) में स्थित है और पूर्वी तट का कॉक्स बाजार विश्व का सबसे बड़ा बालुई बीच है।",
+          "en": "Created as =='East Pakistan'== in 1947, it became independent Bangladesh on ==17 December 1971==. It shares a ==4,096 km== land border with India (Assam, Meghalaya, Tripura, Mizoram, West Bengal). Area ==1,48,393 sq km==; population ~15 crore (5th in Asia, density 880/sq km, 98% Bengali, 83% Muslim). Located in the world's largest Ganga–Brahmaputra delta; Cox's Bazar is the world's longest sandy beach."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==नदियाँ, जलवायु व वन==: ब्रह्मपुत्र को =='जमुना'== और गंगा-ब्रह्मपुत्र की संयुक्त धारा को =='पद्मा'== कहते हैं। वार्षिक वर्षा 200–500 सेमी; अक्तूबर–दिसम्बर में चक्रवात व =='काल-वैशाखी'== तूफान। 6.7% वन; दक्षिणी डेल्टा में सुन्दरी वृक्ष वाले मैंग्रोव वन सुन्दरवन (बंगाल टाइगर का घर)।",
+            "en": "==Rivers, Climate & Forests==: Brahmaputra is called =='Jamuna'== and combined Ganga–Brahmaputra is =='Padma'==. Annual rainfall 200–500 cm; cyclones & =='Kal-Baisakhi'== storms. 6.7% forest; southern delta has Sundari mangroves called Sundarban (home of Bengal Tiger)."
+          },
+          {
+            "hi": "==कृषि, खनिज व उद्योग==: 80% आबादी कृषि में; 82% कृषि भूमि पर चावल (==अमन 67%, औस 25%, बोरो 3.5%==); विश्व का ==50% जूट== निर्यात (मैमन सिंह जिला प्रमुख); सिलहट व चटगाँव में चाय। तितास से पाइपलाइन द्वारा ढाका को प्राकृतिक गैस; ==चटगाँव== में तेल शोधन कारखाना। ढाका, चाँदपुर, बारीसाल व खुलना आंतरिक नदी बंदरगाह।",
+            "en": "==Agriculture, Minerals & Industry==: 80% population in farming; 82% cropped area under rice (==Aman 67%, Aus 25%, Boro 3.5%==); exports ==50% of world jute== (Mymensingh hub); tea in Sylhet & Chittagong. Titas gas piped to Dhaka; oil refinery at ==Chittagong==. Inland ports: Dhaka, Chandpur, Barisal, Khulna."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. श्रीलंका (Sri Lanka)",
+          "en": "4. Sri Lanka"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "भारत के दक्षिण में हिंद महासागर में स्थित ==अंडाकार== द्वीप (क्षेत्रफल ==66,000 वर्ग किमी==, भारत से ~52 किमी दूर), जो भारत से ==पाक-जलसंधि== और प्रवाल द्वीपों की श्रृंखला =='आदम पुल'== द्वारा अलग होता है। इसे 'सिंहल द्वीप', 'सीलोन' तथा रत्नों-मोतियों के कारण 'पूर्व का मोती' (Pearl of the East) कहा जाता है। 4 जनवरी 1948 को स्वतंत्रता मिली और 1956 में लोकतांत्रिक शासन स्थापित हुआ। राजधानी कोलम्बो, भाषा सिंहली, 70% बौद्ध आबादी।",
+          "en": "An ==oval-shaped== island in the Indian Ocean south of India (area ==66,000 sq km==, ~52 km away), separated by the ==Palk Strait== and coral chain =='Adam's Bridge'==. Formerly Sinhala Dweep/Ceylon, called 'Pearl of the East' for pearls and gems. Independent on 4 Jan 1948; democracy in 1956. Capital Colombo; Sinhalese language; 70% Buddhist."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==स्थलाकृति, जलवायु व नदियाँ==: गोंडवाना चट्टानों से निर्मित; उत्तर में जाफना का चूना-प्रधान मैदान (<100 मी०); सर्वोच्च शिखर ==पिदुरतालगला (2,527 मी०)==। विषुवत् रेखा के निकट होने से साल भर गर्मी व वर्षा (जाड़ा नहीं; तापांतर 5°–7°C)। प्रमुख नदियाँ: ==महावली गंगा==, यान/पान व अरूबी; जलप्रपात: दियालुमा, लक्सपाना, पेरावाला।",
+            "en": "==Relief, Climate & Rivers==: Built of Gondwana rocks; northern Jaffna limestone plain (<100 m); highest peak ==Pidurutalagala (2,527 m)==. Near Equator → warm & rainy all year (no winter; annual range 5°–7°C). Rivers: ==Mahaweli Ganga==, Pan, Aruvi; waterfalls: Diyaluma, Laxapana, Perawala."
+          },
+          {
+            "hi": "==अर्थव्यवस्था==: 30% वन (रबर, सिनकोना); व्यावसायिक कृषि प्रधान — श्रीलंका ==विश्व का सबसे बड़ा चाय निर्यातक== देश है (कालीमिर्च, दालचीनी, नारियल, कोको भी प्रमुख)। ग्रेफाइट, मोनाजाइट, नीलम, रक्तमणि, पुखराज खनिज; जाफना में सीमेंट उद्योग; ==त्रिकॉमाली== (नौ-सैनिक अड्डा) व कोलम्बो प्रमुख बंदरगाह।",
+            "en": "==Economy==: 30% forest (rubber, cinchona); commercial farming dominates — ==world's largest tea exporter== (plus pepper, cinnamon, coconut, cocoa). Minerals: graphite, monazite, sapphire, ruby, topaz; Jaffna cement industry; ports: ==Trincomalee== (naval base) & Colombo."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "5. पाकिस्तान (Pakistan)",
+          "en": "5. Pakistan"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "भारत के उत्तर-पश्चिम में स्थित पाकिस्तान ==14 अगस्त 1947== को भारत से विभाजित होकर बना। विस्तार ==23°30' से 36°45' उ० अक्षांश== व ==61° से 76° पू० देशांतर==; क्षेत्रफल ==8,03,943 वर्ग किमी==; जनसंख्या 15.5 करोड़ (2005); राष्ट्रीय भाषा उर्दू। राजधानी इस्लामाबाद, सबसे बड़ा नगर व हवाई अड्डा कराची तथा दूसरा बड़ा नगर लाहौर है।",
+          "en": "Situated NW of India, Pakistan was formed on ==14 August 1947==. Extent: ==23°30'–36°45' N==, ==61°–76° E==; area ==8,03,943 sq km==; population 15.5 crore (2005); national language Urdu. Capital Islamabad; largest city & airport Karachi; second largest city Lahore."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==स्थलाकृति व जलवायु==: उत्तर-पश्चिम में ==हिन्दुकुश, सुलेमान, किरथर== श्रेणियाँ (प्रसिद्ध चोटी ==तख्त सुलेमान 3,770 मी०==; प्रमुख दर्रे ==खैबर, बोलन, गोमल==); दक्षिण-पश्चिम में बलूचिस्तान व पोतवार पठार; दक्षिण-पूर्व में थार मरुस्थल। औसत वार्षिक वर्षा मात्र 35 सेमी; जैकोबाबाद (55°C) एशिया का सबसे गर्म स्थान है।",
+            "en": "==Relief & Climate==: NW ranges ==Hindukush, Sulaiman, Kirthar== (famous peak ==Takht-e-Sulaiman 3,770 m==; passes ==Khyber, Bolan, Gomal==); SW Balochistan & Potwar plateaus; SE Thar desert. Avg rainfall only 35 cm; Jacobabad (55°C) is Asia's hottest place."
+          },
+          {
+            "hi": "==सिंधु नदी तंत्र ('सिंधु की देन')==: सिंधु नदी ==उत्तर से दक्षिण== बहकर अरब सागर में गिरती है। इसकी पाँच सहायक नदियाँ (झेलम, चिनाब, रावी, सतलज, व्यास) ==पंचनद== तथा दो नदियों के बीच की भूमि ==दोआब== कहलाती है। मंगला, तरबेला व सख्खर प्रमुख बाँध हैं; इसी कारण पाकिस्तान को 'सिंधु की देन' कहते हैं।",
+            "en": "==Indus System ('Gift of the Indus')==: Indus flows ==north to south== into the Arabian Sea. Its five tributaries (Jhelum, Chenab, Ravi, Sutlej, Beas) form ==Panchnad==, and interfluve land is ==Doab==. Major dams: Mangla, Tarbela, Sukkur; hence Pakistan is called 'Gift of the Indus'."
+          },
+          {
+            "hi": "==कृषि, खनिज व उद्योग==: केवल ==3% वन==; 19% भूमि पर कृषि (63% नहर सिंचित), मुख्य फसल ==गेहूँ (55%)==। खनिज: बलूचिस्तान की जोब घाटी में ==क्रोमियम==, सूई में प्राकृतिक गैस, अटक-खौर में पेट्रोलियम। उद्योग: स्यालकोट खेल के सामान में विश्व प्रसिद्ध; मारदान (पेशावर) में एशिया की सबसे बड़ी चीनी मिल।",
+            "en": "==Agriculture, Minerals & Industry==: Only ==3% forest==; 19% cultivated (63% canal irrigated), main crop ==wheat (55%)==. Minerals: ==chromite== in Zhob Valley (Balochistan), natural gas at Sui, oil at Attock-Khaur. Industry: Sialkot world-famous for sports goods; Mardan (Peshawar) has Asia's largest sugar mill."
+          }
+        ]
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "बोर्ड परीक्षा टिप: भूटान के वनों का प्रतिशत पाठ में ==68%== और अभ्यास प्रश्न में ==70%==, तथा सर्वोच्च ऊँचाई पाठ में ==7,574 मी०== और अभ्यास में ==7,554 मी०== दी गई है — विकल्प देखकर सही उत्तर चुनें।",
+          "en": "Board Exam Tip: Bhutan's forest cover is ==68%== in text and ==70%== in exercise MCQ, while max height is ==7,574 m== in text and ==7,554 m== in exercise MCQ — match the given option carefully."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "प्रमुख शब्द / नाम",
+            "en": "Key Term / Name"
+          },
+          {
+            "hi": "अर्थ / भौगोलिक महत्व",
+            "en": "Meaning / Geographical Significance"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "सागर माथा (Sagarmatha)",
+              "en": "Sagarmatha"
+            },
+            {
+              "hi": "नेपाल में विश्व के सर्वोच्च शिखर माउंट एवरेस्ट (8,848 मी०) का स्थानीय नाम।",
+              "en": "Local Nepalese name for Mount Everest (8,848 m), the world's highest peak."
+            }
+          ],
+          [
+            {
+              "hi": "द्वार (Duars)",
+              "en": "Duars"
+            },
+            {
+              "hi": "भूटान के दक्षिणी किनारे पर स्थित लगभग 16 किमी चौड़ी व 600 मी० ऊँची मैदानी पट्टी।",
+              "en": "The ~16 km wide, up to 600 m high southern plain strip of Bhutan."
+            }
+          ],
+          [
+            {
+              "hi": "जमुना एवं पद्मा (Jamuna & Padma)",
+              "en": "Jamuna & Padma"
+            },
+            {
+              "hi": "बांग्लादेश में ब्रह्मपुत्र को 'जमुना' और गंगा-ब्रह्मपुत्र की संयुक्त धारा को 'पद्मा' कहते हैं।",
+              "en": "In Bangladesh, Brahmaputra is called 'Jamuna' and combined Ganga–Brahmaputra is 'Padma'."
+            }
+          ],
+          [
+            {
+              "hi": "पूर्व का मोती (Pearl of the East)",
+              "en": "Pearl of the East"
+            },
+            {
+              "hi": "रत्नों व समुद्र से मोती निकालने के व्यवसाय के कारण श्रीलंका को दिया गया उपनाम।",
+              "en": "Nickname of Sri Lanka due to its abundance of gems and pearl fishing."
+            }
+          ],
+          [
+            {
+              "hi": "पाक-जलसंधि (Palk Strait)",
+              "en": "Palk Strait"
+            },
+            {
+              "hi": "वह संकरा समुद्री मार्ग जो भारत को श्रीलंका से अलग करता है।",
+              "en": "The narrow strait separating India from Sri Lanka."
+            }
+          ],
+          [
+            {
+              "hi": "पंचनद (Panchnad)",
+              "en": "Panchnad"
+            },
+            {
+              "hi": "पाकिस्तान में सिंधु की पाँच प्रमुख सहायक नदियाँ — झेलम, चिनाब, रावी, सतलज और व्यास।",
+              "en": "The five major tributaries of the Indus — Jhelum, Chenab, Ravi, Sutlej, and Beas."
+            }
+          ],
+          [
+            {
+              "hi": "दोआब (Doab)",
+              "en": "Doab"
+            },
+            {
+              "hi": "दो नदियों के मध्य स्थित उपजाऊ जलोढ़ भूमि (जैसे सिंधु सागर, रचना, बारी दोआब)।",
+              "en": "Fertile alluvial land situated between two rivers (e.g., Sindh Sagar, Rachna, Bari Doabs)."
+            }
+          ],
+          [
+            {
+              "hi": "काल-वैशाखी (Kal-Baisakhi)",
+              "en": "Kal-Baisakhi"
+            },
+            {
+              "hi": "बांग्लादेश के तटीय व मैदानी भागों में आने वाले विनाशकारी चक्रवाती तूफान।",
+              "en": "Destructive cyclonic storms occurring in Bangladesh."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-15-FC-001",
+      "f": {
+        "hi": "नेपाल में माउंट एवरेस्ट को स्थानीय लोग किस नाम से पुकारते हैं?",
+        "en": "What is Mount Everest locally called in Nepal?"
+      },
+      "b": {
+        "hi": "सागर माथा (ऊँचाई: 8,848 मीटर, नेपाल-तिब्बत सीमा पर)।",
+        "en": "Sagarmatha (height: 8,848 m, on the Nepal–Tibet border)."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-002",
+      "f": {
+        "hi": "महाभारत लेख क्या है?",
+        "en": "What is Mahabharat Lekh?"
+      },
+      "b": {
+        "hi": "नेपाल के मध्य पहाड़ी प्रदेश (500–1,500 मी०) में स्थित एक प्रमुख पर्वत श्रृंखला।",
+        "en": "A major mountain range in Nepal's middle hilly region (500–1,500 m)."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-003",
+      "f": {
+        "hi": "गंडक नदी को नेपाल में किस नाम से जाना जाता है?",
+        "en": "By what name is the Gandak river known in Nepal?"
+      },
+      "b": {
+        "hi": "नारायणी नदी (और कोसी को सप्तकोसी, जबकि करनाली सबसे लंबी नदी है)।",
+        "en": "Narayani river (Kosi is Saptakosi; Karnali is Nepal's longest river)."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-004",
+      "f": {
+        "hi": "नेपाल की सीमा भारत के किन पाँच राज्यों से मिलती है?",
+        "en": "Which five Indian states border Nepal?"
+      },
+      "b": {
+        "hi": "उत्तराखंड (पश्चिम), उत्तर प्रदेश व बिहार (दक्षिण), तथा सिक्किम व पश्चिम बंगाल (पूर्व)।",
+        "en": "Uttarakhand (west), UP & Bihar (south), and Sikkim & West Bengal (east)."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-005",
+      "f": {
+        "hi": "नेपाल का क्षेत्रफल कितना है और वहाँ गणराज्य कब स्थापित हुआ?",
+        "en": "What is Nepal's area and when did it become a republic?"
+      },
+      "b": {
+        "hi": "क्षेत्रफल 1,40,797 वर्ग किमी; 240 वर्ष के राजतंत्र के बाद वर्ष 2008 में गणराज्य बना।",
+        "en": "Area 1,40,797 sq km; became a democratic republic in 2008 after 240 years of monarchy."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-006",
+      "f": {
+        "hi": "भारत के सहयोग से नेपाल में कौन-सी जलविद्युत परियोजना चालू की गई?",
+        "en": "Which hydropower project in Nepal was started with India's help?"
+      },
+      "b": {
+        "hi": "देवी घाट जलविद्युत परियोजना (नेपाल का मुख्य खनिज अभ्रक है)।",
+        "en": "Devighat Hydropower Project (Nepal's chief mineral is mica)."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-007",
+      "f": {
+        "hi": "भूटान की राजधानी और क्षेत्रफल क्या है?",
+        "en": "What is the capital and area of Bhutan?"
+      },
+      "b": {
+        "hi": "राजधानी: थिम्फू; क्षेत्रफल: 46,500 वर्ग किमी।",
+        "en": "Capital: Thimphu; Area: 46,500 sq km."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-008",
+      "f": {
+        "hi": "भूटान में 'द्वार' (Duars) किसे कहते हैं?",
+        "en": "What are 'Duars' in Bhutan?"
+      },
+      "b": {
+        "hi": "भूटान के दक्षिणी किनारे पर स्थित ~16 किमी चौड़ी (600 मी० तक ऊँची) मैदानी पट्टी।",
+        "en": "The ~16 km wide (up to 600 m high) southern plain strip of Bhutan."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-009",
+      "f": {
+        "hi": "भूटान में औसत वार्षिक वर्षा, वन क्षेत्र और साक्षरता दर कितनी है?",
+        "en": "What are Bhutan's average rainfall, forest cover, and literacy rate?"
+      },
+      "b": {
+        "hi": "औसत वार्षिक वर्षा: 250 सेमी; वन क्षेत्र: 68% (अभ्यास में 70%); साक्षरता दर: 42%।",
+        "en": "Avg annual rainfall: 250 cm; Forest cover: 68% (exercise 70%); Literacy rate: 42%."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-010",
+      "f": {
+        "hi": "भूटान हिमालय की सर्वाधिक ऊँचाई कितनी है?",
+        "en": "What is the highest elevation of the Bhutan Himalayas?"
+      },
+      "b": {
+        "hi": "7,574 मीटर (पाठ्यपुस्तक के अभ्यास वस्तुनिष्ठ प्रश्न में 7,554 मीटर विकल्प है)।",
+        "en": "7,574 m (textbook exercise MCQ lists 7,554 m as the correct option)."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-011",
+      "f": {
+        "hi": "बांग्लादेश का पूर्व नाम क्या था और यह कब स्वतंत्र हुआ?",
+        "en": "What was Bangladesh's former name and when did it become independent?"
+      },
+      "b": {
+        "hi": "पूर्व नाम: पूर्वी पाकिस्तान; पाठ्यपुस्तक के अनुसार 17 दिसम्बर 1971 को स्वतंत्र हुआ।",
+        "en": "Former name: East Pakistan; became independent on 17 December 1971 (per textbook)."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-012",
+      "f": {
+        "hi": "भारत के साथ बांग्लादेश की स्थलीय सीमा की लंबाई कितनी है?",
+        "en": "How long is India's land border with Bangladesh?"
+      },
+      "b": {
+        "hi": "4,096 किलोमीटर (असम, मेघालय, त्रिपुरा, मिजोरम व पश्चिम बंगाल से सटी)।",
+        "en": "4,096 km (touching Assam, Meghalaya, Tripura, Mizoram, and West Bengal)."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-013",
+      "f": {
+        "hi": "बांग्लादेश में ब्रह्मपुत्र और गंगा-ब्रह्मपुत्र की संयुक्त धारा को क्या कहते हैं?",
+        "en": "What are Brahmaputra and the combined Ganga–Brahmaputra called in Bangladesh?"
+      },
+      "b": {
+        "hi": "ब्रह्मपुत्र को 'जमुना' और संयुक्त धारा को 'पद्मा' कहा जाता है।",
+        "en": "Brahmaputra is called 'Jamuna' and the combined stream is called 'Padma'."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-014",
+      "f": {
+        "hi": "विश्व का सबसे बड़ा बालुई बीच और सबसे बड़ा डेल्टा कहाँ है?",
+        "en": "Where are the world's longest sandy beach and largest delta located?"
+      },
+      "b": {
+        "hi": "कॉक्स बाजार (बांग्लादेश का पूर्वी तट) सबसे बड़ा बालुई बीच और गंगा-ब्रह्मपुत्र/सुन्दरवन सबसे बड़ा डेल्टा है।",
+        "en": "Cox's Bazar (eastern Bangladesh) is the longest sandy beach; Ganga–Brahmaputra/Sundarban is the largest delta."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-015",
+      "f": {
+        "hi": "बांग्लादेश में धान की तीन प्रमुख फसलें कौन-सी हैं?",
+        "en": "What are the three major rice crops of Bangladesh?"
+      },
+      "b": {
+        "hi": "अमन (67%), औस (25%) और बोरो (3.5%)।",
+        "en": "Aman (67%), Aus (25%), and Boro (3.5%)."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-016",
+      "f": {
+        "hi": "श्रीलंका की आकृति कैसी है और इसे भारत से कौन अलग करता है?",
+        "en": "What is Sri Lanka's shape and what separates it from India?"
+      },
+      "b": {
+        "hi": "आकृति अंडाकार (बंदमुट्ठी के समान) है; पाक-जलसंधि और आदम पुल इसे भारत से अलग करते हैं।",
+        "en": "Oval-shaped; separated from India by the Palk Strait and Adam's Bridge."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-017",
+      "f": {
+        "hi": "श्रीलंका की सबसे ऊँची चोटी और प्रमुख नदी कौन-सी है?",
+        "en": "What are Sri Lanka's highest peak and major river?"
+      },
+      "b": {
+        "hi": "सबसे ऊँची चोटी: पिदुरतालगला (2,527 मीटर); प्रमुख नदी: महावली गंगा।",
+        "en": "Highest peak: Pidurutalagala (2,527 m); major river: Mahaweli Ganga."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-018",
+      "f": {
+        "hi": "श्रीलंका को 'पूर्व का मोती' क्यों कहते हैं?",
+        "en": "Why is Sri Lanka called the 'Pearl of the East'?"
+      },
+      "b": {
+        "hi": "हीरे-मोती, नीलम, रक्तमणि, पुखराज जैसे रत्नों व समुद्र से मोती निकालने के व्यवसाय के कारण।",
+        "en": "Because of its abundant gems (sapphire, ruby, topaz) and marine pearl fishing industry."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-019",
+      "f": {
+        "hi": "श्रीलंका की राजधानी क्या है और वहाँ लोकतंत्र की स्थापना कब हुई?",
+        "en": "What is Sri Lanka's capital and when was democracy established there?"
+      },
+      "b": {
+        "hi": "राजधानी: कोलम्बो (पाठ्यपुस्तक अनुसार); 4 जनवरी 1948 को स्वतंत्रता व 1956 में लोकतंत्र की स्थापना।",
+        "en": "Capital: Colombo (per textbook); independent 4 Jan 1948 and democracy established in 1956."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-020",
+      "f": {
+        "hi": "पाकिस्तान की सबसे प्रसिद्ध चोटी तख्त सुलेमान की ऊँचाई कितनी है?",
+        "en": "What is the height of Pakistan's famous peak Takht-e-Sulaiman?"
+      },
+      "b": {
+        "hi": "3,770 मीटर (पश्चिमी सीमांत की सुलेमान श्रेणी में)।",
+        "en": "3,770 m (in the Sulaiman range of the western borderlands)."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-021",
+      "f": {
+        "hi": "पाकिस्तान और एशिया का सबसे गर्म स्थान कौन-सा है?",
+        "en": "Which is the hottest place in Pakistan and Asia?"
+      },
+      "b": {
+        "hi": "जैकोबाबाद — जहाँ गर्मियों में तापमान 55°C तक पहुँच जाता है।",
+        "en": "Jacobabad — where summer temperatures reach up to 55°C."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-022",
+      "f": {
+        "hi": "पाकिस्तान को 'सिंधु की देन' क्यों कहा जाता है?",
+        "en": "Why is Pakistan called the 'Gift of the Indus'?"
+      },
+      "b": {
+        "hi": "क्योंकि शुष्क जलवायु (35 सेमी वर्षा) के बावजूद सिंधु व पंचनद की नहरों से उपजाऊ मैदान व 63% कृषि सिंचाई संभव है।",
+        "en": "Because despite arid climate (35 cm rain), Indus and Panchnad canals create fertile plains and irrigate 63% of cropland."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-023",
+      "f": {
+        "hi": "पाकिस्तान का कौन-सा नगर खेल का सामान बनाने में विश्व प्रसिद्ध है?",
+        "en": "Which Pakistani city is world-famous for manufacturing sports goods?"
+      },
+      "b": {
+        "hi": "स्यालकोट (जबकि मारदान में एशिया की सबसे बड़ी चीनी मिल है)।",
+        "en": "Sialkot (while Mardan in Peshawar has Asia's largest sugar mill)."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-024",
+      "f": {
+        "hi": "पाकिस्तान का सबसे बड़ा नगर व सबसे बड़ा हवाई अड्डा कहाँ है?",
+        "en": "Where are Pakistan's largest city and largest airport located?"
+      },
+      "b": {
+        "hi": "कराची (राजधानी इस्लामाबाद और दूसरा बड़ा नगर लाहौर है)।",
+        "en": "Karachi (capital is Islamabad and second largest city is Lahore)."
+      }
+    },
+    {
+      "id": "B9-SST-15-FC-025",
+      "f": {
+        "hi": "पाकिस्तान में प्राकृतिक गैस और क्रोमियम के प्रमुख क्षेत्र कौन-से हैं?",
+        "en": "Which are Pakistan's main natural gas and chromite regions?"
+      },
+      "b": {
+        "hi": "प्राकृतिक गैस: सूई, खैरपुर, लायलपुर; क्रोमियम: बलूचिस्तान की जोब घाटी।",
+        "en": "Natural gas: Sui, Khairpur, Lyallpur; Chromite: Zhob Valley of Balochistan."
+      }
+    }
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "schema": 1,
+  "id": "9-SST-05",
+  "cls": "9",
+  "sub": "sst",
+  "part": "history",
+  "ch": "05",
+  "v": 1,
+  "lang": "both",
+  "icon": "⚡",
+  "title": {
+    "hi": "नाजीवाद",
+    "en": "Nazism"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "प्रथम विश्वयुद्ध के बाद जर्मनी व वाइमर गणतंत्र",
+        "en": "Post-WWI Germany & the Weimar Republic"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "एडोल्फ हिटलर का प्रारंभिक जीवन व उत्कर्ष",
+        "en": "Early Life & Rise of Adolf Hitler"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "नाजीवादी दर्शन और 'गेस्टापो' आतंक",
+        "en": "Nazi Ideology & Gestapo Terror"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "नाजीवाद के वैश्विक प्रभाव",
+        "en": "Global Impact of Nazism"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "हिटलर की विदेश नीति व द्वितीय विश्वयुद्ध",
+        "en": "Hitler's Foreign Policy & Outbreak of WWII"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार (Quick Summary)",
+          "en": "Chapter Summary"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "प्रथम विश्वयुद्ध (1914–18) में पराजय के बाद कैसर विलियम द्वितीय हॉलैंड भाग गया और जर्मनी में ==वाइमर गणतंत्र== (संविधान लागू: 10 अगस्त 1919) बना। लेकिन वर्साय की अपमानजनक संधि (28 जून 1919), 6 अरब 10 करोड़ पाँड के हर्जाने, रूर औद्योगिक क्षेत्र पर फ्रांसीसी कब्जे, 1929 की विश्व आर्थिक मंदी और साम्यवाद के डर ने जर्मनी में गहरे असंतोष को जन्म दिया। इसका लाभ उठाकर आस्ट्रिया के ब्रौना में जन्मे ==एडोल्फ हिटलर== (20 अप्रैल 1889) ने =='नेशनल सोशलिस्ट जर्मन वर्कर्स पार्टी' (नाजी पार्टी)== का नेतृत्व सँभाला और जेल में अपनी आत्मकथा =='मीनकैम्फ'== लिखी।",
+          "en": "After Germany's defeat in World War I (1914–18), Kaiser Wilhelm II fled to Holland and the ==Weimar Republic== (constitution effective 10 August 1919) was established. However, the humiliating Treaty of Versailles (28 June 1919), 6.1 billion pound reparations, French occupation of the Ruhr industrial region, the 1929 Great Depression, and fear of communism bred deep resentment. Exploiting this crisis, ==Adolf Hitler== (born 20 April 1889 in Braunau, Austria) led the ==National Socialist German Workers' Party (Nazi Party)== and wrote his autobiography =='Mein Kampf'== in prison."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "राष्ट्रपति हिंडेनबर्ग ने ==30 जनवरी 1933== को हिटलर को चांसलर नियुक्त किया और अगस्त 1934 में हिंडेनबर्ग की मृत्यु के बाद हिटलर जर्मनी का सर्वेसर्वा (=='तृतीय राइख'==) बन गया। नाजीवादी दर्शन लोकतंत्र व समाजवाद का विरोधी, सर्वसत्तावादी, उग्र राष्ट्रवादी और हिंसा का समर्थक था; उसने गुप्तचर पुलिस =='गेस्टापो'== से विरोधियों को कुचला। हिटलर की आक्रामक विदेश नीति — 1933 में राष्ट्रसंघ छोड़ना, 1935 में वर्साय संधि भंग करना, 1936 का कॉमिन्टर्न विरोधी समझौता, 1938 का म्यूनिख समझौता और ==1 सितम्बर 1939== को पोलैंड पर आक्रमण — ने द्वितीय विश्वयुद्ध को जन्म दिया, जिसका अंत 1945 में हिटलर की आत्महत्या और 24 अक्टूबर 1945 को संयुक्त राष्ट्रसंघ की स्थापना के साथ हुआ।",
+          "en": "President Hindenburg appointed Hitler Chancellor on ==30 January 1933==, and after Hindenburg's death in August 1934 Hitler became supreme dictator of the =='Third Reich'==. Nazi ideology rejected democracy and socialism, championed totalitarianism, extreme nationalism, and violence, and crushed dissent via the secret police =='Gestapo'==. Hitler's aggressive foreign policy—leaving the League of Nations (1933), breaking Versailles (1935), the Anti-Comintern Pact (1936), Munich Pact (1938), and invading Poland on ==1 September 1939==—triggered WWII, ending with Hitler's suicide in 1945 and the founding of the UN on 24 October 1945."
+        }
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: वाइमर संविधान का एक खास तथ्य याद रखें — भारतीय संविधान में राष्ट्रपति की आपातकालीन शक्तियों (Emergency Powers) का स्रोत जर्मनी का वाइमर संविधान माना जाता है।",
+          "en": "Exam Tip: Remember this frequently tested fact — the Emergency Powers of the President in the Indian Constitution are traced to Germany's Weimar Constitution."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. हिटलर एवं नाजीवाद की प्रमुख समय-रेखा",
+          "en": "1. Key Timeline of Hitler & Nazism"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "वर्ष / तिथि",
+            "en": "Year / Date"
+          },
+          {
+            "hi": "प्रमुख ऐतिहासिक घटना",
+            "en": "Major Historical Event"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "20 अप्रैल 1889",
+              "en": "20 April 1889"
+            },
+            {
+              "hi": "एडोल्फ हिटलर का जन्म आस्ट्रिया के ब्रौना शहर में",
+              "en": "Adolf Hitler born in Braunau, Austria"
+            }
+          ],
+          [
+            {
+              "hi": "10–11 नवम्बर 1918",
+              "en": "10–11 Nov 1918"
+            },
+            {
+              "hi": "कैसर विलियम द्वितीय हॉलैंड भागा; फ्रेडरिक एबर्ट चांसलर बने; युद्ध विराम संधि",
+              "en": "Kaiser Wilhelm II fled to Holland; Friedrich Ebert became Chancellor; Armistice signed"
+            }
+          ],
+          [
+            {
+              "hi": "5 फरवरी / 10 अगस्त 1919",
+              "en": "5 Feb / 10 Aug 1919"
+            },
+            {
+              "hi": "वाइमर संविधान सभा की प्रथम बैठक (5 फरवरी) और वाइमर संविधान लागू (10 अगस्त)",
+              "en": "First Weimar Assembly meeting (5 Feb); Weimar Constitution took effect (10 Aug)"
+            }
+          ],
+          [
+            {
+              "hi": "1920 ई०",
+              "en": "1920 CE"
+            },
+            {
+              "hi": "जर्मन वर्कर्स पार्टी का नाम बदलकर 'नेशनल सोशलिस्ट जर्मन वर्कर्स पार्टी' (नाजी पार्टी)",
+              "en": "German Workers' Party renamed National Socialist German Workers' Party (Nazi Party)"
+            }
+          ],
+          [
+            {
+              "hi": "1923–1924 ई०",
+              "en": "1923–1924 CE"
+            },
+            {
+              "hi": "लुडेनडॉर्फ के साथ असफल विद्रोह; जेल में आत्मकथा 'मीनकैम्फ' की रचना",
+              "en": "Failed 1923 uprising with Ludendorff; wrote 'Mein Kampf' in prison"
+            }
+          ],
+          [
+            {
+              "hi": "1925 ई०",
+              "en": "1925 CE"
+            },
+            {
+              "hi": "स्ट्रेसमैन के प्रयास से लोकार्नो समझौता — जर्मनी को राष्ट्रसंघ की सदस्यता मिली",
+              "en": "Locarno Pact under Stresemann — Germany admitted to the League of Nations"
+            }
+          ],
+          [
+            {
+              "hi": "30 जनवरी 1933",
+              "en": "30 Jan 1933"
+            },
+            {
+              "hi": "राष्ट्रपति हिंडेनबर्ग ने हिटलर को जर्मनी का चांसलर मनोनीत किया ('तृतीय राइख')",
+              "en": "President Hindenburg appointed Hitler Chancellor of Germany ('Third Reich')"
+            }
+          ],
+          [
+            {
+              "hi": "1933 ई०",
+              "en": "1933 CE"
+            },
+            {
+              "hi": "जर्मनी ने राष्ट्रसंघ (League of Nations) की सदस्यता छोड़ दी",
+              "en": "Germany withdrew from the League of Nations"
+            }
+          ],
+          [
+            {
+              "hi": "1934 ई०",
+              "en": "1934 CE"
+            },
+            {
+              "hi": "पोलैंड से 10 वर्षीय अनाक्रमण संधि; अगस्त में हिंडेनबर्ग की मृत्यु पर हिटलर सर्वेसर्वा",
+              "en": "10-year non-aggression pact with Poland; Hitler combined President & Chancellor in Aug"
+            }
+          ],
+          [
+            {
+              "hi": "1935 ई०",
+              "en": "1935 CE"
+            },
+            {
+              "hi": "वर्साय संधि भंग कर अनिवार्य सैनिक सेवा लागू; जून 1935 में ब्रिटेन से नौसैनिक समझौता (35%)",
+              "en": "Broke Versailles & began conscription; June 1935 Anglo-German Naval Agreement (35%)"
+            }
+          ],
+          [
+            {
+              "hi": "1936 ई०",
+              "en": "1936 CE"
+            },
+            {
+              "hi": "जर्मनी, इटली और जापान के बीच कॉमिन्टर्न विरोधी समझौता (धुरी राष्ट्र)",
+              "en": "Anti-Comintern Pact among Germany, Italy, and Japan (Axis Powers)"
+            }
+          ],
+          [
+            {
+              "hi": "1938–1939 ई०",
+              "en": "1938–1939 CE"
+            },
+            {
+              "hi": "आस्ट्रिया विलय, 1938 म्यूनिख सम्मेलन (सुडेटनलैंड), 1939 चेक गणराज्य व मेमेल बंदरगाह पर कब्जा",
+              "en": "Annexed Austria, 1938 Munich Pact (Sudetenland), 1939 Czechoslovakia & Memel port"
+            }
+          ],
+          [
+            {
+              "hi": "1 सितम्बर 1939",
+              "en": "1 Sept 1939"
+            },
+            {
+              "hi": "डान्जिंग व पोलिश गलियारे हेतु पोलैंड पर आक्रमण — द्वितीय विश्वयुद्ध प्रारंभ",
+              "en": "Invaded Poland over Danzig & Polish Corridor — World War II began"
+            }
+          ],
+          [
+            {
+              "hi": "1945 / 24 अक्टूबर 1945",
+              "en": "1945 / 24 Oct 1945"
+            },
+            {
+              "hi": "बर्लिन बंकर में हिटलर की आत्महत्या; 24 अक्टूबर 1945 को संयुक्त राष्ट्रसंघ की स्थापना",
+              "en": "Hitler committed suicide in Berlin bunker; UN founded on 24 October 1945"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. राइखस्टैग (निम्न सदन) में नाजी पार्टी की स्थिति (तालिका-1)",
+          "en": "2. Nazi Party Seats in the Reichstag (Table-1)"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "चुनाव वर्ष",
+            "en": "Election Year"
+          },
+          {
+            "hi": "नाजी पार्टी की सीटें",
+            "en": "Nazi Party Seats"
+          },
+          {
+            "hi": "प्रमुख कारण",
+            "en": "Key Factor"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "1924 ई०",
+              "en": "1924 CE"
+            },
+            {
+              "hi": "32 सीटें",
+              "en": "32 seats"
+            },
+            {
+              "hi": "प्रारंभिक असंतोष और रूर संकट",
+              "en": "Initial unrest and Ruhr crisis"
+            }
+          ],
+          [
+            {
+              "hi": "1928 ई०",
+              "en": "1928 CE"
+            },
+            {
+              "hi": "12 सीटें",
+              "en": "12 seats"
+            },
+            {
+              "hi": "स्ट्रेसमैन के सुधार और 1925 लोकार्नो समझौते से स्थिरता",
+              "en": "Stability under Stresemann & 1925 Locarno Pact"
+            }
+          ],
+          [
+            {
+              "hi": "1930 ई०",
+              "en": "1930 CE"
+            },
+            {
+              "hi": "107 सीटें",
+              "en": "107 seats"
+            },
+            {
+              "hi": "1929 की विश्व आर्थिक मंदी से जर्मनी सर्वाधिक प्रभावित",
+              "en": "1929 Great Depression hit Germany hardest"
+            }
+          ],
+          [
+            {
+              "hi": "1932 ई०",
+              "en": "1932 CE"
+            },
+            {
+              "hi": "230 सीटें",
+              "en": "230 seats"
+            },
+            {
+              "hi": "मध्यवर्ग, बेरोजगार युवाओं व उद्योगपतियों का भारी समर्थन",
+              "en": "Massive backing from middle class, unemployed youth & industrialists"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. हिटलर के उत्कर्ष के प्रमुख कारण (जर्मनी की तात्कालिक स्थिति)",
+          "en": "1. Causes of Hitler's Rise (Immediate Condition of Germany)"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**वाइमर गणतंत्र की असफलता**: कैसर विलियम द्वितीय के हॉलैंड भागने (10 नवम्बर 1918) पर फ्रेडरिक एबर्ट चांसलर बने और 10 अगस्त 1919 को वाइमर संविधान लागू हुआ, पर नया गणतंत्र युद्धोत्तर संकट सँभालने में असफल रहा।",
+            "en": "**Failure of the Weimar Republic**: After Kaiser Wilhelm II fled to Holland (10 Nov 1918), Friedrich Ebert became Chancellor and the Weimar Constitution took effect (10 Aug 1919), but it failed to stabilize Germany."
+          },
+          {
+            "hi": "**वर्साय की अपमानजनक संधि व क्षतिपूर्ति**: 28 जून 1919 की संधि ने अल्सास-लारेन और सार कोयला खदान (15 वर्ष) फ्रांस को दे दी, राइन घाटी सेनारहित की और ==6 अरब 10 करोड़ पाँड== का असंभव हर्जाना लाद दिया।",
+            "en": "**Humiliating Treaty of Versailles & Reparations**: On 28 June 1919, Germany lost Alsace-Lorraine, Saar coal mines (15 years), demilitarized the Rhineland, and faced impossible ==6.1 billion pound== reparations."
+          },
+          {
+            "hi": "**आर्थिक संकट व 1929 की महामंदी**: कारखाने बंद हुए, बेरोजगारी चरम पर पहुँची, फ्रांस ने प्रमुख औद्योगिक क्षेत्र =='रूर'== पर कब्जा कर लिया, और 1929 की विश्व आर्थिक मंदी ने जनता का वाइमर गणतंत्र से भरोसा खत्म कर दिया।",
+            "en": "**Economic Crisis & 1929 Depression**: Factories shut down, unemployment soared, France occupied the vital =='Ruhr'== industrial region, and the 1929 Great Depression destroyed faith in the Weimar Republic."
+          },
+          {
+            "hi": "**साम्यवाद का बढ़ता खतरा**: 1917 की रूसी क्रांति के बाद जर्मनी में साम्यवादी दल मजबूत हो रहे थे; हिटलर ने साम्यवाद विरोधी नारा देकर उद्योगपतियों, पूँजीपतियों व जमींदारों का समर्थन हासिल किया।",
+            "en": "**Growing Threat of Communism**: Inspired by the 1917 Russian Revolution, German communists grew active; Hitler's anti-communist stance won over industrialists, capitalists, and landlords."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. हिटलर का जीवन, नाजी पार्टी और नाजीवादी दर्शन",
+          "en": "2. Hitler's Life, Nazi Party & Nazi Ideology"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**प्रारंभिक जीवन व सत्ता प्राप्ति**: 20 अप्रैल 1889 को आस्ट्रिया के ब्रौना में जन्म। प्रथम विश्वयुद्ध में वीरता के लिए =='आयरन क्रास'== मिला। 1920 में 'नेशनल सोशलिस्ट जर्मन वर्कर्स पार्टी' (नाजी पार्टी, प्रतीक: **स्वास्तिक**) का फ्यूहरर बना। 1923 के असफल विद्रोह के बाद जेल में =='मीनकैम्फ'== लिखी। 1932 में राइखस्टैग में 230 सीटें जीतीं; 30 जनवरी 1933 को हिंडेनबर्ग ने चांसलर बनाया और अगस्त 1934 में वह सर्वेसर्वा बन गया।",
+            "en": "**Early Life & Seizure of Power**: Born 20 April 1889 in Braunau, Austria; won the =='Iron Cross'== in WWI. Became Führer of the Nazi Party (symbol: **Swastika**) in 1920, wrote =='Mein Kampf'== in prison after the 1923 coup, won 230 Reichstag seats in 1932, became Chancellor on 30 January 1933, and supreme dictator in August 1934."
+          },
+          {
+            "hi": "**नाजीवादी दर्शन के 6 स्तंभ**: (1) उदारवाद व लोकतंत्र का कट्टर विरोध (प्रेस व विपक्षी दलों पर प्रतिबंध), (2) अंतर्राष्ट्रीय समाजवाद का विरोध, (3) सर्वसत्तावादी राष्ट्र ('राज्य के भीतर सब कुछ, बाहर कुछ नहीं'), (4) उग्र राष्ट्रवाद, (5) निरंकुश शक्ति व गुप्तचर पुलिस =='गेस्टापो'== (राइखस्टैग में आग लगवाकर समाजवादियों पर दोष मढ़ा), और (6) सैनिक शक्ति व हिंसा का महिमामंडन।",
+            "en": "**Six Pillars of Nazi Ideology**: (1) Total opposition to liberalism/democracy (banning press & opposition), (2) Anti-socialism, (3) Totalitarian state ('everything within the state, nothing outside'), (4) Extreme nationalism, (5) Absolutism enforced by secret police =='Gestapo'== (blaming socialists for the Reichstag fire), and (6) Glorification of military force and violence."
+          },
+          {
+            "hi": "**नाजीवाद के प्रभाव**: यूरोप में स्वतंत्रता विरोधी भावनाएँ बढ़ीं, राष्ट्रसंघ की सामूहिक सुरक्षा ध्वस्त हुई, साम्यवाद विरोधी आंदोलन तेज हुए, तुष्टिकरण की नीति फैली और द्वितीय विश्वयुद्ध (1939–45) शुरू हुआ।",
+            "en": "**Impact of Nazism**: Encouraged anti-freedom movements in Europe, wrecked League of Nations collective security, accelerated anti-communism, triggered Appeasement, and caused WWII (1939–45)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. हिटलर की विदेश नीति के 8 कदम",
+          "en": "3. Eight Steps of Hitler's Foreign Policy"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**मूल उद्देश्य**: वर्साय संधि भंग करना, जर्मन जाति को एक सूत्र में बाँधना, साम्राज्य विस्तार करना और साम्यवाद रोकना।",
+            "en": "**Core Goals**: Break the Treaty of Versailles, unite all ethnic Germans, expand the German empire, and block communism."
+          },
+          {
+            "hi": "**1933–1936 के कदम**: (1) **1933** में राष्ट्रसंघ छोड़ा; (2) **1935** में वर्साय संधि की निःशस्त्रीकरण धाराएँ तोड़कर अनिवार्य सैनिक सेवा लागू की; (3) **1934** में पोलैंड से 10 वर्षीय अनाक्रमण संधि की; (4) **जून 1935** में ब्रिटेन से समझौता (जर्मन नौसेना ब्रिटिश नौसेना के 35% तक सीमित); (5) इटली से **रोम-बर्लिन धुरी** (स्पेन के जनरल फ्रैंको की मदद); (6) **1936** में जर्मनी-इटली-जापान के बीच **कॉमिन्टर्न विरोधी समझौता**।",
+            "en": "**Steps (1933–1936)**: (1) Quit League of Nations (**1933**); (2) Broke Versailles & began conscription (**1935**); (3) 10-year non-aggression pact with Poland (**1934**); (4) **June 1935** Anglo-German Naval Agreement (35% cap); (5) **Rome–Berlin Axis** (aided Spain's General Franco); (6) **1936 Anti-Comintern Pact** (Germany, Italy, Japan)."
+          },
+          {
+            "hi": "**1938–1939 के कदम व युद्ध**: (7) आस्ट्रिया का विलय, **1938 म्यूनिख सम्मेलन** से सुडेटनलैंड प्राप्ति और **1939** में पूरे चेक गणराज्य व मेमेल बंदरगाह पर कब्जा; (8) डान्जिंग बंदरगाह व पोलिश गलियारे के मुद्दे पर **1 सितम्बर 1939** को पोलैंड पर आक्रमण — जिससे द्वितीय विश्वयुद्ध छिड़ गया। अंततः 1945 में बर्लिन पतन पर हिटलर ने बंकर में आत्महत्या कर ली।",
+            "en": "**Steps (1938–1939) & War**: (7) Annexed Austria, gained Sudetenland at **1938 Munich Conference**, and seized all of Czechoslovakia and Memel port in **1939**; (8) Invaded Poland on **1 September 1939** over Danzig and the Polish Corridor, triggering WWII until Hitler's suicide in 1945."
+          }
+        ]
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: हिटलर का जन्म !!जर्मनी में नहीं बल्कि आस्ट्रिया (ब्रौना)!! में हुआ था। इसी तरह नाजीवाद कार्यक्रम !!यहूदी समर्थक नहीं बल्कि कट्टर यहूदी विरोधी!! था, और जर्मनी की मुद्रा ==मार्क (Mark)== थी (लिव्रे फ्रांस की मुद्रा थी)।",
+          "en": "Common Mistake: Hitler was born in !!Braunau, Austria — NOT Germany!!. Also, Nazi ideology was strictly !!anti-Jewish (not pro-Jewish)!!, and Germany's currency was the ==Mark== (Livre was France's currency)."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "प्रमुख शब्द / संस्था",
+            "en": "Key Term / Institution"
+          },
+          {
+            "hi": "अर्थ एवं महत्व",
+            "en": "Meaning & Significance"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "वाइमर गणतंत्र (1919)",
+              "en": "Weimar Republic (1919)"
+            },
+            {
+              "hi": "प्रथम विश्वयुद्ध के बाद जर्मनी का लोकतांत्रिक गणतंत्र (संविधान 10 अगस्त 1919 को लागू)।",
+              "en": "Germany's post-WWI democratic republic (constitution took effect 10 August 1919)."
+            }
+          ],
+          [
+            {
+              "hi": "नात्सी / नाजी (Nazi)",
+              "en": "Nazi"
+            },
+            {
+              "hi": "जर्मन शब्द 'नात्सियोणाल' (National) के प्रारंभिक अक्षरों से बना हिटलर की पार्टी के सदस्यों का नाम।",
+              "en": "Derived from the first letters of German 'National' for members of Hitler's party."
+            }
+          ],
+          [
+            {
+              "hi": "फ्यूहरर (Führer)",
+              "en": "Führer"
+            },
+            {
+              "hi": "जर्मन शब्द जिसका अर्थ 'नेता' होता है — हिटलर ने यह उपाधि धारण की।",
+              "en": "German word meaning 'Leader' — title assumed by Adolf Hitler."
+            }
+          ],
+          [
+            {
+              "hi": "मीनकैम्फ (Mein Kampf)",
+              "en": "Mein Kampf"
+            },
+            {
+              "hi": "जेल में हिटलर द्वारा लिखी गई प्रसिद्ध आत्मकथा जिसमें उसने अपने भावी कार्यक्रम की रूपरेखा दी।",
+              "en": "Hitler's famous prison autobiography outlining his future program."
+            }
+          ],
+          [
+            {
+              "hi": "राइखस्टैग (Reichstag)",
+              "en": "Reichstag"
+            },
+            {
+              "hi": "जर्मनी की संसद का निम्न सदन (1932 में नाजी पार्टी को यहाँ 230 सीटें मिलीं)।",
+              "en": "The lower house of the German Parliament (Nazis won 230 seats in 1932)."
+            }
+          ],
+          [
+            {
+              "hi": "तृतीय राइख (Third Reich)",
+              "en": "Third Reich"
+            },
+            {
+              "hi": "1933 में हिटलर द्वारा जर्मन गणतंत्र समाप्त कर स्थापित की गई नात्सी सत्ता।",
+              "en": "The Nazi regime established by Hitler in 1933 after ending the Weimar Republic."
+            }
+          ],
+          [
+            {
+              "hi": "गेस्टापो (Gestapo)",
+              "en": "Gestapo"
+            },
+            {
+              "hi": "हिटलर द्वारा गठित कुख्यात गुप्तचर पुलिस जिसने विरोधियों का दमन किया।",
+              "en": "Hitler's dreaded secret state police used to crush political opponents."
+            }
+          ],
+          [
+            {
+              "hi": "रूर (Ruhr)",
+              "en": "Ruhr"
+            },
+            {
+              "hi": "जर्मनी का प्रमुख कोयला एवं औद्योगिक क्षेत्र जिस पर प्रथम विश्वयुद्ध के बाद फ्रांस ने कब्जा किया था।",
+              "en": "Germany's key industrial region occupied by France after WWI."
+            }
+          ],
+          [
+            {
+              "hi": "मार्क (Mark)",
+              "en": "Mark"
+            },
+            {
+              "hi": "जर्मनी की राष्ट्रीय मुद्रा।",
+              "en": "The national currency of Germany."
+            }
+          ],
+          [
+            {
+              "hi": "कॉमिन्टर्न विरोधी समझौता (1936)",
+              "en": "Anti-Comintern Pact (1936)"
+            },
+            {
+              "hi": "साम्यवाद के विरुद्ध जर्मनी, इटली और जापान का समझौता जो आगे 'धुरी राष्ट्र' कहलाया।",
+              "en": "1936 anti-communist pact among Germany, Italy, and Japan (later Axis Powers)."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SST-05-FC-001",
+      "f": {
+        "hi": "एडोल्फ हिटलर का जन्म कब और कहाँ हुआ था?",
+        "en": "When and where was Adolf Hitler born?"
+      },
+      "b": {
+        "hi": "20 अप्रैल 1889 ई० को आस्ट्रिया के ब्रौना शहर में",
+        "en": "20 April 1889 CE in Braunau, Austria"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-002",
+      "f": {
+        "hi": "इटली में फासीवाद और जर्मनी में नाजीवाद के नेता कौन थे?",
+        "en": "Who led Fascism in Italy and Nazism in Germany?"
+      },
+      "b": {
+        "hi": "बेनिटो मुसोलिनी (इटली — फासीवाद) और एडोल्फ हिटलर (जर्मनी — नाजीवाद)",
+        "en": "Benito Mussolini (Italy — Fascism) & Adolf Hitler (Germany — Nazism)"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-003",
+      "f": {
+        "hi": "वाइमर गणतंत्र के प्रथम चांसलर कौन थे?",
+        "en": "Who was the first Chancellor of the Weimar Republic?"
+      },
+      "b": {
+        "hi": "फ्रेडरिक एबर्ट (Friedrich Ebert)",
+        "en": "Friedrich Ebert"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-004",
+      "f": {
+        "hi": "वाइमर संविधान कब लागू हुआ और भारतीय संविधान ने इससे क्या लिया?",
+        "en": "When did the Weimar Constitution take effect and what did India borrow from it?"
+      },
+      "b": {
+        "hi": "10 अगस्त 1919 को लागू; भारतीय संविधान में राष्ट्रपति की आपातकालीन शक्तियाँ",
+        "en": "Effective 10 August 1919; Emergency Powers of the President in India's Constitution"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-005",
+      "f": {
+        "hi": "प्रथम विश्वयुद्ध में वीरता के लिए हिटलर को कौन-सा पदक मिला था?",
+        "en": "Which medal did Hitler receive for bravery in World War I?"
+      },
+      "b": {
+        "hi": "आयरन क्रास (Iron Cross)",
+        "en": "Iron Cross"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-006",
+      "f": {
+        "hi": "1920 में जर्मन वर्कर्स पार्टी का नया नाम क्या रखा गया?",
+        "en": "What was the German Workers' Party renamed in 1920?"
+      },
+      "b": {
+        "hi": "नेशनल सोशलिस्ट जर्मन वर्कर्स पार्टी (नाजी पार्टी)",
+        "en": "National Socialist German Workers' Party (Nazi Party)"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-007",
+      "f": {
+        "hi": "नाजी पार्टी का प्रतीक चिह्न क्या था?",
+        "en": "What was the symbol of the Nazi Party?"
+      },
+      "b": {
+        "hi": "स्वास्तिक (Swastika)",
+        "en": "Swastika"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-008",
+      "f": {
+        "hi": "'नात्सी' (Nazi) शब्द किस जर्मन शब्द से बना है?",
+        "en": "From which German word is the term 'Nazi' derived?"
+      },
+      "b": {
+        "hi": "'नात्सियोणाल' (National) के प्रारंभिक अक्षरों से",
+        "en": "From the initial letters of the German word 'National'"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-009",
+      "f": {
+        "hi": "हिटलर की प्रसिद्ध आत्मकथा का नाम क्या है और कहाँ लिखी गई?",
+        "en": "What is Hitler's famous autobiography and where was it written?"
+      },
+      "b": {
+        "hi": "'मीनकैम्फ' (Mein Kampf) — 1923 के असफल विद्रोह के बाद जेल में लिखी गई",
+        "en": "'Mein Kampf' — written in prison after the failed 1923 uprising"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-010",
+      "f": {
+        "hi": "जर्मनी का प्रमुख औद्योगिक क्षेत्र कौन-सा था जिस पर फ्रांस ने कब्जा किया?",
+        "en": "Which major German industrial region was occupied by France?"
+      },
+      "b": {
+        "hi": "रूर (Ruhr) प्रदेश",
+        "en": "The Ruhr region"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-011",
+      "f": {
+        "hi": "जर्मनी की मुद्रा का नाम क्या था?",
+        "en": "What was the currency of Germany called?"
+      },
+      "b": {
+        "hi": "मार्क (Mark)",
+        "en": "Mark"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-012",
+      "f": {
+        "hi": "1925 के लोकार्नो समझौते का जर्मनी के लिए क्या महत्व था?",
+        "en": "What was the significance of the 1925 Locarno Pact for Germany?"
+      },
+      "b": {
+        "hi": "जर्मनी को वैश्विक सम्मान व राष्ट्रसंघ (League of Nations) की सदस्यता मिली",
+        "en": "Germany gained international respect and League of Nations membership"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-013",
+      "f": {
+        "hi": "जर्मनी की संसद के निम्न सदन का क्या नाम था?",
+        "en": "What was the lower house of the German Parliament called?"
+      },
+      "b": {
+        "hi": "राइखस्टैग (Reichstag)",
+        "en": "Reichstag"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-014",
+      "f": {
+        "hi": "1932 के चुनाव में नाजी पार्टी को राइखस्टैग में कितनी सीटें मिलीं?",
+        "en": "How many seats did the Nazi Party win in the 1932 Reichstag election?"
+      },
+      "b": {
+        "hi": "230 सीटें (1924: 32, 1928: 12, 1930: 107)",
+        "en": "230 seats (1924: 32, 1928: 12, 1930: 107)"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-015",
+      "f": {
+        "hi": "हिटलर जर्मनी का चांसलर कब बना और किसने मनोनीत किया?",
+        "en": "When did Hitler become Chancellor of Germany and who appointed him?"
+      },
+      "b": {
+        "hi": "30 जनवरी 1933 को राष्ट्रपति हिंडेनबर्ग ने मनोनीत किया",
+        "en": "30 January 1933, appointed by President Hindenburg"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-016",
+      "f": {
+        "hi": "हिटलर ने नात्सी क्रांति और अपने शासन को क्या नाम दिया?",
+        "en": "What name did Hitler give to his Nazi regime?"
+      },
+      "b": {
+        "hi": "तृतीय राइख (Third Reich)",
+        "en": "Third Reich"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-017",
+      "f": {
+        "hi": "हिटलर की गुप्तचर पुलिस का नाम क्या था?",
+        "en": "What was Hitler's secret police force called?"
+      },
+      "b": {
+        "hi": "गेस्टापो (Gestapo)",
+        "en": "Gestapo"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-018",
+      "f": {
+        "hi": "'अफवाह को इतना फैला दो कि वह सत्य प्रतीत होने लगे' — यह किसकी नीति थी?",
+        "en": "Whose propaganda policy was 'Spread a rumor so much that it seems true'?"
+      },
+      "b": {
+        "hi": "हिटलर के सहयोगी गोबल्स (Goebbels) और रुडोल्फ की",
+        "en": "Hitler's aides Goebbels and Rudolf"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-019",
+      "f": {
+        "hi": "जर्मनी ने राष्ट्रसंघ (League of Nations) से संबंध विच्छेद कब किया?",
+        "en": "When did Germany withdraw from the League of Nations?"
+      },
+      "b": {
+        "hi": "1933 ई० में",
+        "en": "1933 CE"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-020",
+      "f": {
+        "hi": "हिटलर ने वर्साय की संधि को कब भंग किया और क्या लागू किया?",
+        "en": "When did Hitler repudiate the Treaty of Versailles and what did he introduce?"
+      },
+      "b": {
+        "hi": "1935 ई० में — पूरे जर्मनी में अनिवार्य सैनिक सेवा लागू की",
+        "en": "1935 CE — introduced compulsory military service (conscription)"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-021",
+      "f": {
+        "hi": "जून 1935 के जर्मनी-ब्रिटेन समझौते में जर्मन नौसेना की क्या सीमा तय हुई?",
+        "en": "What naval limit was agreed in the June 1935 Anglo-German Agreement?"
+      },
+      "b": {
+        "hi": "ब्रिटेन की नौसेना के 35 प्रतिशत से अधिक नहीं",
+        "en": "Not exceeding 35 percent of Britain's navy"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-022",
+      "f": {
+        "hi": "कॉमिन्टर्न विरोधी समझौता (Anti-Comintern Pact) कब और किन देशों में हुआ?",
+        "en": "When and among whom was the Anti-Comintern Pact signed?"
+      },
+      "b": {
+        "hi": "1936 ई० में जर्मनी, इटली और जापान के बीच (धुरी राष्ट्र)",
+        "en": "1936 CE among Germany, Italy, and Japan (Axis Powers)"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-023",
+      "f": {
+        "hi": "1938 के म्यूनिख सम्मेलन में हिटलर को चेकोस्लोवाकिया का कौन-सा क्षेत्र मिला?",
+        "en": "Which region of Czechoslovakia did Hitler gain at the 1938 Munich Conference?"
+      },
+      "b": {
+        "hi": "सुडेटनलैंड (Sudetenland)",
+        "en": "Sudetenland"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-024",
+      "f": {
+        "hi": "हिटलर ने पोलैंड पर कब आक्रमण किया जिससे द्वितीय विश्वयुद्ध शुरू हुआ?",
+        "en": "When did Hitler invade Poland, starting World War II?"
+      },
+      "b": {
+        "hi": "1 सितम्बर 1939 ई० (डान्जिंग बंदरगाह व पोलिश गलियारे के मुद्दे पर)",
+        "en": "1 September 1939 CE (over Danzig port and Polish Corridor)"
+      }
+    },
+    {
+      "id": "B9-SST-05-FC-025",
+      "f": {
+        "hi": "संयुक्त राष्ट्रसंघ (UNO) की स्थापना किस तिथि को हुई?",
+        "en": "On which date was the United Nations Organization (UNO) established?"
+      },
+      "b": {
+        "hi": "24 अक्टूबर 1945 ई०",
+        "en": "24 October 1945 CE"
+      }
+    }
+  ]
+}

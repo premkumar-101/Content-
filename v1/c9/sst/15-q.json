@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SST-15",
+  "cls": "9",
+  "sub": "sst",
+  "part": "geography",
+  "ch": "15",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SST-15-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "नेपाल की सीमा भारत के किस राज्य से मिलती है?",
+        "en": "Nepal's border touches which of the following Indian states?"
+      },
+      "o": [
+        {
+          "hi": "अरुणाचल प्रदेश",
+          "en": "Arunachal Pradesh"
+        },
+        {
+          "hi": "मणिपुर",
+          "en": "Manipur"
+        },
+        {
+          "hi": "सिक्किम",
+          "en": "Sikkim"
+        },
+        {
+          "hi": "पंजाब",
+          "en": "Punjab"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "नेपाल के पूर्व में सिक्किम और पश्चिम बंगाल स्थित हैं।",
+        "en": "Sikkim and West Bengal lie to the east of Nepal."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "महाभारत लेख क्या है?",
+        "en": "What is Mahabharat Lekh?"
+      },
+      "o": [
+        {
+          "hi": "पर्वत श्रृंखला",
+          "en": "Mountain range"
+        },
+        {
+          "hi": "लेखागार",
+          "en": "Archives"
+        },
+        {
+          "hi": "मैदान",
+          "en": "Plain"
+        },
+        {
+          "hi": "राजमहल",
+          "en": "Palace"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "महाभारत लेख नेपाल के मध्य पहाड़ी प्रदेश की एक प्रमुख पर्वत श्रृंखला है।",
+        "en": "Mahabharat Lekh is a major mountain range in Nepal's middle hilly region."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गंडक नदी को नेपाल में किस नाम से जाना जाता है?",
+        "en": "By what name is the Gandak river known in Nepal?"
+      },
+      "o": [
+        {
+          "hi": "काली गंडक नदी",
+          "en": "Kali Gandak river"
+        },
+        {
+          "hi": "नारायणी नदी",
+          "en": "Narayani river"
+        },
+        {
+          "hi": "त्रिशूल नदी",
+          "en": "Trishul river"
+        },
+        {
+          "hi": "कृष्णा नदी",
+          "en": "Krishna river"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मध्य नेपाल में गंडक नदी को 'नारायणी नदी' कहा जाता है।",
+        "en": "In central Nepal, the Gandak river is known as the Narayani river."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भूटान की राजधानी कहाँ है?",
+        "en": "Where is the capital of Bhutan?"
+      },
+      "o": [
+        {
+          "hi": "काठमांडू",
+          "en": "Kathmandu"
+        },
+        {
+          "hi": "ढाका",
+          "en": "Dhaka"
+        },
+        {
+          "hi": "थिम्फू",
+          "en": "Thimphu"
+        },
+        {
+          "hi": "यंगून",
+          "en": "Yangon"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "थिम्फू भूटान की राजधानी है।",
+        "en": "Thimphu is the capital of Bhutan."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-005",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भूटान हिमालय की सर्वाधिक ऊँचाई है (पाठ्यपुस्तक अभ्यास के अनुसार)?",
+        "en": "What is the maximum height of the Bhutan Himalayas (per textbook exercise)?"
+      },
+      "o": [
+        {
+          "hi": "8848 मीटर",
+          "en": "8848 metres"
+        },
+        {
+          "hi": "7554 मीटर",
+          "en": "7554 metres"
+        },
+        {
+          "hi": "7115 मीटर",
+          "en": "7115 metres"
+        },
+        {
+          "hi": "8850 मीटर",
+          "en": "8850 metres"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भूटान में ग्रेटर हिमालय की सर्वाधिक ऊँचाई पाठ में 7,574 मी० तथा अभ्यास के विकल्प में 7,554 मी० दी गई है।",
+        "en": "Bhutan's Greater Himalaya max height is 7,574 m in text and 7,554 m in the textbook exercise option."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भूटान में औसत वार्षिक वर्षा होती है:",
+        "en": "Average annual rainfall in Bhutan is:"
+      },
+      "o": [
+        {
+          "hi": "350 सें० मी०",
+          "en": "350 cm"
+        },
+        {
+          "hi": "300 सें० मी०",
+          "en": "300 cm"
+        },
+        {
+          "hi": "250 सें० मी०",
+          "en": "250 cm"
+        },
+        {
+          "hi": "380 सें० मी०",
+          "en": "380 cm"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भूटान में वार्षिक वर्षा का औसत 250 सें० मी० है।",
+        "en": "Bhutan's average annual rainfall is 250 cm."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भूटान के कितने प्रतिशत क्षेत्र पर वनों का विस्तार है (अभ्यास विकल्प के अनुसार)?",
+        "en": "What percentage of Bhutan's area is covered by forests (per textbook exercise)?"
+      },
+      "o": [
+        {
+          "hi": "20%",
+          "en": "20%"
+        },
+        {
+          "hi": "50%",
+          "en": "50%"
+        },
+        {
+          "hi": "70%",
+          "en": "70%"
+        },
+        {
+          "hi": "21%",
+          "en": "21%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भूटान के लगभग 68% (विकल्पों में निकटतम 70%) क्षेत्र पर वन पाए जाते हैं।",
+        "en": "Forests cover 68% of Bhutan (closest exercise option: 70%)."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भूटान की साक्षरता दर कितना प्रतिशत है?",
+        "en": "What is the literacy rate of Bhutan?"
+      },
+      "o": [
+        {
+          "hi": "30%",
+          "en": "30%"
+        },
+        {
+          "hi": "40%",
+          "en": "40%"
+        },
+        {
+          "hi": "42%",
+          "en": "42%"
+        },
+        {
+          "hi": "50%",
+          "en": "50%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार भूटान की साक्षरता दर 42% है।",
+        "en": "According to the textbook, Bhutan's literacy rate is 42%."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बांग्लादेश का पूर्व का नाम क्या था?",
+        "en": "What was the former name of Bangladesh?"
+      },
+      "o": [
+        {
+          "hi": "पूर्वी पाकिस्तान",
+          "en": "East Pakistan"
+        },
+        {
+          "hi": "पूर्वी बंगाल",
+          "en": "East Bengal"
+        },
+        {
+          "hi": "पाकिस्तान",
+          "en": "Pakistan"
+        },
+        {
+          "hi": "मुजीबनगर",
+          "en": "Mujibnagar"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "1947 के विभाजन में बांग्लादेश 'पूर्वी पाकिस्तान' के रूप में पाकिस्तान का अंग था।",
+        "en": "After the 1947 partition, Bangladesh was part of Pakistan as 'East Pakistan'."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत के साथ बांग्लादेश की स्थलीय सीमा कितनी लम्बी है?",
+        "en": "How long is Bangladesh's land border with India?"
+      },
+      "o": [
+        {
+          "hi": "4018 कि०मी०",
+          "en": "4018 km"
+        },
+        {
+          "hi": "4096 कि०मी०",
+          "en": "4096 km"
+        },
+        {
+          "hi": "4180 कि०मी०",
+          "en": "4180 km"
+        },
+        {
+          "hi": "4009 कि०मी०",
+          "en": "4009 km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत और बांग्लादेश की स्थलीय सीमा लगभग 4,096 किलोमीटर लंबी है।",
+        "en": "India and Bangladesh share a land border of about 4,096 km."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बांग्लादेश कब स्वतंत्र हुआ (पाठ्यपुस्तक के अनुसार)?",
+        "en": "When did Bangladesh become independent (per textbook)?"
+      },
+      "o": [
+        {
+          "hi": "17 दिसम्बर, 1970",
+          "en": "17 December 1970"
+        },
+        {
+          "hi": "18 अक्टूबर, 1971",
+          "en": "18 October 1971"
+        },
+        {
+          "hi": "17 दिसम्बर, 1971",
+          "en": "17 December 1971"
+        },
+        {
+          "hi": "18 मार्च, 1981",
+          "en": "18 March 1981"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार 17 दिसम्बर 1971 को बांग्लादेश एक सार्वभौम स्वतंत्र देश घोषित हुआ।",
+        "en": "According to the textbook, Bangladesh became a sovereign independent country on 17 December 1971."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बांग्लादेश एशिया महाद्वीप के किस भाग में है?",
+        "en": "In which part of Asia is Bangladesh situated?"
+      },
+      "o": [
+        {
+          "hi": "पश्चिमी भाग",
+          "en": "Western part"
+        },
+        {
+          "hi": "दक्षिणी भाग",
+          "en": "Southern part"
+        },
+        {
+          "hi": "उत्तरी भाग",
+          "en": "Northern part"
+        },
+        {
+          "hi": "पूर्वी भाग",
+          "en": "Eastern part"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बांग्लादेश दक्षिण एशिया (एशिया के दक्षिणी भाग) में स्थित है।",
+        "en": "Bangladesh lies in South Asia (the southern part of Asia)."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ब्रह्मपुत्र नदी को बांग्लादेश में किस नाम से जाना जाता है?",
+        "en": "By what name is the Brahmaputra river known in Bangladesh?"
+      },
+      "o": [
+        {
+          "hi": "मेघना",
+          "en": "Meghna"
+        },
+        {
+          "hi": "जमुना",
+          "en": "Jamuna"
+        },
+        {
+          "hi": "सुरमा",
+          "en": "Surma"
+        },
+        {
+          "hi": "कर्णफूली",
+          "en": "Karnaphuli"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ब्रह्मपुत्र को बांग्लादेश में 'जमुना' कहा जाता है।",
+        "en": "The Brahmaputra is called 'Jamuna' in Bangladesh."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "श्रीलंका की आकृति कैसी है?",
+        "en": "What is the shape of Sri Lanka?"
+      },
+      "o": [
+        {
+          "hi": "आयताकार",
+          "en": "Rectangular"
+        },
+        {
+          "hi": "अंडाकार",
+          "en": "Oval"
+        },
+        {
+          "hi": "त्रिभुजाकार",
+          "en": "Triangular"
+        },
+        {
+          "hi": "वृत्ताकार",
+          "en": "Circular"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "श्रीलंका का आकार अंडाकार या बंदमुट्ठी के समान है।",
+        "en": "Sri Lanka is oval-shaped."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पिदुरतालगला श्रीलंका की एक प्रमुख स्थलाकृति है—",
+        "en": "Pidurutalagala is a prominent landform of Sri Lanka —"
+      },
+      "o": [
+        {
+          "hi": "नदी",
+          "en": "River"
+        },
+        {
+          "hi": "झील",
+          "en": "Lake"
+        },
+        {
+          "hi": "शिखर",
+          "en": "Peak"
+        },
+        {
+          "hi": "गर्त",
+          "en": "Trench"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पिदुरतालगला (2,527 मीटर) श्रीलंका की सबसे ऊँची पर्वत चोटी (शिखर) है।",
+        "en": "Pidurutalagala (2,527 m) is the highest mountain peak of Sri Lanka."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "श्रीलंका की राजधानी है (पाठ्यपुस्तक के अनुसार):",
+        "en": "The capital of Sri Lanka (per textbook) is:"
+      },
+      "o": [
+        {
+          "hi": "कैन्डी",
+          "en": "Kandy"
+        },
+        {
+          "hi": "कोलंबो",
+          "en": "Colombo"
+        },
+        {
+          "hi": "जाफना",
+          "en": "Jaffna"
+        },
+        {
+          "hi": "अनुराधानगर",
+          "en": "Anuradhapura"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार कोलम्बो श्रीलंका की राजधानी तथा सबसे बड़ा नगर है।",
+        "en": "According to the textbook, Colombo is Sri Lanka's capital and largest city."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत से श्रीलंका को अलग करता है—",
+        "en": "Which separates Sri Lanka from India?"
+      },
+      "o": [
+        {
+          "hi": "पाक जलसंधि",
+          "en": "Palk Strait"
+        },
+        {
+          "hi": "श्रीलंका जलसंधि",
+          "en": "Sri Lanka Strait"
+        },
+        {
+          "hi": "हरमुज जलसंधि",
+          "en": "Strait of Hormuz"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "श्रीलंका भारत से 'पाक-जलसंधि' द्वारा अलग होता है।",
+        "en": "Sri Lanka is separated from India by the Palk Strait."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "श्रीलंका में लोकतंत्र की स्थापना कब हुई?",
+        "en": "When was democracy established in Sri Lanka?"
+      },
+      "o": [
+        {
+          "hi": "1948 में",
+          "en": "In 1948"
+        },
+        {
+          "hi": "1949 में",
+          "en": "In 1949"
+        },
+        {
+          "hi": "1955 में",
+          "en": "In 1955"
+        },
+        {
+          "hi": "1956 में",
+          "en": "In 1956"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "श्रीलंका 4 जनवरी 1948 को स्वतंत्र हुआ और 1956 में यहाँ लोकतांत्रिक शासन की स्थापना हुई।",
+        "en": "Sri Lanka gained independence on 4 Jan 1948 and established democracy in 1956."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाकिस्तान का सबसे बड़ा हवाई अड्डा कहाँ है?",
+        "en": "Where is Pakistan's largest airport located?"
+      },
+      "o": [
+        {
+          "hi": "इस्लामाबाद",
+          "en": "Islamabad"
+        },
+        {
+          "hi": "कराची",
+          "en": "Karachi"
+        },
+        {
+          "hi": "स्यालकोट",
+          "en": "Sialkot"
+        },
+        {
+          "hi": "मुल्तान",
+          "en": "Multan"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कराची पाकिस्तान का सबसे बड़ा नगर और सबसे बड़ा हवाई अड्डा है।",
+        "en": "Karachi is Pakistan's largest city and has its largest airport."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "खेल का सामान बनाने में विश्व प्रसिद्ध है—",
+        "en": "Which city is world-famous for making sports goods?"
+      },
+      "o": [
+        {
+          "hi": "कराची",
+          "en": "Karachi"
+        },
+        {
+          "hi": "रावलपिण्डी",
+          "en": "Rawalpindi"
+        },
+        {
+          "hi": "स्यालकोट",
+          "en": "Sialkot"
+        },
+        {
+          "hi": "लाहौर",
+          "en": "Lahore"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाकिस्तान का स्यालकोट वन आधारित उद्योगों में खेल का सामान बनाने के लिए विश्व प्रसिद्ध है।",
+        "en": "Sialkot in Pakistan is world-famous for manufacturing sports goods."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाकिस्तान की सबसे प्रसिद्ध चोटी तख्त सुलेमान की ऊँचाई क्या है?",
+        "en": "What is the height of Pakistan's most famous peak Takht-e-Sulaiman?"
+      },
+      "o": [
+        {
+          "hi": "3750 मी०",
+          "en": "3750 m"
+        },
+        {
+          "hi": "3770 मी०",
+          "en": "3770 m"
+        },
+        {
+          "hi": "3700 मी०",
+          "en": "3700 m"
+        },
+        {
+          "hi": "4400 मी०",
+          "en": "4400 m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तख्त सुलेमान की ऊँचाई 3,770 मीटर है।",
+        "en": "Takht-e-Sulaiman has an elevation of 3,770 metres."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सिंधु नदी बहती है—",
+        "en": "The Indus river flows —"
+      },
+      "o": [
+        {
+          "hi": "दक्षिण से उत्तर",
+          "en": "South to North"
+        },
+        {
+          "hi": "पूरब से पश्चिम",
+          "en": "East to West"
+        },
+        {
+          "hi": "उत्तर से दक्षिण",
+          "en": "North to South"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "सिंधु नदी हिमालय पार से निकलकर पाकिस्तान में उत्तर से दक्षिण बहती हुई अरब सागर में गिरती है।",
+        "en": "The Indus flows north to south through Pakistan into the Arabian Sea."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "नेपाल में विश्व के सर्वोच्च शिखर माउंट एवरेस्ट (8,848 मी०) को किस नाम से पुकारते हैं?",
+        "en": "By what local name is Mount Everest (8,848 m) called in Nepal?"
+      },
+      "o": [
+        {
+          "hi": "धौलागिरी",
+          "en": "Dhaulagiri"
+        },
+        {
+          "hi": "सागर माथा",
+          "en": "Sagarmatha"
+        },
+        {
+          "hi": "गौरीशंकर",
+          "en": "Gaurishankar"
+        },
+        {
+          "hi": "अन्नपूर्णा",
+          "en": "Annapurna"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नेपाल के स्थानीय लोग माउंट एवरेस्ट को 'सागर माथा' कहते हैं।",
+        "en": "Locals in Nepal call Mount Everest 'Sagarmatha'."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गौतम बुद्ध का जन्मस्थान लुम्बिनी और भगवान पशुपतिनाथ मंदिर किस देश में स्थित हैं?",
+        "en": "Lumbini (birthplace of Buddha) and Pashupatinath Temple are in which country?"
+      },
+      "o": [
+        {
+          "hi": "भूटान",
+          "en": "Bhutan"
+        },
+        {
+          "hi": "श्रीलंका",
+          "en": "Sri Lanka"
+        },
+        {
+          "hi": "नेपाल",
+          "en": "Nepal"
+        },
+        {
+          "hi": "बांग्लादेश",
+          "en": "Bangladesh"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "लुम्बिनी और काठमांडू स्थित पशुपतिनाथ मंदिर नेपाल में हैं।",
+        "en": "Lumbini and Pashupatinath Temple in Kathmandu are located in Nepal."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "नेपाल की सबसे लंबी नदी कौन-सी है?",
+        "en": "Which is the longest river of Nepal?"
+      },
+      "o": [
+        {
+          "hi": "कोसी",
+          "en": "Kosi"
+        },
+        {
+          "hi": "गंडक",
+          "en": "Gandak"
+        },
+        {
+          "hi": "करनाली",
+          "en": "Karnali"
+        },
+        {
+          "hi": "मेची",
+          "en": "Mechi"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "करनाली (जो घाघरा की सहायक है) नेपाल की सबसे लंबी नदी है।",
+        "en": "Karnali (a tributary of Ghaghara) is the longest river of Nepal."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "नेपाल का कुल क्षेत्रफल कितना है?",
+        "en": "What is the total area of Nepal?"
+      },
+      "o": [
+        {
+          "hi": "46,500 वर्ग किमी",
+          "en": "46,500 sq km"
+        },
+        {
+          "hi": "66,000 वर्ग किमी",
+          "en": "66,000 sq km"
+        },
+        {
+          "hi": "1,40,797 वर्ग किमी",
+          "en": "1,40,797 sq km"
+        },
+        {
+          "hi": "1,48,393 वर्ग किमी",
+          "en": "1,48,393 sq km"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "नेपाल का कुल क्षेत्रफल 1,40,797 वर्ग किलोमीटर है।",
+        "en": "Nepal's total area is 1,40,797 sq km."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "नेपाल में मुख्य खनिज क्या है और भारत के सहयोग से कौन-सी जलविद्युत परियोजना बनी?",
+        "en": "What is Nepal's main mineral and which hydropower project was built with India's help?"
+      },
+      "o": [
+        {
+          "hi": "कोयला; कोसी परियोजना",
+          "en": "Coal; Kosi Project"
+        },
+        {
+          "hi": "अभ्रक; देवी घाट परियोजना",
+          "en": "Mica; Devighat Project"
+        },
+        {
+          "hi": "लोहा; गंडक परियोजना",
+          "en": "Iron; Gandak Project"
+        },
+        {
+          "hi": "सोना; त्रिशूली परियोजना",
+          "en": "Gold; Trishuli Project"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नेपाल में अभ्रक मुख्य खनिज है और भारत के सहयोग से देवी घाट जलविद्युत परियोजना चालू हुई।",
+        "en": "Mica is Nepal's chief mineral and the Devighat Hydropower Project was built with India's assistance."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-028",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "नेपाल में 240 वर्षों के राजतंत्र को समाप्त कर लोकतांत्रिक गणराज्य कब बना?",
+        "en": "When did Nepal end its 240-year monarchy to become a democratic republic?"
+      },
+      "o": [
+        {
+          "hi": "2005",
+          "en": "2005"
+        },
+        {
+          "hi": "2008",
+          "en": "2008"
+        },
+        {
+          "hi": "2010",
+          "en": "2010"
+        },
+        {
+          "hi": "1998",
+          "en": "1998"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वर्ष 2008 में मतदान द्वारा नेपाल में राजतंत्र समाप्त कर लोकतंत्र की नींव रखी गई।",
+        "en": "In 2008, Nepal abolished monarchy through elections and became a democratic republic."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अन्य देशों के साथ समुद्री व्यापार के लिए नेपाल भारत के किस बंदरगाह पर निर्भर है?",
+        "en": "Nepal depends on which Indian port for overseas trade?"
+      },
+      "o": [
+        {
+          "hi": "मुंबई",
+          "en": "Mumbai"
+        },
+        {
+          "hi": "चेन्नई",
+          "en": "Chennai"
+        },
+        {
+          "hi": "कोलकाता",
+          "en": "Kolkata"
+        },
+        {
+          "hi": "विशाखापट्टनम",
+          "en": "Visakhapatnam"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "मध्यस्थ (भू-आबद्ध) देश होने के कारण नेपाल कोलकाता बंदरगाह पर निर्भर है।",
+        "en": "Being landlocked, Nepal relies on the port of Kolkata."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "काठमांडू के बाद नेपाल का दूसरा सबसे बड़ा नगर और प्रसिद्ध पर्यटन केंद्र कौन-सा है?",
+        "en": "Which is Nepal's second largest city after Kathmandu and a major tourist hub?"
+      },
+      "o": [
+        {
+          "hi": "जनकपुर",
+          "en": "Janakpur"
+        },
+        {
+          "hi": "बीरगंज",
+          "en": "Birganj"
+        },
+        {
+          "hi": "पोखरा",
+          "en": "Pokhara"
+        },
+        {
+          "hi": "विराटनगर",
+          "en": "Biratnagar"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पोखरा नेपाल का दूसरा बड़ा नगर है जो शीतकालीन पर्यटकों को आकर्षित करता है।",
+        "en": "Pokhara is Nepal's second largest city and a major tourist attraction."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भूटान के दक्षिणी किनारे पर स्थित 16 किमी चौड़ी मैदानी पट्टी को क्या कहते हैं?",
+        "en": "What is the 16 km wide southern plain strip of Bhutan called?"
+      },
+      "o": [
+        {
+          "hi": "तराई",
+          "en": "Terai"
+        },
+        {
+          "hi": "द्वार",
+          "en": "Duars"
+        },
+        {
+          "hi": "दोआब",
+          "en": "Doab"
+        },
+        {
+          "hi": "डेल्टा",
+          "en": "Delta"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भूटान की दक्षिणी मैदानी पट्टी (600 मी० तक ऊँची) को 'द्वार' कहते हैं।",
+        "en": "Bhutan's southern plain strip (up to 600 m high) is called 'Duars'."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-032",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भूटान का कुल क्षेत्रफल कितना है?",
+        "en": "What is the total area of Bhutan?"
+      },
+      "o": [
+        {
+          "hi": "46,500 वर्ग किमी",
+          "en": "46,500 sq km"
+        },
+        {
+          "hi": "66,000 वर्ग किमी",
+          "en": "66,000 sq km"
+        },
+        {
+          "hi": "1,40,797 वर्ग किमी",
+          "en": "1,40,797 sq km"
+        },
+        {
+          "hi": "8,03,943 वर्ग किमी",
+          "en": "8,03,943 sq km"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "भूटान का क्षेत्रफल 46,500 वर्ग किलोमीटर है।",
+        "en": "Bhutan covers an area of 46,500 sq km."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भूटान के पूर्वी भाग में किस प्रकार की कृषि की जाती है?",
+        "en": "Which type of agriculture is practiced in eastern Bhutan?"
+      },
+      "o": [
+        {
+          "hi": "गहन कृषि",
+          "en": "Intensive farming"
+        },
+        {
+          "hi": "स्थानान्तरण कृषि",
+          "en": "Shifting cultivation"
+        },
+        {
+          "hi": "रोपण कृषि",
+          "en": "Plantation farming"
+        },
+        {
+          "hi": "डेयरी कृषि",
+          "en": "Dairy farming"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भूटान के पूर्वी भाग में स्थानान्तरण कृषि होती है।",
+        "en": "Shifting cultivation is practiced in eastern Bhutan."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भूटान में भारत के किस राज्य की सीमा पश्चिम दिशा में लगती है?",
+        "en": "Which Indian state borders Bhutan to the west?"
+      },
+      "o": [
+        {
+          "hi": "अरुणाचल प्रदेश",
+          "en": "Arunachal Pradesh"
+        },
+        {
+          "hi": "असम",
+          "en": "Assam"
+        },
+        {
+          "hi": "सिक्किम",
+          "en": "Sikkim"
+        },
+        {
+          "hi": "नागालैंड",
+          "en": "Nagaland"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भूटान के पूर्व में अरुणाचल प्रदेश, दक्षिण में असम तथा पश्चिम में सिक्किम स्थित है।",
+        "en": "Bhutan is bordered by Arunachal (east), Assam (south), and Sikkim (west)."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बांग्लादेश में गंगा और ब्रह्मपुत्र की संयुक्त धारा को क्या कहते हैं?",
+        "en": "What is the combined stream of the Ganga and Brahmaputra called in Bangladesh?"
+      },
+      "o": [
+        {
+          "hi": "जमुना",
+          "en": "Jamuna"
+        },
+        {
+          "hi": "पद्मा",
+          "en": "Padma"
+        },
+        {
+          "hi": "सुरमा",
+          "en": "Surma"
+        },
+        {
+          "hi": "तीस्ता",
+          "en": "Teesta"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गंगा और ब्रह्मपुत्र की संयुक्त धारा को बांग्लादेश में 'पद्मा' कहते हैं।",
+        "en": "The combined stream of the Ganga and Brahmaputra is called 'Padma' in Bangladesh."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विश्व का सबसे बड़ा बालुई बीच 'कॉक्स बाजार' किस देश में स्थित है?",
+        "en": "In which country is 'Cox's Bazar', the world's longest sandy beach, located?"
+      },
+      "o": [
+        {
+          "hi": "श्रीलंका",
+          "en": "Sri Lanka"
+        },
+        {
+          "hi": "भारत",
+          "en": "India"
+        },
+        {
+          "hi": "बांग्लादेश",
+          "en": "Bangladesh"
+        },
+        {
+          "hi": "पाकिस्तान",
+          "en": "Pakistan"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "बांग्लादेश के पूर्वी तट पर स्थित कॉक्स बाजार विश्व का सबसे बड़ा बालुई बीच है।",
+        "en": "Cox's Bazar on Bangladesh's eastern coast is the world's longest sandy beach."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बांग्लादेश में धान की कौन-सी फसल सर्वाधिक (67%) भूमि पर बोई जाती है?",
+        "en": "Which rice crop occupies the largest share (67%) of rice area in Bangladesh?"
+      },
+      "o": [
+        {
+          "hi": "औस",
+          "en": "Aus"
+        },
+        {
+          "hi": "अमन",
+          "en": "Aman"
+        },
+        {
+          "hi": "बोरो",
+          "en": "Boro"
+        },
+        {
+          "hi": "बासमती",
+          "en": "Basmati"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बांग्लादेश में धान की तीन फसलें अमन (67%), औस (25%) और बोरो (3.5%) होती हैं।",
+        "en": "Bangladesh's three rice crops are Aman (67%), Aus (25%), and Boro (3.5%)."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "विश्व के कुल जूट और जूट के सामान का कितना प्रतिशत बांग्लादेश से निर्यात होता है?",
+        "en": "What percentage of the world's jute and jute goods is exported by Bangladesh?"
+      },
+      "o": [
+        {
+          "hi": "20%",
+          "en": "20%"
+        },
+        {
+          "hi": "35%",
+          "en": "35%"
+        },
+        {
+          "hi": "50%",
+          "en": "50%"
+        },
+        {
+          "hi": "75%",
+          "en": "75%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "संसार का 50% जूट और जूट का सामान बांग्लादेश से निर्यात होता है।",
+        "en": "Bangladesh exports 50% of the world's jute and jute goods."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बांग्लादेश में तेल शोधन का प्रमुख कारखाना कहाँ स्थित है?",
+        "en": "Where is Bangladesh's major oil refinery located?"
+      },
+      "o": [
+        {
+          "hi": "ढाका",
+          "en": "Dhaka"
+        },
+        {
+          "hi": "खुलना",
+          "en": "Khulna"
+        },
+        {
+          "hi": "चटगाँव",
+          "en": "Chittagong"
+        },
+        {
+          "hi": "सिलहट",
+          "en": "Sylhet"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "चटगाँव में बांग्लादेश का प्रमुख तेल शोधन कारखाना स्थित है।",
+        "en": "Bangladesh's major oil refinery is located at Chittagong."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बांग्लादेश में अक्तूबर से दिसम्बर के बीच आने वाले विनाशकारी तूफानों को क्या कहते हैं?",
+        "en": "What are the destructive storms in Bangladesh called?"
+      },
+      "o": [
+        {
+          "hi": "लू",
+          "en": "Loo"
+        },
+        {
+          "hi": "काल-वैशाखी",
+          "en": "Kal-Baisakhi"
+        },
+        {
+          "hi": "टाइफून",
+          "en": "Typhoon"
+        },
+        {
+          "hi": "हरिकेन",
+          "en": "Hurricane"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार बांग्लादेश के इन विनाशकारी तूफानों को 'काल-वैशाखी' भी कहते हैं।",
+        "en": "Per the textbook, these destructive storms in Bangladesh are also called 'Kal-Baisakhi'."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अंग्रेजों ने 'सिंहल द्वीप' (श्रीलंका) को किस नाम से प्रचलित किया था?",
+        "en": "By what name did the British popularize 'Sinhala Dweep' (Sri Lanka)?"
+      },
+      "o": [
+        {
+          "hi": "बर्मा",
+          "en": "Burma"
+        },
+        {
+          "hi": "सीलोन",
+          "en": "Ceylon"
+        },
+        {
+          "hi": "मेडागास्कर",
+          "en": "Madagascar"
+        },
+        {
+          "hi": "सुमात्रा",
+          "en": "Sumatra"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अंग्रेजों ने सिंहल द्वीप को 'सीलोन' (Ceylon) नाम दिया था।",
+        "en": "The British popularized Sinhala Dweep as 'Ceylon'."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस देश को 'पूर्व का मोती' (Pearl of the East) कहा जाता है?",
+        "en": "Which country is known as the 'Pearl of the East'?"
+      },
+      "o": [
+        {
+          "hi": "नेपाल",
+          "en": "Nepal"
+        },
+        {
+          "hi": "भूटान",
+          "en": "Bhutan"
+        },
+        {
+          "hi": "श्रीलंका",
+          "en": "Sri Lanka"
+        },
+        {
+          "hi": "बांग्लादेश",
+          "en": "Bangladesh"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "रत्नों की प्रचुरता और समुद्र से मोती निकालने के व्यवसाय के कारण श्रीलंका को 'पूर्व का मोती' कहते हैं।",
+        "en": "Sri Lanka is called 'Pearl of the East' for its gems and pearl fishing."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "श्रीलंका भारत से लगभग कितनी दूरी पर स्थित है और कौन-सी नदी वहाँ की प्रमुख नदी है?",
+        "en": "How far is Sri Lanka from India and what is its major river?"
+      },
+      "o": [
+        {
+          "hi": "52 किमी; महावली गंगा",
+          "en": "52 km; Mahaweli Ganga"
+        },
+        {
+          "hi": "120 किमी; कावेरी",
+          "en": "120 km; Kaveri"
+        },
+        {
+          "hi": "25 किमी; कृष्णा",
+          "en": "25 km; Krishna"
+        },
+        {
+          "hi": "200 किमी; इरावदी",
+          "en": "200 km; Irrawaddy"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "श्रीलंका भारत से लगभग 52 किमी दूर है और महावली गंगा इसकी प्रमुख नदी है।",
+        "en": "Sri Lanka lies about 52 km from India, and Mahaweli Ganga is its principal river."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार विश्व का सबसे बड़ा चाय निर्यातक देश कौन-सा है?",
+        "en": "According to the textbook, which is the world's largest tea-exporting country?"
+      },
+      "o": [
+        {
+          "hi": "नेपाल",
+          "en": "Nepal"
+        },
+        {
+          "hi": "बांग्लादेश",
+          "en": "Bangladesh"
+        },
+        {
+          "hi": "श्रीलंका",
+          "en": "Sri Lanka"
+        },
+        {
+          "hi": "पाकिस्तान",
+          "en": "Pakistan"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार श्रीलंका विश्व का सबसे बड़ा चाय निर्यातक देश है।",
+        "en": "Per the textbook, Sri Lanka is the world's largest tea-exporting nation."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "श्रीलंका के किस बंदरगाह में नौ-सैनिक अड्डा स्थित है?",
+        "en": "Which port of Sri Lanka also has a naval base?"
+      },
+      "o": [
+        {
+          "hi": "कोलम्बो",
+          "en": "Colombo"
+        },
+        {
+          "hi": "गाल",
+          "en": "Galle"
+        },
+        {
+          "hi": "त्रिकॉमाली",
+          "en": "Trincomalee"
+        },
+        {
+          "hi": "जाफना",
+          "en": "Jaffna"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "त्रिकॉमाली श्रीलंका का प्रमुख बंदरगाह है जहाँ नौ-सैनिक अड्डा भी स्थित है।",
+        "en": "Trincomalee is a major Sri Lankan port with a naval base."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-046",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पाकिस्तान का ही नहीं वरन् एशिया का सबसे गर्म स्थान कौन-सा है (55°C)?",
+        "en": "Which is the hottest place not only in Pakistan but in all of Asia (55°C)?"
+      },
+      "o": [
+        {
+          "hi": "लाहौर",
+          "en": "Lahore"
+        },
+        {
+          "hi": "जैकोबाबाद",
+          "en": "Jacobabad"
+        },
+        {
+          "hi": "मुल्तान",
+          "en": "Multan"
+        },
+        {
+          "hi": "क्वेटा",
+          "en": "Quetta"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाकिस्तान के जैकोबाबाद में गर्मी का तापमान 55°C तक पहुँच जाता है।",
+        "en": "Jacobabad in Pakistan reaches summer temperatures up to 55°C."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस देश को 'सिंधु की देन' कहा जाता है?",
+        "en": "Which country is called the 'Gift of the Indus'?"
+      },
+      "o": [
+        {
+          "hi": "नेपाल",
+          "en": "Nepal"
+        },
+        {
+          "hi": "बांग्लादेश",
+          "en": "Bangladesh"
+        },
+        {
+          "hi": "पाकिस्तान",
+          "en": "Pakistan"
+        },
+        {
+          "hi": "अफगानिस्तान",
+          "en": "Afghanistan"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "सिंधु नदी और उसकी सहायक नदियों के कारण पाकिस्तान को 'सिंधु की देन' कहते हैं।",
+        "en": "Pakistan is called the 'Gift of the Indus' due to the Indus and its tributaries."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पाकिस्तान में दो नदियों के बीच की भूमि को क्या कहा जाता है?",
+        "en": "What is the land between two rivers called in Pakistan?"
+      },
+      "o": [
+        {
+          "hi": "द्वार",
+          "en": "Duars"
+        },
+        {
+          "hi": "दोआब",
+          "en": "Doab"
+        },
+        {
+          "hi": "गॉर्ज",
+          "en": "Gorge"
+        },
+        {
+          "hi": "तराई",
+          "en": "Terai"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दो नदियों के बीच की उपजाऊ भूमि को 'दोआब' कहते हैं।",
+        "en": "The fertile land between two rivers is called a 'Doab'."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पाकिस्तान की राष्ट्रीय भाषा क्या है और उसकी मुख्य फसल कौन-सी है?",
+        "en": "What is Pakistan's national language and main crop?"
+      },
+      "o": [
+        {
+          "hi": "पंजाबी; चावल",
+          "en": "Punjabi; Rice"
+        },
+        {
+          "hi": "उर्दू; गेहूँ",
+          "en": "Urdu; Wheat"
+        },
+        {
+          "hi": "सिंधी; जूट",
+          "en": "Sindhi; Jute"
+        },
+        {
+          "hi": "पश्तो; चाय",
+          "en": "Pashto; Tea"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाकिस्तान की राष्ट्रीय भाषा उर्दू है और कुल कृषि योग्य भूमि के 55% भाग पर गेहूँ उगाया जाता है।",
+        "en": "Urdu is Pakistan's national language and wheat covers 55% of its cultivated land."
+      }
+    },
+    {
+      "id": "B9-SST-15-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "एशिया की सबसे बड़ी चीनी मिल पाकिस्तान के किस स्थान पर है?",
+        "en": "Where in Pakistan is Asia's largest sugar mill located?"
+      },
+      "o": [
+        {
+          "hi": "स्यालकोट",
+          "en": "Sialkot"
+        },
+        {
+          "hi": "मारदान (पेशावर)",
+          "en": "Mardan (Peshawar)"
+        },
+        {
+          "hi": "कराची",
+          "en": "Karachi"
+        },
+        {
+          "hi": "रावलपिण्डी",
+          "en": "Rawalpindi"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मारदान (पेशावर) में एशिया की सबसे बड़ी चीनी मिल स्थित है।",
+        "en": "Asia's largest sugar mill is located at Mardan (Peshawar)."
+      }
+    },
+    {
+      "id": "B9-SST-15-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "नेपाल के सर्वोच्च शिखर का नाम एवं ऊँचाई बताएँ।",
+        "en": "Name the highest peak of Nepal and state its height."
+      },
+      "m": {
+        "hi": "नेपाल का सर्वोच्च शिखर माउंट एवरेस्ट है, जो नेपाल-तिब्बत सीमा पर स्थित है। इसकी ऊँचाई 8,848 मीटर है और स्थानीय लोग इसे 'सागर माथा' कहते हैं।",
+        "en": "Nepal's highest peak is Mount Everest, situated on the Nepal–Tibet border. Its height is 8,848 metres and locals call it 'Sagarmatha'."
+      },
+      "pts": [
+        {
+          "hi": "शिखर का नाम: माउंट एवरेस्ट (स्थानीय नाम 'सागर माथा')।",
+          "en": "Peak name: Mount Everest (locally 'Sagarmatha')."
+        },
+        {
+          "hi": "ऊँचाई: 8,848 मीटर (विश्व का सर्वोच्च शिखर)।",
+          "en": "Height: 8,848 m (world's highest peak)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "नेपाल की तीन प्रमुख नदियों के नाम लिखें।",
+        "en": "Name the three major rivers of Nepal."
+      },
+      "m": {
+        "hi": "नेपाल में पूर्व से पश्चिम तीन प्रमुख नदी तंत्र हैं: (1) कोसी नदी (पूर्वी नेपाल में सप्तकोसी), (2) गंडक नदी (मध्य नेपाल में नारायणी) और (3) घाघरा नदी (पश्चिमी नेपाल में इसकी सहायक करनाली नेपाल की सबसे लंबी नदी है)।",
+        "en": "Nepal's three major river systems from east to west are: (1) Kosi (Saptakosi in the east), (2) Gandak (Narayani in central Nepal), and (3) Ghaghara (whose tributary Karnali is Nepal's longest river)."
+      },
+      "pts": [
+        {
+          "hi": "कोसी (सप्तकोसी), गंडक (नारायणी), घाघरा (करनाली)।",
+          "en": "Kosi (Saptakosi), Gandak (Narayani), Ghaghara (Karnali)."
+        },
+        {
+          "hi": "सभी उत्तर से दक्षिण बहकर भारत में प्रवेश करती हैं।",
+          "en": "All flow north to south into India."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "नेपाल के पड़ोसी देश और सीमावर्ती भारतीय राज्यों का नाम लिखें।",
+        "en": "Name Nepal's neighbouring countries and bordering Indian states."
+      },
+      "m": {
+        "hi": "नेपाल एक मध्यस्थ (भू-आबद्ध) देश है जिसके उत्तर में तिब्बत (चीन) तथा शेष तीन ओर भारत है। इसके सीमावर्ती 5 भारतीय राज्य हैं: पूर्व में सिक्किम और पश्चिम बंगाल, पश्चिम में उत्तराखंड तथा दक्षिण में बिहार और उत्तर प्रदेश।",
+        "en": "Nepal is landlocked between Tibet (China) to the north and India on three sides. Five Indian states border it: Sikkim and West Bengal (east), Uttarakhand (west), and Bihar and Uttar Pradesh (south)."
+      },
+      "pts": [
+        {
+          "hi": "पड़ोसी देश: उत्तर में तिब्बत (चीन) तथा पूर्व-पश्चिम-दक्षिण में भारत।",
+          "en": "Neighbours: Tibet (China) to the north and India on three sides."
+        },
+        {
+          "hi": "भारतीय राज्य: उत्तराखंड, उत्तर प्रदेश, बिहार, पश्चिम बंगाल और सिक्किम।",
+          "en": "Indian states: Uttarakhand, UP, Bihar, West Bengal, and Sikkim."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-SHT-004",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "भूटान के धरातल का संक्षिप्त विवरण दीजिए।",
+        "en": "Give a brief account of Bhutan's relief/topography."
+      },
+      "m": {
+        "hi": "भूटान पूर्वी हिमालय का पर्वतीय देश है। इसके दक्षिणी किनारे पर 16 किमी चौड़ी व 600 मी० ऊँची मैदानी पट्टी को 'द्वार' कहते हैं। इसके उत्तर में निचले हिमालय (1,500–3,000 मी०) और सबसे उत्तर में ग्रेटर हिमालय (सर्वाधिक ऊँचाई 7,574 मी०) स्थित हैं।",
+        "en": "Bhutan is a mountainous Eastern Himalayan country. Its 16 km wide southern plain strip (up to 600 m) is called 'Duars'. North of it lie the Lower Himalayas (1,500–3,000 m) and Greater Himalayas (up to 7,574 m)."
+      },
+      "pts": [
+        {
+          "hi": "दक्षिणी मैदानी पट्टी: 'द्वार' (16 किमी चौड़ी, 600 मी० ऊँची)।",
+          "en": "Southern plain strip: 'Duars' (16 km wide, up to 600 m)."
+        },
+        {
+          "hi": "मध्य निचला हिमालय (1,500–3,000 मी०) व उत्तरी ग्रेटर हिमालय (7,574 मी०)।",
+          "en": "Lower Himalayas (1,500–3,000 m) & northern Greater Himalayas (7,574 m)."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-SHT-005",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "बांग्लादेश के धरातल का विवरण दीजिए।",
+        "en": "Describe the relief/topography of Bangladesh."
+      },
+      "m": {
+        "hi": "बांग्लादेश विश्व के सबसे बड़े गंगा-ब्रह्मपुत्र डेल्टा में स्थित एक समतल मैदानी देश है, जिसका अधिकांश भाग समुद्र तल से 25 मीटर से भी कम ऊँचा है। केवल पूर्वी व दक्षिण-पूर्वी भाग में चटगाँव व सिलहट की कम ऊँची (200–300 मी०) पहाड़ियाँ हैं।",
+        "en": "Bangladesh is a flat deltaic plain in the world's largest Ganga–Brahmaputra delta, mostly under 25 m above sea level. Low hills (200–300 m) exist only in the east and southeast (Chittagong and Sylhet hills)."
+      },
+      "pts": [
+        {
+          "hi": "गंगा-ब्रह्मपुत्र डेल्टा का समतल मैदान (अधिकांश <25 मी० ऊँचा)।",
+          "en": "Flat Ganga–Brahmaputra delta plain (mostly <25 m high)."
+        },
+        {
+          "hi": "केवल पूर्व/दक्षिण-पूर्व में चटगाँव व सिलहट की पहाड़ियाँ; पूर्वी तट पर कॉक्स बाजार।",
+          "en": "Hills only in east/SE (Chittagong & Sylhet); Cox's Bazar on eastern coast."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "ढाका नगर की स्थिति एवं महत्व पर प्रकाश डालें।",
+        "en": "Highlight the location and importance of Dhaka."
+      },
+      "m": {
+        "hi": "ढाका बांग्लादेश के मध्य भाग में स्थित इसकी राजधानी तथा सबसे बड़ा नगर है। यह देश का प्रमुख प्रशासनिक, औद्योगिक और व्यापारिक केंद्र है तथा एक महत्वपूर्ण आंतरिक नदी बंदरगाह भी है।",
+        "en": "Dhaka, located in central Bangladesh, is its capital and largest city. It is the country's chief administrative, commercial, and industrial hub as well as an important inland river port."
+      },
+      "pts": [
+        {
+          "hi": "बांग्लादेश की राजधानी एवं प्रमुख प्रशासनिक-व्यापारिक केंद्र।",
+          "en": "Capital and main administrative-commercial hub of Bangladesh."
+        },
+        {
+          "hi": "महत्वपूर्ण आंतरिक नदी बंदरगाह; तितास से पाइपलाइन द्वारा गैस आपूर्ति।",
+          "en": "Key inland river port supplied by gas pipeline from Titas."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-SHT-007",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "'पूर्व का मोती' श्रीलंका को क्यों कहते हैं?",
+        "en": "Why is Sri Lanka called the 'Pearl of the East'?"
+      },
+      "m": {
+        "hi": "श्रीलंका में नीलम, रक्तमणि, पुखराज, हीरे-मोती जैसे बहुमूल्य रत्नों की प्रचुरता है तथा यहाँ समुद्र से मोती निकालने का व्यवसाय भी प्रचलित है। इसी कारण इसे 'पूर्व का मोती' (Pearl of the East) या 'मोतियों का द्वीप' कहा जाता है।",
+        "en": "Sri Lanka is rich in precious gems like sapphire, ruby, and topaz, and has a thriving marine pearl fishing trade. Therefore, it is called the 'Pearl of the East' or 'Island of Pearls'."
+      },
+      "pts": [
+        {
+          "hi": "नीलम, रक्तमणि, पुखराज आदि बहुमूल्य रत्नों के भंडार।",
+          "en": "Abundant deposits of sapphire, ruby, topaz, and other gems."
+        },
+        {
+          "hi": "समुद्र से मोती निकालने का प्रसिद्ध व्यवसाय।",
+          "en": "Famous marine pearl-fishing industry."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "श्रीलंका की जलवायु किस प्रकार की है?",
+        "en": "What type of climate does Sri Lanka have?"
+      },
+      "m": {
+        "hi": "श्रीलंका की जलवायु मानसूनी है। विषुवत् रेखा के निकट होने के कारण यहाँ साल भर गर्मी और वर्षा होती है तथा जाड़े की ऋतु नहीं होती। वार्षिक तापांतर मात्र 5°–7°C रहता है; तटीय भाग में 200 सेमी व पर्वतीय भाग में 500 सेमी से अधिक वर्षा होती है।",
+        "en": "Sri Lanka has a monsoon climate. Being close to the Equator, it remains warm and rainy all year with no winter season. Annual temperature range is just 5°–7°C; rainfall is 200 cm on coasts and over 500 cm in mountains."
+      },
+      "pts": [
+        {
+          "hi": "मानसूनी व विषुवत् रेखीय प्रभाव: साल भर गर्मी व वर्षा, जाड़ा नहीं।",
+          "en": "Monsoon & equatorial influence: hot and rainy year-round, no winter."
+        },
+        {
+          "hi": "तापांतर केवल 5°–7°C; वर्षा तटीय भाग में 200 सेमी व पर्वतों में >500 सेमी।",
+          "en": "Low annual range (5°–7°C); 200 cm coastal & >500 cm mountain rain."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "श्रीलंका में किस प्रकार की वनस्पति पाई जाती है?",
+        "en": "What type of vegetation is found in Sri Lanka?"
+      },
+      "m": {
+        "hi": "श्रीलंका के लगभग 30% भाग पर सघन विषुवतीय वनस्पति पाई जाती है। यहाँ के वनों में रबर, सिनकोना, गटापार्चा और चेरू की लकड़ियाँ मिलती हैं; वृक्ष सूर्य की रोशनी पाने की होड़ में काफी लंबे होते हैं।",
+        "en": "Dense equatorial vegetation covers about 30% of Sri Lanka. Its forests yield rubber, cinchona, gutta-percha, and cheru timber; trees grow very tall competing for sunlight."
+      },
+      "pts": [
+        {
+          "hi": "30% भूमि पर सघन विषुवतीय वनस्पति।",
+          "en": "Dense equatorial forests covering 30% of the land."
+        },
+        {
+          "hi": "प्रमुख वृक्ष: रबर, सिनकोना, गटापार्चा और चेरू।",
+          "en": "Key trees: rubber, cinchona, gutta-percha, and cheru."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-SHT-010",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "पाकिस्तान को 'सिंधु की देन' क्यों कहा जाता है?",
+        "en": "Why is Pakistan called the 'Gift of the Indus'?"
+      },
+      "m": {
+        "hi": "पाकिस्तान की औसत वार्षिक वर्षा मात्र 35 सेमी है, फिर भी सिंधु और उसकी सहायक नदियों (पंचनद) द्वारा बिछाई गई जलोढ़ मिट्टी व नहरों के जाल से 63% कृषि भूमि की सिंचाई होती है। यदि सिंधु न हो तो पूरा पाकिस्तान रेगिस्तान बन जाएगा।",
+        "en": "Pakistan receives only 35 cm average annual rainfall, yet the Indus and its tributaries (Panchnad) provide fertile alluvium and canals irrigating 63% of its cropland. Without the Indus, Pakistan would turn into a desert."
+      },
+      "pts": [
+        {
+          "hi": "कम वर्षा (35 सेमी) के बावजूद सिंधु व पंचनद से उपजाऊ जलोढ़ मैदान।",
+          "en": "Fertile alluvial plain from Indus & Panchnad despite low rainfall (35 cm)."
+        },
+        {
+          "hi": "नहरों से 63% कृषि भूमि की सिंचाई; सिंधु के बिना देश मरुस्थल बन जाएगा।",
+          "en": "Canals irrigate 63% of cropland; without Indus it would be a desert."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "नेपाल की जलवायु, मृदा और जलप्रवाह का वर्णन कीजिए।",
+        "en": "Describe the climate, soils, and drainage system of Nepal."
+      },
+      "m": {
+        "hi": "1. जलवायु: नेपाल की जलवायु शीत प्रधान है क्योंकि 75% भू-भाग ऊँचा है। काठमांडू का औसत वार्षिक तापमान 10°C है। मानसूनी वर्षा पूर्व में 200 सेमी तथा पश्चिम में 100 सेमी होती है; उत्तर में हिमपात होता है।\n2. मृदा: तराई व घाटियों में उपजाऊ जलोढ़ मिट्टी, निचले ढालों पर लैटेराइट और मध्य पहाड़ों में अनुपजाऊ भूरी पॉडजोल मिट्टी मिलती है।\n3. जलप्रवाह: पूर्व से पश्चिम तीन प्रमुख नदी तंत्र — कोसी (सप्तकोसी), गंडक (नारायणी) और घाघरा (सबसे लंबी नदी करनाली) — उत्तर से दक्षिण बहकर भारत में प्रवेश करती हैं और जलविद्युत उत्पादन की अपार संभावना रखती हैं।",
+        "en": "1. Climate: Cold-dominated because 75% of land lies at high altitude; Kathmandu averages 10°C annually. Monsoon rainfall is 200 cm in the east and 100 cm in the west, with snowfall in the north.\n2. Soils: Fertile alluvial soil in Terai and valleys, laterite on lower slopes, and infertile brown podzol in middle mountains.\n3. Drainage: Three major river systems from east to west — Kosi (Saptakosi), Gandak (Narayani), and Ghaghara (longest river Karnali) — flow north to south into India with vast hydropower potential."
+      },
+      "pts": [
+        {
+          "hi": "जलवायु: शीत प्रधान; काठमांडू 10°C; पूर्व 200 सेमी व पश्चिम 100 सेमी वर्षा।",
+          "en": "Climate: Cold-dominated; Kathmandu 10°C; 200 cm east & 100 cm west rain."
+        },
+        {
+          "hi": "मृदा: तराई में जलोढ़, निचले ढालों पर लैटेराइट, मध्य पर्वत में पॉडजोल।",
+          "en": "Soils: Alluvial in Terai, laterite on lower slopes, podzol in middle hills."
+        },
+        {
+          "hi": "जलप्रवाह: कोसी, गंडक (नारायणी), घाघरा (करनाली) — उत्तर से दक्षिण प्रवाह।",
+          "en": "Drainage: Kosi, Gandak (Narayani), Ghaghara (Karnali) flowing N to S."
+        },
+        {
+          "hi": "ढालू भूमि के कारण जलविद्युत उत्पादन की अपार संभावना।",
+          "en": "Steep slopes offer huge hydroelectric potential."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भूटान की कृषि विशेषता तथा औद्योगिक विकास का वर्णन करें।",
+        "en": "Describe the agricultural characteristics and industrial development of Bhutan."
+      },
+      "m": {
+        "hi": "1. कृषि: भूटान के 10% से भी कम भाग पर कृषि होती है, जो मुख्यतः नदियों की आंतरिक घाटियों व मध्यम ढालों पर की जाती है। दक्षिण-पश्चिमी भाग में कृषि अधिक विकसित है तथा पूर्वी भाग में स्थानान्तरण कृषि होती है। चावल, गेहूँ, जौ, आलू, मक्का और सब्जियाँ प्रमुख फसलें हैं।\n2. उद्योग: विषम धरातल, परिवहन की कमी व खनिज अभाव के कारण भूटान औद्योगिक दृष्टि से पिछड़ा है। यहाँ लघु व कुटीर उद्योग (प्लाईवुड, दियासलाई, डिस्टिलरी, रेजिन व तारपीन तेल) विकसित हुए हैं। पर्यटन और भारत के सहयोग से विकसित जलविद्युत केंद्र इसकी अर्थव्यवस्था की रीढ़ हैं।",
+        "en": "1. Agriculture: Less than 10% of Bhutan's land is cultivated, mainly in river valleys and gentle slopes. SW Bhutan is agriculturally developed while eastern Bhutan practices shifting cultivation. Main crops: rice, wheat, barley, potato, maize, vegetables.\n2. Industry: Rugged terrain, poor transport, and scarce minerals limit heavy industry. Small/cottage industries include plywood, matchbox, distillery, resin, and turpentine oil. Tourism and hydropower projects developed with India's help drive the economy."
+      },
+      "pts": [
+        {
+          "hi": "10% से कम भूमि पर कृषि; घाटियों व दक्षिण-पश्चिम में मुख्य खेती।",
+          "en": "<10% land cultivated; concentrated in valleys & southwest."
+        },
+        {
+          "hi": "पूर्वी भाग में स्थानान्तरण कृषि; मुख्य फसलें चावल, गेहूँ, जौ, आलू, मक्का।",
+          "en": "Shifting cultivation in east; main crops rice, wheat, barley, potato, maize."
+        },
+        {
+          "hi": "लघु उद्योग: प्लाईवुड, दियासलाई, रेजिन, तारपीन तेल व पशुपालन आधारित उद्योग।",
+          "en": "Small industries: plywood, matches, resin, turpentine oil, livestock."
+        },
+        {
+          "hi": "भारत के सहयोग से जलविद्युत केंद्र व पर्यटन अर्थव्यवस्था का मुख्य आधार।",
+          "en": "Hydropower built with India's aid and tourism anchor the economy."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "बांग्लादेश की कृषि का आर्थिक महत्व बताते हुए प्रमुख व्यापारिक फसलों का वर्णन करें।",
+        "en": "Explain the economic importance of agriculture in Bangladesh and describe its major commercial crops."
+      },
+      "m": {
+        "hi": "1. आर्थिक महत्व: बांग्लादेश की 80% जनसंख्या कृषि पर निर्भर है। कृषि से जीडीपी का एक-तिहाई, कुल रोजगार का 81%, विदेशी व्यापार आय का 80% और राष्ट्रीय उत्पाद का 50% से अधिक प्राप्त होता है। देश के 63% भाग पर खेती होती है।\n2. प्रमुख फसलें: 82% कृषि भूमि पर चावल (अमन 67%, औस 25%, बोरो 3.5%) उगाया जाता है।\n3. व्यापारिक फसलें: (क) जूट — 6% भूमि पर, मैमन सिंह जिला प्रमुख, विश्व का 50% जूट व जूट उत्पाद बांग्लादेश निर्यात करता है। (ख) चाय — सिलहट व चटगाँव की पहाड़ी ढालों पर। (ग) गन्ना, तम्बाकू व गेहूँ अन्य फसलें हैं।",
+        "en": "1. Economic Importance: 80% of Bangladesh's population depends on farming, contributing one-third of GDP, 81% of employment, 80% of export earnings, and over 50% of national output across 63% of land.\n2. Food Crop: Rice covers 82% of cropped area across three crops — Aman (67%), Aus (25%), Boro (3.5%).\n3. Commercial Crops: (a) Jute (6% area, Mymensingh hub; exports 50% of world jute & jute goods), (b) Tea (Sylhet & Chittagong slopes), (c) Sugarcane and tobacco."
+      },
+      "pts": [
+        {
+          "hi": "80% आबादी कृषि में; जीडीपी का 1/3 व निर्यात आय का 80% योगदान।",
+          "en": "80% population in farming; 1/3 of GDP & 80% of export income."
+        },
+        {
+          "hi": "चावल (82% कृषि भूमि): अमन (67%), औस (25%), बोरो (3.5%)।",
+          "en": "Rice (82% cropped area): Aman (67%), Aus (25%), Boro (3.5%)."
+        },
+        {
+          "hi": "जूट: विश्व के 50% जूट व जूट सामान का निर्यात; मैमन सिंह जिला प्रमुख।",
+          "en": "Jute: 50% of world jute exports; Mymensingh is the top district."
+        },
+        {
+          "hi": "चाय (सिलहट व चटगाँव), गन्ना और तम्बाकू प्रमुख व्यापारिक फसलें।",
+          "en": "Tea (Sylhet & Chittagong), sugarcane, and tobacco are key cash crops."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "श्रीलंका की अर्थव्यवस्था पर एक संक्षिप्त टिप्पणी लिखें।",
+        "en": "Write a note on the economy of Sri Lanka."
+      },
+      "m": {
+        "hi": "श्रीलंका की अर्थव्यवस्था कृषि आधारित उद्योग, खनन, मत्स्य पालन और पर्यटन पर आधारित है:\n1. व्यावसायिक कृषि: चाय, रबर, नारियल, कालीमिर्च, दालचीनी, कोको व काजू प्रमुख फसलें हैं। श्रीलंका विश्व का सबसे बड़ा चाय निर्यातक देश है।\n2. खनन व रत्न: ग्रेफाइट, मोनाजाइट, अभ्रक, लौह-अयस्क तथा नीलम, रक्तमणि व पुखराज रत्न मिलते हैं; मोती उद्योग के कारण यह 'पूर्व का मोती' कहलाता है।\n3. उद्योग व मत्स्य: चाय, रबर, चीनी, मसाला, नारियल से गिरी तेल/रस्सी व जाफना में सीमेंट उद्योग। चारों ओर समुद्र होने से मत्स्य उद्योग विकसित है।\n4. व्यापार व बंदरगाह: कोलम्बो और त्रिकॉमाली प्रमुख बंदरगाह हैं।",
+        "en": "Sri Lanka's economy rests on agro-industries, mining, fisheries, and tourism:\n1. Commercial Farming: Tea, rubber, coconut, pepper, cinnamon, cocoa, and cashew dominate; Sri Lanka is the world's largest tea exporter.\n2. Mining & Gems: Graphite, monazite, mica, iron ore, and gems (sapphire, ruby, topaz) plus pearl fishing ('Pearl of the East').\n3. Industries & Fishing: Tea, rubber, sugar, spice, coir/coconut oil, and Jaffna cement industries; marine and inland fishing are major sectors.\n4. Ports: Colombo and Trincomalee (naval base) support maritime trade."
+      },
+      "pts": [
+        {
+          "hi": "व्यावसायिक कृषि प्रधान: विश्व का सबसे बड़ा चाय निर्यातक, रबर, नारियल, मसाले।",
+          "en": "Commercial farming: world's largest tea exporter, rubber, coconut, spices."
+        },
+        {
+          "hi": "खनन व रत्न: ग्रेफाइट, मोनाजाइट, नीलम, रक्तमणि, पुखराज व मोती व्यवसाय।",
+          "en": "Mining & gems: graphite, monazite, sapphire, ruby, topaz & pearl fishing."
+        },
+        {
+          "hi": "उद्योग: कृषि आधारित लघु उद्योग, जाफना में सीमेंट व विकसित मत्स्य पालन।",
+          "en": "Industries: agro-based small industries, Jaffna cement, thriving fisheries."
+        },
+        {
+          "hi": "प्रमुख बंदरगाह कोलम्बो व त्रिकॉमाली तथा पर्यटन से आय।",
+          "en": "Major ports Colombo & Trincomalee plus growing tourism."
+        }
+      ]
+    },
+    {
+      "id": "B9-SST-15-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "पाकिस्तान के खनन एवं उद्योगों के विकास का वर्णन करें।",
+        "en": "Describe the development of mining and industries in Pakistan."
+      },
+      "m": {
+        "hi": "1. खनिज संसाधन: पाकिस्तान खनिजों में सीमित है, फिर भी क्रोमियम (बलूचिस्तान की जोब घाटी), प्राकृतिक गैस (सूई, खैरपुर, लायलपुर), पेट्रोलियम (खौर, धूलियन, अटक, चकवाल), सेंधा नमक, जिप्सम, चूना पत्थर और कोयला (रावलपिण्डी, हैदराबाद) मिलते हैं।\n2. कृषि व वन आधारित उद्योग: मुल्तान, कराची, लायलपुर, लाहौर में सूती वस्त्र; मारदान (पेशावर) में एशिया की सबसे बड़ी चीनी मिल; हरनाई व बन्नू में ऊनी वस्त्र; स्यालकोट खेल के सामान बनाने में विश्व प्रसिद्ध है।\n3. खनिज व रसायन उद्योग: कराची, हैदराबाद, दाउदखेल व रोहरी में सीमेंट; दाउदखेल व लायलपुर में रसायन; कराची के मोरगाह में तेल शोधन और सूई में गैस आधारित उद्योग हैं।",
+        "en": "1. Minerals: Though modest, Pakistan has chromite (Zhob Valley, Balochistan), natural gas (Sui, Khairpur, Lyallpur), petroleum (Khaur, Dhulian, Attock, Chakwal), rock salt, gypsum, limestone, and coal.\n2. Agro & Forest Industries: Cotton textiles at Multan, Karachi, Lyallpur, Lahore; Asia's largest sugar mill at Mardan (Peshawar); woollens at Harnai & Bannu; Sialkot is world-famous for sports goods.\n3. Mineral & Chemical Industries: Cement at Karachi, Hyderabad, Daudkhel, Rohri; chemicals at Daudkhel & Lyallpur; oil refining at Morgah (Karachi) and gas-based industries at Sui."
+      },
+      "pts": [
+        {
+          "hi": "प्रमुख खनिज: सूई में प्राकृतिक गैस, जोब घाटी में क्रोमियम, अटक-खौर में तेल, सेंधा नमक।",
+          "en": "Key minerals: Sui natural gas, Zhob Valley chromite, Attock-Khaur oil, rock salt."
+        },
+        {
+          "hi": "सूती वस्त्र (कराची, लाहौर, मुल्तान) व मारदान में एशिया की सबसे बड़ी चीनी मिल।",
+          "en": "Cotton textiles (Karachi, Lahore, Multan) & Asia's largest sugar mill at Mardan."
+        },
+        {
+          "hi": "स्यालकोट खेल के सामान बनाने में विश्व प्रसिद्ध है।",
+          "en": "Sialkot is world-famous for sports goods."
+        },
+        {
+          "hi": "सीमेंट, रसायन (दाउदखेल), तेल शोधन व गैस आधारित उद्योग।",
+          "en": "Cement, chemicals (Daudkhel), oil refining, and gas-based industries."
+        }
+      ]
+    }
+  ]
+}
