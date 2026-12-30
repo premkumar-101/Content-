@@ -40,7 +40,7 @@
         },
         {
           "id": "sanskrit",
-          "live": false,
+          "live": true,
           "v": 1,
           "path": "c9/sanskrit/subject.json"
         }
