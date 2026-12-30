@@ -1,0 +1,1181 @@
+{
+  "schema": 1,
+  "cls": "9",
+  "id": "sanskrit",
+  "code": "SAN",
+  "v": 1,
+  "lang": "hi",
+  "title": {
+    "en": "Sanskrit",
+    "hi": "संस्कृत"
+  },
+  "line": {
+    "en": "Piyusham Part-1, Drutpathay & Complete Grammar (BSEB Class 9)",
+    "hi": "पीयूषम् भाग-1, द्रुतपाठाय एवं सम्पूर्ण व्याकरण (BSEB कक्षा 9)"
+  },
+  "parts": [
+    {
+      "id": "piyusham",
+      "title": {
+        "en": "Piyusham Part-1 (Textbook)",
+        "hi": "पीयूषम् भाग-1 (मुख्य पाठ)"
+      }
+    },
+    {
+      "id": "drutpathay",
+      "title": {
+        "en": "Piyusham Drutpathay (Suppl.)",
+        "hi": "पीयूषम् द्रुतपाठाय (अनुपूरक)"
+      }
+    },
+    {
+      "id": "vyakaran",
+      "title": {
+        "en": "Sanskrit Grammar & Writing",
+        "hi": "संस्कृत व्याकरण एवं रचना"
+      }
+    }
+  ],
+  "pattern": {
+    "split": {
+      "objective": 50,
+      "subjective": 50
+    },
+    "objective": {
+      "marks": 1,
+      "mins": 60
+    },
+    "vsa": {
+      "marks": 2
+    },
+    "short": {
+      "marks": 2
+    },
+    "long": {
+      "marks": 5
+    },
+    "counts": {
+      "vsa": 0,
+      "short": 15,
+      "long": 4
+    },
+    "negative": 0
+  },
+  "chapters": [
+    {
+      "id": "01",
+      "part": "piyusham",
+      "title": {
+        "hi": "ईशस्तुतिः (उपनिषद् एवं भगवद्गीता)"
+      },
+      "icon": "🙏",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "02",
+      "part": "piyusham",
+      "title": {
+        "hi": "लोभाविष्टः चक्रधरः (पञ्चतन्त्रम्)"
+      },
+      "icon": "🎡",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "03",
+      "part": "piyusham",
+      "title": {
+        "hi": "यक्षयुधिष्ठिर-संवादः (महाभारतम्)"
+      },
+      "icon": "💬",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "04",
+      "part": "piyusham",
+      "title": {
+        "hi": "चत्वारो वेदाः (निबन्धः)"
+      },
+      "icon": "📚",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "05",
+      "part": "piyusham",
+      "title": {
+        "hi": "संस्कृतस्य महिमा (वार्तालापः)"
+      },
+      "icon": "🗣️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "06",
+      "part": "piyusham",
+      "title": {
+        "hi": "संस्कृतसाहित्ये पर्यावरणम् (संस्कृत साहित्य में पर्यावरण)"
+      },
+      "icon": "🌿",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "07",
+      "part": "piyusham",
+      "title": {
+        "hi": "ज्ञानं भारः क्रियां विना (क्रिया के बिना ज्ञान भार है)"
+      },
+      "icon": "🦁",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "08",
+      "part": "piyusham",
+      "title": {
+        "hi": "नीतिपद्यानि (भर्तृहरि के नीति-श्लोक)"
+      },
+      "icon": "📜",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "09",
+      "part": "piyusham",
+      "title": {
+        "hi": "बिहारस्य सांस्कृतिकं वैभवम् (बिहार का सांस्कृतिक वैभव)"
+      },
+      "icon": "🎭",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "10",
+      "part": "piyusham",
+      "title": {
+        "hi": "ईदमहोत्सवः (ईद का महान पर्व)"
+      },
+      "icon": "🌙",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "11",
+      "part": "piyusham",
+      "title": {
+        "hi": "ग्राम्यजीवनम् (ग्रामीण जीवन)"
+      },
+      "icon": "🌾",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "12",
+      "part": "piyusham",
+      "title": {
+        "hi": "वीर कुँवर सिंहः (1857 के महानायक)"
+      },
+      "icon": "⚔️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "13",
+      "part": "piyusham",
+      "title": {
+        "hi": "किशोराणां मनोविज्ञानम् (किशोरों का मनोविज्ञान)"
+      },
+      "icon": "🧠",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "14",
+      "part": "piyusham",
+      "title": {
+        "hi": "राष्ट्रबोधः (राष्ट्र के प्रति जागरूकता)"
+      },
+      "icon": "🇮🇳",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "15",
+      "part": "piyusham",
+      "title": {
+        "hi": "विश्ववन्दिता वैशाली (विश्व द्वारा वन्दित वैशाली)"
+      },
+      "icon": "🏛️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "16",
+      "part": "drutpathay",
+      "title": {
+        "hi": "गीतानि — सरस्वती वन्दना (जय-जय विद्यादेवि)"
+      },
+      "icon": "🎵",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "17",
+      "part": "drutpathay",
+      "title": {
+        "hi": "सरला संस्कृत भाषा (पं. मुरलीधर मिश्र)"
+      },
+      "icon": "🗣️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "18",
+      "part": "drutpathay",
+      "title": {
+        "hi": "यत्नं विना न रत्नम् — प्रार्थना (दयित्वा मे हि परमात्मन्)"
+      },
+      "icon": "🙏",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "19",
+      "part": "drutpathay",
+      "title": {
+        "hi": "यत्नं विना न रत्नम् — कथा (परिश्रमी व आलसी पुत्र)"
+      },
+      "icon": "🌾",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "20",
+      "part": "drutpathay",
+      "title": {
+        "hi": "विदुला-पुत्र-संवादः (वीर माता विदुला और पुत्र सञ्जय)"
+      },
+      "icon": "🛡️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "21",
+      "part": "drutpathay",
+      "title": {
+        "hi": "राष्ट्रियगीतम् (भारतं स्वर्गीयम्)"
+      },
+      "icon": "🇮🇳",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "22",
+      "part": "drutpathay",
+      "title": {
+        "hi": "लोकगीतम् (क्षेत्रं कर्षति कृषकः — किसान का गीत)"
+      },
+      "icon": "🚜",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "23",
+      "part": "drutpathay",
+      "title": {
+        "hi": "अमृतं बालभाषितम् (बालिका का मधुर संस्कृत संवाद)"
+      },
+      "icon": "👧",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "24",
+      "part": "drutpathay",
+      "title": {
+        "hi": "प्रभातवर्णनम् (प्रातःकाल का मनोरम वर्णन)"
+      },
+      "icon": "🌅",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "25",
+      "part": "drutpathay",
+      "title": {
+        "hi": "नायं छागः (यह बकरा नहीं है — प्रहसनम्)"
+      },
+      "icon": "🐐",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "26",
+      "part": "drutpathay",
+      "title": {
+        "hi": "प्रयाणगीतम् (स्वराष्ट्रवीरसैनिकाः — सैनिक गीत)"
+      },
+      "icon": "🪖",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "27",
+      "part": "drutpathay",
+      "title": {
+        "hi": "महात्मा गान्धी (राष्ट्रपिता का जीवन एवं आन्दोलन)"
+      },
+      "icon": "🕊️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "28",
+      "part": "drutpathay",
+      "title": {
+        "hi": "भारतीय-प्रजातन्त्रम् (भारत का लोकतन्त्र)"
+      },
+      "icon": "🗳️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "29",
+      "part": "drutpathay",
+      "title": {
+        "hi": "संस्मरणम् (पं. जवाहरलाल नेहरू — चाचा नेहरू)"
+      },
+      "icon": "🌹",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "30",
+      "part": "drutpathay",
+      "title": {
+        "hi": "धर्मेषु भावः समानः समेषाम् (सभी धर्मों के प्रति समान भाव)"
+      },
+      "icon": "🤝",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "31",
+      "part": "drutpathay",
+      "title": {
+        "hi": "बिहारो विहारे सदा रोचतां वः (बिहार का गौरवशाली भ्रमण)"
+      },
+      "icon": "🗺️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "32",
+      "part": "drutpathay",
+      "title": {
+        "hi": "लौहस्य तुला (लोहे की तराजू — न्याय कथा)"
+      },
+      "icon": "⚖️",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "33",
+      "part": "drutpathay",
+      "title": {
+        "hi": "ज्ञानेन शोभते किल (चार प्रेरक नीति-श्लोक)"
+      },
+      "icon": "💡",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "34",
+      "part": "drutpathay",
+      "title": {
+        "hi": "कुरुक्षेत्रं धर्मक्षेत्रम् (राजा कुरु और धर्मक्षेत्र कुरुक्षेत्र)"
+      },
+      "icon": "🏹",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "35",
+      "part": "drutpathay",
+      "title": {
+        "hi": "प्रहेलिका (संस्कृत की रोचक पहेलियाँ)"
+      },
+      "icon": "🧩",
+      "v": 1,
+      "mins": 20,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "36",
+      "part": "vyakaran",
+      "title": {
+        "hi": "वर्ण-विचार एवं उच्चारण स्थान"
+      },
+      "icon": "🔤",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "37",
+      "part": "vyakaran",
+      "title": {
+        "hi": "सन्धि प्रकरण (स्वर, व्यञ्जन एवं विसर्ग)"
+      },
+      "icon": "🔗",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "38",
+      "part": "vyakaran",
+      "title": {
+        "hi": "समास प्रकरण (सभी 6 भेद एवं विग्रह)"
+      },
+      "icon": "🧩",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "39",
+      "part": "vyakaran",
+      "title": {
+        "hi": "उपसर्ग एवं अव्यय प्रकरण"
+      },
+      "icon": "🏷️",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "40",
+      "part": "vyakaran",
+      "title": {
+        "hi": "प्रत्यय प्रकरण (कृत्, तद्धित एवं स्त्री प्रत्यय)"
+      },
+      "icon": "⚙️",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "41",
+      "part": "vyakaran",
+      "title": {
+        "hi": "कारक एवं विभक्ति-प्रकरण (उपपद विभक्तियाँ सहित)"
+      },
+      "icon": "⚖️",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "42",
+      "part": "vyakaran",
+      "title": {
+        "hi": "शब्द-रूप प्रकरण (संज्ञा एवं सर्वनाम)"
+      },
+      "icon": "📜",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "43",
+      "part": "vyakaran",
+      "title": {
+        "hi": "धातु-रूप एवं लकार प्रकरण"
+      },
+      "icon": "⚡",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "44",
+      "part": "vyakaran",
+      "title": {
+        "hi": "संस्कृत अनुवाद एवं वाक्य-रचना"
+      },
+      "icon": "🔄",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "45",
+      "part": "vyakaran",
+      "title": {
+        "hi": "अपठित अवबोधनम् (अपठित गद्यांश)"
+      },
+      "icon": "📖",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "46",
+      "part": "vyakaran",
+      "title": {
+        "hi": "पत्र-लेखनम् (औपचारिक एवं अनौपचारिक संस्कृत पत्र)"
+      },
+      "icon": "✉️",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    },
+    {
+      "id": "47",
+      "part": "vyakaran",
+      "title": {
+        "hi": "अनुच्छेद-लेखनम् (7 वाक्यों में संस्कृत निबन्ध)"
+      },
+      "icon": "✍️",
+      "v": 1,
+      "mins": 25,
+      "has": {
+        "summary": 1,
+        "short": 1,
+        "detailed": 1,
+        "formulas": 0,
+        "words": 1,
+        "cards": 20,
+        "mcq": 25,
+        "sub": 12
+      },
+      "live": true
+    }
+  ],
+  "tests": [
+    {
+      "id": "ST-01",
+      "kind": "subject",
+      "title": {
+        "en": "Piyusham Part-1 Complete Practice Test (Ch. 01–15)",
+        "hi": "पीयूषम् भाग-1 संपूर्ण अभ्यास टेस्ट (पाठ 01–15)"
+      },
+      "chapters": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "mix": {
+        "mcq": 50
+      },
+      "mins": 45,
+      "neg": 0
+    },
+    {
+      "id": "ST-02",
+      "kind": "subject",
+      "title": {
+        "en": "Piyusham Drutpathay Complete Practice Test (Ch. 16–35)",
+        "hi": "पीयूषम् द्रुतपाठाय संपूर्ण अभ्यास टेस्ट (पाठ 16–35)"
+      },
+      "chapters": [
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35"
+      ],
+      "mix": {
+        "mcq": 50
+      },
+      "mins": 45,
+      "neg": 0
+    },
+    {
+      "id": "ST-03",
+      "kind": "subject",
+      "title": {
+        "en": "Sanskrit Grammar & Composition Master Test (Ch. 36–47)",
+        "hi": "संस्कृत व्याकरण एवं रचना महा-टेस्ट (पाठ 36–47)"
+      },
+      "chapters": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47"
+      ],
+      "mix": {
+        "mcq": 50
+      },
+      "mins": 45,
+      "neg": 0
+    },
+    {
+      "id": "FP-01",
+      "kind": "full",
+      "title": {
+        "en": "BSEB Full Pattern Paper 1 (100 Marks)",
+        "hi": "BSEB पूर्ण पैटर्न पेपर 1 (100 अंक)"
+      },
+      "chapters": "all",
+      "mix": {
+        "mcq": 50,
+        "vsa": 0,
+        "short": 15,
+        "long": 4
+      },
+      "mins": 180,
+      "neg": 0
+    },
+    {
+      "id": "FP-02",
+      "kind": "full",
+      "title": {
+        "en": "BSEB Full Pattern Paper 2 (100 Marks)",
+        "hi": "BSEB पूर्ण पैटर्न पेपर 2 (100 अंक)"
+      },
+      "chapters": "all",
+      "mix": {
+        "mcq": 50,
+        "vsa": 0,
+        "short": 15,
+        "long": 4
+      },
+      "mins": 180,
+      "neg": 0
+    }
+  ]
+}
