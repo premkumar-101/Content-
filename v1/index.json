@@ -28,7 +28,7 @@
         },
         {
           "id": "science",
-          "live": false,
+          "live": true,
           "v": 1,
           "path": "c9/science/subject.json"
         },
