@@ -1,0 +1,637 @@
+{
+  "schema": 1,
+  "id": "9-SCI-04",
+  "cls": "9",
+  "sub": "science",
+  "part": "chemistry",
+  "ch": "04",
+  "v": 1,
+  "lang": "both",
+  "icon": "🔬",
+  "title": {
+    "hi": "परमाणु-संरचना",
+    "en": "Atomic Structure"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "मौलिक कण: इलेक्ट्रॉन (टॉमसन), प्रोटॉन (गोल्डस्टीन) एवं न्यूट्रॉन (चैडविक)",
+        "en": "Fundamental Particles: Electron, Proton & Neutron"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "परमाणु मॉडल: टॉमसन, रदरफोर्ड (α-कण प्रकीर्णन) एवं नील्स बोर (1913)",
+        "en": "Atomic Models: Thomson, Rutherford & Niels Bohr (1913)"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "बोर-ब्यूरी योजना (2n²), इलेक्ट्रॉनिक विन्यास, संयोजी इलेक्ट्रॉन व संयोजकता",
+        "en": "Bohr-Bury Scheme (2n²), Electronic Configuration & Valency"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "परमाणु संख्या (Z), द्रव्यमान संख्या (A), समस्थानिक, समभारिक व समन्यूट्रॉनिक",
+        "en": "Atomic Number (Z), Mass Number (A), Isotopes, Isobars & Isotones"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार — परमाणु-संरचना",
+          "en": "Chapter Summary — Atomic Structure"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "परमाणु तीन मौलिक कणों से बना है: ==इलेक्ट्रॉन (जे. जे. टॉमसन, 1897)==, ==प्रोटॉन (गोल्डस्टीन, 1886)== और ==न्यूट्रॉन (जेम्स चैडविक, 1932)==। प्रोटॉन व न्यूट्रॉन परमाणु के केंद्र **नाभिक (Nucleus)** में रहते हैं और इलेक्ट्रॉन नाभिक के चारों ओर निश्चित ऊर्जा वाली कक्षाओं (K, L, M, N) में घूमते हैं।",
+          "en": "An atom consists of three fundamental particles: ==Electron (J. J. Thomson, 1897)==, ==Proton (Goldstein, 1886)==, and ==Neutron (James Chadwick, 1932)==. Protons and neutrons reside in the central **nucleus**, while electrons revolve in fixed-energy orbits (K, L, M, N)."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 175\" role=\"img\" aria-label=\"Bohr Atomic Model K L M N Shells\">\n  <circle cx=\"110\" cy=\"86\" r=\"16\" fill=\"#ef4444\" fill-opacity=\"0.22\" stroke=\"#ef4444\" stroke-width=\"1.8\"/>\n  <text x=\"110\" y=\"90\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">p+n</text>\n  <circle cx=\"110\" cy=\"86\" r=\"32\" fill=\"none\" stroke=\"#14b8a6\" stroke-width=\"1.4\"/>\n  <circle cx=\"110\" cy=\"86\" r=\"48\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/>\n  <circle cx=\"110\" cy=\"86\" r=\"64\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"1.4\"/>\n  <circle cx=\"110\" cy=\"86\" r=\"79\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"142\" cy=\"86\" r=\"3.5\" fill=\"#14b8a6\"/><circle cx=\"78\" cy=\"86\" r=\"3.5\" fill=\"#14b8a6\"/>\n  <circle cx=\"110\" cy=\"38\" r=\"3.5\" fill=\"#3b82f6\"/><circle cx=\"158\" cy=\"86\" r=\"3.5\" fill=\"#3b82f6\"/>\n  <circle cx=\"110\" cy=\"150\" r=\"3.5\" fill=\"#a855f7\"/>\n  <text x=\"142\" y=\"79\" font-size=\"9\" font-weight=\"700\" fill=\"#14b8a6\">K</text>\n  <text x=\"158\" y=\"79\" font-size=\"9\" font-weight=\"700\" fill=\"#3b82f6\">L</text>\n  <text x=\"174\" y=\"79\" font-size=\"9\" font-weight=\"700\" fill=\"#a855f7\">M</text>\n  <text x=\"190\" y=\"79\" font-size=\"9\" font-weight=\"700\" fill=\"#f59e0b\">N</text>\n  <rect x=\"210\" y=\"18\" width=\"142\" height=\"138\" rx=\"9\" fill=\"#14b8a6\" fill-opacity=\"0.08\" stroke=\"#14b8a6\" stroke-width=\"1.3\"/>\n  <text x=\"281\" y=\"37\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">बोर-ब्यूरी नियम (2n²)</text>\n  <text x=\"222\" y=\"60\" font-size=\"10\" fill=\"currentColor\">K (n=1) → 2×1² = 2 e⁻</text>\n  <text x=\"222\" y=\"82\" font-size=\"10\" fill=\"currentColor\">L (n=2) → 2×2² = 8 e⁻</text>\n  <text x=\"222\" y=\"104\" font-size=\"10\" fill=\"currentColor\">M (n=3) → 2×3² = 18 e⁻</text>\n  <text x=\"222\" y=\"126\" font-size=\"10\" fill=\"currentColor\">N (n=4) → 2×4² = 32 e⁻</text>\n  <text x=\"281\" y=\"147\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">बाहरी कक्षा में अधिकतम 8 e⁻</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 1: बोर का परमाणु मॉडल एवं बोर-ब्यूरी कक्षा वितरण (2n²)",
+          "en": "Fig 1: Bohr's atomic model and Bohr-Bury shell distribution (2n²)"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "नाभिक में प्रोटॉनों की संख्या ==परमाणु संख्या (Z)== और प्रोटॉन + न्यूट्रॉन का योग ==द्रव्यमान संख्या (A)== कहलाता है (n = A - Z)। समान Z पर भिन्न A वाले परमाणु **समस्थानिक (Isotopes)** और भिन्न Z पर समान A वाले परमाणु **समभारिक (Isobars)** कहलाते हैं।",
+          "en": "Number of protons in the nucleus is ==Atomic Number (Z)== and protons + neutrons is ==Mass Number (A)== (n = A - Z). Atoms with same Z but different A are **Isotopes**, while different Z with same A are **Isobars**."
+        }
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: समस्थानिकों के उपयोग — U-235 (परमाणु भट्ठी), Co-60 (कैंसर), I-131 (घेंघा/गोइटर), C-14 (जीवाश्म आयु), P-32 (रक्त कैंसर/पाइप रिसाव) और As-74 (ट्यूमर) हर बार पूछे जाते हैं।",
+          "en": "Exam Tip: Isotope uses — U-235 (nuclear reactor), Co-60 (cancer), I-131 (goitre), C-14 (fossil dating), P-32 (leukaemia/pipe leak), and As-74 (tumour) are classic exam questions."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. तीनों मौलिक कणों की तुलना (सारणी 4.1)",
+          "en": "1. Comparison of Fundamental Particles"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "गुण",
+            "en": "Property"
+          },
+          {
+            "hi": "इलेक्ट्रॉन (e⁻)",
+            "en": "Electron (e⁻)"
+          },
+          {
+            "hi": "प्रोटॉन (p⁺)",
+            "en": "Proton (p⁺)"
+          },
+          {
+            "hi": "न्यूट्रॉन (n)",
+            "en": "Neutron (n)"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "खोजकर्ता व वर्ष",
+              "en": "Discoverer & Year"
+            },
+            {
+              "hi": "जे. जे. टॉमसन (1897)",
+              "en": "J. J. Thomson (1897)"
+            },
+            {
+              "hi": "गोल्डस्टीन (1886)",
+              "en": "Goldstein (1886)"
+            },
+            {
+              "hi": "जेम्स चैडविक (1932)",
+              "en": "James Chadwick (1932)"
+            }
+          ],
+          [
+            {
+              "hi": "आवेश (सापेक्ष / निरपेक्ष)",
+              "en": "Charge (Rel / Abs)"
+            },
+            {
+              "hi": "-1 / -1.60 × 10⁻¹⁹ C",
+              "en": "-1 / -1.60 × 10⁻¹⁹ C"
+            },
+            {
+              "hi": "+1 / +1.60 × 10⁻¹⁹ C",
+              "en": "+1 / +1.60 × 10⁻¹⁹ C"
+            },
+            {
+              "hi": "0 (उदासीन)",
+              "en": "0 (Neutral)"
+            }
+          ],
+          [
+            {
+              "hi": "निरपेक्ष द्रव्यमान",
+              "en": "Absolute Mass"
+            },
+            {
+              "hi": "9.11 × 10⁻²⁸ g (1/1838 H)",
+              "en": "9.11 × 10⁻²⁸ g (1/1838 H)"
+            },
+            {
+              "hi": "1.67 × 10⁻²⁴ g (1 amu)",
+              "en": "1.67 × 10⁻²⁴ g (1 amu)"
+            },
+            {
+              "hi": "1.67 × 10⁻²⁴ g (1 amu)",
+              "en": "1.67 × 10⁻²⁴ g (1 amu)"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. तीनों परमाणु मॉडल का सार",
+          "en": "2. Summary of Three Atomic Models"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "टॉमसन का तरबूज मॉडल (1893/1898): परमाणु धनावेशित गोला है जिसमें इलेक्ट्रॉन तरबूज के बीजों की तरह धँसे हैं।",
+            "en": "Thomson's Watermelon Model: Atom is a positively charged sphere with electrons embedded like watermelon seeds."
+          },
+          {
+            "hi": "रदरफोर्ड का नाभिकीय मॉडल (1911): सोने के पतले पत्तर पर α-कण (He²⁺) प्रकीर्णन से नाभिक की खोज (1,00,000 में 1 कण वापस लौटा); दोष — घूमता इलेक्ट्रॉन ऊर्जा खोकर नाभिक में गिर जाना चाहिए था।",
+            "en": "Rutherford's Nuclear Model (1911): Alpha-particle (He²⁺) scattering on gold foil discovered the nucleus (1 in 100,000 rebounded); defect — revolving electron should lose energy and spiral into nucleus."
+          },
+          {
+            "hi": "नील्स बोर का मॉडल (1913): इलेक्ट्रॉन निश्चित ऊर्जा वाली वृत्ताकार कक्षाओं (K, L, M, N) में घूमते समय ऊर्जा का ह्रास नहीं करते; कक्षा बदलने पर ऊर्जा अवशोषण/उत्सर्जन होता है।",
+            "en": "Niels Bohr's Model (1913): Electrons revolve in fixed-energy orbits (K, L, M, N) without losing energy; energy is absorbed/emitted only when jumping shells."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. समस्थानिक, समभारिक एवं समन्यूट्रॉनिक",
+          "en": "3. Isotopes, Isobars & Isotones"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "वर्ग",
+            "en": "Category"
+          },
+          {
+            "hi": "परिभाषा",
+            "en": "Definition"
+          },
+          {
+            "hi": "उदाहरण",
+            "en": "Examples"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "समस्थानिक (Isotopes)",
+              "en": "Isotopes"
+            },
+            {
+              "hi": "परमाणु संख्या (Z) समान, द्रव्यमान संख्या (A) भिन्न; रासायनिक गुण समान।",
+              "en": "Same Z, different A; identical chemical properties."
+            },
+            {
+              "hi": "¹₁H, ²₁H, ³₁H; ³⁵₁₇Cl, ³⁷₁₇Cl; ¹²₆C, ¹⁴₆C",
+              "en": "¹₁H, ²₁H, ³₁H; ³⁵₁₇Cl, ³⁷₁₇Cl; ¹²₆C, ¹⁴₆C"
+            }
+          ],
+          [
+            {
+              "hi": "समभारिक (Isobars)",
+              "en": "Isobars"
+            },
+            {
+              "hi": "परमाणु संख्या (Z) भिन्न, द्रव्यमान संख्या (A) समान; रासायनिक गुण भिन्न।",
+              "en": "Different Z, same A; different chemical properties."
+            },
+            {
+              "hi": "⁴⁰₁₈Ar, ⁴⁰₁₉K, ⁴⁰₂₀Ca",
+              "en": "⁴⁰₁₈Ar, ⁴⁰₁₉K, ⁴⁰₂₀Ca"
+            }
+          ],
+          [
+            {
+              "hi": "समन्यूट्रॉनिक (Isotones)",
+              "en": "Isotones"
+            },
+            {
+              "hi": "Z व A दोनों भिन्न, परंतु न्यूट्रॉनों (n) की संख्या समान।",
+              "en": "Different Z and A, but equal neutron count (n)."
+            },
+            {
+              "hi": "¹⁴₆C (n=8) व ¹⁶₈O (n=8)",
+              "en": "¹⁴₆C (n=8) and ¹⁶₈O (n=8)"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. कैथोड किरणें, ऐनोड (कैनाल) किरणें और मौलिक कण",
+          "en": "1. Cathode Rays, Anode (Canal) Rays & Fundamental Particles"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "विसर्ग नली (निम्न दाब 0.01 mmHg, उच्च विभवांतर 10,000 V) में कैथोड से निकलने वाली ऋणावेशित किरणों को ==कैथोड किरणें== कहते हैं (सीधी रेखा में चलती हैं, पाद-चक्र घुमाती हैं, सभी गैसों के लिए e/m समान = 1.76 × 10⁸ C/g)। ==आर. ए. मिलिकन== के तेल-बिंदु प्रयोग से इलेक्ट्रॉन का आवेश 1.60 × 10⁻¹⁹ C निकला और द्रव्यमान 9.11 × 10⁻²⁸ g (H-परमाणु का 1/1838वाँ भाग) मिला। छिद्रयुक्त कैथोड से निकलने वाली धनावेशित ==ऐनोड/कैनाल किरणों== की खोज गोल्डस्टीन (1886) ने की (हाइड्रोजन से प्राप्त धन कण ही प्रोटॉन है)। ==1932 में चैडविक== ने बेरिलियम पर α-कणों के आघात से उदासीन **न्यूट्रॉन** खोजा।",
+          "en": "In a discharge tube (0.01 mmHg, 10,000 V), negatively charged ==cathode rays== travel in straight lines, rotate a paddle wheel, and have constant e/m (1.76 × 10⁸ C/g). ==R. A. Millikan's== oil-drop experiment found electron charge 1.60 × 10⁻¹⁹ C and mass 9.11 × 10⁻²⁸ g (1/1838 of H). **Goldstein (1886)** discovered positive ==anode/canal rays== (protons from H₂ gas). In ==1932, Chadwick== bombarded beryllium with α-particles to discover the neutral **neutron**."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. इलेक्ट्रॉनिक विन्यास, उपकक्षा, संयोजी व कोर इलेक्ट्रॉन",
+          "en": "2. Electronic Configuration, Subshells, Valence & Core Electrons"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "बोर-ब्यूरी नियम के अनुसार कक्षा n में अधिकतम इलेक्ट्रॉन ==2n²== (K: 2, L: 8, M: 18, N: 32) होते हैं, परंतु सबसे बाहरी कक्षा में अधिकतम 8 इलेक्ट्रॉन रह सकते हैं। प्रत्येक कक्षा उपकक्षाओं ==s (2), p (6), d (10), f (14)== से बनी है। सबसे बाहरी कक्षा के इलेक्ट्रॉन **संयोजी इलेक्ट्रॉन (Valence electrons)** और भीतरी कक्षाओं के शेष इलेक्ट्रॉन **कोर इलेक्ट्रॉन (Core electrons)** कहलाते हैं (जैसे Na₁₁ = 2,8,1 में संयोजी 1 व कोर 10)। धातुओं (बाहरी 1,2,3 e⁻) की संयोजकता = संयोजी इलेक्ट्रॉन, और अधातुओं (4,5,6,7,8 e⁻) की संयोजकता = 8 - संयोजी इलेक्ट्रॉन (जैसे F₉ = 2,7 की संयोजकता 8 - 7 → 1)।",
+          "en": "By the Bohr-Bury rule, maximum electrons in shell n is ==2n²== (K: 2, L: 8, M: 18, N: 32), with at most 8 in the outermost shell. Subshells hold ==s (2), p (6), d (10), f (14)==. Outermost electrons are **valence electrons** and inner ones are **core electrons** (Na₁₁ = 2,8,1 has 1 valence, 10 core). Valency for metals (1–3 outer e⁻) equals valence electrons; for non-metals (4–8 outer e⁻) it is 8 minus valence electrons (F₉ = 2,7 → valency 1)."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. समस्थानिक, भिन्नांक परमाणु द्रव्यमान और प्रमुख उपयोग",
+          "en": "3. Isotopes, Fractional Atomic Mass & Major Uses"
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 148\" role=\"img\" aria-label=\"Three Isotopes of Hydrogen\">\n  <rect x=\"10\" y=\"10\" width=\"106\" height=\"126\" rx=\"10\" fill=\"#14b8a6\" fill-opacity=\"0.10\" stroke=\"#14b8a6\" stroke-width=\"1.5\"/>\n  <circle cx=\"63\" cy=\"60\" r=\"32\" fill=\"none\" stroke=\"#14b8a6\" stroke-width=\"1.4\"/>\n  <circle cx=\"63\" cy=\"60\" r=\"14\" fill=\"#ef4444\" fill-opacity=\"0.2\" stroke=\"#ef4444\" stroke-width=\"1.4\"/>\n  <text x=\"63\" y=\"63\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">1p</text>\n  <circle cx=\"95\" cy=\"60\" r=\"4\" fill=\"#3b82f6\"/>\n  <text x=\"63\" y=\"110\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">प्रोटियम (¹₁H)</text>\n  <text x=\"63\" y=\"125\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.8\">p:1, n:0, e:1</text>\n\n  <rect x=\"127\" y=\"10\" width=\"106\" height=\"126\" rx=\"10\" fill=\"#3b82f6\" fill-opacity=\"0.10\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/>\n  <circle cx=\"180\" cy=\"60\" r=\"32\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/>\n  <circle cx=\"180\" cy=\"60\" r=\"15\" fill=\"#ef4444\" fill-opacity=\"0.2\" stroke=\"#ef4444\" stroke-width=\"1.4\"/>\n  <text x=\"180\" y=\"63\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">1p,1n</text>\n  <circle cx=\"212\" cy=\"60\" r=\"4\" fill=\"#3b82f6\"/>\n  <text x=\"180\" y=\"110\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">ड्यूटेरियम (²₁H)</text>\n  <text x=\"180\" y=\"125\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.8\">p:1, n:1, e:1</text>\n\n  <rect x=\"244\" y=\"10\" width=\"106\" height=\"126\" rx=\"10\" fill=\"#a855f7\" fill-opacity=\"0.10\" stroke=\"#a855f7\" stroke-width=\"1.5\"/>\n  <circle cx=\"297\" cy=\"60\" r=\"32\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"1.4\"/>\n  <circle cx=\"297\" cy=\"60\" r=\"15\" fill=\"#ef4444\" fill-opacity=\"0.2\" stroke=\"#ef4444\" stroke-width=\"1.4\"/>\n  <text x=\"297\" y=\"63\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">1p,2n</text>\n  <circle cx=\"329\" cy=\"60\" r=\"4\" fill=\"#3b82f6\"/>\n  <text x=\"297\" y=\"110\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">ट्राइटियम (³₁H)</text>\n  <text x=\"297\" y=\"125\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.8\">p:1, n:2, e:1</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 2: हाइड्रोजन के तीन समस्थानिक — प्रोटियम, ड्यूटेरियम और ट्राइटियम",
+          "en": "Fig 2: Three isotopes of Hydrogen — Protium, Deuterium, and Tritium"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "प्रकृति में क्लोरीन के दो समस्थानिक ==³⁵₁₇Cl (75%)== और ==³⁷₁₇Cl (25%)== मिलते हैं, अतः क्लोरीन का औसत परमाणु द्रव्यमान (35×75/100 + 37×25/100) = ==35.5 amu== भिन्नांक होता है। **समस्थानिकों के प्रमुख उपयोग**: (1) U-235 — परमाणु भट्ठी में ईंधन, (2) Co-60 — कैंसर का उपचार, (3) I-131 — घेंघा रोग का इलाज, (4) C-14 — जीवाश्मों की आयु ज्ञात करना, (5) As-74 — ट्यूमर का पता, (6) P-32 — रक्त कैंसर उपचार व भूमिगत पाइप रिसाव का पता लगाना।",
+          "en": "Natural chlorine has ==³⁵₁₇Cl (75%)== and ==³⁷₁₇Cl (25%)==, giving a fractional average atomic mass of ==35.5 amu==. **Major uses of isotopes**: (1) U-235 — nuclear reactor fuel, (2) Co-60 — cancer therapy, (3) I-131 — goitre treatment, (4) C-14 — carbon dating of fossils, (5) As-74 — tumour detection, (6) P-32 — leukaemia treatment and detecting underground pipe leaks."
+        }
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र अक्सर हाइड्रोजन (¹₁H) में 1 न्यूट्रॉन लिख देते हैं। याद रखें — !!साधारण हाइड्रोजन (प्रोटियम) एकमात्र परमाणु है जिसके नाभिक में कोई न्यूट्रॉन (n = 0) नहीं होता!!।",
+          "en": "Common Mistake: Students often write 1 neutron in ordinary hydrogen (¹₁H). Remember — !!protium (¹₁H) is the only atom with zero neutrons (n = 0) in its nucleus!!."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली (Key Terms)",
+          "en": "Key Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==नाभिक (Nucleus)==: परमाणु का अत्यंत छोटा धनावेशित केंद्र जहाँ प्रोटॉन व न्यूट्रॉन (न्यूक्लियॉन) रहते हैं।",
+            "en": "==Nucleus==: Tiny positively charged centre of an atom housing protons and neutrons (nucleons)."
+          },
+          {
+            "hi": "==परमाणु संख्या (Z)==: परमाणु के नाभिक में उपस्थित कुल प्रोटॉनों की संख्या।",
+            "en": "==Atomic Number (Z)==: Total number of protons in the nucleus of an atom."
+          },
+          {
+            "hi": "==द्रव्यमान संख्या (A)==: नाभिक में प्रोटॉनों और न्यूट्रॉनों की संख्या का योगफल (A = Z + n)।",
+            "en": "==Mass Number (A)==: Sum of protons and neutrons in the nucleus (A = Z + n)."
+          },
+          {
+            "hi": "==समस्थानिक (Isotopes)==: एक ही तत्त्व के समान Z किंतु भिन्न A वाले परमाणु।",
+            "en": "==Isotopes==: Atoms of the same element having the same Z but different A."
+          },
+          {
+            "hi": "==समभारिक (Isobars)==: भिन्न तत्त्वों के भिन्न Z किंतु समान A वाले परमाणु (⁴⁰Ar, ⁴⁰K, ⁴⁰Ca)।",
+            "en": "==Isobars==: Atoms of different elements with different Z but same A (⁴⁰Ar, ⁴⁰K, ⁴⁰Ca)."
+          },
+          {
+            "hi": "==संयोजी व कोर इलेक्ट्रॉन==: बाहरी कक्षा के इलेक्ट्रॉन संयोजी और भीतरी कक्षाओं के शेष कोर इलेक्ट्रॉन।",
+            "en": "==Valence & Core Electrons==: Outermost shell electrons are valence; inner shell electrons are core."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SCI-04-FC-001",
+      "f": {
+        "hi": "इलेक्ट्रॉन, प्रोटॉन और न्यूट्रॉन के खोजकर्ता व वर्ष बताइए।",
+        "en": "Name the discoverers and years of electron, proton, and neutron."
+      },
+      "b": {
+        "hi": "इलेक्ट्रॉन: जे. जे. टॉमसन (1897), प्रोटॉन: गोल्डस्टीन (1886), न्यूट्रॉन: जेम्स चैडविक (1932)।",
+        "en": "Electron: Thomson (1897), Proton: Goldstein (1886), Neutron: Chadwick (1932)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-002",
+      "f": {
+        "hi": "इलेक्ट्रॉन का आवेश किस वैज्ञानिक ने ज्ञात किया और इसका मान क्या है?",
+        "en": "Who determined the charge of an electron and what is its value?"
+      },
+      "b": {
+        "hi": "आर. ए. मिलिकन (तेल-बिंदु प्रयोग) ने; -1.60 × 10⁻¹⁹ कूलॉम।",
+        "en": "R. A. Millikan (oil-drop experiment); -1.60 × 10⁻¹⁹ C."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-003",
+      "f": {
+        "hi": "इलेक्ट्रॉन का द्रव्यमान कितना होता है और यह H-परमाणु का कितना भाग है?",
+        "en": "What is the mass of an electron and its fraction of an H atom?"
+      },
+      "b": {
+        "hi": "9.11 × 10⁻²⁸ g (9.11 × 10⁻³¹ kg); H-परमाणु का 1/1838वाँ भाग।",
+        "en": "9.11 × 10⁻²⁸ g (9.11 × 10⁻³¹ kg); 1/1838th of H atom."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-004",
+      "f": {
+        "hi": "प्रोटॉन और न्यूट्रॉन का निरपेक्ष द्रव्यमान कितना होता है?",
+        "en": "What is the absolute mass of a proton and a neutron?"
+      },
+      "b": {
+        "hi": "लगभग 1.67 × 10⁻²⁴ g (लगभग 1 amu)।",
+        "en": "Approximately 1.67 × 10⁻²⁴ g (~1 amu)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-005",
+      "f": {
+        "hi": "कैनाल किरणें (ऐनोड किरणें) किस आवेश से युक्त होती हैं?",
+        "en": "What charge do canal rays (anode rays) carry?"
+      },
+      "b": {
+        "hi": "धन आवेश (+ve)।",
+        "en": "Positive charge (+ve)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-006",
+      "f": {
+        "hi": "किस परमाणु के नाभिक में कोई न्यूट्रॉन नहीं होता?",
+        "en": "Which atom has no neutron in its nucleus?"
+      },
+      "b": {
+        "hi": "साधारण हाइड्रोजन (प्रोटियम, ¹₁H) के नाभिक में।",
+        "en": "Ordinary hydrogen (Protium, ¹₁H)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-007",
+      "f": {
+        "hi": "परमाणु का 'तरबूज मॉडल' किसने दिया था?",
+        "en": "Who proposed the 'Watermelon Model' of the atom?"
+      },
+      "b": {
+        "hi": "जे. जे. टॉमसन ने।",
+        "en": "J. J. Thomson."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-008",
+      "f": {
+        "hi": "परमाणु के नाभिक (Nucleus) की खोज किसने और कब की?",
+        "en": "Who discovered the atomic nucleus and when?"
+      },
+      "b": {
+        "hi": "अर्नेस्ट रदरफोर्ड ने 1911 में (सोने के पत्तर पर α-कण प्रकीर्णन प्रयोग से)।",
+        "en": "Ernest Rutherford in 1911 (gold-foil α-scattering experiment)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-009",
+      "f": {
+        "hi": "अल्फा (α) कण का आवेश और द्रव्यमान क्या होता है?",
+        "en": "What are the charge and mass of an alpha (α) particle?"
+      },
+      "b": {
+        "hi": "आवेश +2 और द्रव्यमान 4 amu (हीलियम नाभिक He²⁺)।",
+        "en": "Charge +2 and mass 4 amu (Helium nucleus He²⁺)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-010",
+      "f": {
+        "hi": "नील्स बोर ने परमाणु का संशोधित मॉडल कब प्रस्तुत किया?",
+        "en": "When did Niels Bohr present his atomic model?"
+      },
+      "b": {
+        "hi": "1913 में।",
+        "en": "In 1913."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-011",
+      "f": {
+        "hi": "बोर-ब्यूरी योजना के अनुसार किसी कक्षा में अधिकतम इलेक्ट्रॉनों का सूत्र क्या है?",
+        "en": "What is the Bohr-Bury formula for maximum electrons in a shell?"
+      },
+      "b": {
+        "hi": "2n² (K: 2, L: 8, M: 18, N: 32; सबसे बाहरी कक्षा में अधिकतम 8)।",
+        "en": "2n² (K: 2, L: 8, M: 18, N: 32; max 8 in outermost shell)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-012",
+      "f": {
+        "hi": "चारों उपकक्षाओं (s, p, d, f) में अधिकतम इलेक्ट्रॉनों की संख्या कितनी है?",
+        "en": "How many maximum electrons can s, p, d, f subshells hold?"
+      },
+      "b": {
+        "hi": "s: 2, p: 6, d: 10, f: 14।",
+        "en": "s: 2, p: 6, d: 10, f: 14."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-013",
+      "f": {
+        "hi": "सोडियम (Z=11) का इलेक्ट्रॉनिक विन्यास, संयोजी व कोर इलेक्ट्रॉन बताइए।",
+        "en": "State electronic configuration, valence and core electrons of Na (Z=11)."
+      },
+      "b": {
+        "hi": "विन्यास: 2, 8, 1; संयोजी इलेक्ट्रॉन: 1; कोर इलेक्ट्रॉन: 10।",
+        "en": "Config: 2, 8, 1; Valence: 1; Core: 10."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-014",
+      "f": {
+        "hi": "परमाणु संख्या (Z) और द्रव्यमान संख्या (A) के सूत्र क्या हैं?",
+        "en": "What are the formulas for Atomic Number (Z) and Mass Number (A)?"
+      },
+      "b": {
+        "hi": "Z = प्रोटॉनों की संख्या; A = p + n = Z + n (अतः n = A - Z)।",
+        "en": "Z = number of protons; A = p + n = Z + n (so n = A - Z)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-015",
+      "f": {
+        "hi": "²³₁₁Na परमाणु में प्रोटॉन, इलेक्ट्रॉन और न्यूट्रॉन की संख्या कितनी है?",
+        "en": "Find protons, electrons, and neutrons in ²³₁₁Na."
+      },
+      "b": {
+        "hi": "p = 11, e = 11, n = 23 - 11 = 12।",
+        "en": "p = 11, e = 11, n = 23 - 11 = 12."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-016",
+      "f": {
+        "hi": "हाइड्रोजन के तीन समस्थानिक कौन-से हैं?",
+        "en": "What are the three isotopes of hydrogen?"
+      },
+      "b": {
+        "hi": "प्रोटियम (¹₁H), ड्यूटेरियम (²₁H) और ट्राइटियम (³₁H)।",
+        "en": "Protium (¹₁H), Deuterium (²₁H), and Tritium (³₁H)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-017",
+      "f": {
+        "hi": "प्रकृति में क्लोरीन का औसत परमाणु द्रव्यमान 35.5 amu क्यों होता है?",
+        "en": "Why is chlorine's average atomic mass 35.5 amu?"
+      },
+      "b": {
+        "hi": "क्योंकि इसमें ³⁵Cl (75%) और ³⁷Cl (25%) समस्थानिक होते हैं।",
+        "en": "Because it exists as 75% ³⁵Cl and 25% ³⁷Cl isotopes."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-018",
+      "f": {
+        "hi": "परमाणु भट्ठी (Atomic Reactor) में ईंधन के रूप में किस समस्थानिक का उपयोग होता है?",
+        "en": "Which isotope is used as fuel in nuclear reactors?"
+      },
+      "b": {
+        "hi": "यूरेनियम-235 (U-235) का।",
+        "en": "Uranium-235 (U-235)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-019",
+      "f": {
+        "hi": "कैंसर के उपचार में किस समस्थानिक का उपयोग किया जाता है?",
+        "en": "Which isotope is used in cancer treatment?"
+      },
+      "b": {
+        "hi": "कोबाल्ट-60 (Co-60) का।",
+        "en": "Cobalt-60 (Co-60)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-020",
+      "f": {
+        "hi": "घेंघा (Goitre) रोग के इलाज में किस समस्थानिक का प्रयोग होता है?",
+        "en": "Which isotope is used to treat goitre?"
+      },
+      "b": {
+        "hi": "आयोडीन-131 (I-131) का।",
+        "en": "Iodine-131 (I-131)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-021",
+      "f": {
+        "hi": "जीवाश्मों (Fossils) की आयु ज्ञात करने में किस समस्थानिक का उपयोग होता है?",
+        "en": "Which isotope is used to determine the age of fossils?"
+      },
+      "b": {
+        "hi": "कार्बन-14 (C-14) का।",
+        "en": "Carbon-14 (C-14)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-022",
+      "f": {
+        "hi": "रक्त कैंसर और भूमिगत पाइप रिसाव का पता लगाने में कौन-सा समस्थानिक प्रयुक्त होता है?",
+        "en": "Which isotope is used for blood cancer and detecting pipe leaks?"
+      },
+      "b": {
+        "hi": "फॉस्फोरस-32 (P-32) (ट्यूमर हेतु आर्सेनिक-74)।",
+        "en": "Phosphorus-32 (P-32) (Arsenic-74 for tumours)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-023",
+      "f": {
+        "hi": "समभारिक (Isobars) के तीन प्रसिद्ध उदाहरण बताइए।",
+        "en": "Give three classic examples of isobars."
+      },
+      "b": {
+        "hi": "आर्गन (⁴⁰₁₈Ar), पोटैशियम (⁴⁰₁₉K) और कैल्सियम (⁴⁰₂₀Ca)।",
+        "en": "Argon (⁴⁰₁₈Ar), Potassium (⁴⁰₁₉K), and Calcium (⁴⁰₂₀Ca)."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-024",
+      "f": {
+        "hi": "समन्यूट्रॉनिक (Isotones) किसे कहते हैं?",
+        "en": "What are isotones?"
+      },
+      "b": {
+        "hi": "भिन्न तत्त्व जिनके Z व A भिन्न हों पर न्यूट्रॉनों की संख्या समान हो।",
+        "en": "Atoms of different elements with different Z and A but equal neutrons."
+      }
+    },
+    {
+      "id": "B9-SCI-04-FC-025",
+      "f": {
+        "hi": "परमाणु विद्युततः उदासीन क्यों होता है?",
+        "en": "Why is an atom electrically neutral?"
+      },
+      "b": {
+        "hi": "क्योंकि उसमें धनावेशित प्रोटॉनों की संख्या ऋणावेशित इलेक्ट्रॉनों के बराबर होती है।",
+        "en": "Because the number of positive protons equals negative electrons."
+      }
+    }
+  ]
+}

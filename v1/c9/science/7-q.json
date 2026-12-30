@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SCI-07",
+  "cls": "9",
+  "sub": "science",
+  "part": "physics",
+  "ch": "07",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SCI-07-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन सदिश राशि (Vector Quantity) है?",
+        "en": "Which of the following is a vector quantity?"
+      },
+      "o": [
+        {
+          "hi": "दूरी",
+          "en": "Distance"
+        },
+        {
+          "hi": "चाल",
+          "en": "Speed"
+        },
+        {
+          "hi": "विस्थापन",
+          "en": "Displacement"
+        },
+        {
+          "hi": "समय",
+          "en": "Time"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "विस्थापन में परिमाण और दिशा दोनों होते हैं, अतः यह सदिश राशि है।",
+        "en": "Displacement has both magnitude and direction, so it is a vector."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन अदिश राशि (Scalar Quantity) है?",
+        "en": "Which of the following is a scalar quantity?"
+      },
+      "o": [
+        {
+          "hi": "वेग",
+          "en": "Velocity"
+        },
+        {
+          "hi": "त्वरण",
+          "en": "Acceleration"
+        },
+        {
+          "hi": "चाल",
+          "en": "Speed"
+        },
+        {
+          "hi": "बल",
+          "en": "Force"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "चाल में केवल परिमाण होता है, दिशा नहीं।",
+        "en": "Speed has magnitude only, no direction."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किसी गतिशील वस्तु के लिए दूरी और विस्थापन के परिमाण का अनुपात हमेशा होता है:",
+        "en": "For a moving object, the ratio of distance to magnitude of displacement is always:"
+      },
+      "o": [
+        {
+          "hi": "1 से कम",
+          "en": "Less than 1"
+        },
+        {
+          "hi": "1 के बराबर",
+          "en": "Equal to 1"
+        },
+        {
+          "hi": "1 के बराबर या 1 से अधिक",
+          "en": "Equal to or greater than 1"
+        },
+        {
+          "hi": "शून्य",
+          "en": "Zero"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "दूरी सदैव विस्थापन के परिमाण से बड़ी या बराबर होती है।",
+        "en": "Distance is always greater than or equal to the magnitude of displacement."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वाहनों में तय की गई दूरी मापने वाले यंत्र को क्या कहते हैं?",
+        "en": "The device that measures distance travelled by a vehicle is called:"
+      },
+      "o": [
+        {
+          "hi": "स्पीडोमीटर",
+          "en": "Speedometer"
+        },
+        {
+          "hi": "ओडोमीटर",
+          "en": "Odometer"
+        },
+        {
+          "hi": "बैरोमीटर",
+          "en": "Barometer"
+        },
+        {
+          "hi": "थर्मामीटर",
+          "en": "Thermometer"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ओडोमीटर दूरी और स्पीडोमीटर तात्क्षणिक चाल मापता है।",
+        "en": "Odometer measures distance; speedometer measures speed."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "चाल और वेग का SI मात्रक क्या होता है?",
+        "en": "What is the SI unit of speed and velocity?"
+      },
+      "o": [
+        {
+          "hi": "m/s²",
+          "en": "m/s²"
+        },
+        {
+          "hi": "m/s",
+          "en": "m/s"
+        },
+        {
+          "hi": "km/h",
+          "en": "km/h"
+        },
+        {
+          "hi": "cm/s",
+          "en": "cm/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "चाल और वेग दोनों का SI मात्रक मीटर/सेकंड (m/s) है।",
+        "en": "Both speed and velocity have SI unit m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "त्वरण (Acceleration) का SI मात्रक क्या है?",
+        "en": "What is the SI unit of acceleration?"
+      },
+      "o": [
+        {
+          "hi": "m/s",
+          "en": "m/s"
+        },
+        {
+          "hi": "m/s²",
+          "en": "m/s²"
+        },
+        {
+          "hi": "m²/s",
+          "en": "m²/s"
+        },
+        {
+          "hi": "kg·m/s",
+          "en": "kg·m/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "त्वरण = वेग परिवर्तन / समय → मात्रक m/s²।",
+        "en": "Acceleration = change in velocity / time → unit m/s²."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ऋणात्मक त्वरण को क्या कहा जाता है?",
+        "en": "Negative acceleration is called:"
+      },
+      "o": [
+        {
+          "hi": "वेग",
+          "en": "Velocity"
+        },
+        {
+          "hi": "मंदन",
+          "en": "Retardation"
+        },
+        {
+          "hi": "विस्थापन",
+          "en": "Displacement"
+        },
+        {
+          "hi": "चाल",
+          "en": "Speed"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वेग घटने पर त्वरण ऋणात्मक होता है, जिसे मंदन कहते हैं।",
+        "en": "When velocity decreases, negative acceleration is called retardation."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "एकसमान वेग से चलती हुई वस्तु का त्वरण कितना होता है?",
+        "en": "What is the acceleration of an object moving with uniform velocity?"
+      },
+      "o": [
+        {
+          "hi": "अधिकतम",
+          "en": "Maximum"
+        },
+        {
+          "hi": "ऋणात्मक",
+          "en": "Negative"
+        },
+        {
+          "hi": "शून्य",
+          "en": "Zero"
+        },
+        {
+          "hi": "9.8 m/s²",
+          "en": "9.8 m/s²"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "वेग में कोई परिवर्तन नहीं (v = u), अतः a = 0।",
+        "en": "No change in velocity (v = u), so a = 0."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दूरी-समय (s-t) ग्राफ की ढाल (Slope) क्या बताती है?",
+        "en": "The slope of a distance-time graph gives:"
+      },
+      "o": [
+        {
+          "hi": "त्वरण",
+          "en": "Acceleration"
+        },
+        {
+          "hi": "चाल",
+          "en": "Speed"
+        },
+        {
+          "hi": "विस्थापन",
+          "en": "Displacement"
+        },
+        {
+          "hi": "बल",
+          "en": "Force"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ढाल = दूरी / समय = चाल।",
+        "en": "Slope = distance / time = speed."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वेग-समय (v-t) ग्राफ की ढाल (Slope) क्या बताती है?",
+        "en": "The slope of a velocity-time graph gives:"
+      },
+      "o": [
+        {
+          "hi": "दूरी",
+          "en": "Distance"
+        },
+        {
+          "hi": "चाल",
+          "en": "Speed"
+        },
+        {
+          "hi": "त्वरण",
+          "en": "Acceleration"
+        },
+        {
+          "hi": "विस्थापन",
+          "en": "Displacement"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "ढाल = वेग परिवर्तन / समय = त्वरण।",
+        "en": "Slope = change in velocity / time = acceleration."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वेग-समय (v-t) ग्राफ के नीचे घिरा क्षेत्रफल क्या दर्शाता है?",
+        "en": "The area under a velocity-time graph represents:"
+      },
+      "o": [
+        {
+          "hi": "त्वरण",
+          "en": "Acceleration"
+        },
+        {
+          "hi": "विस्थापन",
+          "en": "Displacement"
+        },
+        {
+          "hi": "बल",
+          "en": "Force"
+        },
+        {
+          "hi": "संवेग",
+          "en": "Momentum"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वेग × समय = विस्थापन।",
+        "en": "Velocity × time = displacement."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "यदि कोई वस्तु विराम में है, तो उसका दूरी-समय ग्राफ होगा:",
+        "en": "If an object is at rest, its distance-time graph is:"
+      },
+      "o": [
+        {
+          "hi": "मूलबिंदु से सीधी रेखा",
+          "en": "Straight line from origin"
+        },
+        {
+          "hi": "समय-अक्ष के समांतर सीधी रेखा",
+          "en": "Straight line parallel to time axis"
+        },
+        {
+          "hi": "परवलय",
+          "en": "Parabola"
+        },
+        {
+          "hi": "ऊर्ध्वाधर रेखा",
+          "en": "Vertical line"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "समय बढ़ने पर भी दूरी नियत रहती है, अतः ग्राफ समय-अक्ष के समांतर होता है।",
+        "en": "Distance stays constant as time passes, giving a line parallel to the time axis."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-013",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "एकसमान त्वरित गति का विस्थापन-समय ग्राफ कैसा होता है?",
+        "en": "The displacement-time graph for uniformly accelerated motion is:"
+      },
+      "o": [
+        {
+          "hi": "सीधी रेखा",
+          "en": "Straight line"
+        },
+        {
+          "hi": "समय-अक्ष के समांतर",
+          "en": "Parallel to time axis"
+        },
+        {
+          "hi": "परवलय (वक्र रेखा)",
+          "en": "Parabola (curved line)"
+        },
+        {
+          "hi": "वृत्त",
+          "en": "Circle"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "s = ½at² (u = 0) एक द्विघात संबंध है जिसका ग्राफ परवलय होता है।",
+        "en": "s = ½at² gives a parabolic curve."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गति का पहला समीकरण कौन-सा है?",
+        "en": "Which is the first equation of motion?"
+      },
+      "o": [
+        {
+          "hi": "s = ut + ½at²",
+          "en": "s = ut + ½at²"
+        },
+        {
+          "hi": "v = u + at",
+          "en": "v = u + at"
+        },
+        {
+          "hi": "v² = u² + 2as",
+          "en": "v² = u² + 2as"
+        },
+        {
+          "hi": "s = vt",
+          "en": "s = vt"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वेग-समय संबंध v = u + at गति का पहला समीकरण है।",
+        "en": "Velocity-time relation v = u + at is the first equation."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गति का तीसरा (वेग-विस्थापन) समीकरण कौन-सा है?",
+        "en": "Which is the third (velocity-displacement) equation of motion?"
+      },
+      "o": [
+        {
+          "hi": "v = u + at",
+          "en": "v = u + at"
+        },
+        {
+          "hi": "s = ut + ½at²",
+          "en": "s = ut + ½at²"
+        },
+        {
+          "hi": "v² = u² + 2as",
+          "en": "v² = u² + 2as"
+        },
+        {
+          "hi": "v = 2πr/t",
+          "en": "v = 2πr/t"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "v² = u² + 2as वेग और विस्थापन में संबंध दर्शाता है।",
+        "en": "v² = u² + 2as relates velocity and displacement."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "एकसमान वृत्तीय गति में कौन-सी राशि नियत रहती है?",
+        "en": "Which quantity remains constant in uniform circular motion?"
+      },
+      "o": [
+        {
+          "hi": "वेग",
+          "en": "Velocity"
+        },
+        {
+          "hi": "दिशा",
+          "en": "Direction"
+        },
+        {
+          "hi": "चाल",
+          "en": "Speed"
+        },
+        {
+          "hi": "विस्थापन",
+          "en": "Displacement"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "वृत्तीय गति में चाल अचर रहती है, पर दिशा लगातार बदलने से वेग बदलता है।",
+        "en": "Speed stays constant while direction and velocity continuously change."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "एकसमान वृत्तीय गति कैसी गति है?",
+        "en": "Uniform circular motion is an example of:"
+      },
+      "o": [
+        {
+          "hi": "अत्वरित गति",
+          "en": "Unaccelerated motion"
+        },
+        {
+          "hi": "त्वरित गति",
+          "en": "Accelerated motion"
+        },
+        {
+          "hi": "रैखिक गति",
+          "en": "Linear motion"
+        },
+        {
+          "hi": "विराम अवस्था",
+          "en": "Rest"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दिशा लगातार बदलने से वेग बदलता है, अतः यह त्वरित गति है।",
+        "en": "Continuous direction change causes velocity change, making it accelerated."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वृत्ताकार पथ पर चल रहे कण के वेग की दिशा किसी बिंदु पर होती है:",
+        "en": "The direction of velocity at any point on a circular path is:"
+      },
+      "o": [
+        {
+          "hi": "केंद्र की ओर",
+          "en": "Towards the centre"
+        },
+        {
+          "hi": "स्पर्शरेखा के अनुदिश",
+          "en": "Along the tangent"
+        },
+        {
+          "hi": "बाहर की ओर",
+          "en": "Radially outward"
+        },
+        {
+          "hi": "ऊर्ध्वाधर",
+          "en": "Vertical"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "किसी क्षण वेग की दिशा उस बिंदु पर खींची गई स्पर्शरेखा के अनुदिश होती है।",
+        "en": "Instantaneous velocity acts along the tangent at that point."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सूर्य के चारों ओर पृथ्वी की गति किस प्रकार की गति है?",
+        "en": "The motion of Earth around the Sun is:"
+      },
+      "o": [
+        {
+          "hi": "रैखिक गति",
+          "en": "Linear motion"
+        },
+        {
+          "hi": "वृत्तीय/आवर्त गति",
+          "en": "Circular/Periodic motion"
+        },
+        {
+          "hi": "अनियमित गति",
+          "en": "Random motion"
+        },
+        {
+          "hi": "विराम",
+          "en": "Rest"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पृथ्वी निश्चित पथ पर निश्चित अवधि में सूर्य की परिक्रमा करती है।",
+        "en": "Earth revolves around the Sun along a closed orbit periodically."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दीवार घड़ी के पेंडुलम की गति क्या कहलाती है?",
+        "en": "The motion of a wall clock pendulum is called:"
+      },
+      "o": [
+        {
+          "hi": "रैखिक गति",
+          "en": "Linear motion"
+        },
+        {
+          "hi": "दोलनी गति",
+          "en": "Oscillatory motion"
+        },
+        {
+          "hi": "वृत्तीय गति",
+          "en": "Circular motion"
+        },
+        {
+          "hi": "घूर्णन गति",
+          "en": "Rotational motion"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "माध्य स्थिति के आगे-पीछे चलने को दोलनी गति कहते हैं।",
+        "en": "To-and-fro motion about a mean position is oscillatory motion."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "[आँकिक] 36 km/h की चाल m/s में कितनी होगी?",
+        "en": "[Numerical] A speed of 36 km/h in m/s is:"
+      },
+      "o": [
+        {
+          "hi": "5 m/s",
+          "en": "5 m/s"
+        },
+        {
+          "hi": "10 m/s",
+          "en": "10 m/s"
+        },
+        {
+          "hi": "15 m/s",
+          "en": "15 m/s"
+        },
+        {
+          "hi": "20 m/s",
+          "en": "20 m/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "36 × 5/18 = 10 m/s।",
+        "en": "36 × 5/18 = 10 m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "[आँकिक] 72 km/h की चाल m/s में कितनी होगी?",
+        "en": "[Numerical] A speed of 72 km/h in m/s is:"
+      },
+      "o": [
+        {
+          "hi": "10 m/s",
+          "en": "10 m/s"
+        },
+        {
+          "hi": "15 m/s",
+          "en": "15 m/s"
+        },
+        {
+          "hi": "20 m/s",
+          "en": "20 m/s"
+        },
+        {
+          "hi": "25 m/s",
+          "en": "25 m/s"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "72 × 5/18 = 20 m/s।",
+        "en": "72 × 5/18 = 20 m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "[आँकिक] 15 m/s की चाल km/h में कितनी होगी?",
+        "en": "[Numerical] A speed of 15 m/s in km/h is:"
+      },
+      "o": [
+        {
+          "hi": "36 km/h",
+          "en": "36 km/h"
+        },
+        {
+          "hi": "45 km/h",
+          "en": "45 km/h"
+        },
+        {
+          "hi": "54 km/h",
+          "en": "54 km/h"
+        },
+        {
+          "hi": "72 km/h",
+          "en": "72 km/h"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "15 × 18/5 = 54 km/h।",
+        "en": "15 × 18/5 = 54 km/h."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] एक कण 3 m पूर्व और फिर 4 m उत्तर चलता है। इसका विस्थापन कितना होगा?",
+        "en": "[Numerical] A particle moves 3 m East and then 4 m North. Its displacement is:"
+      },
+      "o": [
+        {
+          "hi": "7 m",
+          "en": "7 m"
+        },
+        {
+          "hi": "5 m",
+          "en": "5 m"
+        },
+        {
+          "hi": "1 m",
+          "en": "1 m"
+        },
+        {
+          "hi": "12 m",
+          "en": "12 m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाइथागोरस प्रमेय से √(3² + 4²) = √25 = 5 m।",
+        "en": "By Pythagoras theorem, √(3² + 4²) = 5 m."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] r त्रिज्या के वृत्ताकार पथ का आधा चक्कर लगाने पर दूरी और विस्थापन क्रमशः होंगे:",
+        "en": "[Numerical] After half a round of a circle of radius r, distance and displacement are:"
+      },
+      "o": [
+        {
+          "hi": "2πr, 0",
+          "en": "2πr, 0"
+        },
+        {
+          "hi": "πr, 2r",
+          "en": "πr, 2r"
+        },
+        {
+          "hi": "2πr, 2r",
+          "en": "2πr, 2r"
+        },
+        {
+          "hi": "πr, 0",
+          "en": "πr, 0"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आधा चक्कर: दूरी = अर्धपरिधि (πr), विस्थापन = व्यास (2r)।",
+        "en": "Half round: distance = πr, displacement = diameter = 2r."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] r त्रिज्या के वृत्त का 1 पूरा चक्कर लगाने पर विस्थापन कितना होगा?",
+        "en": "[Numerical] Displacement after completing 1 full round of a circle of radius r is:"
+      },
+      "o": [
+        {
+          "hi": "2πr",
+          "en": "2πr"
+        },
+        {
+          "hi": "πr",
+          "en": "πr"
+        },
+        {
+          "hi": "2r",
+          "en": "2r"
+        },
+        {
+          "hi": "0",
+          "en": "0"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "प्रारंभिक व अंतिम बिंदु एक ही हैं, अतः विस्थापन = 0।",
+        "en": "Start and end points coincide, so displacement = 0."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] एक वस्तु 16 m दूरी 4 s में और अगली 16 m दूरी 2 s में तय करती है। औसत चाल है:",
+        "en": "[Numerical] An object covers 16 m in 4 s and another 16 m in 2 s. Average speed is:"
+      },
+      "o": [
+        {
+          "hi": "4 m/s",
+          "en": "4 m/s"
+        },
+        {
+          "hi": "5.33 m/s",
+          "en": "5.33 m/s"
+        },
+        {
+          "hi": "6 m/s",
+          "en": "6 m/s"
+        },
+        {
+          "hi": "8 m/s",
+          "en": "8 m/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "औसत चाल = (16 + 16)/(4 + 2) = 32/6 = 5.33 m/s।",
+        "en": "Average speed = 32 / 6 = 5.33 m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-028",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] विराम से चलकर एक कार 10 s में 20 m/s वेग पा लेती है। इसका त्वरण होगा:",
+        "en": "[Numerical] Starting from rest, a car reaches 20 m/s in 10 s. Its acceleration is:"
+      },
+      "o": [
+        {
+          "hi": "0.5 m/s²",
+          "en": "0.5 m/s²"
+        },
+        {
+          "hi": "2 m/s²",
+          "en": "2 m/s²"
+        },
+        {
+          "hi": "10 m/s²",
+          "en": "10 m/s²"
+        },
+        {
+          "hi": "200 m/s²",
+          "en": "200 m/s²"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "a = (v - u)/t = (20 - 0)/10 = 2 m/s²।",
+        "en": "a = (20 - 0)/10 = 2 m/s²."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] एक ट्रेन 20 m/s से चल रही है। ब्रेक लगाने पर 5 s में रुक जाती है। मंदन कितना है?",
+        "en": "[Numerical] A train at 20 m/s stops in 5 s on braking. The retardation is:"
+      },
+      "o": [
+        {
+          "hi": "2 m/s²",
+          "en": "2 m/s²"
+        },
+        {
+          "hi": "4 m/s²",
+          "en": "4 m/s²"
+        },
+        {
+          "hi": "5 m/s²",
+          "en": "5 m/s²"
+        },
+        {
+          "hi": "10 m/s²",
+          "en": "10 m/s²"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "a = (0 - 20)/5 = -4 m/s², अतः मंदन = 4 m/s²।",
+        "en": "a = -20/5 = -4 m/s², so retardation = 4 m/s²."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] विराम से 4 m/s² त्वरण से चलती वस्तु 5 s में कितनी दूरी तय करेगी?",
+        "en": "[Numerical] Distance covered in 5 s by an object starting from rest with a = 4 m/s² is:"
+      },
+      "o": [
+        {
+          "hi": "20 m",
+          "en": "20 m"
+        },
+        {
+          "hi": "40 m",
+          "en": "40 m"
+        },
+        {
+          "hi": "50 m",
+          "en": "50 m"
+        },
+        {
+          "hi": "100 m",
+          "en": "100 m"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "s = 0 + ½ × 4 × 5² = 2 × 25 = 50 m।",
+        "en": "s = ½ × 4 × 25 = 50 m."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] u = 5 m/s, a = 2 m/s², t = 4 s हो तो अंतिम वेग v क्या होगा?",
+        "en": "[Numerical] If u = 5 m/s, a = 2 m/s², t = 4 s, final velocity v is:"
+      },
+      "o": [
+        {
+          "hi": "8 m/s",
+          "en": "8 m/s"
+        },
+        {
+          "hi": "11 m/s",
+          "en": "11 m/s"
+        },
+        {
+          "hi": "13 m/s",
+          "en": "13 m/s"
+        },
+        {
+          "hi": "15 m/s",
+          "en": "15 m/s"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "v = u + at = 5 + 2 × 4 = 13 m/s।",
+        "en": "v = 5 + 8 = 13 m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-032",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "[आँकिक] 10 m/s से चलती कार पर -2 m/s² मंदन लगे तो रुकने से पहले वह कितनी दूरी तय करेगी?",
+        "en": "[Numerical] A car at 10 m/s decelerates at -2 m/s². Stopping distance is:"
+      },
+      "o": [
+        {
+          "hi": "10 m",
+          "en": "10 m"
+        },
+        {
+          "hi": "20 m",
+          "en": "20 m"
+        },
+        {
+          "hi": "25 m",
+          "en": "25 m"
+        },
+        {
+          "hi": "50 m",
+          "en": "50 m"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "0² = 10² + 2(-2)s → 4s = 100 → s = 25 m।",
+        "en": "s = u²/(2a) = 100/4 = 25 m."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] एक वस्तु 20 m/s के एकसमान वेग से 40 s तक चलती है। तय विस्थापन होगा:",
+        "en": "[Numerical] An object moves at uniform velocity 20 m/s for 40 s. Displacement is:"
+      },
+      "o": [
+        {
+          "hi": "200 m",
+          "en": "200 m"
+        },
+        {
+          "hi": "400 m",
+          "en": "400 m"
+        },
+        {
+          "hi": "800 m",
+          "en": "800 m"
+        },
+        {
+          "hi": "1000 m",
+          "en": "1000 m"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "s = v × t = 20 × 40 = 800 m।",
+        "en": "s = 20 × 40 = 800 m."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "एकसमान त्वरण से चलती वस्तु का प्रारंभिक वेग u व अंतिम वेग v है, तो औसत वेग होगा:",
+        "en": "Average velocity of a uniformly accelerated body with initial u and final v is:"
+      },
+      "o": [
+        {
+          "hi": "u + v",
+          "en": "u + v"
+        },
+        {
+          "hi": "(u + v) / 2",
+          "en": "(u + v) / 2"
+        },
+        {
+          "hi": "(v - u) / 2",
+          "en": "(v - u) / 2"
+        },
+        {
+          "hi": "uv / 2",
+          "en": "uv / 2"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एकसमान त्वरण के लिए v_av = (u + v)/2।",
+        "en": "For uniform acceleration, v_av = (u + v)/2."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कोणीय विस्थापन (θ) का SI मात्रक क्या होता है?",
+        "en": "What is the SI unit of angular displacement (θ)?"
+      },
+      "o": [
+        {
+          "hi": "डिग्री",
+          "en": "Degree"
+        },
+        {
+          "hi": "रेडियन",
+          "en": "Radian"
+        },
+        {
+          "hi": "मीटर",
+          "en": "Metre"
+        },
+        {
+          "hi": "सेकंड",
+          "en": "Second"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कोणीय विस्थापन θ = l/r का SI मात्रक रेडियन (rad) है।",
+        "en": "SI unit of angular displacement is radian (rad)."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-036",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 रेडियन लगभग कितने डिग्री के बराबर होता है?",
+        "en": "1 radian is approximately equal to how many degrees?"
+      },
+      "o": [
+        {
+          "hi": "45°",
+          "en": "45°"
+        },
+        {
+          "hi": "57.3°",
+          "en": "57.3°"
+        },
+        {
+          "hi": "90°",
+          "en": "90°"
+        },
+        {
+          "hi": "180°",
+          "en": "180°"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 रेडियन = 180°/π ≈ 57.3°।",
+        "en": "1 rad = 180°/π ≈ 57.3°."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कोणीय वेग (ω) का SI मात्रक क्या होता है?",
+        "en": "What is the SI unit of angular velocity (ω)?"
+      },
+      "o": [
+        {
+          "hi": "rad",
+          "en": "rad"
+        },
+        {
+          "hi": "rad/s",
+          "en": "rad/s"
+        },
+        {
+          "hi": "rad/s²",
+          "en": "rad/s²"
+        },
+        {
+          "hi": "m/s",
+          "en": "m/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ω = θ/t → SI मात्रक rad/s।",
+        "en": "ω = θ/t → SI unit is rad/s."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कोणीय त्वरण (α) का SI मात्रक क्या होता है?",
+        "en": "What is the SI unit of angular acceleration (α)?"
+      },
+      "o": [
+        {
+          "hi": "rad/s",
+          "en": "rad/s"
+        },
+        {
+          "hi": "rad/s²",
+          "en": "rad/s²"
+        },
+        {
+          "hi": "m/s²",
+          "en": "m/s²"
+        },
+        {
+          "hi": "s⁻¹",
+          "en": "s⁻¹"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "α = (ω₂ - ω₁)/t → मात्रक rad/s²।",
+        "en": "SI unit of angular acceleration is rad/s²."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] 7 m त्रिज्या के वृत्त का 1 चक्कर 22 s में पूरा करने पर चाल होगी (π = 22/7):",
+        "en": "[Numerical] Speed for 1 round of a 7 m radius circle in 22 s (π = 22/7) is:"
+      },
+      "o": [
+        {
+          "hi": "1 m/s",
+          "en": "1 m/s"
+        },
+        {
+          "hi": "2 m/s",
+          "en": "2 m/s"
+        },
+        {
+          "hi": "4 m/s",
+          "en": "4 m/s"
+        },
+        {
+          "hi": "7 m/s",
+          "en": "7 m/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "v = 2πr/t = 2 × (22/7) × 7 / 22 = 2 m/s।",
+        "en": "v = 2 × (22/7) × 7 / 22 = 2 m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "यदि चाल-समय ग्राफ समय-अक्ष के समांतर सीधी रेखा है, तो वस्तु चल रही है:",
+        "en": "If a speed-time graph is a straight line parallel to the time axis, the object moves with:"
+      },
+      "o": [
+        {
+          "hi": "असमान चाल से",
+          "en": "Non-uniform speed"
+        },
+        {
+          "hi": "एकसमान चाल से",
+          "en": "Uniform speed"
+        },
+        {
+          "hi": "एकसमान त्वरण से",
+          "en": "Uniform acceleration"
+        },
+        {
+          "hi": "विराम में",
+          "en": "At rest"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "हर क्षण चाल का मान समान है, अतः एकसमान चाल।",
+        "en": "Speed remains constant at every instant — uniform speed."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वायु में प्रकाश की चाल लगभग कितनी होती है?",
+        "en": "What is the approximate speed of light in vacuum/air?"
+      },
+      "o": [
+        {
+          "hi": "3 × 10⁵ m/s",
+          "en": "3 × 10⁵ m/s"
+        },
+        {
+          "hi": "3 × 10⁸ m/s",
+          "en": "3 × 10⁸ m/s"
+        },
+        {
+          "hi": "332 m/s",
+          "en": "332 m/s"
+        },
+        {
+          "hi": "3 × 10⁶ m/s",
+          "en": "3 × 10⁶ m/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रकाश की चाल ≈ 3.0 × 10⁸ m/s होती है।",
+        "en": "Speed of light ≈ 3.0 × 10⁸ m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-042",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "0°C पर हवा में ध्वनि की चाल लगभग कितनी होती है?",
+        "en": "Approximate speed of sound in air at 0°C is:"
+      },
+      "o": [
+        {
+          "hi": "332 m/s",
+          "en": "332 m/s"
+        },
+        {
+          "hi": "200 m/s",
+          "en": "200 m/s"
+        },
+        {
+          "hi": "70 m/s",
+          "en": "70 m/s"
+        },
+        {
+          "hi": "3 × 10⁸ m/s",
+          "en": "3 × 10⁸ m/s"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "0°C पर वायु में ध्वनि की चाल लगभग 332 m/s होती है।",
+        "en": "Speed of sound in air at 0°C is ~332 m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पैदल चलते मनुष्य की सामान्य चाल लगभग कितनी होती है?",
+        "en": "Average walking speed of a human is about:"
+      },
+      "o": [
+        {
+          "hi": "0.1 m/s",
+          "en": "0.1 m/s"
+        },
+        {
+          "hi": "1.5 m/s",
+          "en": "1.5 m/s"
+        },
+        {
+          "hi": "15 m/s",
+          "en": "15 m/s"
+        },
+        {
+          "hi": "70 m/s",
+          "en": "70 m/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पैदल चलते मनुष्य की औसत चाल लगभग 1.5 m/s होती है।",
+        "en": "Average human walking speed is ~1.5 m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "किसी वस्तु का वेग किस कारण बदल सकता है?",
+        "en": "Velocity of a body can change due to change in:"
+      },
+      "o": [
+        {
+          "hi": "केवल चाल बदलने से",
+          "en": "Change in speed only"
+        },
+        {
+          "hi": "केवल दिशा बदलने से",
+          "en": "Change in direction only"
+        },
+        {
+          "hi": "चाल या दिशा या दोनों बदलने से",
+          "en": "Change in speed, direction, or both"
+        },
+        {
+          "hi": "द्रव्यमान बदलने से",
+          "en": "Change in mass"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "वेग सदिश है; परिमाण या दिशा किसी के भी बदलने पर वेग बदल जाता है।",
+        "en": "Since velocity is a vector, changing magnitude, direction, or both changes it."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "एक कण सीधी रेखा में बिना दिशा बदले चल रहा है, तो औसत चाल और औसत वेग का परिमाण होगा:",
+        "en": "For a particle moving in a straight line without reversing, average speed and magnitude of average velocity are:"
+      },
+      "o": [
+        {
+          "hi": "बराबर",
+          "en": "Equal"
+        },
+        {
+          "hi": "असमान",
+          "en": "Unequal"
+        },
+        {
+          "hi": "शून्य",
+          "en": "Zero"
+        },
+        {
+          "hi": "दुगुना",
+          "en": "Double"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "बिना दिशा बदले सीधी रेखा में दूरी = विस्थापन, अतः औसत चाल = औसत वेग का परिमाण।",
+        "en": "Without reversing in a straight line, distance = displacement, so both are equal."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सदिश राशि को व्यक्त करने के लिए अक्षर के ऊपर कौन-सा चिह्न लगाते हैं?",
+        "en": "Which symbol is placed above a letter to denote a vector quantity?"
+      },
+      "o": [
+        {
+          "hi": "बिंदु (.)",
+          "en": "Dot"
+        },
+        {
+          "hi": "तीर (→)",
+          "en": "Arrow (→)"
+        },
+        {
+          "hi": "वृत्त (°)",
+          "en": "Circle"
+        },
+        {
+          "hi": "तारा (*)",
+          "en": "Star"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सदिश राशि के संकेत के ऊपर तीर (→) लगाया जाता है।",
+        "en": "An arrow (→) is placed over a symbol to denote a vector."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "दूरी-समय ग्राफ पर किस अक्ष पर समय लिया जाता है?",
+        "en": "On a distance-time graph, time is plotted along which axis?"
+      },
+      "o": [
+        {
+          "hi": "Y-अक्ष (ऊर्ध्वाधर)",
+          "en": "Y-axis (vertical)"
+        },
+        {
+          "hi": "X-अक्ष (क्षैतिज)",
+          "en": "X-axis (horizontal)"
+        },
+        {
+          "hi": "दोनों पर",
+          "en": "Both axes"
+        },
+        {
+          "hi": "किसी पर नहीं",
+          "en": "Neither"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्वतंत्र राशि समय को सदैव क्षैतिज X-अक्ष पर लिया जाता है।",
+        "en": "Independent variable time is always plotted on the horizontal X-axis."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-048",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "[आँकिक] एक कण x₁ = -25 m से x₂ = +65 m तक जाता है। उसका विस्थापन होगा:",
+        "en": "[Numerical] A particle moves from x₁ = -25 m to x₂ = +65 m. Its displacement is:"
+      },
+      "o": [
+        {
+          "hi": "+40 m",
+          "en": "+40 m"
+        },
+        {
+          "hi": "+90 m",
+          "en": "+90 m"
+        },
+        {
+          "hi": "-90 m",
+          "en": "-90 m"
+        },
+        {
+          "hi": "+65 m",
+          "en": "+65 m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "s = x₂ - x₁ = 65 - (-25) = +90 m।",
+        "en": "s = x₂ - x₁ = 65 - (-25) = +90 m."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] 414 km की दूरी एक ट्रेन 9 घंटे में तय करती है। ट्रेन की औसत चाल है:",
+        "en": "[Numerical] A train covers 414 km in 9 hours. Its average speed is:"
+      },
+      "o": [
+        {
+          "hi": "42 km/h",
+          "en": "42 km/h"
+        },
+        {
+          "hi": "46 km/h",
+          "en": "46 km/h"
+        },
+        {
+          "hi": "50 km/h",
+          "en": "50 km/h"
+        },
+        {
+          "hi": "54 km/h",
+          "en": "54 km/h"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "औसत चाल = 414 / 9 = 46 km/h।",
+        "en": "Average speed = 414 / 9 = 46 km/h."
+      }
+    },
+    {
+      "id": "B9-SCI-07-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "किसी निश्चित समय के अंतराल में वस्तु का विस्थापन शून्य होने पर क्या दूरी भी शून्य होना आवश्यक है?",
+        "en": "If displacement is zero over a time interval, must distance also be zero?"
+      },
+      "o": [
+        {
+          "hi": "हाँ, हमेशा",
+          "en": "Yes, always"
+        },
+        {
+          "hi": "नहीं, दूरी अशून्य हो सकती है",
+          "en": "No, distance can be non-zero"
+        },
+        {
+          "hi": "दूरी ऋणात्मक होगी",
+          "en": "Distance will be negative"
+        },
+        {
+          "hi": "कहा नहीं जा सकता",
+          "en": "Cannot say"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वृत्ताकार या लौटकर आने वाले पथ में विस्थापन शून्य पर दूरी > 0 होती है।",
+        "en": "In a round trip, displacement is zero while distance is positive."
+      }
+    },
+    {
+      "id": "B9-SCI-07-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "विराम और गति सापेक्षिक (Relative) पद हैं — उदाहरण सहित स्पष्ट कीजिए।",
+        "en": "Rest and motion are relative terms — explain with an example."
+      },
+      "m": {
+        "hi": "यदि किसी वस्तु की स्थिति समय के साथ न बदले तो वह विराम में है और बदले तो गति में। चलती रेलगाड़ी में बैठा यात्री प्लेटफ़ॉर्म के सापेक्ष गति में है, परंतु डिब्बे व सहयात्रियों के सापेक्ष विराम में है। अतः विराम और गति सापेक्षिक हैं।",
+        "en": "An object is at rest if its position does not change with time and in motion if it changes. A passenger in a moving train is in motion relative to the platform but at rest relative to the compartment, proving both are relative."
+      },
+      "pts": [
+        {
+          "hi": "विराम व गति की परिभाषा",
+          "en": "Definitions of rest and motion"
+        },
+        {
+          "hi": "रेलगाड़ी का उदाहरण",
+          "en": "Train example"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "दूरी और विस्थापन में तीन प्रमुख अंतर लिखिए।",
+        "en": "Write three major differences between distance and displacement."
+      },
+      "m": {
+        "hi": "(1) दूरी तय किए गए वास्तविक पथ की लंबाई है, जबकि विस्थापन प्रारंभिक व अंतिम बिंदु के बीच की न्यूनतम सीधी दूरी है। (2) दूरी अदिश है, विस्थापन सदिश। (3) गतिशील वस्तु की दूरी सदैव धनात्मक होती है, जबकि विस्थापन धनात्मक, ऋणात्मक या शून्य हो सकता है।",
+        "en": "(1) Distance is total actual path length; displacement is shortest straight path between start and end. (2) Distance is scalar; displacement is vector. (3) Distance is always positive for motion; displacement can be positive, negative, or zero."
+      },
+      "pts": [
+        {
+          "hi": "वास्तविक पथ बनाम न्यूनतम सीधी दूरी",
+          "en": "Actual path length vs shortest straight distance"
+        },
+        {
+          "hi": "अदिश बनाम सदिश व शून्य होने की शर्त",
+          "en": "Scalar vs vector & zero-displacement condition"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "चाल और वेग में तीन अंतर बताइए।",
+        "en": "State three differences between speed and velocity."
+      },
+      "m": {
+        "hi": "(1) इकाई समय में तय दूरी चाल है, जबकि इकाई समय में विस्थापन वेग है। (2) चाल अदिश राशि है, वेग सदिश राशि है। (3) गतिशील वस्तु की चाल शून्य नहीं हो सकती, पर औसत वेग शून्य हो सकता है।",
+        "en": "(1) Speed is distance per unit time; velocity is displacement per unit time. (2) Speed is scalar; velocity is vector. (3) Speed of a moving body cannot be zero, whereas average velocity can be zero."
+      },
+      "pts": [
+        {
+          "hi": "परिभाषा: दूरी/समय बनाम विस्थापन/समय",
+          "en": "Definition: distance/time vs displacement/time"
+        },
+        {
+          "hi": "अदिश बनाम सदिश व औसत वेग शून्य होने की शर्त",
+          "en": "Scalar vs vector & zero average velocity condition"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अदिश और सदिश राशियों में उदाहरण सहित अंतर स्पष्ट कीजिए।",
+        "en": "Differentiate between scalar and vector quantities with examples."
+      },
+      "m": {
+        "hi": "जिन राशियों में केवल परिमाण होता है वे अदिश हैं (जैसे दूरी, चाल, द्रव्यमान, समय)। जिनमें परिमाण के साथ दिशा भी होती है वे सदिश हैं (जैसे विस्थापन, वेग, त्वरण, बल)। सदिश को तीर (→) चिह्न से दर्शाते हैं।",
+        "en": "Quantities with magnitude only are scalars (distance, speed, mass, time). Quantities with both magnitude and direction are vectors (displacement, velocity, acceleration, force), denoted by an arrow (→)."
+      },
+      "pts": [
+        {
+          "hi": "परिभाषा व अंतर",
+          "en": "Definitions & distinction"
+        },
+        {
+          "hi": "प्रत्येक के 2-2 उदाहरण",
+          "en": "2 examples each"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "त्वरण और मंदन किसे कहते हैं? इसका SI मात्रक लिखिए।",
+        "en": "What are acceleration and retardation? Write their SI unit."
+      },
+      "m": {
+        "hi": "समय के साथ वेग में परिवर्तन की दर को त्वरण कहते हैं: a = (v - u)/t। इसका SI मात्रक m/s² है। जब वेग समय के साथ घटता है तो त्वरण ऋणात्मक होता है, जिसे मंदन कहते हैं।",
+        "en": "Rate of change of velocity with time is acceleration: a = (v - u)/t, SI unit m/s². When velocity decreases with time, negative acceleration is called retardation."
+      },
+      "pts": [
+        {
+          "hi": "त्वरण का सूत्र व SI मात्रक",
+          "en": "Acceleration formula & SI unit"
+        },
+        {
+          "hi": "मंदन की परिभाषा",
+          "en": "Definition of retardation"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "एकसमान वृत्तीय गति को त्वरित गति क्यों कहा जाता है?",
+        "en": "Why is uniform circular motion called accelerated motion?"
+      },
+      "m": {
+        "hi": "एकसमान वृत्तीय गति में कण की चाल अचर रहती है, परंतु वृत्त के प्रत्येक बिंदु पर गति की दिशा स्पर्शरेखा के अनुदिश लगातार बदलती रहती है। दिशा बदलने से वेग बदलता है और वेग परिवर्तन की दर ही त्वरण है, अतः यह त्वरित गति है।",
+        "en": "In uniform circular motion, speed stays constant, but direction changes continuously along the tangent at every point. Changing direction changes velocity, producing acceleration."
+      },
+      "pts": [
+        {
+          "hi": "अचर चाल पर बदलती दिशा",
+          "en": "Constant speed but changing direction"
+        },
+        {
+          "hi": "वेग परिवर्तन → त्वरण",
+          "en": "Velocity change → acceleration"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "वेग-समय ग्राफ की ढाल और इसके नीचे का क्षेत्रफल क्या दर्शाते हैं?",
+        "en": "What do the slope and area under a velocity-time graph represent?"
+      },
+      "m": {
+        "hi": "वेग-समय ग्राफ की ढाल = वेग परिवर्तन / समय = वस्तु का त्वरण (a) दर्शाती है। वेग-समय ग्राफ और समय-अक्ष के बीच घिरा क्षेत्रफल = वेग × समय = वस्तु का विस्थापन (s) देता है।",
+        "en": "Slope of a v-t graph gives acceleration (a = Δv/t). Area enclosed between the v-t graph and time axis gives displacement (s)."
+      },
+      "pts": [
+        {
+          "hi": "ढाल = त्वरण",
+          "en": "Slope = acceleration"
+        },
+        {
+          "hi": "क्षेत्रफल = विस्थापन",
+          "en": "Area = displacement"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "[आँकिक] एक कार 10 s में विराम से चलकर 72 km/h का वेग प्राप्त करती है। कार का त्वरण ज्ञात कीजिए।",
+        "en": "[Numerical] A car starts from rest and attains 72 km/h in 10 s. Find its acceleration."
+      },
+      "m": {
+        "hi": "दिया है: u = 0, v = 72 km/h = 72 × 5/18 = 20 m/s, t = 10 s। त्वरण a = (v - u)/t = (20 - 0)/10 = 2 m/s²।",
+        "en": "Given: u = 0, v = 72 × 5/18 = 20 m/s, t = 10 s. Acceleration a = (20 - 0)/10 = 2 m/s²."
+      },
+      "pts": [
+        {
+          "hi": "km/h से m/s रूपांतरण (20 m/s)",
+          "en": "Conversion to 20 m/s"
+        },
+        {
+          "hi": "a = 2 m/s²",
+          "en": "a = 2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "[आँकिक] एक वस्तु 16 m दूरी 4 s में और अगली 16 m दूरी 2 s में तय करती है। औसत चाल ज्ञात कीजिए।",
+        "en": "[Numerical] An object travels 16 m in 4 s and then 16 m in 2 s. Find its average speed."
+      },
+      "m": {
+        "hi": "कुल दूरी = 16 m + 16 m = 32 m; कुल समय = 4 s + 2 s = 6 s। औसत चाल = 32 / 6 = 5.33 m/s।",
+        "en": "Total distance = 32 m; Total time = 6 s. Average speed = 32 / 6 = 5.33 m/s."
+      },
+      "pts": [
+        {
+          "hi": "सूत्र: कुल दूरी / कुल समय",
+          "en": "Formula: total distance / total time"
+        },
+        {
+          "hi": "उत्तर: 5.33 m/s",
+          "en": "Answer: 5.33 m/s"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "कोणीय विस्थापन और कोणीय वेग की परिभाषा, सूत्र और SI मात्रक लिखिए।",
+        "en": "Define angular displacement and angular velocity with formulas and SI units."
+      },
+      "m": {
+        "hi": "वृत्ताकार पथ पर प्रारंभिक व अंतिम स्थिति द्वारा केंद्र पर बना कोण कोणीय विस्थापन (θ = l/r, मात्रक रेडियन) है। कोणीय विस्थापन की दर कोणीय वेग (ω = θ/t, मात्रक rad/s) कहलाती है।",
+        "en": "Angle subtended at the centre between initial and final positions is angular displacement (θ = l/r, radian). Its time rate is angular velocity (ω = θ/t, rad/s)."
+      },
+      "pts": [
+        {
+          "hi": "θ = l/r (rad)",
+          "en": "θ = l/r (rad)"
+        },
+        {
+          "hi": "ω = θ/t (rad/s)",
+          "en": "ω = θ/t (rad/s)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "ग्राफीय विधि से गति के तीनों समीकरणों (v = u + at, s = ut + ½at², v² = u² + 2as) को सिद्ध कीजिए।",
+        "en": "Derive all three equations of motion (v = u + at, s = ut + ½at², v² = u² + 2as) by the graphical method."
+      },
+      "m": {
+        "hi": "माना एक कण प्रारंभिक वेग u से चलकर एकसमान त्वरण a से t समय में अंतिम वेग v प्राप्त करता है। वेग-समय ग्राफ में OA = u, BD = v, OD = AC = t। (1) वेग-समय समीकरण: ग्राफ की ढाल a = BC/AC = (BD - CD)/OD = (v - u)/t → v = u + at। (2) विस्थापन-समय समीकरण: विस्थापन s = समलंब OABD का क्षेत्रफल = आयत OACD + ΔACB = (OA × OD) + ½(AC × BC) = ut + ½ × t × (v - u) = ut + ½at² (क्योंकि v - u = at)। (3) वेग-विस्थापन समीकरण: s = ½(OA + BD) × OD = ½(u + v) × t। पहले समीकरण से t = (v - u)/a रखने पर s = (v + u)(v - u)/(2a) → 2as = v² - u² → v² = u² + 2as।",
+        "en": "Consider a particle with initial velocity u, uniform acceleration a, reaching velocity v in time t on a v-t graph (OA = u, BD = v, OD = AC = t). (1) Slope a = BC/AC = (v - u)/t → v = u + at. (2) Displacement s = area of trapezium OABD = rectangle OACD + ΔACB = ut + ½ t(v - u) = ut + ½at². (3) s = ½(u + v)·t; substituting t = (v - u)/a gives s = (v² - u²)/(2a) → v² = u² + 2as."
+      },
+      "pts": [
+        {
+          "hi": "वेग-समय (v-t) ग्राफ की रचना (प्रारंभिक वेग u, अंतिम वेग v, समय t)",
+          "en": "Velocity-time (v-t) graph setup (initial u, final v, time t)"
+        },
+        {
+          "hi": "प्रथम समीकरण (v = u + at) की ढाल से व्युत्पत्ति",
+          "en": "Derivation of 1st equation (v = u + at) from slope"
+        },
+        {
+          "hi": "द्वितीय समीकरण (s = ut + ½at²) की ग्राफ क्षेत्रफल से व्युत्पत्ति",
+          "en": "Derivation of 2nd equation (s = ut + ½at²) from area under graph"
+        },
+        {
+          "hi": "तृतीय समीकरण (v² = u² + 2as) की समलंब क्षेत्रफल से व्युत्पत्ति",
+          "en": "Derivation of 3rd equation (v² = u² + 2as) from trapezium area"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "गति कितने प्रकार की होती है? रैखिक, वृत्तीय, दोलनी और आवर्त गति को उदाहरण सहित समझाइए तथा एकसमान वृत्तीय गति का सूत्र व्युत्पन्न कीजिए।",
+        "en": "Explain linear, circular, oscillatory, and periodic motions with examples, and derive the speed formula for uniform circular motion."
+      },
+      "m": {
+        "hi": "गति के चार प्रमुख प्रकार हैं: (1) रैखिक गति — वस्तु सीधी रेखा पर चलती है (जैसे सड़क पर चलती बस, बंदूक से निकली गोली)। (2) वृत्तीय गति — वस्तु वृत्ताकार पथ पर घूमती है (जैसे पृथ्वी के चारों ओर चंद्रमा)। (3) दोलनी गति — वस्तु माध्य स्थिति के आगे-पीछे या ऊपर-नीचे चलती है (जैसे पेंडुलम, झूला)। (4) आवर्त गति — वस्तु निश्चित समय अंतराल के बाद अपनी गति दोहराती है (जैसे सिलाई मशीन की सुई)। एकसमान वृत्तीय गति में यदि वृत्त की त्रिज्या r हो तो एक चक्कर की दूरी = परिधि = 2πr। यदि एक चक्कर में t समय लगे तो चाल v = दूरी/समय = 2πr/t। हर बिंदु पर दिशा बदलने से यह त्वरित गति है।",
+        "en": "Four major types of motion: (1) Linear motion along a straight line (bus on road, bullet). (2) Circular motion along a circle (Moon around Earth). (3) Oscillatory motion to-and-fro about a mean position (pendulum, swing). (4) Periodic motion repeating at fixed intervals (sewing machine needle). In uniform circular motion of radius r, distance in one round is 2πr; taking time t gives v = 2πr/t. Continuous direction change makes it accelerated."
+      },
+      "pts": [
+        {
+          "hi": "रैखिक और वृत्तीय गति की परिभाषा व सटीक उदाहरण",
+          "en": "Definitions & clear examples of linear and circular motion"
+        },
+        {
+          "hi": "दोलनी और आवर्त गति की परिभाषा व व्यावहारिक उदाहरण",
+          "en": "Definitions & practical examples of oscillatory and periodic motion"
+        },
+        {
+          "hi": "एकसमान वृत्तीय गति में पथ की लंबाई = परिधि (2πr)",
+          "en": "Path length in uniform circular motion = circumference (2πr)"
+        },
+        {
+          "hi": "चाल सूत्र v = 2πr/t की व्युत्पत्ति व त्वरित गति का कारण",
+          "en": "Derivation of v = 2πr/t & reason it is accelerated motion"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "दूरी-समय और वेग-समय ग्राफ की सहायता से (क) विराम, (ख) एकसमान गति, (ग) एकसमान त्वरण और (घ) मंदन को समझाइए।",
+        "en": "Using distance-time and velocity-time graphs, explain (a) rest, (b) uniform motion, (c) uniform acceleration, and (d) retardation."
+      },
+      "m": {
+        "hi": "(क) विराम: दूरी-समय ग्राफ समय-अक्ष के समांतर सीधी रेखा होती है (ढाल = 0)। (ख) एकसमान गति: दूरी-समय ग्राफ मूलबिंदु से झुकी सीधी रेखा होती है जिसकी ढाल अचर चाल देती है; वेग-समय ग्राफ समय-अक्ष के समांतर होता है (त्वरण = 0)। (ग) एकसमान त्वरण: वेग-समय ग्राफ ऊपर की ओर झुकी सीधी रेखा होती है (धनात्मक अचर ढाल = त्वरण) और विस्थापन-समय ग्राफ परवलय होता है। (घ) मंदन: वेग-समय ग्राफ नीचे की ओर झुकी सीधी रेखा होती है (ऋणात्मक ढाल), जहाँ वेग घटकर शून्य हो जाता है।",
+        "en": "(a) Rest: s-t graph is a horizontal line parallel to the time axis (slope = 0). (b) Uniform motion: s-t graph is an inclined straight line (constant slope = speed); v-t graph is parallel to time axis (a = 0). (c) Uniform acceleration: v-t graph slopes upward linearly (positive constant slope = a); s-t graph is a parabola. (d) Retardation: v-t graph slopes downward linearly (negative slope) as velocity decreases."
+      },
+      "pts": [
+        {
+          "hi": "विराम अवस्था: दूरी-समय ग्राफ समय-अक्ष के समानांतर सीधी रेखा",
+          "en": "Rest state: distance-time graph is a straight line parallel to time axis"
+        },
+        {
+          "hi": "एकसमान गति: दूरी-समय ग्राफ झुकी सीधी रेखा, वेग-समय ग्राफ क्षैतिज",
+          "en": "Uniform motion: inclined straight line in s-t, horizontal line in v-t"
+        },
+        {
+          "hi": "एकसमान त्वरण: वेग-समय ग्राफ ऊपर की ओर बढ़ती सीधी रेखा (+ve ढाल)",
+          "en": "Uniform acceleration: upward sloping straight line in v-t (+ve slope)"
+        },
+        {
+          "hi": "मंदन: वेग-समय ग्राफ नीचे की ओर घटती सीधी रेखा (-ve ढाल)",
+          "en": "Retardation: downward sloping straight line in v-t (-ve slope)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-LNG-004",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "[आँकिक] एक रेलगाड़ी विराम अवस्था से चलना प्रारंभ करती है और 5 मिनट में 72 km/h का वेग प्राप्त कर लेती है। मान लें कि त्वरण एकसमान है। ज्ञात कीजिए: (i) त्वरण, (ii) इस वेग को प्राप्त करने के लिए रेलगाड़ी द्वारा तय की गई दूरी।",
+        "en": "[Numerical] A train starts from rest and attains 72 km/h in 5 minutes with uniform acceleration. Find: (i) acceleration, (ii) distance travelled during this time."
+      },
+      "m": {
+        "hi": "दिया है: u = 0, v = 72 km/h = 72 × 5/18 = 20 m/s, t = 5 मिनट = 5 × 60 = 300 s। (i) त्वरण a = (v - u)/t = (20 - 0)/300 = 1/15 m/s² ≈ 0.067 m/s²। (ii) दूरी s = ut + ½at² = 0 + ½ × (1/15) × (300)² = (1/30) × 90,000 = 3000 m = 3 km।",
+        "en": "Given: u = 0, v = 72 × 5/18 = 20 m/s, t = 5 min = 300 s. (i) a = (20 - 0)/300 = 1/15 m/s² ≈ 0.067 m/s². (ii) s = ½ × (1/15) × 300² = 3000 m = 3 km."
+      },
+      "pts": [
+        {
+          "hi": "दिए गए मान व SI रूपांतरण: u = 0, v = 72 km/h = 20 m/s, t = 300 s",
+          "en": "Given values & SI conversion: u = 0, v = 72 km/h = 20 m/s, t = 300 s"
+        },
+        {
+          "hi": "त्वरण सूत्र a = (v - u)/t में मान प्रतिस्थापन",
+          "en": "Substitution in acceleration formula a = (v - u)/t"
+        },
+        {
+          "hi": "त्वरण का सही उत्तर: a = 20/300 = 1/15 m/s² (≈ 0.067 m/s²)",
+          "en": "Correct acceleration: a = 20/300 = 1/15 m/s² (≈ 0.067 m/s²)"
+        },
+        {
+          "hi": "दूरी सूत्र s = ut + ½at² या v² - u² = 2as से s = 3000 m = 3 km",
+          "en": "Distance using s = ut + ½at² or v² - u² = 2as → s = 3000 m = 3 km"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-07-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "[आँकिक] एक कार 36 km/h की चाल से चल रही है। ब्रेक लगाने पर उसमें -2 m/s² का मंदन उत्पन्न होता है। ज्ञात कीजिए: (i) कार को रुकने में कितना समय लगेगा, (ii) रुकने से पहले कार कितनी दूरी तय करेगी?",
+        "en": "[Numerical] A car moving at 36 km/h decelerates at -2 m/s² when brakes are applied. Find: (i) time taken to stop, (ii) distance covered before stopping."
+      },
+      "m": {
+        "hi": "दिया है: u = 36 km/h = 36 × 5/18 = 10 m/s, अंतिम वेग v = 0, a = -2 m/s²। (i) v = u + at से 0 = 10 + (-2)t → 2t = 10 → t = 5 s। (ii) v² = u² + 2as से 0 = (10)² + 2(-2)s → 4s = 100 → s = 25 m।",
+        "en": "Given: u = 36 × 5/18 = 10 m/s, v = 0, a = -2 m/s². (i) 0 = 10 - 2t → t = 5 s. (ii) 0 = 100 - 4s → s = 25 m."
+      },
+      "pts": [
+        {
+          "hi": "दिए गए मान व SI रूपांतरण: u = 36 km/h = 10 m/s, v = 0, a = -2 m/s²",
+          "en": "Given values & SI conversion: u = 36 km/h = 10 m/s, v = 0, a = -2 m/s²"
+        },
+        {
+          "hi": "प्रथम समीकरण v = u + at से समय की गणना",
+          "en": "Time calculation using 1st equation v = u + at"
+        },
+        {
+          "hi": "रुकने में लगा समय: t = 5 s",
+          "en": "Stopping time: t = 5 s"
+        },
+        {
+          "hi": "द्वितीय/तृतीय समीकरण से रुकने की दूरी: s = 25 m",
+          "en": "Stopping distance from 2nd/3rd equation: s = 25 m"
+        }
+      ]
+    }
+  ]
+}

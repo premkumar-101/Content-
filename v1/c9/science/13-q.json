@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SCI-13",
+  "cls": "9",
+  "sub": "science",
+  "part": "biology",
+  "ch": "13",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SCI-13-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "समान उत्पत्ति तथा समान कार्य संपादित करने वाली कोशिकाओं के समूह को क्या कहते हैं?",
+        "en": "A group of cells with similar origin and function is called:"
+      },
+      "o": [
+        {
+          "hi": "अंग",
+          "en": "Organ"
+        },
+        {
+          "hi": "ऊतक (Tissue)",
+          "en": "Tissue"
+        },
+        {
+          "hi": "कोशिकांग",
+          "en": "Organelle"
+        },
+        {
+          "hi": "अंगतंत्र",
+          "en": "Organ system"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "समान उत्पत्ति, संरचना व कार्य वाली कोशिकाओं के समूह को ऊतक कहते हैं।",
+        "en": "Cells of similar origin, structure, and function form a tissue."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पौधों के जड़ तथा तने के शीर्ष भाग में कौन-सा ऊतक पाया जाता है?",
+        "en": "Which tissue is found at the growing tips of roots and stems?"
+      },
+      "o": [
+        {
+          "hi": "पार्श्वस्थ विभज्योतक",
+          "en": "Lateral meristem"
+        },
+        {
+          "hi": "शीर्षस्थ विभज्योतक",
+          "en": "Apical meristem"
+        },
+        {
+          "hi": "दृढ़ ऊतक",
+          "en": "Sclerenchyma"
+        },
+        {
+          "hi": "फ्लोएम",
+          "en": "Phloem"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "शीर्षस्थ विभज्योतकी ऊतक जड़ व तने के शीर्ष पर रहकर लंबाई बढ़ाता है।",
+        "en": "Apical meristem at root and shoot tips increases length."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "तने की मोटाई (द्वितीयक वृद्धि) किस विभज्योतक के कारण बढ़ती है?",
+        "en": "Increase in stem girth (secondary growth) is caused by:"
+      },
+      "o": [
+        {
+          "hi": "शीर्षस्थ विभज्योतक",
+          "en": "Apical meristem"
+        },
+        {
+          "hi": "पार्श्वस्थ विभज्योतक (कैम्बियम)",
+          "en": "Lateral meristem (cambium)"
+        },
+        {
+          "hi": "अंतर्वेशी विभज्योतक",
+          "en": "Intercalary meristem"
+        },
+        {
+          "hi": "मृदूतक",
+          "en": "Parenchyma"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पार्श्वस्थ विभज्योतक (कैम्बियम) जड़ और तने की परिधि/मोटाई बढ़ाता है।",
+        "en": "Lateral meristem (cambium) increases girth of roots and stems."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-004",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "घास व बाँस के पर्व (Internode) के आधार पर कौन-सा विभज्योतक पाया जाता है?",
+        "en": "Which meristem is located at the base of leaves or internodes?"
+      },
+      "o": [
+        {
+          "hi": "शीर्षस्थ",
+          "en": "Apical"
+        },
+        {
+          "hi": "पार्श्वस्थ",
+          "en": "Lateral"
+        },
+        {
+          "hi": "अंतर्वेशी (Intercalary)",
+          "en": "Intercalary"
+        },
+        {
+          "hi": "स्थायी",
+          "en": "Permanent"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अंतर्वेशी विभज्योतक पर्वों के दोनों ओर व पत्तियों के आधार पर होता है।",
+        "en": "Intercalary meristem is found near nodes and leaf bases."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-005",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "विभज्योतकी ऊतक की कोशिकाओं में प्रायः क्या अनुपस्थित रहता है?",
+        "en": "What is generally absent in meristematic cells?"
+      },
+      "o": [
+        {
+          "hi": "केंद्रक",
+          "en": "Nucleus"
+        },
+        {
+          "hi": "कोशिकाद्रव्य",
+          "en": "Cytoplasm"
+        },
+        {
+          "hi": "रसधानी (Vacuole)",
+          "en": "Vacuole"
+        },
+        {
+          "hi": "कोशिकाभित्ति",
+          "en": "Cell wall"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "तेजी से विभाजित होने के कारण विभज्योतकी कोशिकाओं में रसधानी व अंतरकोशिकीय स्थान अनुपस्थित होते हैं।",
+        "en": "Actively dividing meristematic cells lack vacuoles."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "क्लोरोफिल युक्त मृदूतक जो प्रकाश-संश्लेषण करता है, क्या कहलाता है?",
+        "en": "Parenchyma containing chlorophyll for photosynthesis is called:"
+      },
+      "o": [
+        {
+          "hi": "एरेन्काइमा",
+          "en": "Aerenchyma"
+        },
+        {
+          "hi": "क्लोरेन्काइमा (Chlorenchyma)",
+          "en": "Chlorenchyma"
+        },
+        {
+          "hi": "स्क्लेरेन्काइमा",
+          "en": "Sclerenchyma"
+        },
+        {
+          "hi": "कोलेन्काइमा",
+          "en": "Collenchyma"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "क्लोरोफिल युक्त मृदूतक को हरित ऊतक या क्लोरेन्काइमा कहते हैं।",
+        "en": "Chlorophyll-bearing parenchyma is called chlorenchyma."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जलीय पौधों (जैसे जलकुंभी) को तैरने में सहायता करने वाला ऊतक है:",
+        "en": "The tissue providing buoyancy to aquatic plants is:"
+      },
+      "o": [
+        {
+          "hi": "एरेन्काइमा (Aerenchyma)",
+          "en": "Aerenchyma"
+        },
+        {
+          "hi": "स्क्लेरेन्काइमा",
+          "en": "Sclerenchyma"
+        },
+        {
+          "hi": "जाइलम",
+          "en": "Xylem"
+        },
+        {
+          "hi": "कॉर्क",
+          "en": "Cork"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "जलीय पौधों के मृदूतक में बड़ी वायुगुहाएँ होती हैं, जिसे एरेन्काइमा कहते हैं।",
+        "en": "Aerenchyma has large air cavities helping aquatic plants float."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पौधों के कोमल भागों को बिना टूटे मुड़ने (लचीलापन) का गुण कौन-सा ऊतक देता है?",
+        "en": "Which tissue gives flexibility to young plant parts without breaking?"
+      },
+      "o": [
+        {
+          "hi": "मृदूतक",
+          "en": "Parenchyma"
+        },
+        {
+          "hi": "स्थूलकोण ऊतक (Collenchyma)",
+          "en": "Collenchyma"
+        },
+        {
+          "hi": "दृढ़ ऊतक",
+          "en": "Sclerenchyma"
+        },
+        {
+          "hi": "जाइलम",
+          "en": "Xylem"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्थूलकोण ऊतक (कोलेन्काइमा) तनों व पर्णवृंतों को लचीलापन व यांत्रिक सहारा देता है।",
+        "en": "Collenchyma provides flexibility and mechanical support."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "नारियल का बाहरी रेशेदार छिलका किस ऊतक का बना होता है?",
+        "en": "The fibrous husk of coconut is made of which tissue?"
+      },
+      "o": [
+        {
+          "hi": "मृदूतक",
+          "en": "Parenchyma"
+        },
+        {
+          "hi": "स्थूलकोण",
+          "en": "Collenchyma"
+        },
+        {
+          "hi": "दृढ़ ऊतक (Sclerenchyma)",
+          "en": "Sclerenchyma"
+        },
+        {
+          "hi": "फ्लोएम",
+          "en": "Phloem"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "नारियल की जटा व जूट के रेशे लिग्निन युक्त मृत दृढ़ ऊतक से बने होते हैं।",
+        "en": "Coconut husk consists of dead, lignified sclerenchyma cells."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दृढ़ ऊतक (Sclerenchyma) की भित्ति किस रसायन के जमाव से अत्यंत मोटी हो जाती है?",
+        "en": "Sclerenchyma walls become thick due to deposition of:"
+      },
+      "o": [
+        {
+          "hi": "सुबेरिन",
+          "en": "Suberin"
+        },
+        {
+          "hi": "लिग्निन (Lignin)",
+          "en": "Lignin"
+        },
+        {
+          "hi": "क्यूटिन",
+          "en": "Cutin"
+        },
+        {
+          "hi": "हीमोग्लोबिन",
+          "en": "Haemoglobin"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लिग्निन कोशिकाओं को सीमेंट की तरह कठोरता व दृढ़ता देता है।",
+        "en": "Lignin acts like cement, making sclerenchyma walls thick and hard."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-011",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "शुष्क स्थानों के पौधों की एपिडर्मिस पर जल हानि रोकने हेतु कौन-सी परत होती है?",
+        "en": "Which waxy layer on desert plant epidermis prevents water loss?"
+      },
+      "o": [
+        {
+          "hi": "लिग्निन",
+          "en": "Lignin"
+        },
+        {
+          "hi": "क्यूटिकल (क्यूटिन)",
+          "en": "Cuticle (Cutin)"
+        },
+        {
+          "hi": "कैल्शियम",
+          "en": "Calcium"
+        },
+        {
+          "hi": "काइटिन",
+          "en": "Chitin"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "क्यूटिन नामक जल-अवरोधक पदार्थ से बनी क्यूटिकल परत वाष्पोत्सर्जन से जल हानि रोकती है।",
+        "en": "A waxy cuticle made of cutin prevents excess water loss."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पत्तियों की एपिडर्मिस में पाए जाने वाले स्टोमाटा किन कोशिकाओं से घिरे होते हैं?",
+        "en": "Stomata in leaf epidermis are enclosed by:"
+      },
+      "o": [
+        {
+          "hi": "सहकोशिकाएँ",
+          "en": "Companion cells"
+        },
+        {
+          "hi": "रक्षी कोशिकाएँ (Guard cells)",
+          "en": "Guard cells"
+        },
+        {
+          "hi": "कॉर्क कोशिकाएँ",
+          "en": "Cork cells"
+        },
+        {
+          "hi": "मास्ट कोशिकाएँ",
+          "en": "Mast cells"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रत्येक स्टोमाटा दो वृक्काकार रक्षी कोशिकाओं से घिरा रहता है।",
+        "en": "Each stoma is guarded by two kidney-shaped guard cells."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कॉर्क कोशिकाओं की भित्ति में कौन-सा कार्बनिक पदार्थ जमा रहता है?",
+        "en": "Which organic substance is deposited in cork cell walls?"
+      },
+      "o": [
+        {
+          "hi": "लिग्निन",
+          "en": "Lignin"
+        },
+        {
+          "hi": "सुबेरिन (Suberin)",
+          "en": "Suberin"
+        },
+        {
+          "hi": "पेक्टिन",
+          "en": "Pectin"
+        },
+        {
+          "hi": "स्टार्च",
+          "en": "Starch"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सुबेरिन कॉर्क को जल और गैस के लिए अभेद्य बनाता है।",
+        "en": "Suberin makes cork impervious to gases and water."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पौधों में जड़ से पत्तियों तक जल तथा घुलित खनिज लवण का संवहन कौन करता है?",
+        "en": "Which tissue transports water and minerals from roots to leaves?"
+      },
+      "o": [
+        {
+          "hi": "फ्लोएम",
+          "en": "Phloem"
+        },
+        {
+          "hi": "जाइलम (Xylem)",
+          "en": "Xylem"
+        },
+        {
+          "hi": "मृदूतक",
+          "en": "Parenchyma"
+        },
+        {
+          "hi": "एपिडर्मिस",
+          "en": "Epidermis"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जाइलम (दारु) जड़ से पत्तियों तक जल व खनिजों का एकदिशीय संवहन करता है।",
+        "en": "Xylem conducts water and dissolved minerals upward from roots."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-015",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन जाइलम का एकमात्र जीवित घटक है?",
+        "en": "Which of the following is the only living component of xylem?"
+      },
+      "o": [
+        {
+          "hi": "वाहिनिकाएँ",
+          "en": "Tracheids"
+        },
+        {
+          "hi": "वाहिकाएँ",
+          "en": "Vessels"
+        },
+        {
+          "hi": "जाइलम तंतु",
+          "en": "Xylem fibres"
+        },
+        {
+          "hi": "जाइलम मृदूतक (Xylem parenchyma)",
+          "en": "Xylem parenchyma"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "जाइलम के 4 तत्वों में केवल जाइलम मृदूतक जीवित होता है।",
+        "en": "Only xylem parenchyma is living among the four xylem elements."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पौधों में पत्तियों द्वारा निर्मित भोजन का संवहन किस ऊतक द्वारा होता है?",
+        "en": "Food prepared by leaves is transported to other plant parts by:"
+      },
+      "o": [
+        {
+          "hi": "जाइलम",
+          "en": "Xylem"
+        },
+        {
+          "hi": "फ्लोएम (Phloem)",
+          "en": "Phloem"
+        },
+        {
+          "hi": "दृढ़ ऊतक",
+          "en": "Sclerenchyma"
+        },
+        {
+          "hi": "कॉर्क",
+          "en": "Cork"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "फ्लोएम (बास्ट) भोजन का ऊपर और नीचे दोनों दिशाओं में संवहन करता है।",
+        "en": "Phloem transports food bidirectionally throughout the plant."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-017",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "फ्लोएम का कौन-सा घटक मृत कोशिकाओं से बना होता है?",
+        "en": "Which element of phloem consists of dead cells?"
+      },
+      "o": [
+        {
+          "hi": "चालनी नलिकाएँ",
+          "en": "Sieve tubes"
+        },
+        {
+          "hi": "सहकोशिकाएँ",
+          "en": "Companion cells"
+        },
+        {
+          "hi": "फ्लोएम या बास्ट तंतु",
+          "en": "Phloem / Bast fibres"
+        },
+        {
+          "hi": "फ्लोएम मृदूतक",
+          "en": "Phloem parenchyma"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "फ्लोएम के 4 तत्वों में केवल फ्लोएम तंतु मृत होते हैं।",
+        "en": "Phloem (bast) fibres are the only dead cells in phloem."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "वयस्क चालनी नलिका (Sieve tube) की कोशिका में क्या अनुपस्थित होता है?",
+        "en": "What is absent in a mature sieve tube cell?"
+      },
+      "o": [
+        {
+          "hi": "कोशिकाद्रव्य",
+          "en": "Cytoplasm"
+        },
+        {
+          "hi": "केंद्रक (Nucleus)",
+          "en": "Nucleus"
+        },
+        {
+          "hi": "कोशिकाभित्ति",
+          "en": "Cell wall"
+        },
+        {
+          "hi": "चालनी पट्टी",
+          "en": "Sieve plate"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वयस्क चालनी नलिका में केंद्रक नहीं होता; इसके पास स्थित सहकोशिका इसे नियंत्रित करती है।",
+        "en": "Mature sieve tubes lack a nucleus and are aided by companion cells."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जाइलम और फ्लोएम मिलकर पौधे में किसका निर्माण करते हैं?",
+        "en": "Xylem and phloem together form the:"
+      },
+      "o": [
+        {
+          "hi": "एपिडर्मिस",
+          "en": "Epidermis"
+        },
+        {
+          "hi": "संवहन बंडल (Vascular bundle)",
+          "en": "Vascular bundle"
+        },
+        {
+          "hi": "कॉर्क",
+          "en": "Cork"
+        },
+        {
+          "hi": "विभज्योतक",
+          "en": "Meristem"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जाइलम और फ्लोएम मिलकर संवहन बंडल या संवहन ऊतक बनाते हैं।",
+        "en": "Xylem and phloem together constitute a vascular bundle."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जंतुओं में अंगों की बाहरी व भीतरी सुरक्षात्मक परत किस ऊतक से बनती है?",
+        "en": "Protective outer and inner linings of animal organs are formed by:"
+      },
+      "o": [
+        {
+          "hi": "संयोजी ऊतक",
+          "en": "Connective tissue"
+        },
+        {
+          "hi": "एपिथीलियमी (उपकला) ऊतक",
+          "en": "Epithelial tissue"
+        },
+        {
+          "hi": "पेशी ऊतक",
+          "en": "Muscular tissue"
+        },
+        {
+          "hi": "तंत्रिका ऊतक",
+          "en": "Nervous tissue"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एपिथीलियमी ऊतक बिना अंतरकोशिकीय स्थान के अंगों का रक्षात्मक आवरण बनाता है।",
+        "en": "Epithelial tissue forms tightly packed protective coverings and linings."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मुख-गुहा, ग्रासनली और फेफड़े के वायुकोषों का स्तर किस एपिथीलियम से बना है?",
+        "en": "The lining of mouth, oesophagus, and lung alveoli is made of:"
+      },
+      "o": [
+        {
+          "hi": "शल्की एपिथीलियम (Squamous)",
+          "en": "Squamous epithelium"
+        },
+        {
+          "hi": "पक्ष्मल एपिथीलियम",
+          "en": "Ciliated epithelium"
+        },
+        {
+          "hi": "क्यूबॉइडल एपिथीलियम",
+          "en": "Cuboidal epithelium"
+        },
+        {
+          "hi": "अस्थि ऊतक",
+          "en": "Bone tissue"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अत्यंत पतली चपटी शल्की एपिथीलियम कोशिकाएँ विसरण व सुरक्षा में सहायक हैं।",
+        "en": "Thin flat squamous epithelium aids diffusion and protection."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आहारनाल के अवशोषण व स्रवण वाले भाग (जैसे छोटी आँत) में कौन-सा ऊतक पाया जाता है?",
+        "en": "Which epithelium lines the small intestine for absorption and secretion?"
+      },
+      "o": [
+        {
+          "hi": "शल्की",
+          "en": "Squamous"
+        },
+        {
+          "hi": "स्तंभाकार एपिथीलियम (Columnar)",
+          "en": "Columnar epithelium"
+        },
+        {
+          "hi": "पक्ष्मल",
+          "en": "Ciliated"
+        },
+        {
+          "hi": "एडिपोज",
+          "en": "Adipose"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "माइक्रोविलाई युक्त स्तंभाकार एपिथीलियम आँत में अवशोषण की सतह बढ़ाता है।",
+        "en": "Columnar epithelium with microvilli aids absorption in the intestine."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "वृक्क नलिका तथा लार ग्रंथियों में कौन-सा एपिथीलियम पाया जाता है?",
+        "en": "Which epithelium is found in kidney tubules and salivary glands?"
+      },
+      "o": [
+        {
+          "hi": "शल्की",
+          "en": "Squamous"
+        },
+        {
+          "hi": "क्यूबॉइडल एपिथीलियम",
+          "en": "Cuboidal epithelium"
+        },
+        {
+          "hi": "स्तंभाकार",
+          "en": "Columnar"
+        },
+        {
+          "hi": "रेखित पेशी",
+          "en": "Striated muscle"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "घनाकार (क्यूबॉइडल) एपिथीलियम वृक्क नलिका व ग्रंथियों में यांत्रिक सहारा व स्रवण करता है।",
+        "en": "Cuboidal epithelium lines kidney tubules and gland ducts."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "श्वासनली (Trachea) में श्लेष्मा (म्यूकस) को बाहर निकालने में कौन-सा ऊतक सहायक है?",
+        "en": "Which epithelium helps push mucus out of the trachea?"
+      },
+      "o": [
+        {
+          "hi": "शल्की",
+          "en": "Squamous"
+        },
+        {
+          "hi": "पक्ष्मल एपिथीलियम (Ciliated)",
+          "en": "Ciliated epithelium"
+        },
+        {
+          "hi": "क्यूबॉइडल",
+          "en": "Cuboidal"
+        },
+        {
+          "hi": "संयोजी",
+          "en": "Connective"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पक्ष्मल एपिथीलियम की सिलिया गति द्वारा श्वासनली से म्यूकस को साफ रखती हैं।",
+        "en": "Cilia of ciliated epithelium sweep mucus along the respiratory tract."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "त्वचा के नीचे वसा (चर्बी) का संचय करने वाला ऊतक कौन-सा है?",
+        "en": "Which tissue stores fat beneath the skin?"
+      },
+      "o": [
+        {
+          "hi": "एरियोलर",
+          "en": "Areolar"
+        },
+        {
+          "hi": "एडिपोज ऊतक (Adipose)",
+          "en": "Adipose tissue"
+        },
+        {
+          "hi": "उपास्थि",
+          "en": "Cartilage"
+        },
+        {
+          "hi": "अस्थि",
+          "en": "Bone"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एडिपोज ऊतक वसा संचय करता है और ऊष्मारोधी परत बनकर शरीर को ठंड से बचाता है।",
+        "en": "Adipose tissue stores fat and acts as a thermal insulator."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "एक हड्डी (अस्थि) को दूसरी हड्डी से जोड़ने वाला ऊतक कहलाता है:",
+        "en": "The tissue connecting one bone to another bone is:"
+      },
+      "o": [
+        {
+          "hi": "कंडरा (Tendon)",
+          "en": "Tendon"
+        },
+        {
+          "hi": "स्नायु (Ligament)",
+          "en": "Ligament"
+        },
+        {
+          "hi": "उपास्थि",
+          "en": "Cartilage"
+        },
+        {
+          "hi": "एरियोलर",
+          "en": "Areolar"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्नायु (लिगामेंट) पीला तंतुमय, मजबूत व लचीला ऊतक है जो अस्थि को अस्थि से जोड़ता है।",
+        "en": "Ligaments are strong, elastic connective tissues joining bone to bone."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मांसपेशियों को हड्डियों (अस्थियों) से जोड़ने वाला ऊतक कहलाता है:",
+        "en": "The tissue connecting muscles to bones is:"
+      },
+      "o": [
+        {
+          "hi": "स्नायु (Ligament)",
+          "en": "Ligament"
+        },
+        {
+          "hi": "कंडरा (Tendon)",
+          "en": "Tendon"
+        },
+        {
+          "hi": "एडिपोज",
+          "en": "Adipose"
+        },
+        {
+          "hi": "लसीका",
+          "en": "Lymph"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कंडरा (टेंडन) श्वेत तंतुमय मजबूत व कम लचीला ऊतक है जो पेशी को अस्थि से जोड़ता है।",
+        "en": "Tendons are strong fibrous tissues connecting muscles to bones."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-028",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "उपास्थि (Cartilage) की मैट्रिक्स किस प्रोटीन की बनी होती है?",
+        "en": "The matrix of cartilage is made of which protein?"
+      },
+      "o": [
+        {
+          "hi": "कोलैजेन",
+          "en": "Collagen"
+        },
+        {
+          "hi": "कॉन्ड्रिन (Chondrin)",
+          "en": "Chondrin"
+        },
+        {
+          "hi": "ग्लोबिन",
+          "en": "Globin"
+        },
+        {
+          "hi": "सुबेरिन",
+          "en": "Suberin"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उपास्थि की लसलसी मैट्रिक्स कॉन्ड्रिन नामक प्रोटीन की बनी होती है और कोशिकाएँ कॉन्ड्रियोब्लास्ट कहलाती हैं।",
+        "en": "Cartilage matrix is made of chondrin protein with chondroblast cells."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अस्थि (Bone) की कठोर मैट्रिक्स मुख्यतः किन लवणों की बनी होती है?",
+        "en": "The hard matrix of bone is rich in:"
+      },
+      "o": [
+        {
+          "hi": "सोडियम व क्लोरीन",
+          "en": "Sodium and chlorine"
+        },
+        {
+          "hi": "कैल्शियम तथा फॉस्फोरस",
+          "en": "Calcium and phosphorus"
+        },
+        {
+          "hi": "लोहा व ताँबा",
+          "en": "Iron and copper"
+        },
+        {
+          "hi": "आयोडीन व पोटैशियम",
+          "en": "Iodine and potassium"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कैल्शियम और फॉस्फोरस के लवण अस्थि को अत्यंत कठोरता प्रदान करते हैं।",
+        "en": "Calcium and phosphorus compounds make bone matrix hard and rigid."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "स्तनधारियों की अस्थि की अनुप्रस्थ काट में पाई जाने वाली विशेष नलिकाएँ क्या कहलाती हैं?",
+        "en": "Special canals seen in transverse sections of mammalian bone are called:"
+      },
+      "o": [
+        {
+          "hi": "चालनी नलिकाएँ",
+          "en": "Sieve tubes"
+        },
+        {
+          "hi": "हैवर्सियन नलिकाएँ (Haversian canals)",
+          "en": "Haversian canals"
+        },
+        {
+          "hi": "वृक्क नलिकाएँ",
+          "en": "Kidney tubules"
+        },
+        {
+          "hi": "श्वासनली",
+          "en": "Trachea"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "हैवर्सियन नलिकाएँ स्तनधारी अस्थि की विशिष्ट पहचान हैं।",
+        "en": "Haversian canals are characteristic of mammalian compact bone."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-031",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "रक्त (रुधिर) किस प्रकार का ऊतक है?",
+        "en": "Blood is a type of:"
+      },
+      "o": [
+        {
+          "hi": "एपिथीलियमी ऊतक",
+          "en": "Epithelial tissue"
+        },
+        {
+          "hi": "तरल संयोजी ऊतक",
+          "en": "Fluid connective tissue"
+        },
+        {
+          "hi": "पेशी ऊतक",
+          "en": "Muscular tissue"
+        },
+        {
+          "hi": "तंत्रिका ऊतक",
+          "en": "Nervous tissue"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रक्त और लसीका तरल संयोजी ऊतक हैं जो पूरे शरीर में पदार्थों का परिवहन करते हैं।",
+        "en": "Blood and lymph are fluid connective tissues."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "रक्त के कुल आयतन का लगभग कितना प्रतिशत भाग प्लाज्मा होता है?",
+        "en": "Approximately what percentage of blood volume is plasma?"
+      },
+      "o": [
+        {
+          "hi": "25%",
+          "en": "25%"
+        },
+        {
+          "hi": "45%",
+          "en": "45%"
+        },
+        {
+          "hi": "55%",
+          "en": "55%"
+        },
+        {
+          "hi": "85%",
+          "en": "85%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "रक्त में लगभग 55% प्लाज्मा और 45% रुधिर कणिकाएँ होती हैं।",
+        "en": "Plasma constitutes about 55% of blood volume."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "रक्त का लाल रंग किस प्रोटीन रंजक के कारण होता है?",
+        "en": "The red colour of blood is due to which pigment?"
+      },
+      "o": [
+        {
+          "hi": "क्लोरोफिल",
+          "en": "Chlorophyll"
+        },
+        {
+          "hi": "हीमोग्लोबिन (Haemoglobin)",
+          "en": "Haemoglobin"
+        },
+        {
+          "hi": "हिपैरिन",
+          "en": "Heparin"
+        },
+        {
+          "hi": "मेलानिन",
+          "en": "Melanin"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "RBC में स्थित हीमोग्लोबिन (ग्लोबिन + हीम/लोहा) रक्त को लाल रंग देता है व O₂ ढोता है।",
+        "en": "Haemoglobin in RBCs gives blood its red colour and transports O₂."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "स्तनधारियों की परिपक्व लाल रुधिर कणिकाओं (RBC) में क्या नहीं पाया जाता?",
+        "en": "What is absent in mature mammalian RBCs?"
+      },
+      "o": [
+        {
+          "hi": "हीमोग्लोबिन",
+          "en": "Haemoglobin"
+        },
+        {
+          "hi": "केंद्रक (Nucleus)",
+          "en": "Nucleus"
+        },
+        {
+          "hi": "प्लाज्माझिल्ली",
+          "en": "Plasma membrane"
+        },
+        {
+          "hi": "लोहा",
+          "en": "Iron"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्तनधारियों की परिपक्व RBC में केंद्रक नहीं होता जिससे अधिक हीमोग्लोबिन समा सके।",
+        "en": "Mature mammalian RBCs are enucleated to accommodate more haemoglobin."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "शरीर में रोगाणुओं को नष्ट करने और एंटीबॉडी बनाने का कार्य कौन करता है?",
+        "en": "Which blood cells destroy pathogens and produce antibodies?"
+      },
+      "o": [
+        {
+          "hi": "लाल रुधिर कणिकाएँ (RBC)",
+          "en": "RBCs"
+        },
+        {
+          "hi": "श्वेत रुधिर कणिकाएँ (WBC)",
+          "en": "WBCs (Leucocytes)"
+        },
+        {
+          "hi": "प्लेटलेट्स",
+          "en": "Platelets"
+        },
+        {
+          "hi": "प्लाज्मा",
+          "en": "Plasma"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "WBC (विशेषकर लिम्फोसाइट्स व न्यूट्रोफिल) शरीर की रोग-प्रतिरक्षा करती हैं।",
+        "en": "WBCs defend the body by engulfing germs and producing antibodies."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "चोट लगने पर रक्त का थक्का (Blood clot) बनाने में कौन सहायक है?",
+        "en": "Which component helps in blood clotting after an injury?"
+      },
+      "o": [
+        {
+          "hi": "RBC",
+          "en": "RBC"
+        },
+        {
+          "hi": "WBC",
+          "en": "WBC"
+        },
+        {
+          "hi": "प्लेटलेट्स (पट्टिकाणु)",
+          "en": "Platelets"
+        },
+        {
+          "hi": "लिम्फोसाइट्स",
+          "en": "Lymphocytes"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "प्लेटलेट्स (थ्रोम्बोसाइट्स) रक्त का थक्का जमाकर रक्तस्राव रोकते हैं।",
+        "en": "Platelets help form blood clots to stop bleeding."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "लसीका (Lymph) में निम्नलिखित में से क्या अनुपस्थित होता है?",
+        "en": "Which of the following are absent in lymph?"
+      },
+      "o": [
+        {
+          "hi": "श्वेत रुधिर कणिकाएँ",
+          "en": "WBCs"
+        },
+        {
+          "hi": "लाल रुधिर कणिकाएँ व प्लेटलेट्स",
+          "en": "RBCs and Platelets"
+        },
+        {
+          "hi": "जल",
+          "en": "Water"
+        },
+        {
+          "hi": "लिम्फोसाइट्स",
+          "en": "Lymphocytes"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लसीका वर्णहीन तरल है जिसमें RBC और प्लेटलेट्स नहीं होते।",
+        "en": "Lymph lacks RBCs and platelets."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रक्त वाहिनियों में रक्त को जमने से रोकने वाला पदार्थ 'हिपैरिन' कौन स्रावित करता है?",
+        "en": "Which cells secrete heparin (an anticoagulant)?"
+      },
+      "o": [
+        {
+          "hi": "RBC",
+          "en": "RBC"
+        },
+        {
+          "hi": "मास्ट कोशिकाएँ (Mast cells)",
+          "en": "Mast cells"
+        },
+        {
+          "hi": "प्लेटलेट्स",
+          "en": "Platelets"
+        },
+        {
+          "hi": "न्यूरॉन",
+          "en": "Neurons"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एरियोलर ऊतक की मास्ट कोशिकाएँ हिपैरिन, हिस्टामिन व सीरोटोनिन स्रावित करती हैं।",
+        "en": "Mast cells in areolar tissue secrete heparin, histamine, and serotonin."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "शरीर के हाथ-पैर में पाई जाने वाली ऐच्छिक पेशियाँ कौन-सी हैं?",
+        "en": "Voluntary muscles found in limbs are:"
+      },
+      "o": [
+        {
+          "hi": "अरेखित पेशी",
+          "en": "Unstriated muscle"
+        },
+        {
+          "hi": "रेखित या कंकाल पेशी",
+          "en": "Striated / Skeletal muscle"
+        },
+        {
+          "hi": "हृदपेशी",
+          "en": "Cardiac muscle"
+        },
+        {
+          "hi": "चिकनी पेशी",
+          "en": "Smooth muscle"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रेखित (कंकाल) पेशियाँ हड्डियों से जुड़ी होती हैं और हमारी इच्छा से कार्य करती हैं।",
+        "en": "Striated (skeletal) muscles are attached to bones and work voluntarily."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सी पेशी बहुकेंद्रकीय (Multinucleated) होती है?",
+        "en": "Which muscle fibre is multinucleated?"
+      },
+      "o": [
+        {
+          "hi": "अरेखित पेशी",
+          "en": "Unstriated muscle"
+        },
+        {
+          "hi": "रेखित पेशी",
+          "en": "Striated muscle"
+        },
+        {
+          "hi": "हृदपेशी",
+          "en": "Cardiac muscle"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रेखित पेशी के लंबे तंतुओं में अनेक केंद्रक होते हैं, जबकि अरेखित व हृदपेशी एककेंद्रकीय हैं।",
+        "en": "Striated muscle fibres are multinucleated, while smooth and cardiac are uninucleated."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आहारनाल की भित्ति, मूत्राशय तथा आँख के आइरिस में कौन-सी पेशी पाई जाती है?",
+        "en": "Which muscle is found in the alimentary canal wall, bladder, and iris?"
+      },
+      "o": [
+        {
+          "hi": "रेखित पेशी",
+          "en": "Striated muscle"
+        },
+        {
+          "hi": "अरेखित (चिकनी) पेशी",
+          "en": "Unstriated (smooth) muscle"
+        },
+        {
+          "hi": "हृदपेशी",
+          "en": "Cardiac muscle"
+        },
+        {
+          "hi": "कंकाल पेशी",
+          "en": "Skeletal muscle"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आंतरिक अंगों में अनैच्छिक, तर्कुरूपी अरेखित पेशियाँ पाई जाती हैं।",
+        "en": "Spindle-shaped involuntary smooth muscles line visceral organs."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "शाखित, एककेंद्रकीय और जीवनभर बिना थके संकुचन करने वाली पेशी है:",
+        "en": "Branched, uninucleated muscle that contracts lifelong without fatigue is:"
+      },
+      "o": [
+        {
+          "hi": "रेखित पेशी",
+          "en": "Striated muscle"
+        },
+        {
+          "hi": "अरेखित पेशी",
+          "en": "Unstriated muscle"
+        },
+        {
+          "hi": "हृदपेशी (Cardiac muscle)",
+          "en": "Cardiac muscle"
+        },
+        {
+          "hi": "कंडरा",
+          "en": "Tendon"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "हृदपेशी केवल हृदय में पाई जाती है और आजीवन लयबद्ध संकुचन करती है।",
+        "en": "Cardiac muscle occurs only in the heart and never fatigues."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पेशी कोशिका के भीतर पाए जाने वाले कोशिकाद्रव्य को क्या कहते हैं?",
+        "en": "The cytoplasm inside a muscle cell is called:"
+      },
+      "o": [
+        {
+          "hi": "न्यूक्लियोप्लाज्म",
+          "en": "Nucleoplasm"
+        },
+        {
+          "hi": "सार्कोप्लाज्म (Sarcoplasm)",
+          "en": "Sarcoplasm"
+        },
+        {
+          "hi": "टोनोप्लास्ट",
+          "en": "Tonoplast"
+        },
+        {
+          "hi": "प्लाज्मा",
+          "en": "Plasma"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पेशी कोशिका के द्रव को सार्कोप्लाज्म और झिल्ली को सार्कोलेमा कहते हैं।",
+        "en": "Muscle cytoplasm is sarcoplasm and its membrane is sarcolemma."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-044",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "तंत्रिका ऊतक की संरचनात्मक एवं क्रियात्मक इकाई क्या है?",
+        "en": "The structural and functional unit of nervous tissue is:"
+      },
+      "o": [
+        {
+          "hi": "नेफ्रॉन",
+          "en": "Nephron"
+        },
+        {
+          "hi": "न्यूरॉन (तंत्रिका कोशिका)",
+          "en": "Neuron (Nerve cell)"
+        },
+        {
+          "hi": "साइटन",
+          "en": "Cyton"
+        },
+        {
+          "hi": "सार्कोमियर",
+          "en": "Sarcomere"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "न्यूरॉन या तंत्रिका कोशिका तंत्रिका तंत्र की इकाई है।",
+        "en": "The neuron is the structural and functional unit of nervous tissue."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-045",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "न्यूरॉन का वह भाग जो आवेग को साइटन (कोशिकाकाय) की ओर लाता है:",
+        "en": "The part of a neuron that brings impulses toward the cyton is:"
+      },
+      "o": [
+        {
+          "hi": "ऐक्सॉन",
+          "en": "Axon"
+        },
+        {
+          "hi": "डेंड्राइट्स (Dendrites)",
+          "en": "Dendrites"
+        },
+        {
+          "hi": "मायलीन आच्छद",
+          "en": "Myelin sheath"
+        },
+        {
+          "hi": "सिनेप्स",
+          "en": "Synapse"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "डेंड्राइट्स संवेदना ग्रहण कर साइटन तक लाते हैं और ऐक्सॉन आगे भेजता है।",
+        "en": "Dendrites receive impulses and carry them toward the cyton."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-046",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "न्यूरॉन में आवेग को साइटन से दूर आगे की ओर कौन ले जाता है?",
+        "en": "Which part carries nerve impulses away from the cyton?"
+      },
+      "o": [
+        {
+          "hi": "डेंड्राइट्स",
+          "en": "Dendrites"
+        },
+        {
+          "hi": "ऐक्सॉन (Axon)",
+          "en": "Axon"
+        },
+        {
+          "hi": "केंद्रक",
+          "en": "Nucleus"
+        },
+        {
+          "hi": "गुच्छिका",
+          "en": "Ganglia"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ऐक्सॉन लंबा तंतु है जो आवेग को साइटन से सिनेप्स की ओर ले जाता है।",
+        "en": "The axon transmits impulses away from the cell body."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ऐक्सॉन के मायलीन आच्छद में जगह-जगह संकुचित स्थान क्या कहलाते हैं?",
+        "en": "Gaps/constrictions along the myelin sheath of an axon are called:"
+      },
+      "o": [
+        {
+          "hi": "सिनेप्स",
+          "en": "Synapse"
+        },
+        {
+          "hi": "रैनवियर की नोड (Node of Ranvier)",
+          "en": "Node of Ranvier"
+        },
+        {
+          "hi": "हैवर्सियन नलिका",
+          "en": "Haversian canal"
+        },
+        {
+          "hi": "लेकुना",
+          "en": "Lacuna"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मायलीन आच्छद के बीच के संकुचित स्थान रैनवियर की नोड कहलाते हैं।",
+        "en": "Constrictions in the myelin sheath are Nodes of Ranvier."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-048",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "एक न्यूरॉन के ऐक्सॉन सिरे और दूसरे न्यूरॉन के डेंड्राइट्स के जोड़ को क्या कहते हैं?",
+        "en": "The junction between axon terminals of one neuron and dendrites of another is:"
+      },
+      "o": [
+        {
+          "hi": "रैनवियर की नोड",
+          "en": "Node of Ranvier"
+        },
+        {
+          "hi": "सिनेप्स (Synapse)",
+          "en": "Synapse"
+        },
+        {
+          "hi": "गुच्छिका",
+          "en": "Ganglia"
+        },
+        {
+          "hi": "टेंडन",
+          "en": "Tendon"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सिनेप्स पर आवेग हमेशा एक न्यूरॉन के ऐक्सॉन से दूसरे के डेंड्राइट्स में जाता है।",
+        "en": "At a synapse, impulses pass from one neuron's axon to the next's dendrites."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मानव रक्त में लाल रुधिर कणिकाओं (RBC) का औसत जीवनकाल कितना होता है?",
+        "en": "What is the average lifespan of human RBCs?"
+      },
+      "o": [
+        {
+          "hi": "3–4 दिन",
+          "en": "3–4 days"
+        },
+        {
+          "hi": "30 दिन",
+          "en": "30 days"
+        },
+        {
+          "hi": "लगभग 120 दिन",
+          "en": "About 120 days"
+        },
+        {
+          "hi": "1 वर्ष",
+          "en": "1 year"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "मानव RBC का जीवनकाल लगभग 120 दिन होता है, जबकि WBC का कुछ दिन।",
+        "en": "Human RBCs live for about 120 days."
+      }
+    },
+    {
+      "id": "B9-SCI-13-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा ऊतक दूध जैसा पदार्थ (लैटेक्स) या रेजिन स्रावित करता है?",
+        "en": "Which specialized plant tissue secretes latex or resin?"
+      },
+      "o": [
+        {
+          "hi": "विभज्योतकी ऊतक",
+          "en": "Meristematic tissue"
+        },
+        {
+          "hi": "विशिष्ट स्रावी ऊतक (लैटीसिफेरस व ग्रंथिल)",
+          "en": "Special secretory tissue (laticiferous & glandular)"
+        },
+        {
+          "hi": "दृढ़ ऊतक",
+          "en": "Sclerenchyma"
+        },
+        {
+          "hi": "जाइलम",
+          "en": "Xylem"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "विशिष्ट स्थायी ऊतक में लैटीसिफेरस (लैटेक्स) व ग्रंथिल (तेल/रेजिन) ऊतक आते हैं।",
+        "en": "Special secretory tissues include laticiferous (latex) and glandular (oil/resin) tissues."
+      }
+    },
+    {
+      "id": "B9-SCI-13-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "विभज्योतकी ऊतक क्या है? स्थिति के आधार पर इसके तीनों प्रकारों के नाम व कार्य लिखिए।",
+        "en": "What is meristematic tissue? Name its three types by position with functions."
+      },
+      "m": {
+        "hi": "लगातार विभाजित होने वाली जीवित कोशिकाओं का ऊतक विभज्योतक कहलाता है। प्रकार: (1) शीर्षस्थ — जड़ व तने की लंबाई बढ़ाता है; (2) पार्श्वस्थ — तने की मोटाई बढ़ाता है; (3) अंतर्वेशी — पर्वों व पत्तियों के आधार पर शाखा वृद्धि करता है।",
+        "en": "Tissue of actively dividing living cells is meristematic tissue. Types: (1) Apical — increases length; (2) Lateral — increases girth; (3) Intercalary — growth at internodes/leaf bases."
+      },
+      "pts": [
+        {
+          "hi": "विभज्योतकी ऊतक की परिभाषा",
+          "en": "Definition of meristematic tissue"
+        },
+        {
+          "hi": "शीर्षस्थ, पार्श्वस्थ व अंतर्वेशी के कार्य",
+          "en": "Functions of apical, lateral & intercalary"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मृदूतक, स्थूलकोण और दृढ़ ऊतक में एक-एक प्रमुख अंतर लिखिए।",
+        "en": "Write one major distinguishing feature each of parenchyma, collenchyma, and sclerenchyma."
+      },
+      "m": {
+        "hi": "(1) मृदूतक: जीवित, पतली भित्ति व बड़ा अंतरकोशिकीय स्थान (भोजन संचय)। (2) स्थूलकोण: जीवित, कोनों पर मोटी भित्ति (लचीलापन व सहारा)। (3) दृढ़ ऊतक: मृत, लिग्निन से अत्यधिक मोटी भित्ति (कठोरता व यांत्रिक शक्ति)।",
+        "en": "(1) Parenchyma: living, thin walls, large spaces (storage). (2) Collenchyma: living, thickened corners (flexibility). (3) Sclerenchyma: dead, lignified thick walls (rigidity/strength)."
+      },
+      "pts": [
+        {
+          "hi": "मृदूतक व स्थूलकोण की जीवित संरचना व कार्य",
+          "en": "Living features & roles of parenchyma & collenchyma"
+        },
+        {
+          "hi": "दृढ़ ऊतक की मृत लिग्निनयुक्त संरचना व कार्य",
+          "en": "Dead lignified structure & role of sclerenchyma"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "पौधों में एपिडर्मिस और कॉर्क (छाल) की क्या भूमिका है?",
+        "en": "What are the roles of epidermis and cork in plants?"
+      },
+      "m": {
+        "hi": "एपिडर्मिस जल हानि (क्यूटिकल द्वारा), यांत्रिक आघात व परजीवी कवकों से पौधे की रक्षा करती है तथा स्टोमाटा से गैस विनिमय करती है। कॉर्क की मृत कोशिकाओं में सुबेरिन होता है जो पुराने तनों को जल, गैस और आग/आघात से बचाता है।",
+        "en": "Epidermis protects against water loss (via cuticle), mechanical injury, and fungi, while stomata exchange gases. Cork has suberin-coated dead cells making older stems impervious to water and gases."
+      },
+      "pts": [
+        {
+          "hi": "एपिडर्मिस के कार्य (रक्षा, क्यूटिकल, स्टोमाटा)",
+          "en": "Epidermis functions (protection, cuticle, stomata)"
+        },
+        {
+          "hi": "कॉर्क में सुबेरिन द्वारा जल-गैस अवरोधन",
+          "en": "Cork's suberin barrier against water & gases"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "जाइलम और फ्लोएम में तीन प्रमुख अंतर लिखिए।",
+        "en": "Write three key differences between xylem and phloem."
+      },
+      "m": {
+        "hi": "(1) जाइलम जल व खनिज लवण का संवहन करता है, जबकि फ्लोएम पत्तियों में बने भोजन का। (2) जाइलम का संवहन एकदिशीय (नीचे से ऊपर) है, फ्लोएम का द्विदिशीय। (3) जाइलम के अधिकांश तत्व मृत हैं (केवल मृदूतक जीवित), जबकि फ्लोएम के अधिकांश जीवित हैं (केवल तंतु मृत)।",
+        "en": "(1) Xylem transports water/minerals; phloem transports food. (2) Xylem conduction is unidirectional (upward); phloem is bidirectional. (3) Xylem is mostly dead cells; phloem is mostly living cells."
+      },
+      "pts": [
+        {
+          "hi": "परिवहन किए जाने वाले पदार्थ व दिशा में अंतर",
+          "en": "Substance transported & direction"
+        },
+        {
+          "hi": "जीवित बनाम मृत घटकों में अंतर",
+          "en": "Living vs dead component difference"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "स्नायु (Ligament) और कंडरा (Tendon) में दो मुख्य अंतर बताइए।",
+        "en": "State two main differences between ligament and tendon."
+      },
+      "m": {
+        "hi": "(1) स्नायु एक अस्थि को दूसरी अस्थि से जोड़ता है, जबकि कंडरा मांसपेशी को अस्थि से जोड़ता है। (2) स्नायु पीले तंतुमय ऊतक से बना अत्यधिक लचीला होता है, जबकि कंडरा श्वेत तंतुमय मजबूत व कम लचीला होता है।",
+        "en": "(1) Ligament joins bone to bone; tendon joins muscle to bone. (2) Ligament is yellow fibrous and very elastic; tendon is white fibrous, very strong with limited flexibility."
+      },
+      "pts": [
+        {
+          "hi": "जोड़ने वाले अंग (अस्थि-अस्थि बनाम पेशी-अस्थि)",
+          "en": "Structures joined (bone-bone vs muscle-bone)"
+        },
+        {
+          "hi": "लचीलापन व तंतु प्रकार (पीला बनाम श्वेत)",
+          "en": "Elasticity & fibre type (yellow vs white)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अस्थि (Bone) और उपास्थि (Cartilage) में तीन अंतर लिखिए।",
+        "en": "Write three differences between bone and cartilage."
+      },
+      "m": {
+        "hi": "(1) अस्थि कठोर व अलचीली होती है (कैल्शियम-फॉस्फोरस मैट्रिक्स), जबकि उपास्थि कोमल व लचीली होती है (कॉन्ड्रिन मैट्रिक्स)। (2) अस्थि में रक्त आपूर्ति व हैवर्सियन नलिकाएँ होती हैं, उपास्थि में नहीं। (3) अस्थि में अस्थिमज्जा होती है, उपास्थि में नहीं।",
+        "en": "(1) Bone is hard & rigid (Ca/P matrix); cartilage is soft & flexible (chondrin). (2) Bone has blood supply & Haversian canals; cartilage lacks them. (3) Bone contains marrow; cartilage does not."
+      },
+      "pts": [
+        {
+          "hi": "कठोरता व मैट्रिक्स संरचना में अंतर",
+          "en": "Hardness & matrix composition"
+        },
+        {
+          "hi": "रक्त आपूर्ति व हैवर्सियन नलिका में अंतर",
+          "en": "Blood supply & Haversian canals"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-SHT-007",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "रक्त (रुधिर) के चार प्रमुख कार्य लिखिए।",
+        "en": "Write four major functions of blood."
+      },
+      "m": {
+        "hi": "(1) फेफड़ों से ऊतकों तक ऑक्सीजन (हीमोग्लोबिन द्वारा) व वापस CO₂ का परिवहन; (2) पचे भोजन, हॉर्मोन व उत्सर्जी पदार्थों का परिवहन; (3) शरीर का तापमान नियंत्रित रखना; (4) WBC द्वारा रोगाणुओं से रक्षा और प्लेटलेट्स द्वारा थक्का जमाना।",
+        "en": "(1) Transports O₂ (via haemoglobin) and CO₂; (2) Transports digested food, hormones, and wastes; (3) Regulates body temperature; (4) Defends against pathogens (WBC) and clots wounds (platelets)."
+      },
+      "pts": [
+        {
+          "hi": "गैस (O₂/CO₂), भोजन व हॉर्मोन परिवहन",
+          "en": "Transport of gases, nutrients & hormones"
+        },
+        {
+          "hi": "ताप नियंत्रण, रोग-रक्षा व थक्का जमाना",
+          "en": "Temperature control, immunity & clotting"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "लसीका (Lymph) क्या है? इसके दो प्रमुख कार्य लिखिए।",
+        "en": "What is lymph? Write two of its main functions."
+      },
+      "m": {
+        "hi": "लसीका एक वर्णहीन तरल संयोजी ऊतक है जिसमें RBC व प्लेटलेट्स नहीं होते, पर लिम्फोसाइट्स अधिक होते हैं। कार्य: (1) लिम्फोसाइट्स द्वारा रोगाणुओं को नष्ट कर प्रतिरक्षा तंत्र मजबूत करना; (2) कोशिकाओं के बीच पोषक पदार्थों व वसा का परिवहन।",
+        "en": "Lymph is a colourless fluid connective tissue lacking RBCs and platelets but rich in lymphocytes. Functions: (1) Protects against infections via lymphocytes; (2) Transports nutrients and fats."
+      },
+      "pts": [
+        {
+          "hi": "लसीका की परिभाषा (वर्णहीन, RBC रहित)",
+          "en": "Definition (colourless, no RBCs)"
+        },
+        {
+          "hi": "प्रतिरक्षा व पोषक/वसा परिवहन कार्य",
+          "en": "Immunity & nutrient/fat transport"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-SHT-009",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "हृदपेशी (Cardiac muscle) के तीन विशिष्ट लक्षण लिखिए।",
+        "en": "Write three characteristic features of cardiac muscle."
+      },
+      "m": {
+        "hi": "(1) यह केवल हृदय की भित्ति में पाई जाती है और स्वभाव से अनैच्छिक है। (2) इसके तंतु छोटे, बेलनाकार, शाखित और एककेंद्रकीय होते हैं। (3) यह आजीवन बिना थके लयबद्ध संकुचन व प्रसरण करती है।",
+        "en": "(1) Found only in heart walls and involuntary in action. (2) Fibres are short, cylindrical, branched, and uninucleated. (3) Contracts rhythmically lifelong without fatigue."
+      },
+      "pts": [
+        {
+          "hi": "केवल हृदय में, अनैच्छिक व शाखित-एककेंद्रकीय",
+          "en": "Heart wall only, involuntary, branched & uninucleated"
+        },
+        {
+          "hi": "जीवनभर बिना थके लयबद्ध संकुचन",
+          "en": "Lifelong rhythmic contraction without fatigue"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "न्यूरॉन के तीनों मुख्य भागों के कार्य और सिनेप्स की परिभाषा लिखिए।",
+        "en": "State the functions of the three main parts of a neuron and define synapse."
+      },
+      "m": {
+        "hi": "(1) डेंड्राइट्स: संवेदना ग्रहण कर साइटन तक लाते हैं। (2) साइटन: केंद्रक युक्त कोशिकाकाय जो आवेग संसाधित करता है। (3) ऐक्सॉन: आवेग को साइटन से आगे भेजता है। दो न्यूरॉनों (ऐक्सॉन व अगले डेंड्राइट्स) के संधि स्थल को सिनेप्स कहते हैं।",
+        "en": "(1) Dendrites bring impulses to cyton. (2) Cyton (cell body) processes signals. (3) Axon conducts impulses away from cyton. Synapse is the junction between one neuron's axon and another's dendrites."
+      },
+      "pts": [
+        {
+          "hi": "डेंड्राइट्स, साइटन व ऐक्सॉन के कार्य",
+          "en": "Functions of dendrites, cyton & axon"
+        },
+        {
+          "hi": "सिनेप्स की सटीक परिभाषा",
+          "en": "Accurate definition of synapse"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "पादप ऊतक का वर्गीकरण कीजिए तथा सरल स्थायी ऊतकों (मृदूतक, स्थूलकोण, दृढ़ ऊतक) की संरचना व कार्यों का वर्णन कीजिए।",
+        "en": "Classify plant tissues and describe the structure and functions of simple permanent tissues."
+      },
+      "m": {
+        "hi": "पादप ऊतक दो प्रकार के हैं: विभज्योतकी (शीर्षस्थ, पार्श्वस्थ, अंतर्वेशी) व स्थायी (सरल व जटिल)। सरल स्थायी ऊतक: (1) मृदूतक (Parenchyma) — जीवित, पतली भित्ति, बड़ा अंतरकोशिकीय स्थान; भोजन संचय करता है (क्लोरेन्काइमा प्रकाश-संश्लेषण व एरेन्काइमा तैरने में मदद करता है)। (2) स्थूलकोण (Collenchyma) — जीवित, कोनों पर मोटी भित्ति; पर्णवृंत व तने को लचीलापन व यांत्रिक सहारा देता है। (3) दृढ़ ऊतक (Sclerenchyma) — मृत, लिग्निन से अत्यधिक मोटी भित्ति; नारियल के रेशे, जूट व बीज आवरण को कठोरता देता है।",
+        "en": "Plant tissues divide into Meristematic (apical, lateral, intercalary) and Permanent (simple & complex). Simple permanent: (1) Parenchyma — living, thin walls, intercellular spaces; storage (chlorenchyma for photosynthesis, aerenchyma for buoyancy). (2) Collenchyma — living, thickened corners; gives flexibility and support. (3) Sclerenchyma — dead, heavily lignified walls; provides hardness and strength (coconut husk, jute)."
+      },
+      "pts": [
+        {
+          "hi": "पादप ऊतक का स्पष्ट वर्गीकरण",
+          "en": "Clear classification of plant tissues"
+        },
+        {
+          "hi": "मृदूतक (क्लोरेन्काइमा व एरेन्काइमा सहित)",
+          "en": "Parenchyma including chlorenchyma & aerenchyma"
+        },
+        {
+          "hi": "स्थूलकोण की संरचना व लचीलापन कार्य",
+          "en": "Collenchyma structure & flexibility"
+        },
+        {
+          "hi": "दृढ़ ऊतक की लिग्निनयुक्त संरचना व उदाहरण",
+          "en": "Sclerenchyma lignified structure & examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "जटिल स्थायी ऊतक क्या हैं? जाइलम और फ्लोएम के चारों घटकों के नाम व कार्य लिखते हुए दोनों में अंतर स्पष्ट कीजिए।",
+        "en": "What are complex permanent tissues? Describe all four elements of xylem and phloem and compare them."
+      },
+      "m": {
+        "hi": "एक से अधिक प्रकार की कोशिकाओं से बने ऊतक जो मिलकर एक इकाई की तरह कार्य करते हैं, जटिल स्थायी ऊतक (संवहन ऊतक) कहलाते हैं। जाइलम के 4 तत्व: (i) वाहिनिकाएँ (मृत), (ii) वाहिकाएँ (मृत), (iii) जाइलम तंतु (मृत — सहारा), (iv) जाइलम मृदूतक (जीवित — भोजन संचय); कार्य: जड़ से पत्तियों तक एकदिशीय जल व खनिज संवहन। फ्लोएम के 4 तत्व: (i) चालनी नलिकाएँ (जीवित, केंद्रकरहित), (ii) सहकोशिकाएँ (जीवित), (iii) फ्लोएम मृदूतक (जीवित), (iv) फ्लोएम/बास्ट तंतु (मृत); कार्य: पत्तियों से पूरे पौधे में द्विदिशीय भोजन संवहन।",
+        "en": "Tissues made of more than one cell type working together are complex permanent tissues. Xylem elements: tracheids (dead), vessels (dead), xylem fibres (dead), xylem parenchyma (living) — unidirectional upward water/mineral transport. Phloem elements: sieve tubes (living, enucleated), companion cells (living), phloem parenchyma (living), phloem fibres (dead) — bidirectional food transport."
+      },
+      "pts": [
+        {
+          "hi": "जटिल ऊतक की परिभाषा",
+          "en": "Definition of complex permanent tissue"
+        },
+        {
+          "hi": "जाइलम के चारों तत्व व एकदिशीय जल संवहन",
+          "en": "All 4 xylem elements & unidirectional water transport"
+        },
+        {
+          "hi": "फ्लोएम के चारों तत्व व द्विदिशीय भोजन संवहन",
+          "en": "All 4 phloem elements & bidirectional food transport"
+        },
+        {
+          "hi": "दोनों में स्पष्ट तुलनात्मक अंतर",
+          "en": "Clear comparative differences"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "रेखित, अरेखित और हृदपेशियों की संरचना, स्थान और कार्यों के आधार पर तुलनात्मक अंतर लिखिए।",
+        "en": "Compare striated, unstriated, and cardiac muscles based on structure, location, and function."
+      },
+      "m": {
+        "hi": "(1) रेखित (कंकाल) पेशी: हाथ-पैर की हड्डियों से जुड़ी; ऐच्छिक; लंबे, बेलनाकार, अशाखित व बहुकेंद्रकीय तंतु जिन पर गहरी-हल्की पट्टियाँ होती हैं; जल्दी थक जाती है। (2) अरेखित (चिकनी) पेशी: आहारनाल, मूत्राशय, रक्तवाहिनी व आइरिस में; अनैच्छिक; तर्कुरूपी, अशाखित, एककेंद्रकीय व पट्टियाँ रहित; धीरे संकुचन करती है। (3) हृदपेशी: केवल हृदय की भित्ति में; अनैच्छिक; छोटी, बेलनाकार, शाखित, एककेंद्रकीय व हल्की पट्टियों वाली; जीवनभर बिना थके लयबद्ध धड़कती है।",
+        "en": "(1) Striated: attached to skeleton; voluntary; long, cylindrical, unbranched, multinucleated with dark-light bands; fatigues quickly. (2) Unstriated: alimentary canal, bladder, vessels, iris; involuntary; spindle-shaped, unbranched, uninucleated, no bands; slow action. (3) Cardiac: heart wall only; involuntary; short, cylindrical, branched, uninucleated with faint bands; never fatigues."
+      },
+      "pts": [
+        {
+          "hi": "ऐच्छिक बनाम अनैच्छिक नियंत्रण",
+          "en": "Voluntary vs involuntary control"
+        },
+        {
+          "hi": "आकार, शाखन, पट्टियाँ व केंद्रक संख्या",
+          "en": "Shape, branching, striations & nuclei"
+        },
+        {
+          "hi": "शरीर में पाए जाने के सही स्थान",
+          "en": "Accurate locations in body"
+        },
+        {
+          "hi": "थकान व कार्यप्रणाली में अंतर",
+          "en": "Fatigue & functional differences"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "रक्त के विभिन्न घटकों (प्लाज्मा, RBC, WBC, प्लेटलेट्स) का वर्णन कीजिए तथा रक्त और लसीका में अंतर बताइए।",
+        "en": "Describe the components of blood (plasma, RBC, WBC, platelets) and differentiate between blood and lymph."
+      },
+      "m": {
+        "hi": "रक्त तरल संयोजी ऊतक है: (1) प्लाज्मा (55%) — ~90–92% जल व 8% प्रोटीन/लवण। (2) RBC (एरिथ्रोसाइट्स) — हीमोग्लोबिन युक्त, लाल रंग, स्तनियों में केंद्रकरहित, जीवनकाल ~120 दिन, O₂ व CO₂ परिवहन। (3) WBC (ल्यूकोसाइट्स) — केंद्रकयुक्त, रंगहीन; ग्रैनुलोसाइट (न्यूट्रोफिल आदि) व एग्रैनुलोसाइट (लिम्फोसाइट्स) रोगाणु भक्षण व एंटीबॉडी निर्माण। (4) प्लेटलेट्स — चोट पर रक्त का थक्का जमाना। अंतर: रक्त लाल (RBC युक्त) व प्रोटीन से भरपूर है, जबकि लसीका वर्णहीन (RBC व प्लेटलेट्स रहित) है जिसमें लिम्फोसाइट्स अधिक होते हैं।",
+        "en": "Blood components: (1) Plasma (55%) — ~90–92% water plus proteins/salts. (2) RBCs — haemoglobin-rich, non-nucleated in mammals, ~120 days lifespan, O₂/CO₂ transport. (3) WBCs — nucleated, colourless; destroy germs and produce antibodies. (4) Platelets — blood clotting. Difference: Blood is red with RBCs and platelets; lymph is colourless without RBCs/platelets and rich in lymphocytes."
+      },
+      "pts": [
+        {
+          "hi": "प्लाज्मा (55%) का संघटन",
+          "en": "Composition of plasma (55%)"
+        },
+        {
+          "hi": "RBC (हीमोग्लोबिन, O₂) व WBC (रोग-प्रतिरक्षा)",
+          "en": "RBC (haemoglobin/O₂) & WBC (immunity)"
+        },
+        {
+          "hi": "प्लेटलेट्स (थक्का जमाना)",
+          "en": "Platelets (clotting)"
+        },
+        {
+          "hi": "रक्त और लसीका में स्पष्ट अंतर",
+          "en": "Clear difference between blood and lymph"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-13-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "तंत्रिका कोशिका (न्यूरॉन) की संरचना का विस्तृत वर्णन कीजिए। तंत्रिका ऊतक के कार्य क्या हैं?",
+        "en": "Describe the structure of a nerve cell (neuron) in detail and explain the functions of nervous tissue."
+      },
+      "m": {
+        "hi": "न्यूरॉन तंत्रिका तंत्र की संरचनात्मक व क्रियात्मक इकाई है (मानव की सबसे लंबी कोशिका, ~1 m तक)। भाग: (1) साइटन (कोशिकाकाय) — तारे जैसी रचना जिसमें कोशिकाद्रव्य व बड़ा केंद्रक होता है। (2) डेंड्रॉन व डेंड्राइट्स — साइटन से निकली शाखित प्रवर्ध जो संवेदना को साइटन तक लाते हैं। (3) ऐक्सॉन — लंबा बेलनाकार तंतु जो आवेग को साइटन से दूर ले जाता है; इस पर न्यूरिलेमा व मायलीन आच्छद होता है, जिसके संकुचित स्थान रैनवियर की नोड कहलाते हैं। दो न्यूरॉन का जोड़ सिनेप्स कहलाता है। कार्य: बाहरी व आंतरिक उद्दीपनों को मस्तिष्क/मेरुरज्जु तक पहुँचाना और पेशियों व अंगों को त्वरित निर्देश देना।",
+        "en": "Neuron is the structural/functional unit of nervous tissue (longest human cell, up to 1 m). Parts: (1) Cyton (cell body) with cytoplasm and nucleus. (2) Dendrons/Dendrites — branched processes bringing impulses to cyton. (3) Axon — long fibre carrying impulses away, wrapped in myelin sheath with Nodes of Ranvier. Junction between neurons is a synapse. Function: Receives stimuli, conducts impulses to/from brain & spinal cord, and coordinates rapid body responses."
+      },
+      "pts": [
+        {
+          "hi": "साइटन (कोशिकाकाय) व डेंड्राइट्स की संरचना",
+          "en": "Structure of cyton & dendrites"
+        },
+        {
+          "hi": "ऐक्सॉन, मायलीन आच्छद व रैनवियर की नोड",
+          "en": "Axon, myelin sheath & Nodes of Ranvier"
+        },
+        {
+          "hi": "सिनेप्स व आवेग संचरण की दिशा",
+          "en": "Synapse & direction of impulse"
+        },
+        {
+          "hi": "तंत्रिका ऊतक के प्रमुख कार्य",
+          "en": "Main functions of nervous tissue"
+        }
+      ]
+    }
+  ]
+}

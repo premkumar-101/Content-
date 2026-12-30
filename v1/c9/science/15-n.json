@@ -1,0 +1,657 @@
+{
+  "schema": 1,
+  "id": "9-SCI-15",
+  "cls": "9",
+  "sub": "science",
+  "part": "biology",
+  "ch": "15",
+  "v": 1,
+  "lang": "both",
+  "icon": "🩺",
+  "title": {
+    "hi": "स्वास्थ्य एवं रोग",
+    "en": "Health and Disease"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "अच्छा स्वास्थ्य (WHO परिभाषा) व इसकी मूल शर्तें",
+        "en": "Good Health (WHO Definition) & Basic Conditions"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "रोग, लक्षण बनाम चिह्न, तीव्र बनाम चिरकालिक रोग",
+        "en": "Disease, Symptoms vs Signs, Acute vs Chronic"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "संक्रामक एवं असंक्रामक रोग तथा उनके कारक",
+        "en": "Infectious vs Non-Infectious Diseases & Pathogens"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "उपचार के सिद्धांत, एंटीबायोटिक एवं टीकाकरण",
+        "en": "Principles of Treatment, Antibiotics & Vaccination"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "प्रमुख रोग: मलेरिया, डायरिया, टाइफॉइड, TB, हेपेटाइटिस, रेबीज, एड्स, पोलियो",
+        "en": "Major Diseases: Malaria, Diarrhoea, Typhoid, TB, Hepatitis, Rabies, AIDS, Polio"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार",
+          "en": "Chapter Summary"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "विश्व स्वास्थ्य संगठन (WHO) के अनुसार ==स्वास्थ्य== वह स्थिति है जिसमें व्यक्ति में पूर्ण शारीरिक, मानसिक और सामाजिक संपन्नता हो, न कि केवल रोग या पीड़ा का न होना। अच्छे स्वास्थ्य की 6 मूल शर्तें हैं: संतुलित आहार, व्यक्तिगत व घरेलू स्वच्छता, स्वच्छ भोजन व जल, शुद्ध वायु, व्यायाम व विश्राम तथा दुर्व्यसन से दूरी।",
+          "en": "According to the World Health Organization (WHO), ==Health== is a state of complete physical, mental, and social well-being, not merely the absence of disease. Six essentials of good health are balanced diet, personal/domestic hygiene, clean food/water, pure air, exercise/relaxation, and no addiction."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "अवधि के आधार पर रोग दो प्रकार के होते हैं: ==तीव्र (Acute)== (अचानक उत्पन्न, कम समय — सर्दी-जुकाम, हैजा) और ==चिरकालिक (Chronic)== (लंबे समय तक चलने वाले — दमा, टीबी, मधुमेह, गठिया)। कारण के आधार पर ==संक्रामक रोग== (सूक्ष्मजीवों — बैक्टीरिया, वायरस, प्रोटोजोआ, कवक, कृमि से) और ==असंक्रामक रोग== (हीनताजनित, आनुवंशिक, हॉर्मोन गड़बड़ी — मधुमेह, कैंसर, हीमोफीलिया) होते हैं।",
+          "en": "By duration, diseases are ==Acute== (sudden, short-term — common cold, cholera) or ==Chronic== (long-lasting — asthma, TB, diabetes, arthritis). By cause, they are ==Infectious== (caused by microbes) or ==Non-infectious== (deficiency, genetic, hormonal — diabetes, cancer, haemophilia)."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "संक्रामक रोगों के उपचार के दो सिद्धांत हैं: (1) लक्षण कम करना और (2) रोगाणु नष्ट करना। **एंटीबायोटिक (प्रतिजैविक)** बैक्टीरिया की जैव-रासायनिक प्रक्रिया रोककर उन्हें नष्ट करते हैं, पर वायरस पर असर नहीं करते। ==टीकाकरण (Vaccination)== की खोज **एडवर्ड जेनर** ने की थी, जो शरीर में स्थायी प्रतिरक्षा (एंटीबॉडी) उत्पन्न करता है (जैसे BCG, OPV, TAB, हेपेटाइटिस-B टीका)।",
+          "en": "Treatment of infectious diseases follows two principles: reducing symptoms and killing pathogens. **Antibiotics** block bacterial biochemical pathways but do not work against viruses. ==Vaccination== (pioneered by **Edward Jenner**) builds lasting immunity via antibodies (e.g., BCG, OPV, TAB, Hepatitis-B)."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "त्वरित पुनरावृत्ति बिंदु",
+          "en": "Quick Revision Points"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==लक्षण बनाम चिह्न==: **लक्षण (Symptom)** केवल रोगी महसूस करता है (सिरदर्द, चक्कर); **चिह्न (Sign)** चिकित्सक द्वारा देखा या जाँचा जाता है (त्वचा पीली पड़ना, रक्त/X-ray जाँच)।",
+            "en": "==Symptom vs Sign==: **Symptoms** are felt by the patient (headache, dizziness); **Signs** are observed/measured by a doctor (yellow skin, lab tests)."
+          },
+          {
+            "hi": "==एंटीबायोटिक व वायरस==: पेनिसिलिन जैसे एंटीबायोटिक बैक्टीरिया की कोशिकाभित्ति निर्माण रोकते हैं; वायरस में अपनी जैव-रासायनिक प्रणाली नहीं होती, अतः एंटीबायोटिक वायरस पर निष्प्रभावी हैं।",
+            "en": "==Antibiotics vs Viruses==: Antibiotics block bacterial pathways (like cell wall synthesis); viruses lack their own biochemical pathways, so antibiotics fail against them."
+          },
+          {
+            "hi": "==टीकाकरण व प्रमुख दिवस==: चेचक का पहला टीका — **एडवर्ड जेनर (1795/1796)**; **विश्व टीबी दिवस — 24 मार्च**; **पल्स पोलियो अभियान** (5 वर्ष तक के बच्चों को OPV की दो बूँद)।",
+            "en": "==Vaccination & Key Dates==: First smallpox vaccine — **Edward Jenner**; **World TB Day — 24 March**; **Pulse Polio** gives Oral Polio Vaccine (OPV) drops to children under 5."
+          },
+          {
+            "hi": "==महत्त्वपूर्ण फुल-फॉर्म==: WHO (विश्व स्वास्थ्य संगठन), ORS (Oral Rehydration Solution), BCG (Bacille Calmette-Guérin), DOTS (Directly Observed Treatment Short-course), AIDS (Acquired Immune Deficiency Syndrome), HIV (Human Immunodeficiency Virus), OPV (Oral Polio Vaccine)।",
+            "en": "==Key Full Forms==: WHO, ORS (Oral Rehydration Solution), BCG (Bacille Calmette-Guérin), DOTS (Directly Observed Treatment Short-course), AIDS, HIV, OPV."
+          },
+          {
+            "hi": "==मलेरिया व रेबीज तथ्य==: मलेरिया का कारक **प्लाज्मोडियम** (वाहक: मादा एनोफिलीज मच्छर, औषधि: **कुनैन** — सिनकोना वृक्ष की छाल से); रेबीज को **हाइड्रोफोबिया** (जल से डर) भी कहते हैं (कारक: रैब्डो वायरस)।",
+            "en": "==Malaria & Rabies==: Malaria caused by **Plasmodium** (vector: female Anopheles, medicine: **Quinine** from Cinchona bark); Rabies is also called **Hydrophobia** (Rhabdovirus)."
+          },
+          {
+            "hi": "==प्रमुख टीके==: टीबी → **BCG**, टाइफॉइड → **TAB**, पोलियो → **OPV**, रेबीज → **पाश्चर/HDCV एंटीरेबीज टीका**, हेपेटाइटिस → **हेपेटाइटिस-B टीका**।",
+            "en": "==Key Vaccines==: TB → **BCG**, Typhoid → **TAB**, Polio → **OPV**, Rabies → **Anti-rabies vaccine**, Hepatitis → **Hepatitis-B vaccine**."
+          }
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. स्वास्थ्य, रोग के प्रकार एवं संक्रामक बनाम असंक्रामक रोग",
+          "en": "1. Health, Types of Diseases & Infectious vs Non-Infectious"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "अच्छा स्वास्थ्य केवल रोग-मुक्त होना नहीं, बल्कि पूर्ण शारीरिक, मानसिक व सामाजिक तंदुरुस्ती है। संतुलित आहार के अभाव से **हीनताजनित रोग** (जैसे लोहे की कमी से एनीमिया, आयोडीन से घेंघा) होते हैं। रोगों को अवधि के आधार पर **तीव्र (Acute)** (कम अवधि, सामान्य स्वास्थ्य पर स्थायी क्षति कम — जुकाम, इन्फ्लुएंजा, हैजा) तथा **चिरकालिक (Chronic)** (दीर्घ अवधि, शरीर व वजन पर गहरा असर — टीबी, मधुमेह, दमा, गठिया) में बाँटा जाता है। आनुवंशिक रोग माता-पिता से संतान में जाते हैं (जैसे **हीमोफीलिया** — रक्त का थक्का न बनना), जबकि हॉर्मोन की कमी से **मधुमेह** (इंसुलिन की कमी) होता है। **टिटेनस** संक्रामक (जीवाणुजनित) होते हुए भी संचारित नहीं है क्योंकि यह एक मनुष्य से दूसरे में नहीं फैलता।",
+          "en": "Good health means complete physical, mental, and social well-being. Lack of a balanced diet causes **deficiency diseases** (e.g., iron-deficiency anaemia). Diseases are **acute** (short-term, like common cold) or **chronic** (long-term, like TB, diabetes, asthma). **Hereditary diseases** pass from parents (e.g., **haemophilia** — blood fails to clot), and hormonal imbalance causes **diabetes** (insulin deficiency). **Tetanus** is infectious (bacterial) yet non-communicable between humans."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 640 240\">\n  <rect x=\"4\" y=\"4\" width=\"632\" height=\"232\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">मानव रोगों का वर्गीकरण (Classification of Human Diseases)</text>\n  <rect x=\"245\" y=\"38\" width=\"150\" height=\"26\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"55\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">मानव रोग (Diseases)</text>\n  <line x1=\"280\" y1=\"64\" x2=\"165\" y2=\"90\" stroke=\"#475569\" stroke-width=\"2\"/>\n  <line x1=\"360\" y1=\"64\" x2=\"475\" y2=\"90\" stroke=\"#475569\" stroke-width=\"2\"/>\n  <rect x=\"22\" y=\"90\" width=\"286\" height=\"132\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <text x=\"165\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#991b1b\">संक्रामक रोग (Infectious — रोगाणुजनित)</text>\n  <text x=\"165\" y=\"130\" text-anchor=\"middle\" font-size=\"9\" fill=\"#7f1d1d\">• बैक्टीरिया: TB, टाइफॉइड, हैजा, टिटेनस</text>\n  <text x=\"165\" y=\"148\" text-anchor=\"middle\" font-size=\"9\" fill=\"#7f1d1d\">• वायरस: एड्स (HIV), पोलियो, रेबीज, हेपेटाइटिस</text>\n  <text x=\"165\" y=\"166\" text-anchor=\"middle\" font-size=\"9\" fill=\"#7f1d1d\">• प्रोटोजोआ: मलेरिया (प्लाज्मोडियम), कालाजार</text>\n  <text x=\"165\" y=\"184\" text-anchor=\"middle\" font-size=\"9\" fill=\"#7f1d1d\">• कवक/कृमि: दाद-चर्मरोग, फाइलेरिया (हाथीपाँव)</text>\n  <text x=\"165\" y=\"206\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#b91c1c\">संक्रमण: वायु, जल, भोजन, रोगवाहक (मच्छर), रक्त</text>\n  <rect x=\"332\" y=\"90\" width=\"286\" height=\"132\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"475\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1d4ed8\">असंक्रामक रोग (Non-Infectious — आंतरिक)</text>\n  <text x=\"475\" y=\"130\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1e3a8a\">• हीनताजनित: एनीमिया (लौह), घेंघा (आयोडीन)</text>\n  <text x=\"475\" y=\"148\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1e3a8a\">• हॉर्मोन गड़बड़ी: मधुमेह (इंसुलिन), भीमकायता</text>\n  <text x=\"475\" y=\"166\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1e3a8a\">• आनुवंशिक: हीमोफीलिया, वर्णांधता</text>\n  <text x=\"475\" y=\"184\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1e3a8a\">• अन्य: कैंसर, गठिया, उच्च रक्तचाप, एलर्जी</text>\n  <text x=\"475\" y=\"206\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#1e40af\">ये एक व्यक्ति से दूसरे व्यक्ति में नहीं फैलते</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 15.1: संक्रामक एवं असंक्रामक मानव रोगों का वर्गीकरण",
+          "en": "Fig 15.1: Classification of Infectious and Non-Infectious Human Diseases"
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. प्रमुख संक्रामक रोग, कारक, लक्षण एवं रोकथाम — संपूर्ण तालिका",
+          "en": "2. Major Infectious Diseases: Pathogens, Symptoms & Prevention"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "रोग (Disease)",
+            "en": "Disease"
+          },
+          {
+            "hi": "कारक व संक्रमण माध्यम",
+            "en": "Pathogen & Transmission"
+          },
+          {
+            "hi": "प्रमुख लक्षण",
+            "en": "Main Symptoms"
+          },
+          {
+            "hi": "उपचार व रोकथाम",
+            "en": "Treatment & Prevention"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "मलेरिया (Malaria)",
+              "en": "Malaria"
+            },
+            {
+              "hi": "प्रोटोजोआ: प्लाज्मोडियम; वाहक: मादा एनोफिलीज मच्छर",
+              "en": "Protozoa: Plasmodium; Vector: Female Anopheles"
+            },
+            {
+              "hi": "कँपकँपी के साथ तेज बुखार, RBC फटना (हीमोजोइन), प्लीहा बढ़ना",
+              "en": "High fever with chills, RBC rupture (haemozoin), enlarged spleen"
+            },
+            {
+              "hi": "कुनैन (सिनकोना छाल), मच्छरदानी, जलजमाव रोकना, DDT/लार्वाभक्षी गैंबूसिया मछली",
+              "en": "Quinine (Cinchona bark), mosquito nets, prevent stagnant water, Gambusia fish"
+            }
+          ],
+          [
+            {
+              "hi": "डायरिया (Diarrhoea)",
+              "en": "Diarrhoea"
+            },
+            {
+              "hi": "जीवाणु (E. coli, Salmonella), प्रोटोजोआ (Entamoeba) व वायरस; दूषित जल-भोजन",
+              "en": "Bacteria, protozoa & viruses via contaminated food/water"
+            },
+            {
+              "hi": "बार-बार पतले दस्त, उल्टी, निर्जलीकरण (जल व लवण की कमी)",
+              "en": "Frequent loose motions, vomiting, dehydration"
+            },
+            {
+              "hi": "ORS (नमक-चीनी-पानी घोल), स्वच्छ उबला जल, ताजा व ढँका भोजन",
+              "en": "ORS solution, clean boiled water, fresh covered food"
+            }
+          ],
+          [
+            {
+              "hi": "टाइफॉइड (Typhoid)",
+              "en": "Typhoid"
+            },
+            {
+              "hi": "बैक्टीरिया: साल्मोनेला टाइफी; दूषित भोजन/जल व मक्खियाँ",
+              "en": "Bacteria: Salmonella typhi via contaminated food/water"
+            },
+            {
+              "hi": "10–12 दिन बाद तेज बुखार, धीमी नाड़ी, पेट दर्द, आँत में अल्सर",
+              "en": "High fever after 10–12 days, slow pulse, intestinal ulcers"
+            },
+            {
+              "hi": "एंटीबायोटिक, पूर्ण आराम, स्वच्छ जल, TAB टीका",
+              "en": "Antibiotics, rest, clean water, TAB vaccine"
+            }
+          ],
+          [
+            {
+              "hi": "क्षयरोग / टीबी (TB)",
+              "en": "Tuberculosis (TB)"
+            },
+            {
+              "hi": "बैक्टीरिया: माइकोबैक्टीरियम ट्यूबरकुलोसिस; वायु/थूक की बूँदें (ट्यूबरकुलीन विष)",
+              "en": "Bacteria: Mycobacterium tuberculosis via air droplets"
+            },
+            {
+              "hi": "लगातार खाँसी व कफ में खून, शाम को हल्का बुखार, रात में पसीना, वजन घटना",
+              "en": "Persistent cough with blood, low fever, night sweats, weight loss"
+            },
+            {
+              "hi": "DOTS चिकित्सा पद्धति, बच्चों को BCG टीका, 24 मार्च विश्व टीबी दिवस",
+              "en": "DOTS therapy, BCG vaccine for infants, World TB Day (24 March)"
+            }
+          ],
+          [
+            {
+              "hi": "हेपेटाइटिस (पीलिया)",
+              "en": "Hepatitis (Jaundice)"
+            },
+            {
+              "hi": "हेपेटाइटिस वायरस (A–G); A दूषित जल से, B संक्रमित रक्त/सुई से",
+              "en": "Hepatitis virus (A–G); A via water, B via infected blood/needles"
+            },
+            {
+              "hi": "यकृत प्रभावित, बिलीरुबिन बढ़ने से आँख-त्वचा पीली (जॉन्डिस), गाढ़ा पीला मूत्र",
+              "en": "Liver affected, yellow eyes/skin (bilirubin), dark yellow urine"
+            },
+            {
+              "hi": "कार्बोहाइड्रेट युक्त हल्का भोजन, वसा-मसाले से परहेज, इंटरफेरॉन, हेपेटाइटिस-B टीका",
+              "en": "High-carb light diet, avoid fats, interferon, Hepatitis-B vaccine"
+            }
+          ],
+          [
+            {
+              "hi": "रेबीज (हाइड्रोफोबिया)",
+              "en": "Rabies (Hydrophobia)"
+            },
+            {
+              "hi": "रैब्डो वायरस; पागल कुत्ता, बंदर, बिल्ली आदि के काटने से (लार द्वारा)",
+              "en": "Rhabdovirus via bite/saliva of rabid dog, monkey, cat"
+            },
+            {
+              "hi": "सिरदर्द, लार टपकना, निगलने में कठिनाई व जल से डर (हाइड्रोफोबिया)",
+              "en": "Headache, salivation, throat spasm & fear of water (hydrophobia)"
+            },
+            {
+              "hi": "घाव को साबुन-पानी से धोना, एंटीरेबीज सीरम व टीका (पाश्चर/HDCV) का पूरा कोर्स",
+              "en": "Wash wound with soap & water, full course of anti-rabies serum & vaccine"
+            }
+          ],
+          [
+            {
+              "hi": "एड्स (AIDS)",
+              "en": "AIDS"
+            },
+            {
+              "hi": "वायरस: HIV; असुरक्षित यौन संबंध, संक्रमित रक्त/सुई, माँ से शिशु",
+              "en": "Virus: HIV via unsafe sex, infected blood/needles, mother to child"
+            },
+            {
+              "hi": "प्रतिरक्षा तंत्र नष्ट होना, वजन घटना, फूली लसीका ग्रंथियाँ, बार-बार संक्रमण",
+              "en": "Destroys immune system, weight loss, swollen lymph nodes, recurring infections"
+            },
+            {
+              "hi": "अभी कोई टीका नहीं; डिस्पोजेबल सुई, रक्त की HIV जाँच, सुरक्षित व्यवहार",
+              "en": "No vaccine yet; disposable syringes, HIV blood screening, awareness"
+            }
+          ],
+          [
+            {
+              "hi": "पोलियो (Polio)",
+              "en": "Polio"
+            },
+            {
+              "hi": "पोलियो वायरस; दूषित भोजन/जल से आहारनाल व केंद्रीय तंत्रिका तंत्र पर असर",
+              "en": "Polio virus via contaminated food/water affecting nervous system"
+            },
+            {
+              "hi": "बुखार, उल्टी, हाथ-पैर की पेशियों में कमजोरी व लकवा (6 माह–3 वर्ष शिशु)",
+              "en": "Fever, vomiting, muscle weakness & paralysis of limbs"
+            },
+            {
+              "hi": "पल्स पोलियो अभियान के तहत OPV (ओरल पोलियो वैक्सीन) की दो बूँद",
+              "en": "Oral Polio Vaccine (OPV) drops under Pulse Polio Programme"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. उपचार के सिद्धांत, एंटीबायोटिक एवं टीकाकरण",
+          "en": "3. Principles of Treatment, Antibiotics & Vaccination"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "संक्रामक रोगों की रोकथाम उपचार से बेहतर है। सामान्य रोकथाम में स्वच्छ पेयजल, साफ-सफाई, भीड़भाड़ से बचाव, मच्छर नियंत्रण और पौष्टिक भोजन आते हैं। विशिष्ट रोकथाम ==टीकाकरण (Immunization)== है। एडवर्ड जेनर ने देखा कि ग्वालिनों को काउपॉक्स होने पर चेचक नहीं होता, जिससे चेचक के टीके (शब्द *Vacca* = गाय) का आविष्कार हुआ। टीके में मृत या दुर्बल रोगाणु शरीर में पहुँचाए जाते हैं जिससे प्रतिरक्षा तंत्र एंटीबॉडी बनाकर भविष्य के वास्तविक संक्रमण से रक्षा करता है।",
+          "en": "Prevention is better than cure. General prevention includes clean water, hygiene, vector control, and good nutrition. Specific prevention is ==Vaccination / Immunization==. Edward Jenner observed milkmaids exposed to cowpox did not get smallpox, leading to the first vaccine (from *Vacca* = cow). Vaccines introduce killed/weakened microbes so the immune system builds antibodies and memory against future infection."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 640 200\">\n  <rect x=\"4\" y=\"4\" width=\"632\" height=\"192\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">टीकाकरण की कार्यप्रणाली (How Vaccination Builds Immunity)</text>\n  <rect x=\"20\" y=\"52\" width=\"132\" height=\"96\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"86\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e3a8a\">1. टीका (Vaccine)</text>\n  <text x=\"86\" y=\"98\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1d4ed8\">मृत या निष्क्रिय</text>\n  <text x=\"86\" y=\"114\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1d4ed8\">रोगाणु शरीर में</text>\n  <text x=\"86\" y=\"130\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1d4ed8\">प्रवेश (BCG, OPV)</text>\n  <line x1=\"154\" y1=\"100\" x2=\"178\" y2=\"100\" stroke=\"#475569\" stroke-width=\"2.5\"/>\n  <polygon points=\"174,95 184,100 174,105\" fill=\"#475569\"/>\n  <rect x=\"186\" y=\"52\" width=\"132\" height=\"96\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <text x=\"252\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400e\">2. प्रतिरक्षा प्रतिक्रिया</text>\n  <text x=\"252\" y=\"98\" text-anchor=\"middle\" font-size=\"9\" fill=\"#78350f\">श्वेत रक्त कणिकाएँ</text>\n  <text x=\"252\" y=\"114\" text-anchor=\"middle\" font-size=\"9\" fill=\"#78350f\">विशिष्ट एंटीबॉडी</text>\n  <text x=\"252\" y=\"130\" text-anchor=\"middle\" font-size=\"9\" fill=\"#78350f\">बनाती हैं</text>\n  <line x1=\"320\" y1=\"100\" x2=\"344\" y2=\"100\" stroke=\"#475569\" stroke-width=\"2.5\"/>\n  <polygon points=\"340,95 350,100 340,105\" fill=\"#475569\"/>\n  <rect x=\"352\" y=\"52\" width=\"132\" height=\"96\" rx=\"10\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <text x=\"418\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#5b21b6\">3. स्मृति कोशिकाएँ</text>\n  <text x=\"418\" y=\"98\" text-anchor=\"middle\" font-size=\"9\" fill=\"#6d28d9\">शरीर में स्थायी</text>\n  <text x=\"418\" y=\"114\" text-anchor=\"middle\" font-size=\"9\" fill=\"#6d28d9\">एंटीबॉडी व स्मृति</text>\n  <text x=\"418\" y=\"130\" text-anchor=\"middle\" font-size=\"9\" fill=\"#6d28d9\">सुरक्षित रहती है</text>\n  <line x1=\"486\" y1=\"100\" x2=\"510\" y2=\"100\" stroke=\"#475569\" stroke-width=\"2.5\"/>\n  <polygon points=\"506,95 516,100 506,105\" fill=\"#475569\"/>\n  <rect x=\"518\" y=\"52\" width=\"104\" height=\"96\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <text x=\"570\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">4. रोग से रक्षा</text>\n  <text x=\"570\" y=\"98\" text-anchor=\"middle\" font-size=\"9\" fill=\"#15803d\">असली रोगाणु</text>\n  <text x=\"570\" y=\"114\" text-anchor=\"middle\" font-size=\"9\" fill=\"#15803d\">आने पर तुरंत</text>\n  <text x=\"570\" y=\"130\" text-anchor=\"middle\" font-size=\"9\" fill=\"#15803d\">नष्ट हो जाता है</text>\n  <text x=\"320\" y=\"176\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\">टीके की खोज: एडवर्ड जेनर (1795/1796 — चेचक का टीका)</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 15.2: टीकाकरण (Vaccination) द्वारा शरीर में रोग-प्रतिरक्षा विकसित होने की प्रक्रिया",
+          "en": "Fig 15.2: Step-by-step mechanism of immunity development through vaccination"
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख पारिभाषिक शब्द",
+          "en": "Key Glossary Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==रोगाणु (Pathogen)==: रोग उत्पन्न करने वाले सूक्ष्मजीव (बैक्टीरिया, वायरस, प्रोटोजोआ, कवक, कृमि)।",
+            "en": "==Pathogen==: Disease-causing microorganisms (bacteria, viruses, protozoa, fungi, worms)."
+          },
+          {
+            "hi": "==रोगवाहक (Vector)==: वे जीव जो रोगाणु को एक संक्रमित व्यक्ति से स्वस्थ व्यक्ति तक पहुँचाते हैं (जैसे मादा एनोफिलीज मच्छर)।",
+            "en": "==Vector==: Organisms transmitting pathogens from an infected person to a healthy one (e.g., female Anopheles)."
+          },
+          {
+            "hi": "==प्रतिजैविक (Antibiotic)==: बैक्टीरिया की जैव-रासायनिक प्रक्रिया रोककर उन्हें नष्ट करने वाली औषधि (जैसे पेनिसिलिन)।",
+            "en": "==Antibiotic==: Chemical compound blocking bacterial biochemical pathways to kill bacteria (e.g., penicillin)."
+          },
+          {
+            "hi": "==टीकाकरण (Vaccination)==: मृत/दुर्बल रोगाणु प्रवेश कराकर शरीर में किसी रोग के विरुद्ध स्थायी प्रतिरक्षा (एंटीबॉडी) उत्पन्न करने की विधि।",
+            "en": "==Vaccination==: Introducing killed/weakened pathogens to build specific antibody immunity against a disease."
+          },
+          {
+            "hi": "==हाइड्रोफोबिया (Hydrophobia)==: रेबीज रोग का प्रमुख लक्षण जिसमें गले की पेशियों के संकुचन से रोगी को पानी पीने में असमर्थता व जल से डर लगता है।",
+            "en": "==Hydrophobia==: Characteristic symptom of rabies involving throat spasms and fear of water."
+          },
+          {
+            "hi": "==DOTS==: क्षयरोग (TB) के पूर्ण व नियमित उपचार हेतु चलाई गई प्रत्यक्ष निगरानी चिकित्सा पद्धति।",
+            "en": "==DOTS==: Directly Observed Treatment Short-course strategy for curing tuberculosis."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SCI-15-FC-001",
+      "f": {
+        "hi": "WHO के अनुसार अच्छे स्वास्थ्य की परिभाषा क्या है?",
+        "en": "What is WHO's definition of health?"
+      },
+      "b": {
+        "hi": "पूर्ण शारीरिक, मानसिक एवं सामाजिक संपन्नता की स्थिति, न कि केवल रोगों का न होना।",
+        "en": "A state of complete physical, mental, and social well-being, not merely absence of disease."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-002",
+      "f": {
+        "hi": "तीव्र (Acute) और चिरकालिक (Chronic) रोग के दो-दो उदाहरण दें।",
+        "en": "Give two examples each of acute and chronic diseases."
+      },
+      "b": {
+        "hi": "तीव्र: सर्दी-जुकाम, हैजा; चिरकालिक: टीबी, मधुमेह, दमा, गठिया।",
+        "en": "Acute: common cold, cholera; Chronic: TB, diabetes, asthma, arthritis."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-003",
+      "f": {
+        "hi": "लौह (Iron) की कमी से कौन-सा हीनताजनित रोग होता है?",
+        "en": "Which deficiency disease is caused by lack of iron?"
+      },
+      "b": {
+        "hi": "एनीमिया (रक्त की कमी)।",
+        "en": "Anaemia (deficiency of haemoglobin/blood)."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-004",
+      "f": {
+        "hi": "इंसुलिन हॉर्मोन की कमी से कौन-सा रोग होता है?",
+        "en": "Which disease results from insulin deficiency?"
+      },
+      "b": {
+        "hi": "मधुमेह या डायबिटीज (Diabetes) — रक्त में शर्करा बढ़ना।",
+        "en": "Diabetes — elevated blood glucose level."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-005",
+      "f": {
+        "hi": "हीमोफीलिया किस प्रकार का रोग है?",
+        "en": "What type of disease is haemophilia?"
+      },
+      "b": {
+        "hi": "आनुवंशिक रोग — इसमें चोट लगने पर रक्त का थक्का नहीं बनता।",
+        "en": "Hereditary disease — blood fails to clot after an injury."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-006",
+      "f": {
+        "hi": "एंटीबायोटिक दवाएँ वायरस पर असर क्यों नहीं करतीं?",
+        "en": "Why are antibiotics ineffective against viruses?"
+      },
+      "b": {
+        "hi": "क्योंकि वायरस में अपनी जैव-रासायनिक प्रणाली नहीं होती; वे पोषी कोशिका की मशीनरी उपयोग करते हैं।",
+        "en": "Viruses lack their own biochemical pathways and use the host cell's machinery."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-007",
+      "f": {
+        "hi": "टीके (Vaccine) की खोज किसने की?",
+        "en": "Who discovered the first vaccine?"
+      },
+      "b": {
+        "hi": "एडवर्ड जेनर (Edward Jenner, 1795/1796) ने चेचक का टीका खोजा।",
+        "en": "Edward Jenner discovered the smallpox vaccine."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-008",
+      "f": {
+        "hi": "मलेरिया का कारक और रोगवाहक कौन है?",
+        "en": "What are the pathogen and vector of malaria?"
+      },
+      "b": {
+        "hi": "कारक: प्लाज्मोडियम (प्रोटोजोआ); वाहक: मादा एनोफिलीज मच्छर।",
+        "en": "Pathogen: Plasmodium (protozoa); Vector: Female Anopheles mosquito."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-009",
+      "f": {
+        "hi": "मलेरिया की औषधि 'कुनैन' किस वृक्ष से प्राप्त होती है?",
+        "en": "From which tree is quinine obtained?"
+      },
+      "b": {
+        "hi": "सिनकोना (Cinchona) वृक्ष की छाल से।",
+        "en": "From the bark of the Cinchona tree."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-010",
+      "f": {
+        "hi": "डायरिया में निर्जलीकरण रोकने हेतु क्या दिया जाता है?",
+        "en": "What is given to prevent dehydration in diarrhoea?"
+      },
+      "b": {
+        "hi": "ORS (Oral Rehydration Solution — चीनी, नमक और स्वच्छ पानी का घोल)।",
+        "en": "ORS (Oral Rehydration Solution)."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-011",
+      "f": {
+        "hi": "टाइफॉइड किस बैक्टीरिया से होता है और इसका टीका क्या है?",
+        "en": "Which bacterium causes typhoid and what is its vaccine?"
+      },
+      "b": {
+        "hi": "साल्मोनेला टाइफी (Salmonella typhi); टीका: TAB वैक्सीन।",
+        "en": "Salmonella typhi; Vaccine: TAB vaccine."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-012",
+      "f": {
+        "hi": "क्षयरोग (TB) का कारक जीवाणु कौन-सा है?",
+        "en": "Which bacterium causes Tuberculosis (TB)?"
+      },
+      "b": {
+        "hi": "माइकोबैक्टीरियम ट्यूबरकुलोसिस (यह ट्यूबरकुलीन विष मुक्त करता है)।",
+        "en": "Mycobacterium tuberculosis (releases tuberculin toxin)."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-013",
+      "f": {
+        "hi": "TB से बचाव का टीका और उपचार योजना क्या है?",
+        "en": "What are the vaccine and treatment programme for TB?"
+      },
+      "b": {
+        "hi": "टीका: BCG (Bacille Calmette-Guérin); उपचार योजना: DOTS।",
+        "en": "Vaccine: BCG; Treatment programme: DOTS."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-014",
+      "f": {
+        "hi": "विश्व टीबी दिवस (World TB Day) कब मनाया जाता है?",
+        "en": "When is World TB Day observed?"
+      },
+      "b": {
+        "hi": "प्रत्येक वर्ष 24 मार्च को।",
+        "en": "24 March every year."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-015",
+      "f": {
+        "hi": "हेपेटाइटिस शरीर के किस अंग को प्रभावित करता है?",
+        "en": "Which organ is affected by Hepatitis?"
+      },
+      "b": {
+        "hi": "यकृत (Liver) — बिलीरुबिन बढ़ने से पीलिया (जॉन्डिस) होता है।",
+        "en": "Liver — excess bilirubin causes jaundice (yellowing)."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-016",
+      "f": {
+        "hi": "रेबीज रोग का दूसरा नाम और कारक क्या है?",
+        "en": "What is the other name and pathogen of Rabies?"
+      },
+      "b": {
+        "hi": "हाइड्रोफोबिया (जल से डर); कारक: रैब्डो वायरस।",
+        "en": "Hydrophobia (fear of water); Pathogen: Rhabdovirus."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-017",
+      "f": {
+        "hi": "एड्स (AIDS) और HIV के पूरे नाम क्या हैं?",
+        "en": "What are the full forms of AIDS and HIV?"
+      },
+      "b": {
+        "hi": "AIDS: Acquired Immune Deficiency Syndrome; HIV: Human Immunodeficiency Virus।",
+        "en": "AIDS: Acquired Immune Deficiency Syndrome; HIV: Human Immunodeficiency Virus."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-018",
+      "f": {
+        "hi": "HIV वायरस शरीर के किस तंत्र को नष्ट करता है?",
+        "en": "Which body system is destroyed by HIV?"
+      },
+      "b": {
+        "hi": "प्रतिरक्षा तंत्र (Immune system) — जिससे सामान्य रोग भी घातक बन जाते हैं।",
+        "en": "The immune system, leaving the body vulnerable to infections."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-019",
+      "f": {
+        "hi": "पोलियो से बचाव हेतु बच्चों को कौन-सा टीका पिलाया जाता है?",
+        "en": "Which vaccine is given orally against polio?"
+      },
+      "b": {
+        "hi": "OPV (ओरल पोलियो वैक्सीन) — पल्स पोलियो अभियान के तहत।",
+        "en": "OPV (Oral Polio Vaccine) under the Pulse Polio Programme."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-020",
+      "f": {
+        "hi": "फाइलेरिया (हाथीपाँव) किस जीव से होता है?",
+        "en": "Which organism causes Filaria (elephantiasis)?"
+      },
+      "b": {
+        "hi": "वुचेरेरिया (Wuchereria) नामक गोलकृमि से (मच्छर द्वारा संचरित)।",
+        "en": "Wuchereria, a parasitic roundworm transmitted by mosquitoes."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-021",
+      "f": {
+        "hi": "कौन-सा संक्रामक रोग एक मनुष्य से दूसरे में नहीं फैलता?",
+        "en": "Which infectious disease is non-communicable?"
+      },
+      "b": {
+        "hi": "टिटेनस (Tetanus) — मिट्टी/जंग लगे लोहे से घाव में बैक्टीरिया जाने से होता है।",
+        "en": "Tetanus — contracted from soil/rusted metal entering wounds."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-022",
+      "f": {
+        "hi": "मलेरिया में कँपकँपी व बुखार किस विषैले पदार्थ से आता है?",
+        "en": "Which toxic substance causes chills and fever in malaria?"
+      },
+      "b": {
+        "hi": "RBC फटने पर रक्त में मुक्त होने वाला 'हीमोजोइन (Haemozoin)'।",
+        "en": "Haemozoin released when infected RBCs rupture."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-023",
+      "f": {
+        "hi": "मच्छर के लार्वा खाने वाली मछली का नाम क्या है?",
+        "en": "Name a fish that feeds on mosquito larvae."
+      },
+      "b": {
+        "hi": "गैंबूसिया (Gambusia) मछली — जैविक नियंत्रण।",
+        "en": "Gambusia fish — biological vector control."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-024",
+      "f": {
+        "hi": "दंत-स्वच्छता न रखने पर मसूड़ों का कौन-सा रोग होता है?",
+        "en": "Which gum disease occurs due to poor dental hygiene?"
+      },
+      "b": {
+        "hi": "पायरिया (Pyorrhoea) — मसूड़ों में मवाद बनना।",
+        "en": "Pyorrhoea — pus formation in gums."
+      }
+    },
+    {
+      "id": "B9-SCI-15-FC-025",
+      "f": {
+        "hi": "कालाजार (Kala-azar) किस वर्ग के रोगाणु से होता है?",
+        "en": "Which class of pathogen causes Kala-azar?"
+      },
+      "b": {
+        "hi": "प्रोटोजोआ (लीशमैनिया) — बालू मक्खी द्वारा फैलता है।",
+        "en": "Protozoa (Leishmania) transmitted by sandfly."
+      }
+    }
+  ]
+}

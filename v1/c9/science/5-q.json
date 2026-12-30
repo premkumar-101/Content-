@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SCI-05",
+  "cls": "9",
+  "sub": "science",
+  "part": "chemistry",
+  "ch": "05",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SCI-05-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "इनमें से कौन नवीकरणीय प्राकृतिक संसाधन है?",
+        "en": "Which of the following is a renewable natural resource?"
+      },
+      "o": [
+        {
+          "hi": "कोयला",
+          "en": "Coal"
+        },
+        {
+          "hi": "पेट्रोलियम",
+          "en": "Petroleum"
+        },
+        {
+          "hi": "वायु, जल एवं सौर ऊर्जा",
+          "en": "Air, water, and solar energy"
+        },
+        {
+          "hi": "प्राकृतिक गैस",
+          "en": "Natural gas"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "वायु, जल, सौर ऊर्जा और वन लगातार उपयोग के बाद पुनः स्वतः उत्पन्न होते हैं।",
+        "en": "Air, water, solar energy, and forests regenerate naturally."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "इनमें से कौन अनवीकरणीय प्राकृतिक संसाधन है?",
+        "en": "Which of the following is a non-renewable resource?"
+      },
+      "o": [
+        {
+          "hi": "सौर ऊर्जा",
+          "en": "Solar energy"
+        },
+        {
+          "hi": "कोयला एवं पेट्रोलियम",
+          "en": "Coal and petroleum"
+        },
+        {
+          "hi": "वायु",
+          "en": "Air"
+        },
+        {
+          "hi": "जल",
+          "en": "Water"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कोयला और पेट्रोलियम एक बार समाप्त होने पर जल्दी पुनः नहीं बनते।",
+        "en": "Coal and petroleum are non-renewable resources."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पृथ्वी के वायुमंडल में नाइट्रोजन और ऑक्सीजन की मात्रा क्रमशः कितनी है?",
+        "en": "What are the percentages of nitrogen and oxygen in Earth's atmosphere?"
+      },
+      "o": [
+        {
+          "hi": "21% और 78%",
+          "en": "21% and 78%"
+        },
+        {
+          "hi": "78% और 21%",
+          "en": "78% and 21%"
+        },
+        {
+          "hi": "50% और 50%",
+          "en": "50% and 50%"
+        },
+        {
+          "hi": "95% और 5%",
+          "en": "95% and 5%"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वायुमंडल में लगभग 78% नाइट्रोजन और 21% ऑक्सीजन है।",
+        "en": "Earth's atmosphere has ~78% N₂ and ~21% O₂."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "शुक्र तथा मंगल ग्रहों के वायुमंडल में लगभग 95% कौन-सी गैस है जिसके कारण वहाँ जीवन नहीं है?",
+        "en": "Which gas forms ~95% of Venus and Mars's atmospheres, preventing life?"
+      },
+      "o": [
+        {
+          "hi": "ऑक्सीजन",
+          "en": "Oxygen"
+        },
+        {
+          "hi": "नाइट्रोजन",
+          "en": "Nitrogen"
+        },
+        {
+          "hi": "कार्बन डाइऑक्साइड (CO₂)",
+          "en": "Carbon dioxide (CO₂)"
+        },
+        {
+          "hi": "हाइड्रोजन",
+          "en": "Hydrogen"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "शुक्र व मंगल के वायुमंडल में 95% CO₂ विद्यमान है।",
+        "en": "Venus and Mars have ~95% CO₂ in their atmospheres."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-005",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "समुद्र तल से कितने किलोमीटर ऊँचाई तक वायुमंडल (क्षोभमंडल) में पर्याप्त ऑक्सीजन उपलब्ध है?",
+        "en": "Up to how many kilometres above sea level is sufficient oxygen present in the troposphere?"
+      },
+      "o": [
+        {
+          "hi": "2 km",
+          "en": "2 km"
+        },
+        {
+          "hi": "7 km",
+          "en": "7 km"
+        },
+        {
+          "hi": "25 km",
+          "en": "25 km"
+        },
+        {
+          "hi": "50 km",
+          "en": "50 km"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार समुद्र तल से 7 km तक पर्याप्त ऑक्सीजन रहती है।",
+        "en": "Sufficient oxygen is present up to 7 km in the troposphere."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-006",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "एक सामान्य व्यक्ति को प्रतिदिन कितनी वायु की आवश्यकता पड़ती है?",
+        "en": "How much air does an average person require per day?"
+      },
+      "o": [
+        {
+          "hi": "10–20 kg",
+          "en": "10–20 kg"
+        },
+        {
+          "hi": "50–100 kg",
+          "en": "50–100 kg"
+        },
+        {
+          "hi": "250–265 kg",
+          "en": "250–265 kg"
+        },
+        {
+          "hi": "1000 kg",
+          "en": "1000 kg"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक (पृ. 78) के अनुसार सामान्य व्यक्ति को प्रतिदिन 250–265 kg वायु चाहिए।",
+        "en": "An average person requires 250–265 kg of air daily."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ऑक्सीजन रक्त में हीमोग्लोबिन से मिलकर क्या बनाती है?",
+        "en": "What does oxygen form when it combines with haemoglobin in blood?"
+      },
+      "o": [
+        {
+          "hi": "कार्बोक्सीहीमोग्लोबिन",
+          "en": "Carboxyhaemoglobin"
+        },
+        {
+          "hi": "ऑक्सीहीमोग्लोबिन (HbO₂)",
+          "en": "Oxyhaemoglobin (HbO₂)"
+        },
+        {
+          "hi": "ग्लूकोस",
+          "en": "Glucose"
+        },
+        {
+          "hi": "ओजोन",
+          "en": "Ozone"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "Hb + O₂ → HbO₂ (ऑक्सीहीमोग्लोबिन), जो कोशिकाओं तक ऑक्सीजन पहुँचाता है।",
+        "en": "Hb + O₂ forms oxyhaemoglobin (HbO₂)."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हरे पौधे प्रकाशसंश्लेषण में किस गैस का उपयोग कर ऑक्सीजन मुक्त करते हैं?",
+        "en": "Which gas do green plants use in photosynthesis to release oxygen?"
+      },
+      "o": [
+        {
+          "hi": "नाइट्रोजन",
+          "en": "Nitrogen"
+        },
+        {
+          "hi": "कार्बन डाइऑक्साइड (CO₂)",
+          "en": "Carbon dioxide (CO₂)"
+        },
+        {
+          "hi": "मीथेन",
+          "en": "Methane"
+        },
+        {
+          "hi": "सल्फर डाइऑक्साइड",
+          "en": "Sulphur dioxide"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (सूर्यप्रकाश व क्लोरोफिल की उपस्थिति में)।",
+        "en": "Plants use CO₂ and water to produce glucose and O₂."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वैश्विक ऊष्मीकरण (Global Warming) और हरितगृह प्रभाव के लिए मुख्य जिम्मेदार गैस है:",
+        "en": "The main gas responsible for global warming and the greenhouse effect is:"
+      },
+      "o": [
+        {
+          "hi": "ऑक्सीजन",
+          "en": "Oxygen"
+        },
+        {
+          "hi": "नाइट्रोजन",
+          "en": "Nitrogen"
+        },
+        {
+          "hi": "कार्बन डाइऑक्साइड (CO₂)",
+          "en": "Carbon dioxide (CO₂)"
+        },
+        {
+          "hi": "आर्गन",
+          "en": "Argon"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "वायुमंडल में CO₂ की वृद्धि से पृथ्वी की ऊष्मा बाहर नहीं जा पाती और ताप बढ़ता है।",
+        "en": "Rising CO₂ traps outgoing heat, causing global warming."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दिन के समय समुद्र से स्थल की ओर बहने वाली हवा क्या कहलाती है?",
+        "en": "Wind blowing from sea to land during daytime is called:"
+      },
+      "o": [
+        {
+          "hi": "स्थल समीर",
+          "en": "Land breeze"
+        },
+        {
+          "hi": "समुद्री समीर (Sea Breeze)",
+          "en": "Sea breeze"
+        },
+        {
+          "hi": "मानसून",
+          "en": "Monsoon"
+        },
+        {
+          "hi": "चक्रवात",
+          "en": "Cyclone"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दिन में स्थल जल्दी गर्म होकर निम्नदाब बनाता है, अतः समुद्र से स्थल की ओर समुद्री समीर चलती है।",
+        "en": "Daytime wind from sea to land is sea breeze."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "रात के समय स्थल से समुद्र की ओर बहने वाली हवा क्या कहलाती है?",
+        "en": "Wind blowing from land to sea at night is called:"
+      },
+      "o": [
+        {
+          "hi": "समुद्री समीर",
+          "en": "Sea breeze"
+        },
+        {
+          "hi": "स्थल समीर (Land Breeze)",
+          "en": "Land breeze"
+        },
+        {
+          "hi": "लू",
+          "en": "Loo"
+        },
+        {
+          "hi": "चक्रवात",
+          "en": "Cyclone"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रात में स्थल जल्दी ठंडा होता है और हवा स्थल से समुद्र की ओर बहती है।",
+        "en": "Night-time wind from land to sea is land breeze."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कोहरा और धुएँ के मिश्रण को क्या कहते हैं?",
+        "en": "A mixture of fog and smoke is called:"
+      },
+      "o": [
+        {
+          "hi": "ओस",
+          "en": "Dew"
+        },
+        {
+          "hi": "हिमी वर्षा",
+          "en": "Sleet"
+        },
+        {
+          "hi": "धूम-कोहरा (Smog)",
+          "en": "Smog"
+        },
+        {
+          "hi": "बादल",
+          "en": "Cloud"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "कोहरा + धुआँ = धूम-कोहरा (Smog), जो श्वास रोग पैदा करता है।",
+        "en": "Fog + smoke = Smog."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-013",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "वर्षा और हिम के मिश्रण को क्या कहा जाता है?",
+        "en": "A mixture of rain and snow is called:"
+      },
+      "o": [
+        {
+          "hi": "ओला",
+          "en": "Hail"
+        },
+        {
+          "hi": "हिमी वर्षा (Sleet)",
+          "en": "Sleet"
+        },
+        {
+          "hi": "ओसांक",
+          "en": "Dew point"
+        },
+        {
+          "hi": "कोहरा",
+          "en": "Fog"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वर्षा और हिम का मिश्रण हिमी वर्षा (Sleet) कहलाता है।",
+        "en": "Rain mixed with snow is sleet."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-014",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जिस ताप पर वायुमंडल का जलवाष्प संतृप्त होकर संघनित होता है, उसे क्या कहते हैं?",
+        "en": "The temperature at which atmospheric water vapour saturates and condenses is called:"
+      },
+      "o": [
+        {
+          "hi": "क्वथनांक",
+          "en": "Boiling point"
+        },
+        {
+          "hi": "हिमांक",
+          "en": "Freezing point"
+        },
+        {
+          "hi": "ओसांक (Dew Point)",
+          "en": "Dew point"
+        },
+        {
+          "hi": "द्रवणांक",
+          "en": "Melting point"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "इसे ओसांक (Dew Point) कहते हैं।",
+        "en": "This is called the dew point."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-015",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भारत में होने वाली कुल वार्षिक वर्षा का लगभग 80% किस मानसून से प्राप्त होता है?",
+        "en": "Roughly 80% of India's annual rainfall comes from which monsoon?"
+      },
+      "o": [
+        {
+          "hi": "उत्तर-पूर्व मानसून",
+          "en": "North-East monsoon"
+        },
+        {
+          "hi": "दक्षिण-पश्चिम मानसून",
+          "en": "South-West monsoon"
+        },
+        {
+          "hi": "पश्चिमी विक्षोभ",
+          "en": "Western disturbance"
+        },
+        {
+          "hi": "चक्रवात",
+          "en": "Cyclone"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "भारत में कुल 3.7 × 10¹² m³ वार्षिक वर्षा का 80% दक्षिण-पश्चिम मानसून से चार माह में होता है।",
+        "en": "80% of India's rainfall comes from the South-West monsoon."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वाहनों के धुएँ में मौजूद कौन-सी विषैली गैस हीमोग्लोबिन से मिलकर HbCO बनाती है?",
+        "en": "Which toxic gas in vehicle exhaust combines with haemoglobin to form HbCO?"
+      },
+      "o": [
+        {
+          "hi": "कार्बन डाइऑक्साइड",
+          "en": "CO₂"
+        },
+        {
+          "hi": "कार्बन मोनोक्साइड (CO)",
+          "en": "Carbon monoxide (CO)"
+        },
+        {
+          "hi": "ऑक्सीजन",
+          "en": "O₂"
+        },
+        {
+          "hi": "नाइट्रोजन",
+          "en": "N₂"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "CO हीमोग्लोबिन से मिलकर कार्बोक्सीहीमोग्लोबिन (HbCO) बनाती है।",
+        "en": "CO forms carboxyhaemoglobin (HbCO)."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-017",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "शहरों में 90% सीसा प्रदूषण करने वाला कौन-सा यौगिक पेट्रोल में 'नाकिंग' कम करने हेतु मिलाया जाता है?",
+        "en": "Which lead compound added to petrol to reduce knocking causes 90% urban lead pollution?"
+      },
+      "o": [
+        {
+          "hi": "लेड ऑक्साइड",
+          "en": "Lead oxide"
+        },
+        {
+          "hi": "टेट्राएथिल लेड (C₂H₅)₄Pb",
+          "en": "Tetraethyl lead (C₂H₅)₄Pb"
+        },
+        {
+          "hi": "लेड क्लोराइड",
+          "en": "Lead chloride"
+        },
+        {
+          "hi": "लेड सल्फाइड",
+          "en": "Lead sulphide"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पेट्रोल में (C₂H₅)₄Pb मिलाया जाता था; रोकथाम हेतु सीसारहित पेट्रोल (Unleaded petrol) प्रयुक्त होता है।",
+        "en": "Tetraethyl lead (C₂H₅)₄Pb is replaced by unleaded petrol."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अम्ल-वर्षा (Acid Rain) किन गैसों के जलवाष्प से अभिक्रिया करने से होती है?",
+        "en": "Acid rain is caused by reaction of water vapour with which gases?"
+      },
+      "o": [
+        {
+          "hi": "O₂ और N₂",
+          "en": "O₂ and N₂"
+        },
+        {
+          "hi": "SO₂ और NO₂",
+          "en": "SO₂ and NO₂"
+        },
+        {
+          "hi": "H₂ और He",
+          "en": "H₂ and He"
+        },
+        {
+          "hi": "CH₄ और Ar",
+          "en": "CH₄ and Ar"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "SO₂ और NO₂ जलवाष्प से मिलकर क्रमशः H₂SO₄ और HNO₃ बनाते हैं।",
+        "en": "SO₂ and NO₂ form H₂SO₄ and HNO₃ in rain."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मथुरा तेल-शोधनागार से निकली किस गैस के कारण ताजमहल का संगमरमर पीला पड़ रहा है?",
+        "en": "Which gas from the Mathura oil refinery is yellowing the marble of the Taj Mahal?"
+      },
+      "o": [
+        {
+          "hi": "सल्फर डाइऑक्साइड (SO₂)",
+          "en": "Sulphur dioxide (SO₂)"
+        },
+        {
+          "hi": "ऑक्सीजन",
+          "en": "Oxygen"
+        },
+        {
+          "hi": "हाइड्रोजन",
+          "en": "Hydrogen"
+        },
+        {
+          "hi": "हीलियम",
+          "en": "Helium"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मथुरा तेल-शोधनागार की SO₂ गैस अम्ल-वर्षा द्वारा ताजमहल को क्षति पहुँचा रही है।",
+        "en": "SO₂ from Mathura refinery causes acid rain damaging Taj Mahal."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "यदि झील या जलाशय का जल अम्ल-वर्षा से अम्लीय हो जाए, तो उसमें क्या डाला जाता है?",
+        "en": "What is added to a lake to neutralise acidity caused by acid rain?"
+      },
+      "o": [
+        {
+          "hi": "नमक",
+          "en": "Salt"
+        },
+        {
+          "hi": "चूना (Lime)",
+          "en": "Lime"
+        },
+        {
+          "hi": "पेट्रोल",
+          "en": "Petrol"
+        },
+        {
+          "hi": "सल्फर",
+          "en": "Sulphur"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "चूना क्षारीय होने से जल की अम्लीयता को उदासीन कर देता है।",
+        "en": "Lime neutralises the acidity of lake water."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ओजोन अणु (O₃) में ऑक्सीजन के कितने परमाणु होते हैं?",
+        "en": "How many oxygen atoms are in one molecule of ozone (O₃)?"
+      },
+      "o": [
+        {
+          "hi": "1",
+          "en": "1"
+        },
+        {
+          "hi": "2",
+          "en": "2"
+        },
+        {
+          "hi": "3",
+          "en": "3"
+        },
+        {
+          "hi": "4",
+          "en": "4"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "ओजोन (O₃) ऑक्सीजन का त्रिपरमाणुक रूप है।",
+        "en": "Ozone (O₃) has 3 oxygen atoms."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ओजोन परत वायुमंडल की किस परत में स्थित है?",
+        "en": "In which layer of the atmosphere is the ozone layer located?"
+      },
+      "o": [
+        {
+          "hi": "क्षोभमंडल",
+          "en": "Troposphere"
+        },
+        {
+          "hi": "समतापमंडल (Stratosphere)",
+          "en": "Stratosphere"
+        },
+        {
+          "hi": "मध्यमंडल",
+          "en": "Mesosphere"
+        },
+        {
+          "hi": "बहिर्मंडल",
+          "en": "Exosphere"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ओजोन परत समतापमंडल (Stratosphere) में स्थित है।",
+        "en": "The ozone layer lies in the stratosphere."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ओजोन परत सूर्य से आने वाली किन हानिकारक किरणों को रोकती है?",
+        "en": "Which harmful solar rays are blocked by the ozone layer?"
+      },
+      "o": [
+        {
+          "hi": "अवरक्त किरणें",
+          "en": "Infrared rays"
+        },
+        {
+          "hi": "पराबैंगनी (UV) किरणें",
+          "en": "Ultraviolet (UV) rays"
+        },
+        {
+          "hi": "रेडियो तरंगें",
+          "en": "Radio waves"
+        },
+        {
+          "hi": "सूक्ष्म तरंगें",
+          "en": "Microwaves"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ओजोन परत हानिकारक पराबैंगनी (UV) विकिरणों से पृथ्वी के जीवों की रक्षा करती है।",
+        "en": "Ozone blocks harmful ultraviolet (UV) radiation."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ओजोन परत के क्षरण (अवक्षय) का सबसे प्रमुख मानव-निर्मित कारक क्या है?",
+        "en": "What is the main human-made cause of ozone layer depletion?"
+      },
+      "o": [
+        {
+          "hi": "क्लोरोफ्लोरोकार्बन (CFC)",
+          "en": "Chlorofluorocarbons (CFCs)"
+        },
+        {
+          "hi": "ऑक्सीजन",
+          "en": "Oxygen"
+        },
+        {
+          "hi": "जलवाष्प",
+          "en": "Water vapour"
+        },
+        {
+          "hi": "नाइट्रोजन",
+          "en": "Nitrogen"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "रेफ्रिजरेटर, एसी व एरोसोल में प्रयुक्त CFC ओजोन परत को सर्वाधिक क्षति पहुँचाते हैं।",
+        "en": "CFCs used in refrigerators and ACs deplete ozone."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "CFC से निकला क्लोरीन का एक परमाणु लगभग कितने ओजोन अणुओं को नष्ट कर सकता है?",
+        "en": "One chlorine atom from CFC can destroy roughly how many ozone molecules?"
+      },
+      "o": [
+        {
+          "hi": "100",
+          "en": "100"
+        },
+        {
+          "hi": "1,000",
+          "en": "1,000"
+        },
+        {
+          "hi": "10,000",
+          "en": "10,000"
+        },
+        {
+          "hi": "1,00,000 (एक लाख)",
+          "en": "1,00,000 (one lakh)"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "पाठ्यपुस्तक (पृ. 82) के अनुसार क्लोरीन का 1 परमाणु 1 लाख ओजोन अणु नष्ट कर सकता है।",
+        "en": "One chlorine atom can destroy one lakh ozone molecules."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ओजोन परत की क्षति (ओजोन छिद्र) सर्वाधिक किस क्षेत्र के ऊपर देखी गई है?",
+        "en": "The ozone hole is most severe over which region?"
+      },
+      "o": [
+        {
+          "hi": "भूमध्य रेखा",
+          "en": "Equator"
+        },
+        {
+          "hi": "अंटार्कटिका (दक्षिणी ध्रुव)",
+          "en": "Antarctica"
+        },
+        {
+          "hi": "सहारा मरुस्थल",
+          "en": "Sahara desert"
+        },
+        {
+          "hi": "हिमालय",
+          "en": "Himalayas"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अंटार्कटिका के ऊपर ठंड के दिनों में स्ट्रेटोस्फीयर बादलों के कारण ओजोन क्षरण सर्वाधिक होता है।",
+        "en": "Ozone depletion is most severe over Antarctica."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ओजोन परत के क्षरण से मानव स्वास्थ्य पर कौन-सा दुष्प्रभाव पड़ता है?",
+        "en": "Which health problem is caused by ozone layer depletion?"
+      },
+      "o": [
+        {
+          "hi": "मोतियाबिंद और त्वचा कैंसर",
+          "en": "Cataracts and skin cancer"
+        },
+        {
+          "hi": "मलेरिया",
+          "en": "Malaria"
+        },
+        {
+          "hi": "टाइफायड",
+          "en": "Typhoid"
+        },
+        {
+          "hi": "घेंघा",
+          "en": "Goitre"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "UV किरणों से मोतियाबिंद, त्वचा कैंसर, सनबर्न और DNA क्षति होती है।",
+        "en": "UV rays cause cataracts, skin cancer, and DNA damage."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पृथ्वी के कुल क्षेत्रफल का लगभग कितना प्रतिशत भाग जल से ढँका है?",
+        "en": "Roughly what percentage of Earth's surface is covered by water?"
+      },
+      "o": [
+        {
+          "hi": "50%",
+          "en": "50%"
+        },
+        {
+          "hi": "72%",
+          "en": "72%"
+        },
+        {
+          "hi": "85%",
+          "en": "85%"
+        },
+        {
+          "hi": "97%",
+          "en": "97%"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पृथ्वीतल का करीब 72% (तीन-चौथाई) भाग जल से ढँका है।",
+        "en": "About 72% of Earth's surface is covered by water."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पृथ्वी के समस्त जल संसाधन का कितना प्रतिशत मानव उपयोग हेतु मृदु जल (Freshwater) है?",
+        "en": "What percentage of Earth's total water is usable freshwater?"
+      },
+      "o": [
+        {
+          "hi": "1%",
+          "en": "1%"
+        },
+        {
+          "hi": "2%",
+          "en": "2%"
+        },
+        {
+          "hi": "28%",
+          "en": "28%"
+        },
+        {
+          "hi": "97%",
+          "en": "97%"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "97% खारा समुद्री जल, 2% ध्रुवीय बर्फ और मात्र 1% मृदु जल उपलब्ध है।",
+        "en": "Only 1% is freshwater (97% saline, 2% ice)."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पाठ्यपुस्तक के अनुसार भारत में उपलब्ध कुल जल का लगभग कितना प्रतिशत प्रदूषित है?",
+        "en": "According to the textbook, roughly what percentage of India's water is polluted?"
+      },
+      "o": [
+        {
+          "hi": "20%",
+          "en": "20%"
+        },
+        {
+          "hi": "40%",
+          "en": "40%"
+        },
+        {
+          "hi": "70%",
+          "en": "70%"
+        },
+        {
+          "hi": "95%",
+          "en": "95%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भारत में उपलब्ध कुल जल का लगभग 70% जल प्रदूषित है।",
+        "en": "Around 70% of India's available water is polluted."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "प्रदूषित जल के सेवन से कौन-से रोग होते हैं?",
+        "en": "Which diseases are caused by consuming polluted water?"
+      },
+      "o": [
+        {
+          "hi": "हैजा, पीलिया, टाइफायड",
+          "en": "Cholera, jaundice, typhoid"
+        },
+        {
+          "hi": "कैंसर",
+          "en": "Cancer"
+        },
+        {
+          "hi": "मोतियाबिंद",
+          "en": "Cataract"
+        },
+        {
+          "hi": "दमा",
+          "en": "Asthma"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्रदूषित जल से हैजा, पीलिया और टाइफायड जैसे जलजनित रोग फैलते हैं।",
+        "en": "Polluted water causes cholera, jaundice, and typhoid."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-032",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "BOD (बायोकेमिकल ऑक्सीजन डिमांड) किसकी माप है?",
+        "en": "BOD (Biochemical Oxygen Demand) measures:"
+      },
+      "o": [
+        {
+          "hi": "जल में कार्बनिक पदार्थों के अपघटन हेतु आवश्यक घुलित ऑक्सीजन",
+          "en": "Dissolved oxygen needed to decompose organic waste in water"
+        },
+        {
+          "hi": "वायु का दाब",
+          "en": "Air pressure"
+        },
+        {
+          "hi": "मिट्टी की अम्लीयता",
+          "en": "Soil acidity"
+        },
+        {
+          "hi": "ओजोन की मोटाई",
+          "en": "Ozone thickness"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अधिक जैविक प्रदूषण होने पर जल की BOD बढ़ जाती है और घुलित O₂ घटने से मछलियाँ मरने लगती हैं।",
+        "en": "BOD measures dissolved O₂ needed to break down organic pollutants."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कारखानों से निकले कौन-से भारी धात्विक प्रदूषक जल में एन्जाइम व तंत्रिका-तंत्र को हानि पहुँचाते हैं?",
+        "en": "Which heavy metal water pollutants impair enzymes and the nervous system?"
+      },
+      "o": [
+        {
+          "hi": "सीसा (Pb) और मरकरी (Hg)",
+          "en": "Lead (Pb) and Mercury (Hg)"
+        },
+        {
+          "hi": "सोडियम और पोटैशियम",
+          "en": "Sodium and Potassium"
+        },
+        {
+          "hi": "कैल्सियम और मैग्नीशियम",
+          "en": "Calcium and Magnesium"
+        },
+        {
+          "hi": "ऑक्सीजन और नाइट्रोजन",
+          "en": "Oxygen and Nitrogen"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सीसा (Pb) और मरकरी (Hg) एन्जाइम की कार्यक्षमता घटाते हैं और सीसा तंत्रिका-तंत्र को क्षति पहुँचाता है।",
+        "en": "Lead (Pb) and Mercury (Hg) impair enzymes and the nervous system."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-034",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पत्थर के टूटकर मिट्टी के सूक्ष्म कणों में बदलने की प्रक्रिया क्या कहलाती है?",
+        "en": "Breaking down of rocks into fine soil particles is called:"
+      },
+      "o": [
+        {
+          "hi": "अपरदन",
+          "en": "Erosion"
+        },
+        {
+          "hi": "अपक्षयन (Weathering)",
+          "en": "Weathering"
+        },
+        {
+          "hi": "संघनन",
+          "en": "Condensation"
+        },
+        {
+          "hi": "वाष्पन",
+          "en": "Evaporation"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सूर्य के ताप, जल और वायु द्वारा पत्थर का टूटना अपक्षयन (Weathering) कहलाता है।",
+        "en": "Breakdown of rocks into soil is weathering."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पेड़-पौधों की उपज के लिए सबसे उपयुक्त मिट्टी कौन-सी है?",
+        "en": "Which soil is best suited for plant growth?"
+      },
+      "o": [
+        {
+          "hi": "केवल बालू",
+          "en": "Pure sand"
+        },
+        {
+          "hi": "केवल कीचड़",
+          "en": "Pure clay"
+        },
+        {
+          "hi": "दुमट मिट्टी (Loam)",
+          "en": "Loam soil"
+        },
+        {
+          "hi": "कंकड़",
+          "en": "Gravel"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "दुमट मिट्टी में बालू, गाद, कीचड़, ह्यूमस व सूक्ष्मजीव सभी संतुलित मात्रा में होते हैं।",
+        "en": "Loam is the most fertile soil for plants."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मृत पेड़-पौधों व जीवों के सड़ने से मिट्टी में बना कार्बनिक पदार्थ क्या कहलाता है?",
+        "en": "Organic matter formed in soil from decaying plants and animals is called:"
+      },
+      "o": [
+        {
+          "hi": "खनिज",
+          "en": "Mineral"
+        },
+        {
+          "hi": "ह्यूमस (Humus)",
+          "en": "Humus"
+        },
+        {
+          "hi": "बालू",
+          "en": "Sand"
+        },
+        {
+          "hi": "लवण",
+          "en": "Salt"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ह्यूमस मिट्टी को सरंध्र (porous) बनाता है और नाइट्रोजन व फॉस्फोरस प्रदान करता है।",
+        "en": "Humus makes soil porous and supplies N and P."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्न में से कौन-सा उर्वरक मिट्टी को क्षारीय और कौन-सा अम्लीय बनाता है?",
+        "en": "Which fertiliser makes soil alkaline and which makes it acidic?"
+      },
+      "o": [
+        {
+          "hi": "NaNO₃ क्षारीय तथा (NH₄)₂SO₄ अम्लीय",
+          "en": "NaNO₃ alkaline and (NH₄)₂SO₄ acidic"
+        },
+        {
+          "hi": "(NH₄)₂SO₄ क्षारीय तथा NaNO₃ अम्लीय",
+          "en": "(NH₄)₂SO₄ alkaline and NaNO₃ acidic"
+        },
+        {
+          "hi": "दोनों क्षारीय",
+          "en": "Both alkaline"
+        },
+        {
+          "hi": "दोनों उदासीन",
+          "en": "Both neutral"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "NaNO₃ जल में NaOH बनाकर क्षारीयता और (NH₄)₂SO₄ अम्लीयता बढ़ाता है।",
+        "en": "NaNO₃ forms NaOH (alkaline) while (NH₄)₂SO₄ acidifies soil."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-038",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मिट्टी के अपरदन (Soil Erosion) को रोकने का सबसे प्रभावी उपाय क्या है?",
+        "en": "What is the most effective way to prevent soil erosion?"
+      },
+      "o": [
+        {
+          "hi": "जंगल काटना",
+          "en": "Deforestation"
+        },
+        {
+          "hi": "अधिक-से-अधिक पेड़-पौधे लगाना (वृक्षारोपण)",
+          "en": "Planting more trees (afforestation)"
+        },
+        {
+          "hi": "अधिक चराई",
+          "en": "Overgrazing"
+        },
+        {
+          "hi": "पॉलिथीन फैलाना",
+          "en": "Spreading polythene"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पौधों की जड़ें मिट्टी के कणों को मजबूती से बाँधे रखती हैं।",
+        "en": "Plant roots bind soil particles firmly."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कूड़े-कचरे के भस्मीकरण (Incineration) से उसकी मात्रा में लगभग कितनी कमी लाई जा सकती है?",
+        "en": "By roughly what percentage does incineration reduce waste volume?"
+      },
+      "o": [
+        {
+          "hi": "20%",
+          "en": "20%"
+        },
+        {
+          "hi": "50%",
+          "en": "50%"
+        },
+        {
+          "hi": "80%",
+          "en": "80%"
+        },
+        {
+          "hi": "10%",
+          "en": "10%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक (पृ. 87) के अनुसार भस्मीकरण से कचरे की मात्रा 80% कम की जा सकती है।",
+        "en": "Incineration reduces waste volume by about 80%."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-040",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दलहन (मटर, चना, उड़द) की जड़ों की गाँठों में कौन-सा नाइट्रोजन स्थिरीकरण जीवाणु रहता है?",
+        "en": "Which nitrogen-fixing bacterium lives in root nodules of legumes?"
+      },
+      "o": [
+        {
+          "hi": "लैक्टोबैसिलस",
+          "en": "Lactobacillus"
+        },
+        {
+          "hi": "राइजोबियम (Rhizobium)",
+          "en": "Rhizobium"
+        },
+        {
+          "hi": "ई. कोलाई",
+          "en": "E. coli"
+        },
+        {
+          "hi": "विब्रियो",
+          "en": "Vibrio"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "राइजोबियम वायुमंडलीय N₂ को नाइट्रेट में बदलकर मिट्टी की उर्वरता बढ़ाता है।",
+        "en": "Rhizobium fixes atmospheric N₂ into nitrates."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फसल-चक्रण (Crop Rotation) में लगातार धान की दो फसलों के बीच दलहन क्यों उगाया जाता है?",
+        "en": "Why is a legume crop grown between two paddy crops in crop rotation?"
+      },
+      "o": [
+        {
+          "hi": "मिट्टी में नाइट्रोजन की उर्वरता पुनः स्थापित करने हेतु",
+          "en": "To replenish soil nitrogen fertility"
+        },
+        {
+          "hi": "मिट्टी सूखाने हेतु",
+          "en": "To dry the soil"
+        },
+        {
+          "hi": "कीड़े बढ़ाने हेतु",
+          "en": "To increase pests"
+        },
+        {
+          "hi": "पानी बचाने हेतु",
+          "en": "To save water"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "दलहन की जड़ों का राइजोबियम मिट्टी में नाइट्रोजन की कमी पूरी करता है।",
+        "en": "Legumes restore soil nitrogen via Rhizobium."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पौधों की पत्तियों से जल का वाष्प रूप में वायुमंडल में निकलना क्या कहलाता है?",
+        "en": "Release of water vapour from plant leaves into the atmosphere is called:"
+      },
+      "o": [
+        {
+          "hi": "श्वसन",
+          "en": "Respiration"
+        },
+        {
+          "hi": "प्रस्वेदन / वाष्पोत्सर्जन (Transpiration)",
+          "en": "Transpiration"
+        },
+        {
+          "hi": "संघनन",
+          "en": "Condensation"
+        },
+        {
+          "hi": "नाइट्रीकरण",
+          "en": "Nitrification"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रस्वेदन (Transpiration) जल-चक्र का जैविक घटक है।",
+        "en": "Transpiration returns water vapour to the atmosphere."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्न में से कौन जीवमंडल के चार प्रमुख जैव-रासायनिक चक्रों में शामिल है?",
+        "en": "Which are the four major biogeochemical cycles of the biosphere?"
+      },
+      "o": [
+        {
+          "hi": "जल, ऑक्सीजन, कार्बन और नाइट्रोजन चक्र",
+          "en": "Water, Oxygen, Carbon, and Nitrogen cycles"
+        },
+        {
+          "hi": "लोहा, ताँबा, सोना और चाँदी चक्र",
+          "en": "Iron, Copper, Gold, Silver cycles"
+        },
+        {
+          "hi": "प्लास्टिक व काँच चक्र",
+          "en": "Plastic & glass cycles"
+        },
+        {
+          "hi": "इनमें कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "जल, ऑक्सीजन, कार्बन और नाइट्रोजन चक्र जीवमंडल के चार मुख्य जैव-रासायनिक चक्र हैं।",
+        "en": "Water, O₂, C, and N cycles are the four major biogeochemical cycles."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "वायुमंडल में CO₂ किस प्रक्रिया द्वारा स्थिरीकृत (कम) होती है?",
+        "en": "By which processes is atmospheric CO₂ fixed?"
+      },
+      "o": [
+        {
+          "hi": "हरे पौधों के प्रकाशसंश्लेषण और समुद्री जंतुओं के कार्बोनेट कवच निर्माण से",
+          "en": "Photosynthesis by plants and carbonate shell formation by marine animals"
+        },
+        {
+          "hi": "कोयला जलाने से",
+          "en": "Burning coal"
+        },
+        {
+          "hi": "श्वसन से",
+          "en": "Respiration"
+        },
+        {
+          "hi": "ज्वालामुखी से",
+          "en": "Volcanoes"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्रकाशसंश्लेषण और समुद्री कार्बोनेट कवच वायुमंडलीय CO₂ का स्थिरीकरण करते हैं।",
+        "en": "Photosynthesis and marine carbonate shells fix CO₂."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मृत जीवों और पौधों के प्रोटीन को जीवाणुओं द्वारा अमोनिया में बदलने की प्रक्रिया क्या कहलाती है?",
+        "en": "Conversion of dead organic proteins into ammonia by bacteria is called:"
+      },
+      "o": [
+        {
+          "hi": "नाइट्रीकरण",
+          "en": "Nitrification"
+        },
+        {
+          "hi": "अमोनीकरण (Ammonification)",
+          "en": "Ammonification"
+        },
+        {
+          "hi": "विनाइट्रीकरण",
+          "en": "Denitrification"
+        },
+        {
+          "hi": "प्रकाशसंश्लेषण",
+          "en": "Photosynthesis"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इसे अमोनीकरण (Ammonification) कहते हैं।",
+        "en": "This process is called ammonification."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मिट्टी के नाइट्रेट और नाइट्राइट को पुनः मुक्त नाइट्रोजन (N₂) गैस में कौन बदलते हैं?",
+        "en": "What converts soil nitrates and nitrites back into free nitrogen (N₂) gas?"
+      },
+      "o": [
+        {
+          "hi": "राइजोबियम",
+          "en": "Rhizobium"
+        },
+        {
+          "hi": "विनाइट्रीकारक जीवाणु (Denitrifying bacteria)",
+          "en": "Denitrifying bacteria"
+        },
+        {
+          "hi": "शैवाल",
+          "en": "Algae"
+        },
+        {
+          "hi": "कवक",
+          "en": "Fungi"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "विनाइट्रीकारक जीवाणु नाइट्रेट को वापस N₂ गैस में बदलकर चक्र पूरा करते हैं।",
+        "en": "Denitrifying bacteria complete the nitrogen cycle."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "औद्योगिक स्तर पर अमोनिया का संश्लेषण (नाइट्रोजन स्थिरीकरण) किस विधि से किया जाता है?",
+        "en": "Which industrial process synthesises ammonia (artificial nitrogen fixation)?"
+      },
+      "o": [
+        {
+          "hi": "हैबर विधि (Haber Process)",
+          "en": "Haber Process"
+        },
+        {
+          "hi": "स्रवण विधि",
+          "en": "Distillation"
+        },
+        {
+          "hi": "क्रोमैटोग्राफी",
+          "en": "Chromatography"
+        },
+        {
+          "hi": "रवाकरण",
+          "en": "Crystallisation"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पाठ्यपुस्तक (पृ. 89) के अनुसार हैबर विधि द्वारा अमोनिया का बनना नाइट्रोजन स्थिरीकरण है।",
+        "en": "Haber process industrially fixes nitrogen into ammonia."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "समुद्र के जल में घुले कार्बन डाइऑक्साइड से किस चट्टान का निर्माण होता है?",
+        "en": "Which rock is formed from carbon dioxide dissolved in sea water?"
+      },
+      "o": [
+        {
+          "hi": "ग्रेनाइट",
+          "en": "Granite"
+        },
+        {
+          "hi": "चूना-पत्थर (कैल्सियम कार्बोनेट)",
+          "en": "Limestone (Calcium carbonate)"
+        },
+        {
+          "hi": "बलुआ पत्थर",
+          "en": "Sandstone"
+        },
+        {
+          "hi": "बेसाल्ट",
+          "en": "Basalt"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "समुद्री जल में घुले CO₂ से कैल्सियम कार्बोनेट (चूना-पत्थर) की चट्टान बनती है।",
+        "en": "Dissolved CO₂ forms calcium carbonate (limestone)."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पॉलिथीन की थैलियाँ पर्यावरण के लिए गंभीर खतरा क्यों हैं?",
+        "en": "Why are polythene bags a severe environmental hazard?"
+      },
+      "o": [
+        {
+          "hi": "ये अनिम्नीकरणीय (Non-biodegradable) हैं और नष्ट नहीं होतीं",
+          "en": "They are non-biodegradable and do not decompose"
+        },
+        {
+          "hi": "ये जल्दी सड़ जाती हैं",
+          "en": "They rot quickly"
+        },
+        {
+          "hi": "ये खाद बनाती हैं",
+          "en": "They make compost"
+        },
+        {
+          "hi": "ये जल शुद्ध करती हैं",
+          "en": "They purify water"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पॉलिथीन गलता नहीं, नालियाँ जाम करता है और पशुओं के पेट में फँसकर जानलेवा होता है।",
+        "en": "Polythene does not decompose, clogs drains, and kills animals."
+      }
+    },
+    {
+      "id": "B9-SCI-05-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "वायुमंडल को 'पृथ्वी का कंबल' क्यों कहा जाता है?",
+        "en": "Why is the atmosphere called 'Earth's blanket'?"
+      },
+      "o": [
+        {
+          "hi": "यह पृथ्वी का औसत ताप जीवन के अनुकूल व स्थिर बनाए रखता है",
+          "en": "It keeps Earth's average temperature steady and suitable for life"
+        },
+        {
+          "hi": "यह पृथ्वी को बर्फ बना देता है",
+          "en": "It freezes Earth"
+        },
+        {
+          "hi": "यह सूर्य की रोशनी पूरी तरह रोक देता है",
+          "en": "It blocks all sunlight"
+        },
+        {
+          "hi": "इनमें कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "वायुमंडल दिन में अत्यधिक गर्मी रोकता है और रात में ऊष्मा को बाहर जाने से रोककर ताप नियंत्रित रखता है।",
+        "en": "Atmosphere prevents extreme daytime heat and night-time cooling."
+      }
+    },
+    {
+      "id": "B9-SCI-05-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "नवीकरणीय और अनवीकरणीय प्राकृतिक संसाधनों में क्या अंतर है? उदाहरण दें।",
+        "en": "Differentiate between renewable and non-renewable natural resources with examples."
+      },
+      "m": {
+        "hi": "जो संसाधन लगातार उपयोग के बाद भी प्रकृति में पुनः स्वतः उत्पन्न होते रहते हैं, वे नवीकरणीय संसाधन हैं (जैसे वायु, जल, सौर ऊर्जा, वन)। जो एक बार समाप्त होने पर जल्दी उत्पन्न नहीं होते, वे अनवीकरणीय संसाधन हैं (जैसे कोयला, पेट्रोलियम)।",
+        "en": "Renewable resources replenish naturally after use (air, water, solar energy, forests). Non-renewable resources cannot be quickly replenished once exhausted (coal, petroleum)."
+      },
+      "pts": [
+        {
+          "hi": "नवीकरणीय की परिभाषा व उदाहरण",
+          "en": "Renewable definition & examples"
+        },
+        {
+          "hi": "अनवीकरणीय की परिभाषा व उदाहरण",
+          "en": "Non-renewable definition & examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "हरितगृह प्रभाव (Greenhouse Effect) और ग्लोबल वार्मिंग क्या हैं?",
+        "en": "What are the greenhouse effect and global warming?"
+      },
+      "m": {
+        "hi": "वायुमंडल की CO₂ सूर्य की ऊष्मा को पृथ्वी पर आने देती है पर रात में वापस अंतरिक्ष में जाने से रोककर पृथ्वी को गर्म रखती है — इसे हरितगृह प्रभाव कहते हैं। जीवाश्म ईंधन दहन से CO₂ बढ़ने पर पृथ्वी का औसत ताप बढ़ना व ध्रुवीय बर्फ पिघलना ग्लोबल वार्मिंग कहलाता है।",
+        "en": "Atmospheric CO₂ traps outgoing heat from Earth, keeping it warm — the greenhouse effect. Excess CO₂ from fossil fuels raises global temperature and melts polar ice — global warming."
+      },
+      "pts": [
+        {
+          "hi": "CO₂ द्वारा ऊष्मा रोकना (हरितगृह प्रभाव)",
+          "en": "Heat trapping by CO₂ (greenhouse effect)"
+        },
+        {
+          "hi": "ताप वृद्धि व बर्फ पिघलना (ग्लोबल वार्मिंग)",
+          "en": "Temp rise & ice melting (global warming)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "समुद्री समीर और स्थल समीर में क्या अंतर है?",
+        "en": "Differentiate between sea breeze and land breeze."
+      },
+      "m": {
+        "hi": "दिन में स्थल जल्दी गर्म होकर निम्नदाब बनाता है, जिससे हवा समुद्र से स्थल की ओर चलती है — इसे समुद्री समीर कहते हैं। रात में स्थल जल्दी ठंडा हो जाता है और हवा स्थल से समुद्र की ओर चलती है — इसे स्थल समीर कहते हैं।",
+        "en": "By day, land heats faster creating low pressure, so air blows from sea to land (sea breeze). At night, land cools faster and air blows from land to sea (land breeze)."
+      },
+      "pts": [
+        {
+          "hi": "समुद्री समीर: दिन में समुद्र से स्थल",
+          "en": "Sea breeze: sea to land by day"
+        },
+        {
+          "hi": "स्थल समीर: रात में स्थल से समुद्र",
+          "en": "Land breeze: land to sea by night"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अम्ल-वर्षा (Acid Rain) क्या है? इसके दो दुष्प्रभाव लिखें।",
+        "en": "What is acid rain? Write two harmful effects."
+      },
+      "m": {
+        "hi": "वायुमंडल की SO₂ और NO₂ गैसें जलवाष्प से अभिक्रिया कर सल्फ्यूरिक अम्ल (H₂SO₄) और नाइट्रिक अम्ल (HNO₃) बनाती हैं, जो वर्षा के साथ गिरते हैं — इसे अम्ल-वर्षा कहते हैं। दुष्प्रभाव: 1. मिट्टी व जल अम्लीय होकर फसल व जलीय जीव नष्ट होते हैं। 2. ताजमहल जैसे संगमरमर स्मारक पीले पड़ते हैं।",
+        "en": "Atmospheric SO₂ and NO₂ react with water vapour to form H₂SO₄ and HNO₃ falling as acid rain. Effects: 1. Acidifies soil and lakes, harming crops and aquatic life. 2. Corrodes and yellows marble monuments like Taj Mahal."
+      },
+      "pts": [
+        {
+          "hi": "SO₂/NO₂ से H₂SO₄ व HNO₃ बनना",
+          "en": "H₂SO₄ & HNO₃ from SO₂/NO₂"
+        },
+        {
+          "hi": "मिट्टी/जलीय जीव व ताजमहल पर प्रभाव",
+          "en": "Effects on soil/water & Taj Mahal"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "ओजोन परत (O₃) का क्या महत्व है? इसके क्षरण के दो मुख्य कारण लिखें।",
+        "en": "What is the importance of the ozone layer? Write two causes of its depletion."
+      },
+      "m": {
+        "hi": "समतापमंडल में स्थित ओजोन परत (O₃) सूर्य की हानिकारक पराबैंगनी (UV) किरणों को अवशोषित कर जीवों को त्वचा कैंसर व मोतियाबिंद से बचाती है। क्षरण के कारण: 1. क्लोरोफ्लोरोकार्बन (CFC — एसी, फ्रिज), 2. क्लोरीन, कार्बन टेट्राक्लोराइड व एरोसोल।",
+        "en": "The stratospheric ozone layer absorbs harmful solar UV rays, preventing skin cancer and cataracts. Causes of depletion: 1. CFCs (ACs, fridges), 2. Chlorine, CCl₄, and aerosols."
+      },
+      "pts": [
+        {
+          "hi": "समतापमंडल में UV अवशोषण",
+          "en": "UV absorption in stratosphere"
+        },
+        {
+          "hi": "CFC व क्लोरीन/एरोसोल कारण",
+          "en": "Causes: CFCs, Cl, aerosols"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "वायुमंडल को 'पृथ्वी का कंबल' क्यों कहा जाता है?",
+        "en": "Why is the atmosphere called 'Earth's blanket'?"
+      },
+      "m": {
+        "hi": "1. वायुमंडल दिन में सूर्य की अत्यधिक गर्मी को पृथ्वी तक आने से नियंत्रित करता है। 2. रात में CO₂ पृथ्वी की ऊष्मा को बाहर जाने से रोककर ताप को अत्यधिक गिरने से बचाती है। 3. ओजोन परत UV किरणों को रोकती है और उल्काएँ जलकर नष्ट हो जाती हैं।",
+        "en": "1. Moderates intense daytime solar heat. 2. CO₂ traps heat at night preventing extreme freezing. 3. Ozone blocks UV rays and meteors burn up in the atmosphere."
+      },
+      "pts": [
+        {
+          "hi": "दिन व रात के ताप का नियंत्रण",
+          "en": "Day & night temperature regulation"
+        },
+        {
+          "hi": "ओजोन व उल्काओं से सुरक्षा",
+          "en": "Protection from UV & meteors"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "BOD (बायोकेमिकल ऑक्सीजन डिमांड) क्या है? यह जलीय जीवों को कैसे प्रभावित करता है?",
+        "en": "What is BOD? How does it affect aquatic organisms?"
+      },
+      "m": {
+        "hi": "जल में उपस्थित कार्बनिक पदार्थों के जीवाणुओं द्वारा अपघटन हेतु आवश्यक घुलित ऑक्सीजन की मात्रा BOD कहलाती है। जल में उर्वरक व शैवाल बढ़ने पर सड़न से घुलित O₂ तेजी से घटती है, जिससे मछलियाँ व जलीय जीव दम घुटकर मर जाते हैं।",
+        "en": "BOD is the dissolved oxygen needed by microbes to decompose organic matter in water. Excess fertilisers and algal decay deplete dissolved O₂, suffocating fish and aquatic life."
+      },
+      "pts": [
+        {
+          "hi": "BOD की सही परिभाषा",
+          "en": "Accurate definition of BOD"
+        },
+        {
+          "hi": "घुलित O₂ घटने से जलीय जीवों की मृत्यु",
+          "en": "O₂ depletion killing aquatic life"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "मिट्टी के प्रमुख पाँच अवयव कौन-से हैं? दुमट मिट्टी सबसे उपजाऊ क्यों है?",
+        "en": "What are the five main components of soil? Why is loam soil most fertile?"
+      },
+      "m": {
+        "hi": "मिट्टी के पाँच अवयव हैं: जल, वायु, कार्बनिक पदार्थ (ह्यूमस), अकार्बनिक पदार्थ और खनिज। दुमट मिट्टी (Loam) में बालू, गाद, कीचड़, ह्यूमस व सूक्ष्मजीव संतुलित मात्रा में रहते हैं, अतः यह खेती हेतु सर्वोत्तम है।",
+        "en": "Soil's five components are water, air, organic matter (humus), inorganic matter, and minerals. Loam has a balanced mix of sand, silt, clay, humus, and microbes, making it best for farming."
+      },
+      "pts": [
+        {
+          "hi": "मिट्टी के पाँचों अवयव",
+          "en": "All five components of soil"
+        },
+        {
+          "hi": "दुमट मिट्टी में संतुलन व ह्यूमस",
+          "en": "Balanced texture & humus in loam"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "मिट्टी का अपरदन (Soil Erosion) क्या है? इसे रोकने के दो उपाय लिखें।",
+        "en": "What is soil erosion? Write two ways to prevent it."
+      },
+      "m": {
+        "hi": "वायु और वर्षा जल के अत्यधिक प्रवाह से मिट्टी की ऊपरी उपजाऊ सतह का धीरे-धीरे कटकर बह जाना मिट्टी का अपरदन कहलाता है। उपाय: 1. अधिक-से-अधिक पेड़-पौधे लगाना (जड़ें मिट्टी को बाँधे रखती हैं)। 2. खेतों को खाली न छोड़कर आवरण फसलें उगाना व अनियंत्रित चराई रोकना।",
+        "en": "Gradual removal of fertile topsoil by wind and running water is soil erosion. Prevention: 1. Afforestation (roots bind soil). 2. Growing cover crops and curbing overgrazing."
+      },
+      "pts": [
+        {
+          "hi": "अपर्दन की परिभाषा",
+          "en": "Definition of soil erosion"
+        },
+        {
+          "hi": "वृक्षारोपण व आवरण फसल उपाय",
+          "en": "Afforestation & cover crop measures"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "राइजोबियम (Rhizobium) जीवाणु और फसल-चक्रण का क्या महत्व है?",
+        "en": "What is the significance of Rhizobium bacteria and crop rotation?"
+      },
+      "m": {
+        "hi": "दलहन फसलों (मटर, चना, उड़द) की जड़ों की गाँठों में राइजोबियम जीवाणु रहता है जो वायुमंडलीय नाइट्रोजन को नाइट्रेट में बदलकर मिट्टी में स्थिर करता है। फसल-चक्रण में धान के बीच दलहन उगाने से मिट्टी की नाइट्रोजन उर्वरता बनी रहती है।",
+        "en": "Rhizobium in root nodules of legumes converts atmospheric N₂ into soil nitrates. Growing legumes between paddy crops in crop rotation naturally restores soil nitrogen."
+      },
+      "pts": [
+        {
+          "hi": "दलहन जड़ों में राइजोबियम द्वारा नाइट्रोजन स्थिरीकरण",
+          "en": "Rhizobium N-fixation in legume roots"
+        },
+        {
+          "hi": "फसल-चक्रण से उर्वरता संरक्षण",
+          "en": "Soil fertility via crop rotation"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "वायु प्रदूषण के प्रमुख कारण, अम्ल-वर्षा, ओजोन परत क्षरण एवं रोकथाम के उपायों का विस्तृत वर्णन करें।",
+        "en": "Describe in detail the causes of air pollution, acid rain, ozone depletion, and preventive measures."
+      },
+      "m": {
+        "hi": "वायु प्रदूषण के कारण: (1) वाहनों का धुआँ — इसमें CO (जो HbCO बनाता है), NOx, SO₂ और सीसायुक्त पेट्रोल का (C₂H₅)₄Pb होता है। (2) कारखानों, थर्मल पावर व तेल-शोधनागारों का धुआँ — SO₂ व NO₂ जलवाष्प से मिलकर H₂SO₄ व HNO₃ बनाते हैं जिससे अम्ल-वर्षा होती है (मथुरा रिफाइनरी से ताजमहल पीला पड़ रहा है)। (3) CFC व एरोसोल — समतापमंडल की ओजोन परत (O₃) नष्ट करते हैं (1 Cl परमाणु 1 लाख O₃ अणु नष्ट करता है), जिससे UV किरणें मोतियाबिंद व त्वचा कैंसर फैलाती हैं। रोकथाम के उपाय: (i) सीसारहित पेट्रोल व CNG का उपयोग, (ii) चिमनियों में बैग फिल्टर व कोलाइडल टैंक, (iii) सौर व पवन जैसी स्वच्छ ऊर्जा, (iv) CFC के स्थान पर सुरक्षित विकल्प (HFC) और व्यापक वृक्षारोपण।",
+        "en": "Causes: (1) Vehicle exhaust releasing CO (forms HbCO), NOx, SO₂, and lead from (C₂H₅)₄Pb. (2) Factories, thermal plants, and refineries emitting SO₂ and NO₂ causing acid rain (H₂SO₄, HNO₃ — yellowing Taj Mahal). (3) CFCs and aerosols depleting stratospheric ozone (1 Cl destroys 1 lakh O₃), letting UV rays cause cataracts and skin cancer. Prevention: (i) Unleaded petrol and CNG, (ii) Bag filters on factory chimneys, (iii) Solar/wind energy, (iv) Ozone-friendly CFC alternatives and afforestation."
+      },
+      "pts": [
+        {
+          "hi": "वाहन धुआँ (CO, HbCO, सीसा) व उद्योग",
+          "en": "Vehicle exhaust & industrial emissions"
+        },
+        {
+          "hi": "अम्ल-वर्षा (H₂SO₄/HNO₃) व ताजमहल",
+          "en": "Acid rain & Taj Mahal"
+        },
+        {
+          "hi": "ओजोन क्षरण (CFC, 1 Cl → 1 लाख O₃) व रोग",
+          "en": "Ozone depletion & diseases"
+        },
+        {
+          "hi": "4 प्रमुख रोकथाम उपाय",
+          "en": "4 major preventive measures"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "नाइट्रोजन चक्र (Nitrogen Cycle) के चारों चरणों का विस्तार से वर्णन करें।",
+        "en": "Describe the four stages of the Nitrogen Cycle in detail."
+      },
+      "m": {
+        "hi": "वायुमंडल में 78% नाइट्रोजन है, जिसे अधिकांश जीव सीधे ग्रहण नहीं कर सकते। नाइट्रोजन चक्र चार चरणों में चलता है: (1) नाइट्रोजन स्थिरीकरण: दलहन पौधों की जड़ों में स्थित राइजोबियम जीवाणु (तथा आकाश में बिजली चमकने पर N₂ + O₂ → NO → NO₂ → HNO₃) वायुमंडलीय N₂ को नाइट्रेट और नाइट्राइट में बदलते हैं। (2) स्वांगीकरण (प्रोटीन निर्माण): पेड़-पौधे जड़ों से नाइट्रेट सोखकर अमीनो अम्ल व प्रोटीन बनाते हैं, जो भोजन द्वारा जंतुओं में जाते हैं। (3) अमोनीकरण व नाइट्रीकरण: पौधों व जीवों की मृत्यु पर मिट्टी के जीवाणु मृत प्रोटीन को अमोनिया (NH₃) में बदलते हैं (अमोनीकरण), जिसे अन्य जीवाणु पुनः नाइट्रेट में बदल देते हैं (नाइट्रीकरण)। (4) विनाइट्रीकरण: विनाइट्रीकारक जीवाणु (Denitrifying bacteria) नाइट्रेट व नाइट्राइट को पुनः मुक्त N₂ गैस में बदलकर वायुमंडल में लौटा देते हैं।",
+        "en": "Air has 78% nitrogen, unusable directly by most organisms. Four stages: (1) Nitrogen Fixation: Rhizobium in legume roots and lightning convert atmospheric N₂ into soil nitrates/nitrites. (2) Assimilation: Plants absorb nitrates to synthesize amino acids and proteins, passed to animals via food. (3) Ammonification & Nitrification: Soil bacteria decompose dead proteins into ammonia (ammonification), which nitrifying bacteria convert into nitrates. (4) Denitrification: Denitrifying bacteria convert nitrates back into free N₂ gas returned to air."
+      },
+      "pts": [
+        {
+          "hi": "चरण 1: राइजोबियम व बिजली द्वारा नाइट्रोजन स्थिरीकरण",
+          "en": "Stage 1: Fixation via Rhizobium & lightning"
+        },
+        {
+          "hi": "चरण 2: पौधों व जंतुओं में प्रोटीन निर्माण",
+          "en": "Stage 2: Assimilation into proteins"
+        },
+        {
+          "hi": "चरण 3: अमोनीकरण (NH₃) व नाइट्रीकरण",
+          "en": "Stage 3: Ammonification & nitrification"
+        },
+        {
+          "hi": "चरण 4: विनाइट्रीकारक जीवाणु द्वारा N₂ वापसी",
+          "en": "Stage 4: Denitrification back to N₂"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "जल प्रदूषण के मुख्य कारण, दुष्प्रभाव (BOD, भारी धातुएँ) तथा जल प्रदूषण नियंत्रण के उपाय लिखिए।",
+        "en": "Write the main causes, harmful effects (BOD, heavy metals), and control measures of water pollution."
+      },
+      "m": {
+        "hi": "भारत के लगभग 70% जल स्रोत प्रदूषित हैं। कारण: (1) कृषि में यूरिया व अमोनियम सल्फेट उर्वरकों व कीटनाशकों का जल में घुलना — इससे शैवाल (algae) बढ़ते हैं और उनके सड़ने पर घुलित O₂ समाप्त हो जाती है (BOD बढ़ना), जिससे मछलियाँ मरती हैं। (2) शहरों का सीवेज व कचरा — हैजा, पीलिया और टाइफायड फैलाता है। (3) कारखानों के सीसा (Pb) व मरकरी (Hg) — एन्जाइम की कार्यक्षमता घटाते हैं और तंत्रिका-तंत्र को क्षति पहुँचाते हैं। (4) समुद्र में खनिज तेल का फैलाव और नाभिकीय ऊर्जा के रेडियोसक्रिय अपशिष्ट। नियंत्रण: (i) कचरा निर्धारित स्थान पर फेंकना, (ii) कारखानों के गंदे जल को बिना शोधन (treatment) नदियों में न बहाना, (iii) कड़े जल-प्रदूषण कानून व जन-जागरूकता।",
+        "en": "About 70% of India's water is polluted. Causes: (1) Agricultural runoff of urea, ammonium sulphate, and pesticides triggers algal bloom and decay, spiking BOD and depleting dissolved O₂. (2) Municipal sewage spreads cholera, jaundice, and typhoid. (3) Industrial lead (Pb) and mercury (Hg) inhibit enzymes and damage the nervous system. (4) Marine oil spills and radioactive waste. Control: (i) Proper waste disposal, (ii) Treating industrial effluents before river discharge, (iii) Strict laws and public awareness."
+      },
+      "pts": [
+        {
+          "hi": "कृषि उर्वरक, शैवाल वृद्धि व BOD का प्रभाव",
+          "en": "Fertilisers, algal bloom & BOD"
+        },
+        {
+          "hi": "शहरी सीवेज (हैजा, पीलिया, टाइफायड)",
+          "en": "Sewage & waterborne diseases"
+        },
+        {
+          "hi": "भारी धातुएँ (Pb, Hg), तेल रिसाव व रेडियोसक्रिय कचरा",
+          "en": "Heavy metals (Pb, Hg), oil spills"
+        },
+        {
+          "hi": "जल प्रदूषण नियंत्रण के 3 ठोस उपाय",
+          "en": "3 concrete control measures"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-LNG-004",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "मिट्टी का निर्माण (अपक्षयन) कैसे होता है? मृदा प्रदूषण के कारण एवं मिट्टी की उर्वरता संरक्षण के चार उपाय लिखें।",
+        "en": "How is soil formed (weathering)? Describe causes of soil pollution and four ways to conserve soil fertility."
+      },
+      "m": {
+        "hi": "मिट्टी का निर्माण (अपक्षयन/Weathering): पत्थर के बड़े टुकड़ों का सूक्ष्म कणों में टूटना अपक्षयन कहलाता है (90% मिट्टी इसी से बनती है)। इसके तीन कारक हैं: (1) सूर्य का ताप — दिन में फैलाव व रात में संकुचन से दरारें पड़ती हैं; (2) जल — दरारों में जल जमने से पत्थर फटते हैं और बहते जल में टकराकर छोटे कण बनते हैं; (3) वायु — सूक्ष्म कणों को उड़ाकर जमा करती है। मृदा प्रदूषण: अत्यधिक उर्वरक (NaNO₃ क्षारीयता व (NH₄)₂SO₄ अम्लीयता बढ़ाता है), कीटनाशक, औद्योगिक कचरा और अनिम्नीकरणीय पॉलिथीन थैलियाँ मिट्टी को बंजर बनाती हैं। उर्वरता संरक्षण के 4 उपाय: (1) फसल-चक्रण (धान के बीच दलहन + राइजोबियम), (2) भूमि को परती छोड़कर आवरण फसलें लगाना, (3) हरी खाद व कम्पोस्ट (कार्बनिक उर्वरक), (4) ह्यूमस मिलाना।",
+        "en": "Soil Formation (Weathering — 90% of soil): Breakdown of rocks by (1) Sun's heat (day expansion, night contraction cracking rocks), (2) Water (freezing in cracks and river abrasion), and (3) Wind transporting fine particles. Soil Pollution: Excess fertilisers (NaNO₃ turns soil alkaline; (NH₄)₂SO₄ turns it acidic), pesticides, industrial waste, and non-biodegradable polythene. Four Fertility Methods: (1) Crop rotation (legumes + Rhizobium), (2) Fallow land with cover crops, (3) Organic manures (green manure & compost), (4) Adding humus."
+      },
+      "pts": [
+        {
+          "hi": "अपक्षयन के तीनों कारक (सूर्य, जल, वायु)",
+          "en": "Three weathering agents (sun, water, wind)"
+        },
+        {
+          "hi": "उर्वरक (NaNO₃ / (NH₄)₂SO₄) व पॉलिथीन प्रदूषण",
+          "en": "Fertiliser & polythene pollution"
+        },
+        {
+          "hi": "फसल-चक्रण व परती/आवरण फसल",
+          "en": "Crop rotation & fallow/cover crops"
+        },
+        {
+          "hi": "कार्बनिक उर्वरक (कम्पोस्ट) व ह्यूमस",
+          "en": "Organic manure & humus"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-05-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "जल-चक्र, ऑक्सीजन-चक्र और कार्बन-चक्र का संक्षिप्त एवं स्पष्ट वर्णन कीजिए।",
+        "en": "Give a clear and concise description of the Water Cycle, Oxygen Cycle, and Carbon Cycle."
+      },
+      "m": {
+        "hi": "(1) जल-चक्र: सूर्य की गर्मी से समुद्र, नदियों व झीलों का जल वाष्पित होकर ऊपर उठता है, संघनित होकर बादल बनाता है और वर्षा के रूप में धरती पर गिरता है। पौधे जड़ों से जल सोखकर प्रस्वेदन (Transpiration) से और नदियाँ बहकर जल को पुनः चक्र में लौटाती हैं। (2) ऑक्सीजन-चक्र (21%): वायुमंडल की O₂ श्वसन, दहन और नाइट्रोजन के ऑक्साइड निर्माण में खर्च होती है। हरे पौधे प्रकाशसंश्लेषण (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂) द्वारा इसे पुनः वायुमंडल में लौटाकर संतुलन बनाए रखते हैं। (3) कार्बन-चक्र: वायुमंडलीय CO₂ प्रकाशसंश्लेषण से ग्लूकोस व जैविक यौगिकों में तथा समुद्री जल में घुलकर चूना-पत्थर (CaCO₃) व जंतुओं के कवच में जाती है। श्वसन, जीवाश्म ईंधन दहन और ज्वालामुखी विस्फोट से CO₂ पुनः वायुमंडल में लौट आती है।",
+        "en": "(1) Water Cycle: Solar heat evaporates surface water, which condenses into clouds and falls as rain; rivers and plant transpiration return water to the cycle. (2) Oxygen Cycle (21%): Consumed in respiration, combustion, and nitrogen oxide formation; restored by plant photosynthesis (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂). (3) Carbon Cycle: CO₂ enters living beings via photosynthesis and forms limestone/shells in oceans; respiration, fossil fuel burning, and volcanoes return CO₂ to the air."
+      },
+      "pts": [
+        {
+          "hi": "जल-चक्र: वाष्पन, संघनन, वर्षा व प्रस्वेदन",
+          "en": "Water cycle: evaporation, condensation, rain, transpiration"
+        },
+        {
+          "hi": "ऑक्सीजन-चक्र: श्वसन/दहन बनाम प्रकाशसंश्लेषण",
+          "en": "Oxygen cycle: respiration/combustion vs photosynthesis"
+        },
+        {
+          "hi": "कार्बन-चक्र: प्रकाशसंश्लेषण, चूना-पत्थर, जीवाश्म ईंधन",
+          "en": "Carbon cycle: photosynthesis, limestone, fossil fuels"
+        },
+        {
+          "hi": "तीनों चक्रों में संतुलन का स्पष्ट निष्कर्ष",
+          "en": "Clear summary of balance in all three cycles"
+        }
+      ]
+    }
+  ]
+}

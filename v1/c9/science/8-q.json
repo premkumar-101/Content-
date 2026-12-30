@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SCI-08",
+  "cls": "9",
+  "sub": "science",
+  "part": "physics",
+  "ch": "08",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SCI-08-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बल (Force) का SI मात्रक क्या होता है?",
+        "en": "What is the SI unit of force?"
+      },
+      "o": [
+        {
+          "hi": "जूल",
+          "en": "Joule"
+        },
+        {
+          "hi": "वाट",
+          "en": "Watt"
+        },
+        {
+          "hi": "न्यूटन",
+          "en": "Newton"
+        },
+        {
+          "hi": "पास्कल",
+          "en": "Pascal"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "बल का SI मात्रक न्यूटन (N = kg·m/s²) है।",
+        "en": "SI unit of force is newton (N = kg·m/s²)."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बल का CGS मात्रक क्या है?",
+        "en": "What is the CGS unit of force?"
+      },
+      "o": [
+        {
+          "hi": "अर्ग",
+          "en": "Erg"
+        },
+        {
+          "hi": "डाइन",
+          "en": "Dyne"
+        },
+        {
+          "hi": "न्यूटन",
+          "en": "Newton"
+        },
+        {
+          "hi": "ग्राम",
+          "en": "Gram"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बल का CGS मात्रक डाइन (g·cm/s²) है।",
+        "en": "CGS unit of force is dyne (g·cm/s²)."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-003",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 न्यूटन कितने डाइन के बराबर होता है?",
+        "en": "1 newton equals how many dynes?"
+      },
+      "o": [
+        {
+          "hi": "10³ dyne",
+          "en": "10³ dyne"
+        },
+        {
+          "hi": "10⁵ dyne",
+          "en": "10⁵ dyne"
+        },
+        {
+          "hi": "10⁷ dyne",
+          "en": "10⁷ dyne"
+        },
+        {
+          "hi": "10² dyne",
+          "en": "10² dyne"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 N = 1000 g × 100 cm/s² = 10⁵ dyne।",
+        "en": "1 N = 1000 g × 100 cm/s² = 10⁵ dyne."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किसी वस्तु का जड़त्व (Inertia) किस पर निर्भर करता है?",
+        "en": "The inertia of an object depends on its:"
+      },
+      "o": [
+        {
+          "hi": "आकार पर",
+          "en": "Shape"
+        },
+        {
+          "hi": "वेग पर",
+          "en": "Velocity"
+        },
+        {
+          "hi": "द्रव्यमान पर",
+          "en": "Mass"
+        },
+        {
+          "hi": "रंग पर",
+          "en": "Colour"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "द्रव्यमान ही जड़त्व की संख्यात्मक माप है।",
+        "en": "Mass is the quantitative measure of inertia."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में किसका जड़त्व सबसे अधिक होगा?",
+        "en": "Which of the following has the greatest inertia?"
+      },
+      "o": [
+        {
+          "hi": "साइकिल",
+          "en": "Bicycle"
+        },
+        {
+          "hi": "कार",
+          "en": "Car"
+        },
+        {
+          "hi": "बस",
+          "en": "Bus"
+        },
+        {
+          "hi": "रेलगाड़ी",
+          "en": "Train"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "रेलगाड़ी का द्रव्यमान सबसे अधिक है, अतः उसका जड़त्व सर्वाधिक होगा।",
+        "en": "Train has the greatest mass, hence greatest inertia."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "न्यूटन के किस नियम को 'जड़त्व का नियम' भी कहा जाता है?",
+        "en": "Which law of Newton is also called the Law of Inertia?"
+      },
+      "o": [
+        {
+          "hi": "प्रथम नियम",
+          "en": "First law"
+        },
+        {
+          "hi": "द्वितीय नियम",
+          "en": "Second law"
+        },
+        {
+          "hi": "तृतीय नियम",
+          "en": "Third law"
+        },
+        {
+          "hi": "गुरुत्वाकर्षण नियम",
+          "en": "Law of gravitation"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "न्यूटन का प्रथम गति नियम गैलीलियो के जड़त्व नियम पर आधारित है।",
+        "en": "Newton's First Law is also called the Law of Inertia."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "न्यूटन के प्रथम गति नियम से किसकी परिभाषा प्राप्त होती है?",
+        "en": "Newton's First Law gives the definition of:"
+      },
+      "o": [
+        {
+          "hi": "बल एवं जड़त्व",
+          "en": "Force and inertia"
+        },
+        {
+          "hi": "संवेग",
+          "en": "Momentum"
+        },
+        {
+          "hi": "ऊर्जा",
+          "en": "Energy"
+        },
+        {
+          "hi": "शक्ति",
+          "en": "Power"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्रथम नियम बल और जड़त्व की गुणात्मक परिभाषा देता है।",
+        "en": "The first law defines force and inertia."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बल की माप (F = ma) न्यूटन के किस नियम से मिलती है?",
+        "en": "The measure of force (F = ma) comes from Newton's:"
+      },
+      "o": [
+        {
+          "hi": "प्रथम नियम",
+          "en": "First law"
+        },
+        {
+          "hi": "द्वितीय नियम",
+          "en": "Second law"
+        },
+        {
+          "hi": "तृतीय नियम",
+          "en": "Third law"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "द्वितीय नियम के अनुसार F = ma।",
+        "en": "Newton's Second Law gives F = ma."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "संवेग (Momentum) का SI मात्रक क्या होता है?",
+        "en": "What is the SI unit of momentum?"
+      },
+      "o": [
+        {
+          "hi": "kg·m/s²",
+          "en": "kg·m/s²"
+        },
+        {
+          "hi": "kg·m/s",
+          "en": "kg·m/s"
+        },
+        {
+          "hi": "kg/m·s",
+          "en": "kg/m·s"
+        },
+        {
+          "hi": "N/s",
+          "en": "N/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "p = mv → मात्रक kg·m/s।",
+        "en": "p = mv → SI unit is kg·m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "संवेग और बल किस प्रकार की राशियाँ हैं?",
+        "en": "What type of quantities are momentum and force?"
+      },
+      "o": [
+        {
+          "hi": "दोनों अदिश",
+          "en": "Both scalar"
+        },
+        {
+          "hi": "दोनों सदिश",
+          "en": "Both vector"
+        },
+        {
+          "hi": "संवेग अदिश, बल सदिश",
+          "en": "Momentum scalar, force vector"
+        },
+        {
+          "hi": "संवेग सदिश, बल अदिश",
+          "en": "Momentum vector, force scalar"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बल और संवेग दोनों में परिमाण व दिशा होती है, अतः दोनों सदिश हैं।",
+        "en": "Both force and momentum have magnitude and direction (vectors)."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-011",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आवेग (Impulse) का SI मात्रक क्या होता है?",
+        "en": "What is the SI unit of impulse?"
+      },
+      "o": [
+        {
+          "hi": "N/s",
+          "en": "N/s"
+        },
+        {
+          "hi": "N·s",
+          "en": "N·s"
+        },
+        {
+          "hi": "N·m",
+          "en": "N·m"
+        },
+        {
+          "hi": "J/s",
+          "en": "J/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आवेग = बल × समय → मात्रक N·s (जो kg·m/s के बराबर है)।",
+        "en": "Impulse = Force × time → unit N·s (= kg·m/s)."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "यदि किसी वस्तु पर संतुलित बल कार्य कर रहे हों, तो उसमें उत्पन्न त्वरण होगा:",
+        "en": "If balanced forces act on a body, its acceleration will be:"
+      },
+      "o": [
+        {
+          "hi": "धनात्मक",
+          "en": "Positive"
+        },
+        {
+          "hi": "ऋणात्मक",
+          "en": "Negative"
+        },
+        {
+          "hi": "शून्य",
+          "en": "Zero"
+        },
+        {
+          "hi": "अनंत",
+          "en": "Infinite"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "संतुलित बलों का परिणामी बल शून्य होता है, अतः a = 0।",
+        "en": "Net force is zero under balanced forces, so a = 0."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन दूरी-पर-क्रिया (असंपर्क) बल है?",
+        "en": "Which of the following is a non-contact (action-at-a-distance) force?"
+      },
+      "o": [
+        {
+          "hi": "घर्षण बल",
+          "en": "Frictional force"
+        },
+        {
+          "hi": "पेशीय बल",
+          "en": "Muscular force"
+        },
+        {
+          "hi": "चुंबकीय बल",
+          "en": "Magnetic force"
+        },
+        {
+          "hi": "तनाव बल",
+          "en": "Tension force"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "चुंबकीय, गुरुत्व व स्थिर विद्युत बल बिना भौतिक स्पर्श के लगते हैं।",
+        "en": "Magnetic, gravitational, and electrostatic forces act without contact."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "घर्षण बल सदैव किस दिशा में कार्य करता है?",
+        "en": "Frictional force always acts in which direction?"
+      },
+      "o": [
+        {
+          "hi": "गति की दिशा में",
+          "en": "In the direction of motion"
+        },
+        {
+          "hi": "गति की विपरीत दिशा में",
+          "en": "Opposite to the direction of motion"
+        },
+        {
+          "hi": "ऊपर की ओर",
+          "en": "Upward"
+        },
+        {
+          "hi": "नीचे की ओर",
+          "en": "Downward"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "घर्षण सदैव संपर्क सतह के समांतर सापेक्ष गति का विरोध करता है।",
+        "en": "Friction always opposes relative motion between surfaces."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "चलती बस के अचानक रुकने पर यात्री आगे की ओर झुक जाते हैं — इसका कारण है:",
+        "en": "Passengers lean forward when a moving bus stops suddenly due to:"
+      },
+      "o": [
+        {
+          "hi": "विराम का जड़त्व",
+          "en": "Inertia of rest"
+        },
+        {
+          "hi": "गति का जड़त्व",
+          "en": "Inertia of motion"
+        },
+        {
+          "hi": "दिशा का जड़त्व",
+          "en": "Inertia of direction"
+        },
+        {
+          "hi": "घर्षण बल",
+          "en": "Friction"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पैर रुक जाते हैं पर शरीर का ऊपरी भाग गति के जड़त्व से आगे चलता रहता है।",
+        "en": "Upper body continues moving due to inertia of motion."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "रुकी हुई गाड़ी के अचानक चल पड़ने पर यात्री पीछे की ओर क्यों झुकते हैं?",
+        "en": "Passengers lean backward when a stationary vehicle starts suddenly due to:"
+      },
+      "o": [
+        {
+          "hi": "विराम का जड़त्व",
+          "en": "Inertia of rest"
+        },
+        {
+          "hi": "गति का जड़त्व",
+          "en": "Inertia of motion"
+        },
+        {
+          "hi": "गुरुत्व बल",
+          "en": "Gravity"
+        },
+        {
+          "hi": "संवेग संरक्षण",
+          "en": "Momentum conservation"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "शरीर का ऊपरी भाग विराम के जड़त्व के कारण विराम में रहना चाहता है।",
+        "en": "Upper body tends to stay at rest due to inertia of rest."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "क्रिकेट खिलाड़ी कैच लेते समय हाथ पीछे की ओर क्यों खींचता है?",
+        "en": "Why does a fielder pull hands backward while catching a fast ball?"
+      },
+      "o": [
+        {
+          "hi": "समय बढ़ाने व बल घटाने के लिए",
+          "en": "To increase time and reduce force"
+        },
+        {
+          "hi": "समय घटाने के लिए",
+          "en": "To decrease time"
+        },
+        {
+          "hi": "गेंद का वेग बढ़ाने के लिए",
+          "en": "To increase ball speed"
+        },
+        {
+          "hi": "जड़त्व बढ़ाने के लिए",
+          "en": "To increase inertia"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "F = Δp/t — समय t बढ़ने पर हाथों पर लगने वाला बल कम हो जाता है।",
+        "en": "Increasing stopping time t decreases the impact force F = Δp/t."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "न्यूटन के तृतीय नियम के अनुसार क्रिया और प्रतिक्रिया बल होते हैं:",
+        "en": "According to Newton's Third Law, action and reaction forces are:"
+      },
+      "o": [
+        {
+          "hi": "समान और एक ही दिशा में",
+          "en": "Equal and same direction"
+        },
+        {
+          "hi": "समान और विपरीत दिशा में, दो भिन्न वस्तुओं पर",
+          "en": "Equal and opposite, on two different bodies"
+        },
+        {
+          "hi": "असमान और विपरीत",
+          "en": "Unequal and opposite"
+        },
+        {
+          "hi": "एक ही वस्तु पर",
+          "en": "On the same body"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "क्रिया-प्रतिक्रिया परिमाण में बराबर, दिशा में विपरीत और अलग-अलग वस्तुओं पर लगती हैं।",
+        "en": "They are equal, opposite, and act on two different objects."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "रॉकेट किस सिद्धांत पर कार्य करता है?",
+        "en": "A rocket works on the principle of:"
+      },
+      "o": [
+        {
+          "hi": "ऊर्जा संरक्षण",
+          "en": "Conservation of energy"
+        },
+        {
+          "hi": "द्रव्यमान संरक्षण",
+          "en": "Conservation of mass"
+        },
+        {
+          "hi": "संवेग संरक्षण",
+          "en": "Conservation of momentum"
+        },
+        {
+          "hi": "पास्कल नियम",
+          "en": "Pascal's law"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "रॉकेट का नोदन संवेग संरक्षण तथा न्यूटन के तृतीय नियम पर आधारित है।",
+        "en": "Rocket propulsion is based on conservation of momentum and Newton's third law."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बंदूक से गोली छोड़ने पर बंदूक पीछे की ओर झटका देती है, यह उदाहरण है:",
+        "en": "Recoil of a gun when a bullet is fired is an example of:"
+      },
+      "o": [
+        {
+          "hi": "न्यूटन का प्रथम नियम",
+          "en": "Newton's first law"
+        },
+        {
+          "hi": "न्यूटन का तृतीय नियम व संवेग संरक्षण",
+          "en": "Newton's third law & conservation of momentum"
+        },
+        {
+          "hi": "घर्षण",
+          "en": "Friction"
+        },
+        {
+          "hi": "आर्किमिडीज सिद्धांत",
+          "en": "Archimedes' principle"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गोली आगे जाती है और संवेग संरक्षण से बंदूक विपरीत दिशा में प्रतिक्षेप करती है।",
+        "en": "Gun recoils opposite to bullet to keep total momentum zero."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "नाव से किनारे पर कूदने पर नाव पीछे की ओर क्यों हट जाती है?",
+        "en": "Why does a boat move backward when a person jumps to the shore?"
+      },
+      "o": [
+        {
+          "hi": "न्यूटन के प्रथम नियम से",
+          "en": "Newton's first law"
+        },
+        {
+          "hi": "न्यूटन के तृतीय नियम से",
+          "en": "Newton's third law"
+        },
+        {
+          "hi": "गुरुत्वाकर्षण से",
+          "en": "Gravitation"
+        },
+        {
+          "hi": "घर्षण से",
+          "en": "Friction"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पैर नाव को पीछे धकेलते हैं (क्रिया), और नाव व्यक्ति को आगे धकेलती है (प्रतिक्रिया)।",
+        "en": "Feet push boat backward (action); boat pushes person forward (reaction)."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "न्यूटन ने अपनी प्रसिद्ध पुस्तक 'प्रिंसिपिया (Principia)' किस वर्ष प्रकाशित की?",
+        "en": "In which year did Newton publish 'Principia'?"
+      },
+      "o": [
+        {
+          "hi": "1642",
+          "en": "1642"
+        },
+        {
+          "hi": "1665",
+          "en": "1665"
+        },
+        {
+          "hi": "1686",
+          "en": "1686"
+        },
+        {
+          "hi": "1704",
+          "en": "1704"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "प्रिंसिपिया 1686 ई. में प्रकाशित हुई थी।",
+        "en": "Principia was published in 1686."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गैलीलियो ने नत समतल प्रयोगों से क्या निष्कर्ष निकाला?",
+        "en": "What did Galileo conclude from inclined plane experiments?"
+      },
+      "o": [
+        {
+          "hi": "गति बनाए रखने हेतु सदैव बल चाहिए",
+          "en": "Force is always needed to maintain motion"
+        },
+        {
+          "hi": "घर्षण न हो तो वस्तु अचर वेग से चलती रहेगी",
+          "en": "Without friction, a body moves at constant velocity forever"
+        },
+        {
+          "hi": "भारी वस्तु तेज गिरती है",
+          "en": "Heavier bodies fall faster"
+        },
+        {
+          "hi": "बल अदिश है",
+          "en": "Force is scalar"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बाह्य विरोधी बल न होने पर वस्तु एकसमान गति बनाए रखती है।",
+        "en": "In the absence of friction, motion along a horizontal plane is perpetual."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किसी वस्तु के संवेग परिवर्तन की दर किसके बराबर होती है?",
+        "en": "The rate of change of momentum of an object equals:"
+      },
+      "o": [
+        {
+          "hi": "वेग",
+          "en": "Velocity"
+        },
+        {
+          "hi": "त्वरण",
+          "en": "Acceleration"
+        },
+        {
+          "hi": "आरोपित असंतुलित बल",
+          "en": "Applied unbalanced force"
+        },
+        {
+          "hi": "जड़त्व",
+          "en": "Inertia"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "न्यूटन के द्वितीय नियम से F = Δp/t।",
+        "en": "By Newton's second law, F = Δp/t."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "संवेग संरक्षण का सही समीकरण है (बाह्य बल = 0):",
+        "en": "The correct equation for conservation of momentum (F_ext = 0) is:"
+      },
+      "o": [
+        {
+          "hi": "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂",
+          "en": "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂"
+        },
+        {
+          "hi": "m₁v₁ = m₂u₂",
+          "en": "m₁v₁ = m₂u₂"
+        },
+        {
+          "hi": "m₁u₁ = m₂v₂",
+          "en": "m₁u₁ = m₂v₂"
+        },
+        {
+          "hi": "u₁ + u₂ = v₁ + v₂",
+          "en": "u₁ + u₂ = v₁ + v₂"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "टक्कर से पहले का कुल संवेग = टक्कर के बाद का कुल संवेग।",
+        "en": "Total momentum before collision = total momentum after collision."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "[आँकिक] 6 kg द्रव्यमान की वस्तु में 4 m/s² का त्वरण उत्पन्न करने के लिए आवश्यक बल है:",
+        "en": "[Numerical] Force needed to give 6 kg mass an acceleration of 4 m/s² is:"
+      },
+      "o": [
+        {
+          "hi": "10 N",
+          "en": "10 N"
+        },
+        {
+          "hi": "12 N",
+          "en": "12 N"
+        },
+        {
+          "hi": "24 N",
+          "en": "24 N"
+        },
+        {
+          "hi": "1.5 N",
+          "en": "1.5 N"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "F = ma = 6 × 4 = 24 N।",
+        "en": "F = 6 × 4 = 24 N."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "[आँकिक] 5 kg की वस्तु पर 20 N का बल लगाने पर उसमें उत्पन्न त्वरण होगा:",
+        "en": "[Numerical] A 20 N force acts on a 5 kg object. Its acceleration is:"
+      },
+      "o": [
+        {
+          "hi": "2 m/s²",
+          "en": "2 m/s²"
+        },
+        {
+          "hi": "4 m/s²",
+          "en": "4 m/s²"
+        },
+        {
+          "hi": "25 m/s²",
+          "en": "25 m/s²"
+        },
+        {
+          "hi": "100 m/s²",
+          "en": "100 m/s²"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "a = F/m = 20 / 5 = 4 m/s²।",
+        "en": "a = 20 / 5 = 4 m/s²."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "[आँकिक] 10 kg द्रव्यमान की वस्तु 5 m/s के वेग से चल रही है। इसका संवेग होगा:",
+        "en": "[Numerical] Momentum of a 10 kg mass moving at 5 m/s is:"
+      },
+      "o": [
+        {
+          "hi": "2 kg·m/s",
+          "en": "2 kg·m/s"
+        },
+        {
+          "hi": "15 kg·m/s",
+          "en": "15 kg·m/s"
+        },
+        {
+          "hi": "50 kg·m/s",
+          "en": "50 kg·m/s"
+        },
+        {
+          "hi": "250 kg·m/s",
+          "en": "250 kg·m/s"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "p = mv = 10 × 5 = 50 kg·m/s।",
+        "en": "p = 10 × 5 = 50 kg·m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] किसमें अधिक बल लगेगा: (A) 2 kg में 5 m/s² या (B) 4 kg में 2 m/s² त्वरण?",
+        "en": "[Numerical] Which needs more force: (A) 2 kg at 5 m/s² or (B) 4 kg at 2 m/s²?"
+      },
+      "o": [
+        {
+          "hi": "स्थिति A (10 N)",
+          "en": "Case A (10 N)"
+        },
+        {
+          "hi": "स्थिति B (8 N)",
+          "en": "Case B (8 N)"
+        },
+        {
+          "hi": "दोनों में समान",
+          "en": "Equal in both"
+        },
+        {
+          "hi": "कहा नहीं जा सकता",
+          "en": "Cannot say"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "F_A = 2×5 = 10 N, F_B = 4×2 = 8 N → F_A > F_B।",
+        "en": "F_A = 10 N > F_B = 8 N."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] 100 kg द्रव्यमान की वस्तु का वेग 6 s में 5 m/s से 8 m/s हो जाता है। आरोपित बल है:",
+        "en": "[Numerical] A 100 kg object's velocity changes from 5 m/s to 8 m/s in 6 s. Force applied is:"
+      },
+      "o": [
+        {
+          "hi": "25 N",
+          "en": "25 N"
+        },
+        {
+          "hi": "50 N",
+          "en": "50 N"
+        },
+        {
+          "hi": "100 N",
+          "en": "100 N"
+        },
+        {
+          "hi": "300 N",
+          "en": "300 N"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "F = m(v - u)/t = 100 × (8 - 5)/6 = 300/6 = 50 N।",
+        "en": "F = 100(8 - 5)/6 = 50 N."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] यदि किसी वस्तु का द्रव्यमान आधा और वेग दुगुना कर दिया जाए, तो उसका संवेग:",
+        "en": "[Numerical] If mass is halved and velocity is doubled, momentum becomes:"
+      },
+      "o": [
+        {
+          "hi": "आधा हो जाएगा",
+          "en": "Halved"
+        },
+        {
+          "hi": "दुगुना हो जाएगा",
+          "en": "Doubled"
+        },
+        {
+          "hi": "अपरिवर्तित रहेगा",
+          "en": "Unchanged"
+        },
+        {
+          "hi": "चौगुना हो जाएगा",
+          "en": "Quadrupled"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "p' = (m/2)(2v) = mv = p (अपरिवर्तित)।",
+        "en": "p' = (m/2)(2v) = mv (unchanged)."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-032",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "[आँकिक] 2 kg की बंदूक से 20 g की गोली 150 m/s से छोड़ी जाती है। बंदूक का प्रतिक्षेप वेग है:",
+        "en": "[Numerical] A 20 g bullet is fired at 150 m/s from a 2 kg gun. Recoil speed of gun is:"
+      },
+      "o": [
+        {
+          "hi": "0.5 m/s",
+          "en": "0.5 m/s"
+        },
+        {
+          "hi": "1.5 m/s",
+          "en": "1.5 m/s"
+        },
+        {
+          "hi": "3.0 m/s",
+          "en": "3.0 m/s"
+        },
+        {
+          "hi": "7.5 m/s",
+          "en": "7.5 m/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "2 × v = 0.02 × 150 = 3 → v = 1.5 m/s (विपरीत दिशा में)।",
+        "en": "v = (0.02 × 150)/2 = 1.5 m/s backward."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] 10 N का बल किसी वस्तु पर 0.5 s तक लगता है। वस्तु के संवेग में परिवर्तन होगा:",
+        "en": "[Numerical] A 10 N force acts for 0.5 s. Change in momentum is:"
+      },
+      "o": [
+        {
+          "hi": "2 kg·m/s",
+          "en": "2 kg·m/s"
+        },
+        {
+          "hi": "5 kg·m/s",
+          "en": "5 kg·m/s"
+        },
+        {
+          "hi": "20 kg·m/s",
+          "en": "20 kg·m/s"
+        },
+        {
+          "hi": "0.5 kg·m/s",
+          "en": "0.5 kg·m/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "Δp = F × t = 10 × 0.5 = 5 kg·m/s।",
+        "en": "Δp = F × t = 10 × 0.5 = 5 kg·m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] 1000 kg की कार 20 m/s से चल रही है। 4 s में रोकने के लिए आवश्यक मंदक बल है:",
+        "en": "[Numerical] A 1000 kg car moving at 20 m/s is stopped in 4 s. Retarding force needed is:"
+      },
+      "o": [
+        {
+          "hi": "2000 N",
+          "en": "2000 N"
+        },
+        {
+          "hi": "5000 N",
+          "en": "5000 N"
+        },
+        {
+          "hi": "8000 N",
+          "en": "8000 N"
+        },
+        {
+          "hi": "20000 N",
+          "en": "20000 N"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "F = m(v - u)/t = 1000(0 - 20)/4 = -5000 N (मंदक बल 5000 N)।",
+        "en": "F = 1000(20)/4 = 5000 N."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मेज पर रखी किताब पर मेज द्वारा ऊपर की ओर लगाया गया लंबवत बल क्या कहलाता है?",
+        "en": "The upward perpendicular force exerted by a table on a book is called:"
+      },
+      "o": [
+        {
+          "hi": "घर्षण बल",
+          "en": "Friction"
+        },
+        {
+          "hi": "अभिलंब बल (Normal force)",
+          "en": "Normal force"
+        },
+        {
+          "hi": "तनाव बल",
+          "en": "Tension"
+        },
+        {
+          "hi": "चुंबकीय बल",
+          "en": "Magnetic force"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "संपर्क सतह के लंबवत लगने वाले स्पर्श बल को अभिलंब बल कहते हैं।",
+        "en": "Contact force perpendicular to surface is normal force."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-036",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "डोरी से लटके पत्थर पर डोरी द्वारा ऊपर की ओर लगाया गया बल क्या कहलाता है?",
+        "en": "The upward force exerted by a string on a hanging stone is called:"
+      },
+      "o": [
+        {
+          "hi": "तनाव (Tension)",
+          "en": "Tension"
+        },
+        {
+          "hi": "घर्षण",
+          "en": "Friction"
+        },
+        {
+          "hi": "दाब",
+          "en": "Pressure"
+        },
+        {
+          "hi": "आवेग",
+          "en": "Impulse"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "डोरी द्वारा खींचने वाले बल को तनाव (Tension) कहते हैं।",
+        "en": "Pulling force along a string is tension."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रबड़ की गेंद को हाथों से दबाने पर उसका आकार बदल जाना किस बल का उदाहरण है?",
+        "en": "Squeezing a rubber ball to change its shape is an example of:"
+      },
+      "o": [
+        {
+          "hi": "असंतुलित बल",
+          "en": "Unbalanced force"
+        },
+        {
+          "hi": "संतुलित बल",
+          "en": "Balanced force"
+        },
+        {
+          "hi": "गुरुत्व बल",
+          "en": "Gravitational force"
+        },
+        {
+          "hi": "चुंबकीय बल",
+          "en": "Magnetic force"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दोनों ओर से बराबर व विपरीत बल (संतुलित बल) वस्तु की आकृति बदल सकते हैं।",
+        "en": "Equal opposite (balanced) forces can deform a body's shape."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "साइकिल के पहिये से कीचड़ स्पर्शरेखा के अनुदिश बाहर क्यों उड़ता है?",
+        "en": "Mud flies off a rotating bicycle wheel tangentially due to:"
+      },
+      "o": [
+        {
+          "hi": "विराम का जड़त्व",
+          "en": "Inertia of rest"
+        },
+        {
+          "hi": "दिशा का जड़त्व",
+          "en": "Inertia of direction"
+        },
+        {
+          "hi": "घर्षण",
+          "en": "Friction"
+        },
+        {
+          "hi": "गुरुत्व",
+          "en": "Gravity"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दिशा के जड़त्व के कारण कीचड़ सीधी स्पर्शरेखा में उड़ता है।",
+        "en": "Due to inertia of direction, mud flies off tangentially."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पेड़ की डाली हिलाने पर पके फल नीचे क्यों गिरते हैं?",
+        "en": "Ripe fruits fall when a tree branch is shaken due to:"
+      },
+      "o": [
+        {
+          "hi": "विराम का जड़त्व",
+          "en": "Inertia of rest"
+        },
+        {
+          "hi": "गति का जड़त्व",
+          "en": "Inertia of motion"
+        },
+        {
+          "hi": "संवेग संरक्षण",
+          "en": "Conservation of momentum"
+        },
+        {
+          "hi": "तृतीय नियम",
+          "en": "Third law"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "डाली गति में आ जाती है पर फल विराम के जड़त्व से वहीं रहकर टूट गिरते हैं।",
+        "en": "Branch moves while fruits tend to stay at rest (inertia of rest)."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कंबल को डंडे से पीटने पर धूल के कण क्यों झड़ जाते हैं?",
+        "en": "Dust comes out of a carpet when beaten with a stick due to:"
+      },
+      "o": [
+        {
+          "hi": "विराम का जड़त्व",
+          "en": "Inertia of rest"
+        },
+        {
+          "hi": "गति का जड़त्व",
+          "en": "Inertia of motion"
+        },
+        {
+          "hi": "घर्षण बल",
+          "en": "Friction"
+        },
+        {
+          "hi": "चुंबकीय बल",
+          "en": "Magnetic force"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "कंबल पीछे हटता है पर धूल के कण विराम के जड़त्व से वहीं रहकर अलग हो जाते हैं।",
+        "en": "Carpet moves while dust stays at rest due to inertia of rest."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "लंबी कूद (Long jump) का खिलाड़ी कूदने से पहले कुछ दूर दौड़ता है ताकि:",
+        "en": "A long jumper runs before jumping to gain:"
+      },
+      "o": [
+        {
+          "hi": "विराम का जड़त्व",
+          "en": "Inertia of rest"
+        },
+        {
+          "hi": "गति का जड़त्व",
+          "en": "Inertia of motion"
+        },
+        {
+          "hi": "कम द्रव्यमान",
+          "en": "Less mass"
+        },
+        {
+          "hi": "कम घर्षण",
+          "en": "Less friction"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दौड़ने से प्राप्त गति का जड़त्व अधिक दूरी तक कूदने में सहायता करता है।",
+        "en": "Inertia of motion gained by running helps jump farther."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-042",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "दो कमानीदार तुलाओं को आपस में फँसाकर विपरीत दिशा में खींचने पर उनके पाठ्यांक होंगे:",
+        "en": "When two spring balances hooked together are pulled in opposite directions, their readings are:"
+      },
+      "o": [
+        {
+          "hi": "असमान",
+          "en": "Unequal"
+        },
+        {
+          "hi": "समान",
+          "en": "Equal"
+        },
+        {
+          "hi": "शून्य",
+          "en": "Zero"
+        },
+        {
+          "hi": "दुगुने",
+          "en": "Double"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "न्यूटन के तृतीय नियम से दोनों तुलाएँ बराबर व विपरीत बल लगाती हैं।",
+        "en": "By Newton's third law, both show identical readings."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "क्या प्रकृति में कोई एकल (अकेला) बल अस्तित्व में रह सकता है?",
+        "en": "Can a single isolated force exist in nature?"
+      },
+      "o": [
+        {
+          "hi": "हाँ",
+          "en": "Yes"
+        },
+        {
+          "hi": "नहीं, बल सदैव क्रिया-प्रतिक्रिया जोड़े में होते हैं",
+          "en": "No, forces always occur in action-reaction pairs"
+        },
+        {
+          "hi": "केवल अंतरिक्ष में",
+          "en": "Only in space"
+        },
+        {
+          "hi": "केवल द्रव में",
+          "en": "Only in liquids"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "क्रिया और प्रतिक्रिया सदैव एक साथ जोड़े में उत्पन्न होती हैं।",
+        "en": "Forces always occur in equal and opposite pairs."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बॉक्सर सामने वाले के पंच का प्रभाव कम करने के लिए सिर पीछे क्यों करता है?",
+        "en": "Why does a boxer move his head backward when punched?"
+      },
+      "o": [
+        {
+          "hi": "संपर्क समय बढ़ाकर बल कम करने के लिए",
+          "en": "To increase contact time and reduce force"
+        },
+        {
+          "hi": "संपर्क समय घटाने के लिए",
+          "en": "To decrease contact time"
+        },
+        {
+          "hi": "संवेग बढ़ाने के लिए",
+          "en": "To increase momentum"
+        },
+        {
+          "hi": "घर्षण बढ़ाने के लिए",
+          "en": "To increase friction"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सिर पीछे करने से t बढ़ता है और आघात बल F = Δp/t घटता है।",
+        "en": "Increasing impact time t reduces force F = Δp/t."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गाड़ियों में शॉक एब्जॉर्बर (स्प्रिंग) क्यों लगाए जाते हैं?",
+        "en": "Why are shock absorbers (springs) fitted in vehicles?"
+      },
+      "o": [
+        {
+          "hi": "चाल बढ़ाने हेतु",
+          "en": "To increase speed"
+        },
+        {
+          "hi": "झटके का समय बढ़ाकर बल कम करने हेतु",
+          "en": "To increase impact time and reduce jerk force"
+        },
+        {
+          "hi": "भार घटाने हेतु",
+          "en": "To reduce weight"
+        },
+        {
+          "hi": "घर्षण बढ़ाने हेतु",
+          "en": "To increase friction"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्प्रिंग झटके के समय को बढ़ाकर यात्रियों पर लगने वाला बल कम करते हैं।",
+        "en": "Springs increase stopping time of jolts, reducing force."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भीगे चिकने फर्श पर चलना कठिन क्यों होता है?",
+        "en": "Why is it difficult to walk on a wet smooth floor?"
+      },
+      "o": [
+        {
+          "hi": "घर्षण बहुत कम हो जाता है",
+          "en": "Friction becomes very small"
+        },
+        {
+          "hi": "गुरुत्व बढ़ जाता है",
+          "en": "Gravity increases"
+        },
+        {
+          "hi": "द्रव्यमान बढ़ जाता है",
+          "en": "Mass increases"
+        },
+        {
+          "hi": "दाब बढ़ जाता है",
+          "en": "Pressure increases"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पैर पीछे की ओर पर्याप्त क्रिया-बल नहीं लगा पाते क्योंकि घर्षण कम होता है।",
+        "en": "Low friction prevents feet from pushing backward effectively."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "किसी वस्तु का संवेग शून्य कब होगा?",
+        "en": "When is the momentum of a body zero?"
+      },
+      "o": [
+        {
+          "hi": "जब वह एकसमान वेग से चले",
+          "en": "When moving uniformly"
+        },
+        {
+          "hi": "जब वह विराम में हो (v = 0)",
+          "en": "When it is at rest (v = 0)"
+        },
+        {
+          "hi": "जब त्वरण शून्य हो",
+          "en": "When acceleration is zero"
+        },
+        {
+          "hi": "कभी नहीं",
+          "en": "Never"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "p = mv; विराम में v = 0 होने से p = 0।",
+        "en": "At rest v = 0, so p = m × 0 = 0."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "एक ही वस्तु पर F₁ व F₂ बल बारी-बारी से लगाने पर त्वरण a₁ व a₂ उत्पन्न होते हैं, तो F₁/F₂ बराबर होगा:",
+        "en": "Forces F₁ and F₂ acting on the same mass produce accelerations a₁ and a₂. Then F₁/F₂ equals:"
+      },
+      "o": [
+        {
+          "hi": "a₂/a₁",
+          "en": "a₂/a₁"
+        },
+        {
+          "hi": "a₁/a₂",
+          "en": "a₁/a₂"
+        },
+        {
+          "hi": "a₁ × a₂",
+          "en": "a₁ × a₂"
+        },
+        {
+          "hi": "1",
+          "en": "1"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "F = ma → समान m के लिए F₁/F₂ = a₁/a₂।",
+        "en": "For same mass m, F₁/F₂ = a₁/a₂."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रस्साकशी के खेल में जब तक रस्सी स्थिर रहती है, तब तक दोनों टीमों के बल होते हैं:",
+        "en": "In tug-of-war, while the rope stays stationary, forces by both teams are:"
+      },
+      "o": [
+        {
+          "hi": "असंतुलित",
+          "en": "Unbalanced"
+        },
+        {
+          "hi": "संतुलित",
+          "en": "Balanced"
+        },
+        {
+          "hi": "शून्य",
+          "en": "Zero"
+        },
+        {
+          "hi": "घर्षण बल",
+          "en": "Frictional"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बराबर और विपरीत बल एक-दूसरे को संतुलित रखते हैं।",
+        "en": "Equal and opposite forces keep the rope balanced."
+      }
+    },
+    {
+      "id": "B9-SCI-08-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] 500 g द्रव्यमान की वस्तु पर 2 N का बल लगाने पर कितना त्वरण उत्पन्न होगा?",
+        "en": "[Numerical] A 2 N force acts on a 500 g object. Acceleration produced is:"
+      },
+      "o": [
+        {
+          "hi": "1 m/s²",
+          "en": "1 m/s²"
+        },
+        {
+          "hi": "2 m/s²",
+          "en": "2 m/s²"
+        },
+        {
+          "hi": "4 m/s²",
+          "en": "4 m/s²"
+        },
+        {
+          "hi": "0.25 m/s²",
+          "en": "0.25 m/s²"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "m = 500 g = 0.5 kg; a = F/m = 2 / 0.5 = 4 m/s²।",
+        "en": "m = 0.5 kg; a = 2 / 0.5 = 4 m/s²."
+      }
+    },
+    {
+      "id": "B9-SCI-08-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "संतुलित और असंतुलित बल में अंतर स्पष्ट कीजिए।",
+        "en": "Differentiate between balanced and unbalanced forces."
+      },
+      "m": {
+        "hi": "यदि किसी वस्तु पर कार्यरत सभी बलों का परिणामी बल शून्य हो तो वे संतुलित बल हैं (त्वरण = 0, गति की अवस्था नहीं बदलती, केवल आकृति बदल सकती है)। यदि परिणामी बल अशून्य हो तो वे असंतुलित बल हैं जो वस्तु में त्वरण उत्पन्न करते हैं।",
+        "en": "If the net force on a body is zero, the forces are balanced (no acceleration; may deform shape). If net force is non-zero, forces are unbalanced and produce acceleration."
+      },
+      "pts": [
+        {
+          "hi": "संतुलित बल (F_net = 0, a = 0)",
+          "en": "Balanced force (net = 0)"
+        },
+        {
+          "hi": "असंतुलित बल (F_net ≠ 0, a ≠ 0)",
+          "en": "Unbalanced force (produces acceleration)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "जड़त्व क्या है? इसके तीनों प्रकारों के एक-एक उदाहरण दीजिए।",
+        "en": "What is inertia? Give one example of each of its three types."
+      },
+      "m": {
+        "hi": "वस्तु का वह गुण जिससे वह अपनी अवस्था में परिवर्तन का विरोध करती है, जड़त्व कहलाता है। (1) विराम जड़त्व: बस अचानक चलने पर पीछे झुकना; (2) गति जड़त्व: बस अचानक रुकने पर आगे झुकना; (3) दिशा जड़त्व: मोड़ पर बाहर की ओर झुकना।",
+        "en": "Inertia is a body's resistance to change in its state. (1) Rest: leaning back when bus starts; (2) Motion: leaning forward on braking; (3) Direction: leaning outward on a sharp turn."
+      },
+      "pts": [
+        {
+          "hi": "जड़त्व की परिभाषा",
+          "en": "Definition of inertia"
+        },
+        {
+          "hi": "तीनों प्रकार उदाहरण सहित",
+          "en": "All 3 types with examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "संवेग किसे कहते हैं? इसका सूत्र और SI मात्रक लिखिए।",
+        "en": "What is momentum? Write its formula and SI unit."
+      },
+      "m": {
+        "hi": "किसी वस्तु के द्रव्यमान (m) और उसके वेग (v) के गुणनफल को संवेग (p) कहते हैं। सूत्र: p = mv। यह एक सदिश राशि है जिसकी दिशा वेग की दिशा में होती है। इसका SI मात्रक kg·m/s है।",
+        "en": "Momentum is the product of mass and velocity: p = mv. It is a vector directed along velocity, with SI unit kg·m/s."
+      },
+      "pts": [
+        {
+          "hi": "परिभाषा व सूत्र p = mv",
+          "en": "Definition & formula"
+        },
+        {
+          "hi": "सदिश राशि व SI मात्रक kg·m/s",
+          "en": "Vector & SI unit"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-SHT-004",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "क्रिकेट खिलाड़ी तेज आती गेंद का कैच लेते समय अपने हाथ पीछे की ओर क्यों खींचता है?",
+        "en": "Why does a cricketer pull his hands backward while catching a fast ball?"
+      },
+      "m": {
+        "hi": "हाथ पीछे खींचने से गेंद के वेग को शून्य करने का समय (t) बढ़ जाता है। न्यूटन के द्वितीय नियम F = Δp/t के अनुसार समय बढ़ने पर संवेग परिवर्तन की दर कम हो जाती है, जिससे हाथों पर कम बल लगता है और चोट नहीं लगती।",
+        "en": "Pulling hands back increases the stopping time t. By F = Δp/t, larger time reduces the rate of change of momentum and thus decreases the force on the hands."
+      },
+      "pts": [
+        {
+          "hi": "समय अंतराल t बढ़ना",
+          "en": "Increase in time t"
+        },
+        {
+          "hi": "F = Δp/t से बल कम होना",
+          "en": "Reduced force via F = Δp/t"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-SHT-005",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "सिद्ध कीजिए कि 1 न्यूटन = 10⁵ डाइन।",
+        "en": "Prove that 1 newton = 10⁵ dyne."
+      },
+      "m": {
+        "hi": "1 N = 1 kg × 1 m/s²। चूँकि 1 kg = 1000 g (10³ g) और 1 m = 100 cm (10² cm), अतः 1 N = 10³ g × 10² cm/s² = 10⁵ g·cm/s² = 10⁵ dyne।",
+        "en": "1 N = 1 kg × 1 m/s² = 1000 g × 100 cm/s² = 10⁵ g·cm/s² = 10⁵ dyne."
+      },
+      "pts": [
+        {
+          "hi": "1 kg = 10³ g, 1 m = 10² cm",
+          "en": "Unit conversions"
+        },
+        {
+          "hi": "1 N = 10⁵ dyne",
+          "en": "1 N = 10⁵ dyne"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "बंदूक से गोली दागने पर बंदूक पीछे की ओर प्रतिक्षेप (Recoil) क्यों करती है?",
+        "en": "Why does a gun recoil backward when a bullet is fired?"
+      },
+      "m": {
+        "hi": "गोली दागने से पहले बंदूक और गोली दोनों विराम में होते हैं (कुल संवेग = 0)। गोली दागने पर बारूद की गैस गोली पर आगे बल लगाती है और प्रतिक्रिया में बंदूक पर पीछे बल लगता है, जिससे कुल संवेग शून्य रखने हेतु बंदूक पीछे हटती है।",
+        "en": "Before firing, total momentum is zero. Expanding gases push the bullet forward (action) and exert an equal backward reaction on the gun, causing recoil so total momentum remains zero."
+      },
+      "pts": [
+        {
+          "hi": "न्यूटन का तृतीय नियम: गोली पर आगे, बंदूक पर पीछे बल",
+          "en": "Newton's 3rd Law: forward push on bullet, backward reaction on gun"
+        },
+        {
+          "hi": "संवेग संरक्षण से कुल संवेग शून्य बनाए रखना",
+          "en": "Conservation of momentum keeping total momentum zero"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "स्पर्श बल और दूरी-पर-क्रिया (असंपर्क) बल क्या हैं? प्रत्येक के दो उदाहरण दें।",
+        "en": "What are contact and non-contact forces? Give two examples of each."
+      },
+      "m": {
+        "hi": "जो बल दो वस्तुओं के भौतिक संपर्क से लगते हैं वे स्पर्श बल हैं (जैसे घर्षण बल, पेशीय बल, तनाव)। जो बल बिना भौतिक स्पर्श के दूरी से लगते हैं वे असंपर्क बल हैं (जैसे गुरुत्व बल, चुंबकीय बल, स्थिर विद्युत बल)।",
+        "en": "Contact forces act through physical touch (friction, muscular, tension). Non-contact forces act across space without touch (gravitational, magnetic, electrostatic)."
+      },
+      "pts": [
+        {
+          "hi": "स्पर्श व असंपर्क बल की परिभाषा",
+          "en": "Definitions"
+        },
+        {
+          "hi": "दो-दो उदाहरण",
+          "en": "Two examples each"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "[आँकिक] 6 kg द्रव्यमान की गेंद में 4 m/s² का त्वरण उत्पन्न करने हेतु कितना बल आवश्यक है?",
+        "en": "[Numerical] How much force is needed to accelerate a 6 kg ball at 4 m/s²?"
+      },
+      "m": {
+        "hi": "दिया है: m = 6 kg, a = 4 m/s²। न्यूटन के द्वितीय नियम से F = ma = 6 × 4 = 24 N।",
+        "en": "Given: m = 6 kg, a = 4 m/s². F = ma = 6 × 4 = 24 N."
+      },
+      "pts": [
+        {
+          "hi": "सूत्र F = ma",
+          "en": "Formula F = ma"
+        },
+        {
+          "hi": "उत्तर: 24 N",
+          "en": "Answer: 24 N"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "[आँकिक] 100 kg की वस्तु का वेग 6 s में 5 m/s से 8 m/s हो जाता है। संवेग में परिवर्तन और आरोपित बल ज्ञात कीजिए।",
+        "en": "[Numerical] A 100 kg object's velocity increases from 5 m/s to 8 m/s in 6 s. Find change in momentum and applied force."
+      },
+      "m": {
+        "hi": "p₁ = 100 × 5 = 500 kg·m/s; p₂ = 100 × 8 = 800 kg·m/s। संवेग परिवर्तन Δp = 800 - 500 = 300 kg·m/s। बल F = Δp/t = 300 / 6 = 50 N।",
+        "en": "p₁ = 500, p₂ = 800 kg·m/s → Δp = 300 kg·m/s. Force F = 300 / 6 = 50 N."
+      },
+      "pts": [
+        {
+          "hi": "Δp = 300 kg·m/s",
+          "en": "Δp = 300 kg·m/s"
+        },
+        {
+          "hi": "F = 50 N",
+          "en": "F = 50 N"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "आवेग (Impulse) क्या है? सिद्ध कीजिए कि आवेग संवेग परिवर्तन के बराबर होता है।",
+        "en": "What is impulse? Show that impulse equals change in momentum."
+      },
+      "m": {
+        "hi": "किसी वस्तु पर लगे बल और समय अंतराल के गुणनफल को आवेग (J = F × t) कहते हैं। चूँकि F = (p₂ - p₁)/t, अतः J = F × t = p₂ - p₁ = संवेग परिवर्तन। SI मात्रक N·s या kg·m/s है।",
+        "en": "Impulse is the product of force and time (J = F × t). Since F = (p₂ - p₁)/t, J = p₂ - p₁ = change in momentum. SI unit: N·s or kg·m/s."
+      },
+      "pts": [
+        {
+          "hi": "परिभाषा J = F·t",
+          "en": "Definition J = F·t"
+        },
+        {
+          "hi": "J = Δp की सिद्धि",
+          "en": "Proof J = Δp"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "न्यूटन के गति के तीनों नियमों को लिखिए और द्वितीय नियम से F = ma का व्यंजक व्युत्पन्न कीजिए।",
+        "en": "State all three laws of motion by Newton and derive F = ma from the second law."
+      },
+      "m": {
+        "hi": "प्रथम नियम: प्रत्येक वस्तु अपनी विराम या सरल रेखा में एकसमान गति की अवस्था बनाए रखती है जब तक उस पर असंतुलित बाह्य बल न लगे। द्वितीय नियम: किसी वस्तु के संवेग परिवर्तन की दर उस पर लगे असंतुलित बल के समानुपाती होती है और बल की दिशा में होती है। तृतीय नियम: प्रत्येक क्रिया के बराबर और विपरीत दिशा में प्रतिक्रिया होती है। F = ma की व्युत्पत्ति: माना m द्रव्यमान की वस्तु का प्रारंभिक वेग u है और बल F के कारण t समय में वेग v हो जाता है। p₁ = mu, p₂ = mv। संवेग परिवर्तन की दर = (mv - mu)/t = m(v - u)/t = ma (क्योंकि a = (v - u)/t)। द्वितीय नियम से F ∝ ma → F = k·ma। 1 N की परिभाषा (m = 1 kg, a = 1 m/s², F = 1 N) से k = 1, अतः F = ma।",
+        "en": "First Law: A body stays at rest or in uniform straight-line motion unless acted upon by an unbalanced force. Second Law: Rate of change of momentum is directly proportional to applied unbalanced force and takes place in its direction. Third Law: Every action has an equal and opposite reaction. Derivation: Initial momentum p₁ = mu, final p₂ = mv in time t. Rate of change = (mv - mu)/t = m(v - u)/t = ma. Hence F ∝ ma → F = kma. Choosing 1 N = 1 kg × 1 m/s² sets k = 1, giving F = ma."
+      },
+      "pts": [
+        {
+          "hi": "न्यूटन के प्रथम नियम (जड़त्व) का सटीक कथन",
+          "en": "Accurate statement of Newton's 1st law (inertia)"
+        },
+        {
+          "hi": "न्यूटन के द्वितीय नियम (संवेग परिवर्तन की दर) का कथन",
+          "en": "Statement of Newton's 2nd law (rate of change of momentum)"
+        },
+        {
+          "hi": "द्वितीय नियम से F = k·ma → F = ma की चरणबद्ध व्युत्पत्ति",
+          "en": "Step-by-step derivation of F = k·ma → F = ma"
+        },
+        {
+          "hi": "न्यूटन के तृतीय नियम (क्रिया-प्रतिक्रिया) का कथन व उदाहरण",
+          "en": "Statement & example of Newton's 3rd law (action-reaction)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "संवेग संरक्षण का सिद्धांत क्या है? न्यूटन के द्वितीय व तृतीय नियम से m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ सिद्ध कीजिए तथा इसके दो अनुप्रयोग लिखिए।",
+        "en": "State the law of conservation of momentum. Derive m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ using Newton's second and third laws, and give two applications."
+      },
+      "m": {
+        "hi": "सिद्धांत: यदि किसी निकाय पर कोई बाह्य असंतुलित बल न लगे, तो उसका कुल संवेग सदैव नियत रहता है। व्युत्पत्ति: माना m₁ व m₂ द्रव्यमान के दो गोले A व B क्रमशः u₁ व u₂ (u₁ > u₂) वेग से चलकर t समय तक टकराते हैं और वेग v₁ व v₂ हो जाते हैं। A पर B द्वारा बल F_AB = m₁(v₁ - u₁)/t तथा B पर A द्वारा बल F_BA = m₂(v₂ - u₂)/t। न्यूटन के तृतीय नियम से F_AB = -F_BA → m₁(v₁ - u₁)/t = -m₂(v₂ - u₂)/t → m₁v₁ - m₁u₁ = -m₂v₂ + m₂u₂ → m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂। अनुप्रयोग: (1) बंदूक का प्रतिक्षेप, (2) रॉकेट नोदन।",
+        "en": "Principle: Without any external unbalanced force, the total momentum of an isolated system remains constant. Derivation: Spheres A (m₁, u₁) and B (m₂, u₂) collide for time t attaining v₁, v₂. F_AB = m₁(v₁ - u₁)/t and F_BA = m₂(v₂ - u₂)/t. By Third Law, F_AB = -F_BA → m₁(v₁ - u₁) = -m₂(v₂ - u₂) → m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂. Applications: (1) Gun recoil, (2) Rocket propulsion."
+      },
+      "pts": [
+        {
+          "hi": "संवेग संरक्षण के नियम का सटीक कथन (बाह्य बल शून्य होने पर)",
+          "en": "Accurate statement of law of conservation of momentum (zero external force)"
+        },
+        {
+          "hi": "द्वितीय नियम से टक्कर के दौरान दोनों वस्तुओं पर बल का व्यंजक",
+          "en": "Force expressions on both bodies during collision via 2nd law"
+        },
+        {
+          "hi": "तृतीय नियम (F₁₂ = -F₂₁) से m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ की व्युत्पत्ति",
+          "en": "Derivation of m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ using 3rd law (F₁₂ = -F₂₁)"
+        },
+        {
+          "hi": "दो व्यावहारिक अनुप्रयोग (बंदूक का प्रतिक्षेप व रॉकेट प्रणोदन)",
+          "en": "Two practical applications (gun recoil & rocket propulsion)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "दैनिक जीवन में न्यूटन के द्वितीय और तृतीय गति नियम के चार-चार उदाहरण कारण सहित समझाइए।",
+        "en": "Explain four everyday examples each of Newton's second and third laws with reasons."
+      },
+      "m": {
+        "hi": "द्वितीय नियम के उदाहरण (F = Δp/t): (1) क्रिकेट कैच में हाथ पीछे खींचना — t बढ़ाकर बल कम करना; (2) ऊँची कूद में स्पंज का गद्दा — रुकने का समय बढ़ाकर चोट बचाना; (3) कराटे द्वारा टाइल्स तोड़ना — अत्यंत कम समय में भारी बल लगाना; (4) वाहनों में स्प्रिंग/शॉकर — झटके का समय बढ़ाना। तृतीय नियम के उदाहरण (क्रिया-प्रतिक्रिया): (1) पैदल चलना — पैर जमीन को पीछे धकेलते हैं, जमीन हमें आगे; (2) तैरना — हाथ पानी पीछे धकेलते हैं, पानी हमें आगे; (3) नाव से कूदने पर नाव पीछे हटना; (4) रॉकेट का ऊपर उड़ना — गैसें नीचे निकलकर रॉकेट को ऊपर धकेलती हैं।",
+        "en": "Second Law (F = Δp/t): (1) Catching a cricket ball by pulling hands back; (2) High-jump foam mat increasing stopping time; (3) Karate chop breaking tiles in tiny time; (4) Vehicle shock absorbers. Third Law (Action-Reaction): (1) Walking on ground; (2) Swimming in water; (3) Boat recoiling when jumping ashore; (4) Rocket thrust from exhaust gases."
+      },
+      "pts": [
+        {
+          "hi": "द्वितीय नियम के प्रथम दो उदाहरण (क्रिकेट गेंद कैच व ऊँची कूद गद्दा) कारण सहित",
+          "en": "First two 2nd-law examples (catching cricket ball & high-jump cushion) with reasons"
+        },
+        {
+          "hi": "द्वितीय नियम के अगले दो उदाहरण (सीट बेल्ट/एयरबैग व काँच के बर्तन पैकिंग)",
+          "en": "Next two 2nd-law examples (seat belts/airbags & glassware packing)"
+        },
+        {
+          "hi": "तृतीय नियम के प्रथम दो उदाहरण (चलना व नाव से किनारे कूदना) कारण सहित",
+          "en": "First two 3rd-law examples (walking & jumping off a boat) with reasons"
+        },
+        {
+          "hi": "तृतीय नियम के अगले दो उदाहरण (रॉकेट उड़ान व बंदूक का पीछे झटका)",
+          "en": "Next two 3rd-law examples (rocket launch & gun recoil)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-LNG-004",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "[आँकिक] 2 kg द्रव्यमान की एक बंदूक से 20 g की एक गोली 150 m/s के क्षैतिज वेग से छोड़ी जाती है। बंदूक के पीछे हटने (प्रतिक्षेप) का वेग ज्ञात कीजिए। यदि बंदूक 0.05 s में कंधे से रुकती है, तो कंधे पर लगा औसत बल कितना होगा?",
+        "en": "[Numerical] A 20 g bullet is fired horizontally at 150 m/s from a 2 kg gun. Find the recoil velocity of the gun. If the gun is brought to rest by the shoulder in 0.05 s, find the average force on the shoulder."
+      },
+      "m": {
+        "hi": "दिया है: बंदूक का द्रव्यमान m₁ = 2 kg, गोली का द्रव्यमान m₂ = 20 g = 0.02 kg, गोली का वेग v₂ = 150 m/s। प्रारंभिक संवेग = 0। संवेग संरक्षण से: m₁v₁ + m₂v₂ = 0 → 2 × v₁ + 0.02 × 150 = 0 → 2v₁ = -3 → v₁ = -1.5 m/s (ऋणात्मक चिह्न विपरीत दिशा दर्शाता है)। अब बंदूक को t = 0.05 s में रोकने पर औसत बल F = m₁(0 - 1.5)/0.05 = -3 / 0.05 = -60 N। अतः कंधे पर 60 N का बल लगेगा।",
+        "en": "Given: m₁ = 2 kg, m₂ = 0.02 kg, v₂ = 150 m/s. By conservation of momentum: 2v₁ + 0.02 × 150 = 0 → v₁ = -1.5 m/s (backward). Force to stop gun in 0.05 s: F = m₁Δv/t = 2 × 1.5 / 0.05 = 60 N."
+      },
+      "pts": [
+        {
+          "hi": "SI रूपांतरण: m₁ = 2 kg, m₂ = 20 g = 0.02 kg, v₂ = 150 m/s",
+          "en": "SI conversion: m₁ = 2 kg, m₂ = 20 g = 0.02 kg, v₂ = 150 m/s"
+        },
+        {
+          "hi": "संवेग संरक्षण (m₁v₁ + m₂v₂ = 0) से बंदूक का प्रतिक्षेप वेग v₁ = -1.5 m/s",
+          "en": "Gun recoil velocity v₁ = -1.5 m/s via conservation of momentum"
+        },
+        {
+          "hi": "कंधे पर औसत बल हेतु सूत्र F = m₁(v - u)/t का प्रयोग",
+          "en": "Use of F = m₁(v - u)/t for average force on shoulder"
+        },
+        {
+          "hi": "अंतिम गणना: F = 2 × (0 - 1.5)/0.05 → परिमाण 60 N",
+          "en": "Final calculation: F = 2 × (0 - 1.5)/0.05 → magnitude 60 N"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-08-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "[आँकिक] 1.5 kg द्रव्यमान की दो वस्तुएँ एक ही सरल रेखा में विपरीत दिशाओं में प्रत्येक 2.5 m/s के वेग से चल रही हैं। टकराने के बाद वे जुड़ जाती हैं। जुड़ने के बाद उनका संयुक्त वेग क्या होगा?",
+        "en": "[Numerical] Two objects of mass 1.5 kg each move in the same straight line in opposite directions at 2.5 m/s each. They stick together after collision. Find their combined velocity."
+      },
+      "m": {
+        "hi": "दिया है: m₁ = 1.5 kg, u₁ = +2.5 m/s; m₂ = 1.5 kg, u₂ = -2.5 m/s (विपरीत दिशा)। टक्कर के पहले कुल संवेग = m₁u₁ + m₂u₂ = (1.5 × 2.5) + (1.5 × -2.5) = 3.75 - 3.75 = 0 kg·m/s। टक्कर के बाद संयुक्त द्रव्यमान = 1.5 + 1.5 = 3.0 kg। संवेग संरक्षण से: 3.0 × v = 0 → v = 0 m/s। अतः टकराकर जुड़ने के बाद दोनों वस्तुएँ विराम में आ जाएँगी।",
+        "en": "Given: m₁ = 1.5 kg, u₁ = +2.5 m/s; m₂ = 1.5 kg, u₂ = -2.5 m/s. Initial total momentum = 1.5(2.5) + 1.5(-2.5) = 0. Combined mass = 3 kg. By conservation: 3v = 0 → v = 0 m/s (they come to rest)."
+      },
+      "pts": [
+        {
+          "hi": "दिए गए मान व विपरीत दिशा चिह्न: m₁ = m₂ = 1.5 kg, u₁ = +2.5 m/s, u₂ = -2.5 m/s",
+          "en": "Given values & opposite sign: m₁ = m₂ = 1.5 kg, u₁ = +2.5 m/s, u₂ = -2.5 m/s"
+        },
+        {
+          "hi": "टक्कर से पूर्व कुल संवेग = m₁u₁ + m₂u₂ = 3.75 - 3.75 = 0 kg·m/s",
+          "en": "Total momentum before collision = m₁u₁ + m₂u₂ = 3.75 - 3.75 = 0 kg·m/s"
+        },
+        {
+          "hi": "संवेग संरक्षण समीकरण: (m₁ + m₂)v = 0",
+          "en": "Conservation of momentum equation: (m₁ + m₂)v = 0"
+        },
+        {
+          "hi": "संयुक्त वेग का सही उत्तर: v = 0 m/s (दोनों विराम में आएँगी)",
+          "en": "Combined velocity: v = 0 m/s (both come to rest)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,693 @@
+{
+  "schema": 1,
+  "id": "9-SCI-02",
+  "cls": "9",
+  "sub": "science",
+  "part": "chemistry",
+  "ch": "02",
+  "v": 1,
+  "lang": "both",
+  "icon": "🧪",
+  "title": {
+    "hi": "पदार्थ का वर्गीकरण",
+    "en": "Classification of Matter"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "तत्त्व (धातु, अधातु, उपधातु), यौगिक एवं मिश्रण",
+        "en": "Elements (Metals, Non-metals, Metalloids), Compounds & Mixtures"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "मिश्रण के पृथक्करण की 13 विधियाँ एवं जल शुद्धिकरण",
+        "en": "13 Separation Techniques & Water Purification"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "भौतिक एवं रासायनिक परिवर्तन",
+        "en": "Physical and Chemical Changes"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "वास्तविक विलयन, कोलॉइड (टिंडल प्रभाव, ब्राउनी गति), निलंबन व सांद्रण",
+        "en": "True Solution, Colloid (Tyndall Effect, Brownian Motion), Suspension & Concentration"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार — पदार्थ का वर्गीकरण",
+          "en": "Chapter Summary — Classification of Matter"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "रासायनिक संरचना के आधार पर पदार्थ तीन वर्गों में बँटे हैं: ==तत्त्व (Element)==, ==यौगिक (Compound)== और ==मिश्रण (Mixture)==। अब तक ==118 तत्त्व== ज्ञात हैं जिनमें 92 प्राकृतिक हैं। पारा (Hg) एकमात्र द्रव धातु और ब्रोमीन (Br) एकमात्र द्रव अधातु है।",
+          "en": "Based on chemical constitution, matter is classified into ==elements==, ==compounds==, and ==mixtures==. So far ==118 elements== are known (92 natural). Mercury (Hg) is the only liquid metal and Bromine (Br) is the only liquid non-metal."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 175\" role=\"img\" aria-label=\"Classification of Matter\">\n  <rect x=\"125\" y=\"8\" width=\"110\" height=\"30\" rx=\"8\" fill=\"#14b8a6\" fill-opacity=\"0.16\" stroke=\"#14b8a6\" stroke-width=\"1.6\"/>\n  <text x=\"180\" y=\"27\" font-size=\"11.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">पदार्थ (Matter)</text>\n  <line x1=\"150\" y1=\"38\" x2=\"90\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1.4\"/>\n  <line x1=\"210\" y1=\"38\" x2=\"270\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1.4\"/>\n  <rect x=\"30\" y=\"62\" width=\"120\" height=\"28\" rx=\"7\" fill=\"#3b82f6\" fill-opacity=\"0.15\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/>\n  <text x=\"90\" y=\"80\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">शुद्ध पदार्थ (Pure)</text>\n  <rect x=\"210\" y=\"62\" width=\"120\" height=\"28\" rx=\"7\" fill=\"#a855f7\" fill-opacity=\"0.15\" stroke=\"#a855f7\" stroke-width=\"1.5\"/>\n  <text x=\"270\" y=\"80\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">मिश्रण (Mixture)</text>\n  <line x1=\"65\" y1=\"90\" x2=\"45\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <line x1=\"115\" y1=\"90\" x2=\"135\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <line x1=\"245\" y1=\"90\" x2=\"225\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <line x1=\"295\" y1=\"90\" x2=\"315\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <rect x=\"8\" y=\"118\" width=\"76\" height=\"46\" rx=\"7\" fill=\"#14b8a6\" fill-opacity=\"0.10\" stroke=\"#14b8a6\" stroke-width=\"1.2\"/>\n  <text x=\"46\" y=\"136\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">तत्त्व</text>\n  <text x=\"46\" y=\"152\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.8\">Fe, O₂, Au</text>\n  <rect x=\"96\" y=\"118\" width=\"76\" height=\"46\" rx=\"7\" fill=\"#3b82f6\" fill-opacity=\"0.10\" stroke=\"#3b82f6\" stroke-width=\"1.2\"/>\n  <text x=\"134\" y=\"136\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">यौगिक</text>\n  <text x=\"134\" y=\"152\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.8\">H₂O, NaCl</text>\n  <rect x=\"188\" y=\"118\" width=\"76\" height=\"46\" rx=\"7\" fill=\"#a855f7\" fill-opacity=\"0.10\" stroke=\"#a855f7\" stroke-width=\"1.2\"/>\n  <text x=\"226\" y=\"136\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">समांग</text>\n  <text x=\"226\" y=\"152\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.8\">नमक+जल</text>\n  <rect x=\"276\" y=\"118\" width=\"76\" height=\"46\" rx=\"7\" fill=\"#f59e0b\" fill-opacity=\"0.10\" stroke=\"#f59e0b\" stroke-width=\"1.2\"/>\n  <text x=\"314\" y=\"136\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">विषमांग</text>\n  <text x=\"314\" y=\"152\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.8\">बालू+जल</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 1: रासायनिक संरचना के आधार पर पदार्थ का वर्गीकरण",
+          "en": "Fig 1: Classification of matter by chemical constitution"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "मिश्रण के अवयवों को छानना, ऊर्ध्वपातन, रवाकरण, स्रवण, ==प्रभाजी स्रवण== (पेट्रोलियम, वायु के घटक), ==पृथक्कारी कीप== (तेल + जल) और ==क्रोमैटोग्राफी== (स्याही के रंग) से अलग किया जाता है। कणों के आकार के आधार पर विलयन तीन प्रकार के होते हैं — वास्तविक विलयन, कोलॉइड और निलंबन।",
+          "en": "Mixture components are separated by filtration, sublimation, crystallisation, distillation, ==fractional distillation== (petroleum, air), ==separating funnel== (oil + water), and ==chromatography== (ink dyes). By particle size, mixtures form true solutions, colloids, or suspensions."
+        }
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: कण का आकार — वास्तविक विलयन (<10⁻⁸ cm), कोलॉइड (10⁻⁷ से 10⁻⁵ cm), निलंबन (>10⁻⁵ cm); और टिंडल प्रभाव व ब्राउनी गति केवल कोलॉइड में प्रमुखता से दिखते हैं।",
+          "en": "Exam Tip: Particle size — True solution (<10⁻⁸ cm), Colloid (10⁻⁷ to 10⁻⁵ cm), Suspension (>10⁻⁵ cm); Tyndall effect and Brownian motion are key properties of colloids."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. तत्त्व, यौगिक और मिश्रण में मुख्य अंतर",
+          "en": "1. Key Differences: Element, Compound & Mixture"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "तत्त्व: एक ही प्रकार के परमाणुओं से बना शुद्ध पदार्थ; धातु (सुचालक, आघातवर्धनीय, तन्य — अपवाद पारा द्रव), अधातु (कुचालक, भंगुर — अपवाद ब्रोमीन द्रव, आयोडीन चमकीला, ग्रेफाइट सुचालक) और उपधातु (बोरॉन, सिलिकन, आर्सेनिक)।",
+            "en": "Element: Pure substance of one kind of atom; Metals (conductors, malleable, ductile — Hg liquid), Non-metals (insulators, brittle — Br liquid, I₂ lustrous, graphite conducts) & Metalloids (B, Si, As)."
+          },
+          {
+            "hi": "यौगिक: दो या अधिक तत्त्वों का निश्चित भारानुपात में रासायनिक संयोग (जैसे जल H₂O में H:O = 1:8; CO₂ में C:O = 3:8); गुण अवयवों से बिल्कुल भिन्न; भौतिक विधि से अलग नहीं।",
+            "en": "Compound: Chemical combination in fixed mass ratio (H₂O → H:O = 1:8; CO₂ → C:O = 3:8); properties totally different; not separable physically."
+          },
+          {
+            "hi": "मिश्रण: किसी भी अनुपात में भौतिक मिलावट (वायु, दूध, बारूद, इस्पात, पीतल); यांत्रिक विधि से पृथक किया जा सकता है।",
+            "en": "Mixture: Physical mix in any ratio (air, milk, gunpowder, steel, brass); separable by physical methods."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. प्रमुख पृथक्करण विधियाँ (Separation Methods)",
+          "en": "2. Key Separation Methods"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "मिश्रण",
+            "en": "Mixture"
+          },
+          {
+            "hi": "पृथक्करण विधि",
+            "en": "Method"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "लोहा चूर्ण + गंधक / बालू",
+              "en": "Iron filings + sulphur/sand"
+            },
+            {
+              "hi": "चुंबकीय पृथक्करण",
+              "en": "Magnetic separation"
+            }
+          ],
+          [
+            {
+              "hi": "नमक + अमोनियम क्लोराइड / बालू + आयोडीन",
+              "en": "Salt + NH₄Cl / Sand + Iodine"
+            },
+            {
+              "hi": "ऊर्ध्वपातन (Sublimation)",
+              "en": "Sublimation"
+            }
+          ],
+          [
+            {
+              "hi": "दूध से मक्खन (क्रीम)",
+              "en": "Cream from milk"
+            },
+            {
+              "hi": "अपकेंद्रीकरण / मंथन",
+              "en": "Centrifugation"
+            }
+          ],
+          [
+            {
+              "hi": "अशुद्ध फिटकरी (पोटाश एलम) / समुद्री नमक",
+              "en": "Impure alum / sea salt"
+            },
+            {
+              "hi": "रवाकरण (Crystallisation)",
+              "en": "Crystallisation"
+            }
+          ],
+          [
+            {
+              "hi": "तेल + जल (अमिश्रणीय द्रव)",
+              "en": "Oil + water (immiscible)"
+            },
+            {
+              "hi": "पृथक्कारी कीप",
+              "en": "Separating funnel"
+            }
+          ],
+          [
+            {
+              "hi": "पेट्रोलियम, एसीटोन (56°C)+मेथिल ऐल्कोहॉल (65°C), वायु",
+              "en": "Petroleum, acetone+methanol, air"
+            },
+            {
+              "hi": "प्रभाजी स्रवण",
+              "en": "Fractional distillation"
+            }
+          ],
+          [
+            {
+              "hi": "स्याही (Ink) के विभिन्न रंग",
+              "en": "Dyes in ink"
+            },
+            {
+              "hi": "क्रोमैटोग्राफी",
+              "en": "Chromatography"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. वास्तविक विलयन, कोलॉइड और निलंबन (सारणी 2.6)",
+          "en": "3. True Solution, Colloid & Suspension"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "गुण",
+            "en": "Property"
+          },
+          {
+            "hi": "वास्तविक विलयन",
+            "en": "True Solution"
+          },
+          {
+            "hi": "कोलॉइड",
+            "en": "Colloid"
+          },
+          {
+            "hi": "निलंबन",
+            "en": "Suspension"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "प्रकृति",
+              "en": "Nature"
+            },
+            {
+              "hi": "समांग (Homogeneous)",
+              "en": "Homogeneous"
+            },
+            {
+              "hi": "विषमांग (Heterogeneous)",
+              "en": "Heterogeneous"
+            },
+            {
+              "hi": "विषमांग (Heterogeneous)",
+              "en": "Heterogeneous"
+            }
+          ],
+          [
+            {
+              "hi": "कण का व्यास",
+              "en": "Particle Size"
+            },
+            {
+              "hi": "< 10⁻⁸ cm",
+              "en": "< 10⁻⁸ cm"
+            },
+            {
+              "hi": "10⁻⁷ से 10⁻⁵ cm",
+              "en": "10⁻⁷ to 10⁻⁵ cm"
+            },
+            {
+              "hi": "> 10⁻⁵ cm",
+              "en": "> 10⁻⁵ cm"
+            }
+          ],
+          [
+            {
+              "hi": "टिंडल व ब्राउनी गति",
+              "en": "Tyndall & Brownian"
+            },
+            {
+              "hi": "नहीं दिखाते",
+              "en": "No"
+            },
+            {
+              "hi": "दोनों दिखाते हैं",
+              "en": "Show both"
+            },
+            {
+              "hi": "ब्राउनी नहीं, टिंडल हो सकता है",
+              "en": "No Brownian; may show Tyndall"
+            }
+          ],
+          [
+            {
+              "hi": "छन्नन व स्थायित्व",
+              "en": "Filtration & Stability"
+            },
+            {
+              "hi": "आर-पार, स्थायी",
+              "en": "Passes filter, stable"
+            },
+            {
+              "hi": "आर-पार, स्थायी",
+              "en": "Passes filter, stable"
+            },
+            {
+              "hi": "रुक जाते हैं, अस्थायी",
+              "en": "Retained, unstable"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. बारूद, वायु पृथक्करण एवं जल शुद्धिकरण",
+          "en": "1. Gunpowder, Air Separation & Water Purification"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "**बारूद (Gunpowder)** शोरा (पोटैशियम नाइट्रेट), गंधक और चारकोल का मिश्रण है — जल में घोलकर छानने से शोरा अलग होता है, फिर अवशेष में कार्बन डाइसल्फाइड डालकर गंधक घोला जाता है और चारकोल बच जाता है। **वायु के अवयवों** को प्रभाजी स्रवण से अलग करते हैं: पहले CO₂ ==-78°C== पर शुष्क बर्फ बनती है, फिर ==-200°C== पर द्रवीभूत वायु को गर्म करने पर पहले नाइट्रोजन (==-196°C==) और फिर ऑक्सीजन (==-183°C==) अलग होती है।",
+          "en": "**Gunpowder** is a mixture of nitre (KNO₃), sulphur, and charcoal — water dissolves nitre, then carbon disulphide dissolves sulphur, leaving charcoal. **Air components** are separated by fractional distillation: CO₂ freezes as dry ice at ==-78°C==; warming liquid air (==-200°C==) separates nitrogen first (==-196°C==) and oxygen next (==-183°C==)."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "**जल शुद्धिकरण (3 टंकियाँ)**: (1) **थिराने की टंकी (Sedimentation tank)** — पोटाश एलम (फिटकरी) डालकर तलछट बैठाते हैं; (2) **निस्पंदक टंकी (Filtration tank)** — चारकोल, कंकड़ व महीन बालू से छानते हैं; (3) **क्लोरीनीकरण टंकी (Chlorination tank)** — क्लोरीन या विरंजक चूर्ण से जीवाणु नष्ट करते हैं।",
+          "en": "**Water Purification (3 tanks)**: (1) **Sedimentation tank** — potash alum settles suspended impurities; (2) **Filtration tank** — passes through charcoal, gravel, and fine sand; (3) **Chlorination tank** — chlorine or bleaching powder kills germs."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. भौतिक एवं रासायनिक परिवर्तन",
+          "en": "2. Physical and Chemical Changes"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "**भौतिक परिवर्तन** अस्थायी व उत्क्रमणीय होता है, कोई नया पदार्थ नहीं बनता और द्रव्यमान अपरिवर्तित रहता है (जैसे जल का जमना/वाष्प बनना, मोम का पिघलना, विद्युत बल्ब का जलना, नमक का जल में घुलना)। **रासायनिक परिवर्तन** स्थायी व अनुत्क्रमणीय होता है, नया पदार्थ बनता है और ऊष्मा परिवर्तन होता है (जैसे लोहे में जंग लगना, कोयले या मोमबत्ती का जलना, भोजन का पचना, दूध से दही बनना, लोहा+गंधक को गर्म कर फेरस सल्फाइड FeS बनाना)।",
+          "en": "**Physical change** is temporary and reversible with no new substance formed (freezing/boiling water, melting wax, glowing bulb, dissolving salt). **Chemical change** is permanent and irreversible forming a new substance with energy change (rusting of iron, burning coal or candle, digestion, curdling of milk, heating Fe+S to form FeS)."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. कोलॉइड के गुण, प्रकार एवं विलयन का सांद्रण",
+          "en": "3. Colloid Properties, Types & Solution Concentration"
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 150\" role=\"img\" aria-label=\"True Solution vs Colloid vs Suspension\">\n  <rect x=\"16\" y=\"22\" width=\"90\" height=\"86\" rx=\"8\" fill=\"#3b82f6\" fill-opacity=\"0.12\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/>\n  <rect x=\"135\" y=\"22\" width=\"90\" height=\"86\" rx=\"8\" fill=\"#f59e0b\" fill-opacity=\"0.14\" stroke=\"#f59e0b\" stroke-width=\"1.6\"/>\n  <rect x=\"254\" y=\"22\" width=\"90\" height=\"86\" rx=\"8\" fill=\"#ef4444\" fill-opacity=\"0.12\" stroke=\"#ef4444\" stroke-width=\"1.6\"/>\n  <line x1=\"2\" y1=\"65\" x2=\"16\" y2=\"65\" stroke=\"#eab308\" stroke-width=\"3\"/>\n  <line x1=\"106\" y1=\"65\" x2=\"135\" y2=\"65\" stroke=\"#eab308\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <rect x=\"136\" y=\"57\" width=\"88\" height=\"16\" fill=\"#eab308\" fill-opacity=\"0.35\"/>\n  <g fill=\"#f59e0b\">\n    <circle cx=\"154\" cy=\"44\" r=\"3\"/><circle cx=\"182\" cy=\"64\" r=\"3\"/><circle cx=\"204\" cy=\"84\" r=\"3\"/><circle cx=\"164\" cy=\"88\" r=\"3\"/><circle cx=\"198\" cy=\"42\" r=\"3\"/>\n  </g>\n  <g fill=\"#ef4444\">\n    <circle cx=\"276\" cy=\"45\" r=\"5.5\"/><circle cx=\"318\" cy=\"54\" r=\"5.5\"/><circle cx=\"294\" cy=\"76\" r=\"5.5\"/><circle cx=\"272\" cy=\"95\" r=\"5.5\"/><circle cx=\"322\" cy=\"95\" r=\"5.5\"/>\n  </g>\n  <text x=\"61\" y=\"124\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">वास्तविक विलयन</text>\n  <text x=\"61\" y=\"139\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.8\">&lt; 10⁻⁸ cm (कोई टिंडल नहीं)</text>\n  <text x=\"180\" y=\"124\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">कोलॉइड (Colloid)</text>\n  <text x=\"180\" y=\"139\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.8\">10⁻⁷–10⁻⁵ cm (टिंडल प्रभाव)</text>\n  <text x=\"299\" y=\"124\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">निलंबन (Suspension)</text>\n  <text x=\"299\" y=\"139\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.8\">&gt; 10⁻⁵ cm (नीचे बैठते हैं)</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 2: वास्तविक विलयन, कोलॉइड (टिंडल प्रभाव) व निलंबन की तुलना",
+          "en": "Fig 2: Comparison of True Solution, Colloid (Tyndall effect) & Suspension"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "**टिंडल प्रभाव (Tyndall Effect)**: कोलॉइड के कणों द्वारा प्रकाश की किरणों का प्रकीर्णन (Scattering) जिससे प्रकाश का पथ चमकता दिखता है। **ब्राउनी गति (Brownian Motion)**: कोलॉइड कणों का टेढ़े-मेढ़े (zig-zag) मार्ग में अनवरत गमन। **वैद्युतकण-संचलन (Electrophoresis)**: विद्युत क्षेत्र में आवेशित कोलॉइड कणों का विपरीत इलेक्ट्रोड की ओर गमन। कोलॉइड के प्रकार: सोल (दूध, स्याही), पायस/Emulsion (दूध, हेयर क्रीम), जेल (मक्खन, पनीर), एरोसोल (धुआँ, बादल, कुहासा)।",
+          "en": "**Tyndall Effect**: Scattering of a light beam by colloidal particles, making the path visible. **Brownian Motion**: Continuous zig-zag movement of colloidal particles. **Electrophoresis**: Migration of charged colloidal particles towards opposite electrodes. Types: Sol (ink), Emulsion (milk, hair cream), Gel (butter, cheese), Aerosol (smoke, clouds, fog)."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "**विलयन का सांद्रण**: द्रव्यमान प्रतिशत = (विलेय का द्रव्यमान / विलयन का द्रव्यमान) × 100। **विलेयता**: 100 g विलायक में किसी निश्चित ताप पर घुलने वाले विलेय की अधिकतम मात्रा। ताप बढ़ने पर ठोस की विलेयता बढ़ती है पर गैस की विलेयता घटती है; दाब बढ़ने पर गैस की विलेयता बढ़ती है (सोडावाटर)।",
+          "en": "**Concentration**: Mass % = (Mass of solute / Mass of solution) × 100. **Solubility**: Maximum solute dissolving in 100 g solvent at a given temperature. Rising temperature increases solid solubility but decreases gas solubility; higher pressure increases gas solubility (soda water)."
+        }
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र अक्सर 'मोम का पिघलना' और 'मोमबत्ती का जलना' एक मान लेते हैं। !!मोम का पिघलना भौतिक परिवर्तन है!!, जबकि !!मोमबत्ती का जलना रासायनिक परिवर्तन है!!।",
+          "en": "Common Mistake: Students confuse melting of wax with burning of a candle. !!Melting of wax is a physical change!!, whereas !!burning of a candle is a chemical change!!."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली (Key Terms)",
+          "en": "Key Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==टिंचर आयोडीन==: आयोडीन और एथेनॉल का समांग मिश्रण (कीटाणुनाशक / Antiseptic)।",
+            "en": "==Tincture of Iodine==: Homogeneous solution of iodine in ethanol (antiseptic)."
+          },
+          {
+            "hi": "==मिश्रधातु (Alloy)==: धातु का अन्य धातु/अधातु के साथ समांग मिश्रण (पीतल: ताँबा + जस्ता)।",
+            "en": "==Alloy==: Homogeneous mixture of metals (e.g., Brass: Copper + Zinc)."
+          },
+          {
+            "hi": "==टिंडल प्रभाव==: कोलॉइड कणों द्वारा प्रकाश की किरण का प्रकीर्णन।",
+            "en": "==Tyndall Effect==: Scattering of light beam by colloidal particles."
+          },
+          {
+            "hi": "==ब्राउनी गति==: कोलॉइड विलयन में कणों की टेढ़ी-मेढ़ी (zig-zag) अनवरत गति।",
+            "en": "==Brownian Motion==: Continuous zig-zag motion of colloidal particles."
+          },
+          {
+            "hi": "==क्रोमैटोग्राफी==: एक ही विलायक में घुलनशील रंगों/अवयवों को अलग करने की तकनीक।",
+            "en": "==Chromatography==: Technique to separate solutes soluble in the same solvent."
+          },
+          {
+            "hi": "==अतिसंतृप्त विलयन==: वह अस्थायी विलयन जिसमें संतृप्त विलयन से भी अधिक विलेय घुला हो।",
+            "en": "==Supersaturated Solution==: Unstable solution holding more solute than saturation level."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SCI-02-FC-001",
+      "f": {
+        "hi": "अब तक कुल कितने तत्त्व खोजे जा चुके हैं और कितने प्राकृतिक हैं?",
+        "en": "How many elements are known and how many are natural?"
+      },
+      "b": {
+        "hi": "118 तत्त्व (92 प्राकृतिक)।",
+        "en": "118 elements (92 natural)."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-002",
+      "f": {
+        "hi": "एकमात्र द्रव धातु और एकमात्र द्रव अधातु कौन-से हैं?",
+        "en": "Which are the only liquid metal and only liquid non-metal?"
+      },
+      "b": {
+        "hi": "द्रव धातु: पारा (Hg); द्रव अधातु: ब्रोमीन (Br)।",
+        "en": "Liquid metal: Mercury (Hg); Liquid non-metal: Bromine (Br)."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-003",
+      "f": {
+        "hi": "कौन-सी अधातु चमकीली होती है और कौन-सी विद्युत की सुचालक है?",
+        "en": "Which non-metal is lustrous and which conducts electricity?"
+      },
+      "b": {
+        "hi": "चमकीली अधातु: आयोडीन; सुचालक अधातु: ग्रेफाइट।",
+        "en": "Lustrous non-metal: Iodine; Conducting non-metal: Graphite."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-004",
+      "f": {
+        "hi": "चाकू से आसानी से काटी जा सकने वाली धातुएँ कौन-सी हैं?",
+        "en": "Which metals can be easily cut with a knife?"
+      },
+      "b": {
+        "hi": "सोडियम (Na), पोटैशियम (K) और लिथियम (Li)।",
+        "en": "Sodium (Na), Potassium (K), and Lithium (Li)."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-005",
+      "f": {
+        "hi": "जल (H₂O) और CO₂ में तत्त्वों का भारानुपात कितना होता है?",
+        "en": "What is the mass ratio of elements in H₂O and CO₂?"
+      },
+      "b": {
+        "hi": "H₂O में H:O = 1:8 और CO₂ में C:O = 3:8।",
+        "en": "H:O = 1:8 in H₂O and C:O = 3:8 in CO₂."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-006",
+      "f": {
+        "hi": "पीतल (Brass) किसका मिश्रधातु है?",
+        "en": "Brass is an alloy of which metals?"
+      },
+      "b": {
+        "hi": "ताँबा (Copper) और जस्ता (Zinc) का।",
+        "en": "Copper and Zinc."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-007",
+      "f": {
+        "hi": "टिंचर आयोडीन क्या है और इसका उपयोग क्या है?",
+        "en": "What is tincture of iodine and its use?"
+      },
+      "b": {
+        "hi": "आयोडीन व एथेनॉल का समांग मिश्रण; कीटाणुनाशक (Antiseptic)।",
+        "en": "Solution of iodine in ethanol; used as an antiseptic."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-008",
+      "f": {
+        "hi": "बारूद (Gunpowder) किन तीन पदार्थों का मिश्रण है?",
+        "en": "Gunpowder is a mixture of which three substances?"
+      },
+      "b": {
+        "hi": "शोरा (पोटैशियम नाइट्रेट), गंधक और चारकोल।",
+        "en": "Nitre (KNO₃), sulphur, and charcoal."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-009",
+      "f": {
+        "hi": "अशुद्ध फिटकरी (पोटाश एलम) को किस विधि से शुद्ध करते हैं?",
+        "en": "By which method is impure potash alum purified?"
+      },
+      "b": {
+        "hi": "रवाकरण (Crystallisation) विधि द्वारा।",
+        "en": "By crystallisation."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-010",
+      "f": {
+        "hi": "तेल और जल के अमिश्रणीय मिश्रण को किस उपकरण से अलग करते हैं?",
+        "en": "Which apparatus separates an immiscible mixture of oil and water?"
+      },
+      "b": {
+        "hi": "पृथक्कारी कीप (Separating funnel) से।",
+        "en": "Separating funnel."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-011",
+      "f": {
+        "hi": "स्याही के विभिन्न रंगों को किस विधि से पृथक किया जाता है?",
+        "en": "Which method separates different dyes in ink?"
+      },
+      "b": {
+        "hi": "क्रोमैटोग्राफी (Chromatography) द्वारा।",
+        "en": "Chromatography."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-012",
+      "f": {
+        "hi": "पेट्रोलियम के अवयवों और वायु की गैसों को किस विधि से अलग करते हैं?",
+        "en": "Which method separates petroleum fractions and gases of air?"
+      },
+      "b": {
+        "hi": "प्रभाजी स्रवण (Fractional distillation) द्वारा।",
+        "en": "Fractional distillation."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-013",
+      "f": {
+        "hi": "द्रवीभूत वायु में नाइट्रोजन और ऑक्सीजन के क्वथनांक क्या हैं?",
+        "en": "What are the boiling points of liquid nitrogen and oxygen?"
+      },
+      "b": {
+        "hi": "नाइट्रोजन: -196°C, ऑक्सीजन: -183°C (शुष्क बर्फ CO₂: -78°C)।",
+        "en": "Nitrogen: -196°C, Oxygen: -183°C (Dry ice CO₂: -78°C)."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-014",
+      "f": {
+        "hi": "दूध से मक्खन (क्रीम) किस विधि से निकाला जाता है?",
+        "en": "Which method extracts cream from milk?"
+      },
+      "b": {
+        "hi": "अपकेंद्रीकरण / मंथन (Centrifugation) द्वारा।",
+        "en": "Centrifugation."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-015",
+      "f": {
+        "hi": "वास्तविक विलयन के कणों का व्यास कितना होता है?",
+        "en": "What is the particle diameter of a true solution?"
+      },
+      "b": {
+        "hi": "10⁻⁸ cm से कम।",
+        "en": "Less than 10⁻⁸ cm."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-016",
+      "f": {
+        "hi": "कोलॉइड के कणों का व्यास कितना होता है?",
+        "en": "What is the particle diameter of a colloid?"
+      },
+      "b": {
+        "hi": "10⁻⁷ cm से 10⁻⁵ cm के बीच।",
+        "en": "Between 10⁻⁷ cm and 10⁻⁵ cm."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-017",
+      "f": {
+        "hi": "निलंबन (Suspension) के कणों का व्यास कितना होता है?",
+        "en": "What is the particle diameter of a suspension?"
+      },
+      "b": {
+        "hi": "10⁻⁵ cm या इससे अधिक।",
+        "en": "10⁻⁵ cm or larger."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-018",
+      "f": {
+        "hi": "कोलॉइड कणों द्वारा प्रकाश के प्रकीर्णन को क्या कहते हैं?",
+        "en": "What is the scattering of light by colloidal particles called?"
+      },
+      "b": {
+        "hi": "टिंडल प्रभाव (Tyndall Effect)।",
+        "en": "Tyndall Effect."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-019",
+      "f": {
+        "hi": "कोलॉइड में कणों की टेढ़ी-मेढ़ी गति क्या कहलाती है?",
+        "en": "What is the zig-zag motion of colloidal particles called?"
+      },
+      "b": {
+        "hi": "ब्राउनी गति (Brownian Motion)।",
+        "en": "Brownian Motion."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-020",
+      "f": {
+        "hi": "विद्युत क्षेत्र में आवेशित कोलॉइड कणों का गमन क्या कहलाता है?",
+        "en": "What is the movement of charged colloidal particles in an electric field called?"
+      },
+      "b": {
+        "hi": "वैद्युतकण-संचलन (Electrophoresis)।",
+        "en": "Electrophoresis."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-021",
+      "f": {
+        "hi": "धुआँ और बादल किस प्रकार के कोलॉइड हैं?",
+        "en": "Smoke and clouds are which type of colloid?"
+      },
+      "b": {
+        "hi": "एरोसोल (Aerosol)।",
+        "en": "Aerosol."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-022",
+      "f": {
+        "hi": "दूध किस प्रकार का कोलॉइड है?",
+        "en": "Milk is which type of colloid?"
+      },
+      "b": {
+        "hi": "पायस (Emulsion — द्रव में द्रव)।",
+        "en": "Emulsion (liquid in liquid)."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-023",
+      "f": {
+        "hi": "मक्खन और पनीर किस प्रकार के कोलॉइड हैं?",
+        "en": "Butter and cheese are which type of colloid?"
+      },
+      "b": {
+        "hi": "जेल (Gel — ठोस में द्रव)।",
+        "en": "Gel (liquid in solid)."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-024",
+      "f": {
+        "hi": "मोम का पिघलना और मोमबत्ती का जलना क्रमशः कैसे परिवर्तन हैं?",
+        "en": "Melting of wax and burning of candle are which types of changes?"
+      },
+      "b": {
+        "hi": "मोम का पिघलना भौतिक, मोमबत्ती का जलना रासायनिक परिवर्तन।",
+        "en": "Melting of wax is physical; burning of candle is chemical."
+      }
+    },
+    {
+      "id": "B9-SCI-02-FC-025",
+      "f": {
+        "hi": "सार्वत्रिक विलायक (Universal Solvent) किसे कहा जाता है?",
+        "en": "What is called the Universal Solvent?"
+      },
+      "b": {
+        "hi": "जल (Water) को।",
+        "en": "Water."
+      }
+    }
+  ]
+}

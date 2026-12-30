@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SCI-01",
+  "cls": "9",
+  "sub": "science",
+  "part": "chemistry",
+  "ch": "01",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SCI-01-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किसी ठोस पदार्थ का सीधे वाष्प में परिवर्तन क्या कहलाता है?",
+        "en": "Direct conversion of a solid into vapour is called:"
+      },
+      "o": [
+        {
+          "hi": "वाष्पन",
+          "en": "Evaporation"
+        },
+        {
+          "hi": "उबलना",
+          "en": "Boiling"
+        },
+        {
+          "hi": "संघनन",
+          "en": "Condensation"
+        },
+        {
+          "hi": "ऊर्ध्वपातन",
+          "en": "Sublimation"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "अभ्यास प्रश्न: बिना द्रव बने ठोस से सीधे गैस में बदलना ऊर्ध्वपातन कहलाता है।",
+        "en": "Direct change from solid to gas without becoming liquid is sublimation."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वाष्पन की प्रक्रिया से क्या उत्पन्न होती है?",
+        "en": "What is produced by the process of evaporation?"
+      },
+      "o": [
+        {
+          "hi": "गर्मी",
+          "en": "Heat"
+        },
+        {
+          "hi": "ठंडक",
+          "en": "Cooling"
+        },
+        {
+          "hi": "ताप में वृद्धि",
+          "en": "Rise in temperature"
+        },
+        {
+          "hi": "इनमें कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वाष्पन के लिए कण द्रव या आसपास से गुप्त ऊष्मा सोखते हैं, जिससे ठंडक उत्पन्न होती है।",
+        "en": "Particles absorb latent heat during evaporation, causing cooling."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वायु का दाब जैसे-जैसे घटता है वैसे-वैसे द्रव का क्वथनांक:",
+        "en": "As atmospheric pressure decreases, the boiling point of a liquid:"
+      },
+      "o": [
+        {
+          "hi": "बढ़ता है",
+          "en": "Increases"
+        },
+        {
+          "hi": "घटता है",
+          "en": "Decreases"
+        },
+        {
+          "hi": "स्थिर रहता है",
+          "en": "Remains constant"
+        },
+        {
+          "hi": "इनमें कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वायुदाब घटने पर क्वथनांक घटता है; जैसे एवरेस्ट पर्वत पर जल 70°C पर ही उबलने लगता है।",
+        "en": "Lower air pressure lowers boiling point; water boils at 70°C on Mt. Everest."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गैस का द्रव में परिवर्तन क्या कहलाता है?",
+        "en": "Conversion of gas into liquid is called:"
+      },
+      "o": [
+        {
+          "hi": "गैसीकरण",
+          "en": "Gasification"
+        },
+        {
+          "hi": "ऊर्ध्वपातन",
+          "en": "Sublimation"
+        },
+        {
+          "hi": "संघनन",
+          "en": "Condensation"
+        },
+        {
+          "hi": "जमना",
+          "en": "Freezing"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "गैस या वाष्प को ठंडा कर या दाब बढ़ाकर द्रव में बदलना संघनन कहलाता है।",
+        "en": "Turning gas into liquid by cooling or pressure is condensation."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वह ताप जिस पर ठोस द्रव में परिवर्तित होता है, क्या कहलाता है?",
+        "en": "The temperature at which a solid melts into a liquid is called:"
+      },
+      "o": [
+        {
+          "hi": "द्रवणांक",
+          "en": "Melting point"
+        },
+        {
+          "hi": "क्वथनांक",
+          "en": "Boiling point"
+        },
+        {
+          "hi": "क्रांतिक ताप",
+          "en": "Critical temperature"
+        },
+        {
+          "hi": "क्रांतिक बिंदु",
+          "en": "Critical point"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "वायुमंडलीय दाब पर जिस ताप पर ठोस पिघलकर द्रव बनता है, उसे द्रवणांक (Melting point) कहते हैं।",
+        "en": "The temperature at which a solid turns into liquid is its melting point."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पदार्थ के कणों को एक-साथ बाँधकर रखने वाला बल कहलाता है:",
+        "en": "The force that binds particles of matter together is called:"
+      },
+      "o": [
+        {
+          "hi": "अंतरा-अणुक स्थान",
+          "en": "Intermolecular space"
+        },
+        {
+          "hi": "बंधन",
+          "en": "Bond"
+        },
+        {
+          "hi": "अंतरा-अणुक बल",
+          "en": "Intermolecular force"
+        },
+        {
+          "hi": "नाभिकीय बल",
+          "en": "Nuclear force"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "कणों को बाँधकर रखने वाला आकर्षण बल अंतरा-अणुक बल कहलाता है।",
+        "en": "Intermolecular force of attraction holds particles together."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वह प्रक्रिया जिसमें इत्र की गंध वायु में चारों ओर फैल जाती है, कहलाती है:",
+        "en": "The process by which perfume smell spreads in air is called:"
+      },
+      "o": [
+        {
+          "hi": "वाष्पन",
+          "en": "Evaporation"
+        },
+        {
+          "hi": "विसरण",
+          "en": "Diffusion"
+        },
+        {
+          "hi": "संघनन",
+          "en": "Condensation"
+        },
+        {
+          "hi": "द्रवण",
+          "en": "Fusion"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इत्र के कण वायु के कणों में स्वतः मिश्रित होकर फैलते हैं, जिसे विसरण कहते हैं।",
+        "en": "Spontaneous spreading of perfume particles in air is diffusion."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बर्फ का एक टुकड़ा जल की सतह पर तैरता रहता है, क्योंकि:",
+        "en": "A piece of ice floats on the surface of water because:"
+      },
+      "o": [
+        {
+          "hi": "यह जल से भारी होता है",
+          "en": "It is heavier than water"
+        },
+        {
+          "hi": "बर्फ और जल का घनत्व समान होता है",
+          "en": "Ice and water have equal density"
+        },
+        {
+          "hi": "बर्फ जल से हल्की होती है",
+          "en": "Ice is lighter than water"
+        },
+        {
+          "hi": "बर्फ का घनत्व जल से अधिक होता है",
+          "en": "Ice has higher density than water"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "बर्फ का घनत्व जल से कम होता है, अर्थात बर्फ जल से हल्की होती है।",
+        "en": "Ice has lower density than water, making it lighter than water."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "100°C ताप का केल्विन में मान कितना होता है?",
+        "en": "What is the value of 100°C on the Kelvin scale?"
+      },
+      "o": [
+        {
+          "hi": "200.15 K",
+          "en": "200.15 K"
+        },
+        {
+          "hi": "373.15 K",
+          "en": "373.15 K"
+        },
+        {
+          "hi": "473.15 K",
+          "en": "473.15 K"
+        },
+        {
+          "hi": "573.15 K",
+          "en": "573.15 K"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "T(K) = 100 + 273.15 = 373.15 K।",
+        "en": "T(K) = 100 + 273.15 = 373.15 K."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किसी पदार्थ का केल्विन में ताप 673.15 K है। सेल्सियस में इसका मान क्या होगा?",
+        "en": "A substance is at 673.15 K. What is its temperature in Celsius?"
+      },
+      "o": [
+        {
+          "hi": "373.15°C",
+          "en": "373.15°C"
+        },
+        {
+          "hi": "273.15°C",
+          "en": "273.15°C"
+        },
+        {
+          "hi": "473.15°C",
+          "en": "473.15°C"
+        },
+        {
+          "hi": "400°C",
+          "en": "400°C"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "t(°C) = 673.15 - 273.15 = 400°C।",
+        "en": "t(°C) = 673.15 - 273.15 = 400°C."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सौरमंडल में प्लाज्मा अवस्था की उत्पत्ति का कारण क्या है?",
+        "en": "What causes the plasma state in the solar system?"
+      },
+      "o": [
+        {
+          "hi": "निम्न ताप",
+          "en": "Low temperature"
+        },
+        {
+          "hi": "उच्च दाब",
+          "en": "High pressure"
+        },
+        {
+          "hi": "उच्च ताप",
+          "en": "High temperature"
+        },
+        {
+          "hi": "इनमें कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "सूर्य और तारों में अत्यधिक उच्च ताप के कारण पदार्थ प्लाज्मा अवस्था में रहता है।",
+        "en": "Extremely high temperature creates plasma in the Sun and stars."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गर्म करने पर गैस का आयतन:",
+        "en": "On heating, the volume of a gas:"
+      },
+      "o": [
+        {
+          "hi": "बढ़ जाता है",
+          "en": "Increases"
+        },
+        {
+          "hi": "घट जाता है",
+          "en": "Decreases"
+        },
+        {
+          "hi": "अपरिवर्तित रहता है",
+          "en": "Remains unchanged"
+        },
+        {
+          "hi": "इनमें कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "गर्म करने पर गैस के कणों की गतिज ऊर्जा बढ़ती है और गैस का प्रसार (आयतन वृद्धि) होता है।",
+        "en": "Heating increases kinetic energy of gas particles, expanding its volume."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आर्द्र वायु में गीले कपड़े सूखते हैं:",
+        "en": "Wet clothes dry in humid air:"
+      },
+      "o": [
+        {
+          "hi": "विलंब से",
+          "en": "Slowly (with delay)"
+        },
+        {
+          "hi": "जल्द",
+          "en": "Quickly"
+        },
+        {
+          "hi": "उमस के कारण",
+          "en": "Due to sultriness"
+        },
+        {
+          "hi": "ठंडक के कारण",
+          "en": "Due to cooling"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "आर्द्र वायु में जलवाष्प पहले से अधिक होने के कारण वाष्पन धीमा हो जाता है।",
+        "en": "High water vapour in humid air slows down evaporation."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हवादार जगहों पर द्रव के वाष्पन का वेग:",
+        "en": "In windy places, the rate of evaporation of a liquid:"
+      },
+      "o": [
+        {
+          "hi": "घट जाता है",
+          "en": "Decreases"
+        },
+        {
+          "hi": "बढ़ जाता है",
+          "en": "Increases"
+        },
+        {
+          "hi": "अपरिवर्तित रहता है",
+          "en": "Remains unchanged"
+        },
+        {
+          "hi": "इनमें कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तेज हवा वाष्प के कणों को उड़ा ले जाती है जिससे वाष्पन का वेग बढ़ जाता है।",
+        "en": "Wind carries away vapour particles, speeding up evaporation."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-015",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "0°C का केल्विन स्केल में मान कितना होता है?",
+        "en": "What is 0°C on the Kelvin scale?"
+      },
+      "o": [
+        {
+          "hi": "0 K",
+          "en": "0 K"
+        },
+        {
+          "hi": "100 K",
+          "en": "100 K"
+        },
+        {
+          "hi": "273.15 K",
+          "en": "273.15 K"
+        },
+        {
+          "hi": "373.15 K",
+          "en": "373.15 K"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "0°C = 273.15 K होता है।",
+        "en": "0°C equals 273.15 K."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-016",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "30°C को केल्विन में बदलने पर क्या मान प्राप्त होगा?",
+        "en": "Converting 30°C to Kelvin gives:"
+      },
+      "o": [
+        {
+          "hi": "243.15 K",
+          "en": "243.15 K"
+        },
+        {
+          "hi": "303.15 K",
+          "en": "303.15 K"
+        },
+        {
+          "hi": "330.15 K",
+          "en": "330.15 K"
+        },
+        {
+          "hi": "273.15 K",
+          "en": "273.15 K"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "30 + 273.15 = 303.15 K।",
+        "en": "30 + 273.15 = 303.15 K."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-017",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "575 K का सेल्सियस स्केल में मान कितना होगा?",
+        "en": "What is 575 K on the Celsius scale?"
+      },
+      "o": [
+        {
+          "hi": "301.85°C",
+          "en": "301.85°C"
+        },
+        {
+          "hi": "302.85°C",
+          "en": "302.85°C"
+        },
+        {
+          "hi": "273.15°C",
+          "en": "273.15°C"
+        },
+        {
+          "hi": "848.15°C",
+          "en": "848.15°C"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "575 - 273.15 = 301.85°C (पाठ्यपुस्तक उदाहरण 2)।",
+        "en": "575 - 273.15 = 301.85°C (Textbook Example 2)."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "दाब का SI मात्रक क्या है?",
+        "en": "What is the SI unit of pressure?"
+      },
+      "o": [
+        {
+          "hi": "न्यूटन (N)",
+          "en": "Newton (N)"
+        },
+        {
+          "hi": "पास्कल (Pa)",
+          "en": "Pascal (Pa)"
+        },
+        {
+          "hi": "जूल (J)",
+          "en": "Joule (J)"
+        },
+        {
+          "hi": "केल्विन (K)",
+          "en": "Kelvin (K)"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दाब का SI मात्रक पास्कल (Pa) होता है।",
+        "en": "The SI unit of pressure is Pascal (Pa)."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-019",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 वायुमंडलीय दाब (1 atm) कितने पास्कल के बराबर होता है?",
+        "en": "1 atmospheric pressure (1 atm) equals how many Pascals?"
+      },
+      "o": [
+        {
+          "hi": "1.01 × 10³ Pa",
+          "en": "1.01 × 10³ Pa"
+        },
+        {
+          "hi": "1.01 × 10⁵ Pa",
+          "en": "1.01 × 10⁵ Pa"
+        },
+        {
+          "hi": "1.01 × 10⁷ Pa",
+          "en": "1.01 × 10⁷ Pa"
+        },
+        {
+          "hi": "10⁵ N",
+          "en": "10⁵ N"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "समुद्र-तल पर 1 वायुमंडल दाब = 1.01 × 10⁵ Pa होता है।",
+        "en": "At sea level, 1 atm = 1.01 × 10⁵ Pa."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "घनत्व (Density) का SI मात्रक क्या है?",
+        "en": "What is the SI unit of density?"
+      },
+      "o": [
+        {
+          "hi": "kg/m²",
+          "en": "kg/m²"
+        },
+        {
+          "hi": "kg/m³",
+          "en": "kg/m³"
+        },
+        {
+          "hi": "m³/kg",
+          "en": "m³/kg"
+        },
+        {
+          "hi": "g/cm",
+          "en": "g/cm"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "घनत्व = द्रव्यमान / आयतन, अतः इसका SI मात्रक kg/m³ होता है।",
+        "en": "Density = mass/volume, so its SI unit is kg/m³."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बर्फ के द्रवण की गुप्त ऊष्मा (Latent heat of fusion) कितनी होती है?",
+        "en": "What is the latent heat of fusion of ice?"
+      },
+      "o": [
+        {
+          "hi": "2.25 × 10⁵ J/kg",
+          "en": "2.25 × 10⁵ J/kg"
+        },
+        {
+          "hi": "3.347 × 10⁵ J/kg",
+          "en": "3.347 × 10⁵ J/kg"
+        },
+        {
+          "hi": "22.59 × 10⁵ J/kg",
+          "en": "22.59 × 10⁵ J/kg"
+        },
+        {
+          "hi": "1.01 × 10⁵ J/kg",
+          "en": "1.01 × 10⁵ J/kg"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 kg बर्फ को 0°C पर पिघलाकर जल बनाने हेतु 3.347 × 10⁵ J ऊष्मा चाहिए।",
+        "en": "Melting 1 kg of ice at 0°C requires 3.347 × 10⁵ J of heat."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जल के वाष्पन की गुप्त ऊष्मा कितनी होती है?",
+        "en": "What is the latent heat of vaporisation of water?"
+      },
+      "o": [
+        {
+          "hi": "3.347 × 10⁵ J/kg",
+          "en": "3.347 × 10⁵ J/kg"
+        },
+        {
+          "hi": "10.5 × 10⁵ J/kg",
+          "en": "10.5 × 10⁵ J/kg"
+        },
+        {
+          "hi": "22.59 × 10⁵ J/kg",
+          "en": "22.59 × 10⁵ J/kg"
+        },
+        {
+          "hi": "100 J/kg",
+          "en": "100 J/kg"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1 kg जल को 100°C पर भाप में बदलने हेतु 22.59 × 10⁵ J ऊष्मा लगती है।",
+        "en": "Vaporising 1 kg of water at 100°C requires 22.59 × 10⁵ J of heat."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "100°C पर उबलते जल की अपेक्षा भाप अधिक जलन क्यों पैदा करती है?",
+        "en": "Why does steam at 100°C cause more severe burns than boiling water at 100°C?"
+      },
+      "o": [
+        {
+          "hi": "भाप का ताप अधिक होता है",
+          "en": "Steam has higher temperature"
+        },
+        {
+          "hi": "भाप में वाष्पन की गुप्त ऊष्मा अतिरिक्त होती है",
+          "en": "Steam holds extra latent heat of vaporisation"
+        },
+        {
+          "hi": "भाप ठोस होती है",
+          "en": "Steam is solid"
+        },
+        {
+          "hi": "भाप का घनत्व अधिक होता है",
+          "en": "Steam has higher density"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "100°C पर भाप के कणों में वाष्पन की गुप्त ऊष्मा (22.59 × 10⁵ J/kg) अतिरिक्त संचित रहती है।",
+        "en": "Steam particles carry extra latent heat of vaporisation at 100°C."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "एवरेस्ट पर्वत पर अत्यधिक ऊँचाई के कारण जल कितने ताप पर उबलने लगता है?",
+        "en": "Due to low air pressure on Mount Everest, water boils at about:"
+      },
+      "o": [
+        {
+          "hi": "100°C",
+          "en": "100°C"
+        },
+        {
+          "hi": "90°C",
+          "en": "90°C"
+        },
+        {
+          "hi": "70°C",
+          "en": "70°C"
+        },
+        {
+          "hi": "40°C",
+          "en": "40°C"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार एवरेस्ट पर्वत पर कम वायुदाब के कारण जल 70°C पर ही उबलने लगता है।",
+        "en": "Per the textbook, water boils at 70°C on Mt. Everest due to low pressure."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "इनमें से कौन-सा पदार्थ ऊर्ध्वपातित (Sublime) होता है?",
+        "en": "Which of the following substances undergoes sublimation?"
+      },
+      "o": [
+        {
+          "hi": "नमक",
+          "en": "Common salt"
+        },
+        {
+          "hi": "चीनी",
+          "en": "Sugar"
+        },
+        {
+          "hi": "कपूर एवं अमोनियम क्लोराइड",
+          "en": "Camphor and ammonium chloride"
+        },
+        {
+          "hi": "लोहा",
+          "en": "Iron"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "कपूर, अमोनियम क्लोराइड (नौसादर), आयोडीन, नैफ्थैलीन और शुष्क बर्फ ऊर्ध्वपातित होते हैं।",
+        "en": "Camphor, NH₄Cl, iodine, naphthalene, and dry ice sublime."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'शुष्क बर्फ' (Dry Ice) किसे कहा जाता है?",
+        "en": "What is known as 'Dry Ice'?"
+      },
+      "o": [
+        {
+          "hi": "ठोस जल",
+          "en": "Solid water"
+        },
+        {
+          "hi": "ठोस कार्बन डाइऑक्साइड (CO₂)",
+          "en": "Solid carbon dioxide (CO₂)"
+        },
+        {
+          "hi": "ठोस ऑक्सीजन",
+          "en": "Solid oxygen"
+        },
+        {
+          "hi": "ठोस नाइट्रोजन",
+          "en": "Solid nitrogen"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ठोस कार्बन डाइऑक्साइड बिना पिघले सीधे गैस बनता है, अतः इसे शुष्क बर्फ कहते हैं।",
+        "en": "Solid CO₂ sublimes directly into gas, hence called dry ice."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ईथर (Ether) का क्वथनांक कितना होता है?",
+        "en": "What is the boiling point of ether?"
+      },
+      "o": [
+        {
+          "hi": "100°C",
+          "en": "100°C"
+        },
+        {
+          "hi": "78°C",
+          "en": "78°C"
+        },
+        {
+          "hi": "34°C",
+          "en": "34°C"
+        },
+        {
+          "hi": "0°C",
+          "en": "0°C"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "ईथर का क्वथनांक मात्र 34°C है, इसलिए यह जल (100°C) से बहुत तेजी से वाष्पित होता है।",
+        "en": "Ether has a low boiling point of 34°C, so it evaporates very rapidly."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पदार्थ की चौथी अवस्था कौन-सी है?",
+        "en": "Which is the fourth state of matter?"
+      },
+      "o": [
+        {
+          "hi": "ठोस",
+          "en": "Solid"
+        },
+        {
+          "hi": "द्रव",
+          "en": "Liquid"
+        },
+        {
+          "hi": "प्लाज्मा",
+          "en": "Plasma"
+        },
+        {
+          "hi": "BEC",
+          "en": "BEC"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "प्लाज्मा पदार्थ की चौथी अवस्था है।",
+        "en": "Plasma is the fourth state of matter."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पदार्थ की पाँचवीं अवस्था कौन-सी है?",
+        "en": "Which is the fifth state of matter?"
+      },
+      "o": [
+        {
+          "hi": "प्लाज्मा",
+          "en": "Plasma"
+        },
+        {
+          "hi": "बोस-आइंस्टाइन कंडेनसेट (BEC)",
+          "en": "Bose-Einstein Condensate (BEC)"
+        },
+        {
+          "hi": "द्रव क्रिस्टल",
+          "en": "Liquid crystal"
+        },
+        {
+          "hi": "वाष्प",
+          "en": "Vapour"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बोस-आइंस्टाइन कंडेनसेट (BEC) पदार्थ की पाँचवीं अवस्था है।",
+        "en": "Bose-Einstein Condensate (BEC) is the fifth state of matter."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बोस-आइंस्टाइन कंडेनसेट (BEC) की अवधारणा 1920 में किस भारतीय वैज्ञानिक ने दी?",
+        "en": "Which Indian scientist proposed the concept of BEC in 1920?"
+      },
+      "o": [
+        {
+          "hi": "सी. वी. रमन",
+          "en": "C. V. Raman"
+        },
+        {
+          "hi": "सत्येन्द्रनाथ बोस",
+          "en": "Satyendra Nath Bose"
+        },
+        {
+          "hi": "होमी भाभा",
+          "en": "Homi Bhabha"
+        },
+        {
+          "hi": "जगदीश चंद्र बोस",
+          "en": "J. C. Bose"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1920 में सत्येन्द्रनाथ बोस की सांख्यिकी गणना के आधार पर BEC की अवधारणा आई।",
+        "en": "Satyendra Nath Bose's 1920 statistical calculations led to BEC."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-031",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "BEC अवस्था प्राप्त करने के लिए अतिनिम्न घनत्व वाली गैस को लगभग किस ताप तक ठंडा किया गया?",
+        "en": "To achieve BEC, an ultra-low density gas was supercooled to roughly:"
+      },
+      "o": [
+        {
+          "hi": "0°C",
+          "en": "0°C"
+        },
+        {
+          "hi": "100 K",
+          "en": "100 K"
+        },
+        {
+          "hi": "2 × 10⁻⁷ K",
+          "en": "2 × 10⁻⁷ K"
+        },
+        {
+          "hi": "273 K",
+          "en": "273 K"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "वायु घनत्व के 10⁻⁵ भाग वाली गैस को लगभग 2 × 10⁻⁷ K तक अतिशीतलित कर BEC प्राप्त किया गया।",
+        "en": "Supercooling a gas at 10⁻⁵ air density to ~2 × 10⁻⁷ K produced BEC."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-032",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "प्रतिदीप्त ट्यूब (Fluorescent tube) और नियॉन बल्ब में पदार्थ की कौन-सी अवस्था होती है?",
+        "en": "Which state of matter is present in fluorescent tubes and neon bulbs?"
+      },
+      "o": [
+        {
+          "hi": "ठोस",
+          "en": "Solid"
+        },
+        {
+          "hi": "द्रव",
+          "en": "Liquid"
+        },
+        {
+          "hi": "प्लाज्मा",
+          "en": "Plasma"
+        },
+        {
+          "hi": "BEC",
+          "en": "BEC"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "इनमें हीलियम या नियॉन गैस से विद्युत प्रवाहित करने पर चमकदार प्लाज्मा बनता है।",
+        "en": "Electricity ionises He/Ne gas inside them to form glowing plasma."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "LPG का पूरा नाम क्या है?",
+        "en": "What is the full form of LPG?"
+      },
+      "o": [
+        {
+          "hi": "Light Petroleum Gas",
+          "en": "Light Petroleum Gas"
+        },
+        {
+          "hi": "Liquefied Petroleum Gas",
+          "en": "Liquefied Petroleum Gas"
+        },
+        {
+          "hi": "Liquid Pressure Gas",
+          "en": "Liquid Pressure Gas"
+        },
+        {
+          "hi": "Low Pressure Gas",
+          "en": "Low Pressure Gas"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "LPG का विस्तारित रूप द्रवीभूत पेट्रोलियम गैस (Liquefied Petroleum Gas) है।",
+        "en": "LPG stands for Liquefied Petroleum Gas."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "घरेलू LPG सिलिंडर में मुख्यतः कौन-सी गैस भरी होती है?",
+        "en": "Which gas is primarily filled in domestic LPG cylinders?"
+      },
+      "o": [
+        {
+          "hi": "मीथेन",
+          "en": "Methane"
+        },
+        {
+          "hi": "ब्यूटेन (C₄H₁₀) व आइसोब्यूटेन",
+          "en": "Butane (C₄H₁₀) and isobutane"
+        },
+        {
+          "hi": "ऑक्सीजन",
+          "en": "Oxygen"
+        },
+        {
+          "hi": "नाइट्रोजन",
+          "en": "Nitrogen"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "LPG मुख्यतः नॉर्मल ब्यूटेन और आइसोब्यूटेन का द्रवीभूत मिश्रण है।",
+        "en": "LPG is mainly a liquefied mixture of normal butane and isobutane."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "LPG के रिसाव (लीकेज) का पता लगाने के लिए उसमें कौन-सा गंधयुक्त पदार्थ मिलाया जाता है?",
+        "en": "Which odorant is added to LPG to detect leakage?"
+      },
+      "o": [
+        {
+          "hi": "अमोनिया",
+          "en": "Ammonia"
+        },
+        {
+          "hi": "इथाइल मरकैप्टन (C₂H₅SH)",
+          "en": "Ethyl mercaptan (C₂H₅SH)"
+        },
+        {
+          "hi": "क्लोरीन",
+          "en": "Chlorine"
+        },
+        {
+          "hi": "सल्फर डाइऑक्साइड",
+          "en": "Sulphur dioxide"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इथाइल मरकैप्टन (C₂H₅SH) की तेज गंध से गैस रिसाव का तुरंत पता चल जाता है।",
+        "en": "Ethyl mercaptan (C₂H₅SH) gives a strong smell to detect leaks."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "CNG का पूरा नाम क्या है?",
+        "en": "What is the full form of CNG?"
+      },
+      "o": [
+        {
+          "hi": "Compressed Natural Gas",
+          "en": "Compressed Natural Gas"
+        },
+        {
+          "hi": "Common Nitrogen Gas",
+          "en": "Common Nitrogen Gas"
+        },
+        {
+          "hi": "Condensed Neon Gas",
+          "en": "Condensed Neon Gas"
+        },
+        {
+          "hi": "Clean Natural Gas",
+          "en": "Clean Natural Gas"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "CNG (संपीडित प्राकृतिक गैस) वाहनों में प्रदूषण-रहित ईंधन के रूप में प्रयुक्त होती है।",
+        "en": "CNG stands for Compressed Natural Gas."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "हमारे शरीर में भार के अनुसार लगभग कितना प्रतिशत जल विद्यमान रहता है?",
+        "en": "Roughly what percentage of the human body by weight is water?"
+      },
+      "o": [
+        {
+          "hi": "30%",
+          "en": "30%"
+        },
+        {
+          "hi": "50%",
+          "en": "50%"
+        },
+        {
+          "hi": "70%",
+          "en": "70%"
+        },
+        {
+          "hi": "90%",
+          "en": "90%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार हमारे शरीर में भार के अनुसार लगभग 70% जल होता है।",
+        "en": "According to the textbook, water makes up about 70% of our body weight."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन शुद्ध द्रव्य (Pure substance) नहीं है?",
+        "en": "Which of the following is NOT a pure substance?"
+      },
+      "o": [
+        {
+          "hi": "चीनी",
+          "en": "Sugar"
+        },
+        {
+          "hi": "जल",
+          "en": "Water"
+        },
+        {
+          "hi": "दूध",
+          "en": "Milk"
+        },
+        {
+          "hi": "सोडियम क्लोराइड",
+          "en": "Sodium chloride"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "दूध जल, वसा, प्रोटीन आदि का मिश्रण है, शुद्ध द्रव्य नहीं।",
+        "en": "Milk is a mixture of water, fat, and protein, not a pure substance."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस अवस्था में अंतरा-अणुक आकर्षण बल सबसे अधिक होता है?",
+        "en": "In which state is the intermolecular force of attraction strongest?"
+      },
+      "o": [
+        {
+          "hi": "ठोस",
+          "en": "Solid"
+        },
+        {
+          "hi": "द्रव",
+          "en": "Liquid"
+        },
+        {
+          "hi": "गैस",
+          "en": "Gas"
+        },
+        {
+          "hi": "प्लाज्मा",
+          "en": "Plasma"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "ठोसों में कण अत्यंत सटे रहते हैं और अंतरा-अणुक आकर्षण बल सबसे प्रबल होता है।",
+        "en": "Solids have the strongest intermolecular attraction."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-040",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस अवस्था में संपीड्यता (Compressibility) सबसे अधिक होती है?",
+        "en": "Which state of matter has the highest compressibility?"
+      },
+      "o": [
+        {
+          "hi": "ठोस",
+          "en": "Solid"
+        },
+        {
+          "hi": "द्रव",
+          "en": "Liquid"
+        },
+        {
+          "hi": "गैस",
+          "en": "Gas"
+        },
+        {
+          "hi": "इनमें कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "गैसों में अंतरा-अणुक स्थान बहुत अधिक होने से उन्हें आसानी से संपीडित किया जा सकता है।",
+        "en": "Large intermolecular spaces make gases highly compressible."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ताप बढ़ाने पर पदार्थ के कणों के वेग और विसरण दर पर क्या प्रभाव पड़ता है?",
+        "en": "How does increasing temperature affect particle speed and diffusion rate?"
+      },
+      "o": [
+        {
+          "hi": "दोनों घटते हैं",
+          "en": "Both decrease"
+        },
+        {
+          "hi": "दोनों बढ़ते हैं",
+          "en": "Both increase"
+        },
+        {
+          "hi": "कोई प्रभाव नहीं",
+          "en": "No effect"
+        },
+        {
+          "hi": "वेग घटता है, विसरण बढ़ता है",
+          "en": "Speed decreases, diffusion increases"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ताप बढ़ने पर कणों की गतिज ऊर्जा, वेग और विसरण दर तीनों बढ़ जाते हैं।",
+        "en": "Higher temperature increases kinetic energy, speed, and diffusion rate."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-042",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जल में थोड़ा नमक मिला देने पर जल के क्वथनांक पर क्या प्रभाव पड़ेगा?",
+        "en": "Adding a little salt to water causes its boiling point to:"
+      },
+      "o": [
+        {
+          "hi": "100°C से कम हो जाएगा",
+          "en": "Drop below 100°C"
+        },
+        {
+          "hi": "100°C से अधिक हो जाएगा",
+          "en": "Rise above 100°C"
+        },
+        {
+          "hi": "0°C हो जाएगा",
+          "en": "Become 0°C"
+        },
+        {
+          "hi": "अपरिवर्तित रहेगा",
+          "en": "Stay unchanged"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अशुद्धियों की उपस्थिति में द्रव का क्वथनांक बढ़ जाता है।",
+        "en": "Impurities raise the boiling point of a liquid."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "वह निश्चित ताप जिससे अधिक ताप पर किसी गैस को कितना भी दाब बढ़ाकर द्रवित नहीं किया जा सकता, कहलाता है:",
+        "en": "The temperature above which a gas cannot be liquefied by any pressure is called:"
+      },
+      "o": [
+        {
+          "hi": "द्रवणांक",
+          "en": "Melting point"
+        },
+        {
+          "hi": "हिमांक",
+          "en": "Freezing point"
+        },
+        {
+          "hi": "क्रांतिक ताप (Critical Temperature)",
+          "en": "Critical Temperature"
+        },
+        {
+          "hi": "क्वथनांक",
+          "en": "Boiling point"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "गैस के संघनन के लिए ताप क्रांतिक ताप से कम होना आवश्यक है।",
+        "en": "A gas must be cooled below its critical temperature to liquefy."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-044",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कप की अपेक्षा प्लेट में गर्म चाय जल्दी ठंडी क्यों हो जाती है?",
+        "en": "Why does hot tea cool faster in a saucer than in a cup?"
+      },
+      "o": [
+        {
+          "hi": "प्लेट का पृष्ठीय क्षेत्रफल अधिक होने से वाष्पन तेज होता है",
+          "en": "Larger surface area of saucer speeds up evaporation"
+        },
+        {
+          "hi": "प्लेट में चाय कम होती है",
+          "en": "Less tea in saucer"
+        },
+        {
+          "hi": "प्लेट का घनत्व अधिक है",
+          "en": "Higher density of saucer"
+        },
+        {
+          "hi": "दाब कम होता है",
+          "en": "Lower pressure"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पृष्ठीय क्षेत्रफल अधिक होने पर वाष्पन की दर बढ़ जाती है जिससे ठंडक जल्दी आती है।",
+        "en": "Greater surface area accelerates evaporation and cooling."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-045",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गर्मी में मिट्टी के घड़े का पानी ठंडा क्यों रहता है?",
+        "en": "Why does water remain cool in an earthen pot during summer?"
+      },
+      "o": [
+        {
+          "hi": "संघनन के कारण",
+          "en": "Due to condensation"
+        },
+        {
+          "hi": "सूक्ष्म छिद्रों से रिसते जल के वाष्पन के कारण",
+          "en": "Due to evaporation of water seeping through tiny pores"
+        },
+        {
+          "hi": "ऊर्ध्वपातन के कारण",
+          "en": "Due to sublimation"
+        },
+        {
+          "hi": "जमने के कारण",
+          "en": "Due to freezing"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "घड़े की सतह से जल के वाष्पन हेतु गुप्त ऊष्मा अंदर के पानी से ली जाती है।",
+        "en": "Evaporation from the pot's surface draws latent heat from the water inside."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-046",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हथेली पर एसीटोन या पेट्रोल डालने पर ठंडक क्यों महसूस होती है?",
+        "en": "Why does our palm feel cold when acetone or petrol is put on it?"
+      },
+      "o": [
+        {
+          "hi": "यह हथेली से ऊष्मा लेकर तेजी से वाष्पित हो जाता है",
+          "en": "It absorbs heat from the palm and evaporates rapidly"
+        },
+        {
+          "hi": "यह जम जाता है",
+          "en": "It freezes"
+        },
+        {
+          "hi": "यह ऊर्ध्वपातित होता है",
+          "en": "It sublimes"
+        },
+        {
+          "hi": "यह ठंडा द्रव है",
+          "en": "It is a cold liquid"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "वाष्पन के लिए आवश्यक गुप्त ऊष्मा हथेली से ली जाती है, जिससे हथेली ठंडी हो जाती है।",
+        "en": "It draws latent heat of evaporation from the palm, cooling it."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गर्मियों में लोग सफेद कपड़े पहनना क्यों पसंद करते हैं?",
+        "en": "Why do people prefer wearing white clothes in summer?"
+      },
+      "o": [
+        {
+          "hi": "सफेद रंग ऊष्मा का कम अवशोषण करता है",
+          "en": "White absorbs very little heat"
+        },
+        {
+          "hi": "सफेद रंग ऊष्मा अधिक सोखता है",
+          "en": "White absorbs more heat"
+        },
+        {
+          "hi": "सफेद रंग भारी होता है",
+          "en": "White is heavy"
+        },
+        {
+          "hi": "इनमें कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "काली वस्तुएँ अधिक ऊष्मा सोखती हैं जबकि सफेद कपड़े ऊष्मा का अवशोषण कम करते हैं।",
+        "en": "White clothes absorb less heat compared to dark clothes."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "लोहे की कील, ईंट और खड़िया (Chalk) में अंतरा-अणुक आकर्षण बल सबसे अधिक किसमें होता है?",
+        "en": "Among an iron nail, a brick, and chalk, which has the strongest intermolecular force?"
+      },
+      "o": [
+        {
+          "hi": "खड़िया (Chalk)",
+          "en": "Chalk"
+        },
+        {
+          "hi": "ईंट",
+          "en": "Brick"
+        },
+        {
+          "hi": "लोहे की कील",
+          "en": "Iron nail"
+        },
+        {
+          "hi": "तीनों में समान",
+          "en": "Equal in all"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "खड़िया आसानी से टूट जाती है जबकि लोहे की कील को तोड़ना सबसे कठिन है क्योंकि इसमें अंतरा-अणुक बल सर्वाधिक है।",
+        "en": "Iron nail is hardest to break because its intermolecular attraction is strongest."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "शहद की अपेक्षा स्याही जल में तेजी से क्यों फैलती है?",
+        "en": "Why does ink diffuse faster in water than honey?"
+      },
+      "o": [
+        {
+          "hi": "स्याही का घनत्व शहद से कम होता है",
+          "en": "Ink has lower density than honey"
+        },
+        {
+          "hi": "स्याही ठोस है",
+          "en": "Ink is solid"
+        },
+        {
+          "hi": "शहद गैस है",
+          "en": "Honey is gas"
+        },
+        {
+          "hi": "जल ठंडा है",
+          "en": "Water is cold"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "शहद का घनत्व अधिक होने से उसका विसरण धीमा होता है जबकि स्याही तेजी से फैलती है।",
+        "en": "Higher density of honey slows its diffusion compared to ink."
+      }
+    },
+    {
+      "id": "B9-SCI-01-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गैस जिस बर्तन में रखी जाती है उसकी दीवारों पर दबाव क्यों डालती है?",
+        "en": "Why does a gas exert pressure on the walls of its container?"
+      },
+      "o": [
+        {
+          "hi": "क्योंकि गैस के कण तीव्र वेग से अनवरत गति करते हुए दीवारों से टकराते हैं",
+          "en": "Because gas particles move rapidly and collide continuously with the walls"
+        },
+        {
+          "hi": "क्योंकि गैस भारी होती है",
+          "en": "Because gas is heavy"
+        },
+        {
+          "hi": "क्योंकि गैस जमी रहती है",
+          "en": "Because gas is frozen"
+        },
+        {
+          "hi": "गुरुत्वाकर्षण से",
+          "en": "Due to gravity"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "बर्तन की दीवारों के प्रति इकाई क्षेत्रफल पर गैस कणों के टकराने से लगने वाला बल गैस का दाब कहलाता है।",
+        "en": "Collisions of fast-moving gas particles per unit wall area create gas pressure."
+      }
+    },
+    {
+      "id": "B9-SCI-01-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "पदार्थ (Matter) किसे कहते हैं? इसके कणों की कोई चार विशेषताएँ लिखें।",
+        "en": "What is matter? Write any four characteristics of its particles."
+      },
+      "m": {
+        "hi": "कोई भी वस्तु जो स्थान घेरे, जिसमें द्रव्यमान व आयतन हो और अवरोध उत्पन्न करे, पदार्थ कहलाती है। कणों की विशेषताएँ: 1. कण अत्यंत सूक्ष्म होते हैं, 2. कणों के बीच रिक्त स्थान होता है, 3. कण निरंतर गतिशील रहते हैं, 4. कण एक-दूसरे को आकर्षित करते हैं।",
+        "en": "Anything that occupies space, has mass and volume, and offers resistance is matter. Particle traits: 1. Extremely tiny, 2. Have intermolecular space, 3. Continuously moving, 4. Attract each other."
+      },
+      "pts": [
+        {
+          "hi": "पदार्थ की सही परिभाषा",
+          "en": "Correct definition of matter"
+        },
+        {
+          "hi": "कणों की 4 विशेषताएँ",
+          "en": "Four characteristics of particles"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "ऊर्ध्वपातन (Sublimation) क्या है? तीन उदाहरण दें।",
+        "en": "What is sublimation? Give three examples."
+      },
+      "m": {
+        "hi": "जब कोई ठोस पदार्थ गर्म करने पर बिना द्रव अवस्था में बदले सीधे गैस (वाष्प) में बदल जाता है और ठंडा करने पर सीधे ठोस बन जाता है, तो इस प्रक्रिया को ऊर्ध्वपातन कहते हैं। उदाहरण: कपूर, अमोनियम क्लोराइड (नौसादर) और आयोडीन (या शुष्क बर्फ)।",
+        "en": "The direct conversion of a solid into gas on heating without passing through the liquid state (and back on cooling) is sublimation. Examples: camphor, ammonium chloride, and iodine (or dry ice)."
+      },
+      "pts": [
+        {
+          "hi": "बिना द्रव बने ठोस से सीधे गैस",
+          "en": "Direct solid-to-gas transition"
+        },
+        {
+          "hi": "कपूर, नौसादर, आयोडीन/शुष्क बर्फ उदाहरण",
+          "en": "Examples: camphor, NH₄Cl, iodine/dry ice"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "वाष्पन और क्वथन में तीन प्रमुख अंतर लिखें।",
+        "en": "Write three main differences between evaporation and boiling."
+      },
+      "m": {
+        "hi": "1. वाष्पन स्वतः सभी तापों पर होता है, जबकि क्वथन एक निश्चित ताप (क्वथनांक) पर होता है। 2. वाष्पन केवल द्रव की ऊपरी सतह पर होता है, जबकि क्वथन संपूर्ण द्रव में होता है। 3. वाष्पन से ठंडक उत्पन्न होती है, जबकि क्वथन से ठंडक नहीं होती।",
+        "en": "1. Evaporation occurs spontaneously at all temperatures; boiling occurs only at a fixed boiling point. 2. Evaporation is a surface phenomenon; boiling is a bulk phenomenon. 3. Evaporation causes cooling; boiling does not."
+      },
+      "pts": [
+        {
+          "hi": "ताप व सतह/संपूर्ण द्रव का अंतर",
+          "en": "Temperature & surface vs bulk difference"
+        },
+        {
+          "hi": "ठंडक का अंतर",
+          "en": "Cooling effect difference"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "गर्मियों में मिट्टी के घड़े (सुराही) का जल ठंडा क्यों रहता है?",
+        "en": "Why does water in an earthen pitcher remain cool in summer?"
+      },
+      "m": {
+        "hi": "मिट्टी के घड़े में अनेक सूक्ष्म छिद्र होते हैं जिनसे जल रिसकर बाहरी सतह पर आता है और वाष्पित होता है। वाष्पन के लिए आवश्यक गुप्त ऊष्मा घड़े के अंदर के जल से प्राप्त होती है, जिससे जल का ताप गिर जाता है और पानी ठंडा रहता है।",
+        "en": "An earthen pot has tiny pores through which water seeps to the outer surface and evaporates. The latent heat required for evaporation is drawn from the water inside, lowering its temperature."
+      },
+      "pts": [
+        {
+          "hi": "सूक्ष्म छिद्रों से वाष्पन",
+          "en": "Evaporation through tiny pores"
+        },
+        {
+          "hi": "अंदर के जल से गुप्त ऊष्मा का अवशोषण",
+          "en": "Absorption of latent heat from inner water"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "हथेली पर एसीटोन या पेट्रोल डालने पर ठंडक क्यों महसूस होती है?",
+        "en": "Why does our palm feel cold when we put acetone or petrol on it?"
+      },
+      "m": {
+        "hi": "एसीटोन व पेट्रोल का क्वथनांक बहुत कम होने से वे हथेली पर तेजी से वाष्पित हो जाते हैं। वाष्पन के लिए आवश्यक गुप्त ऊष्मा वे हमारी हथेली से ग्रहण करते हैं, जिससे हथेली ऊष्मा खोकर ठंडी हो जाती है।",
+        "en": "Having a low boiling point, acetone/petrol evaporates rapidly on the palm. It absorbs the required latent heat from our palm, making the palm feel cold."
+      },
+      "pts": [
+        {
+          "hi": "तीव्र वाष्पन",
+          "en": "Rapid evaporation"
+        },
+        {
+          "hi": "हथेली से गुप्त ऊष्मा लेना",
+          "en": "Absorbing latent heat from the palm"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "कप की अपेक्षा प्लेट में गर्म चाय या दूध जल्दी क्यों ठंडा हो जाता है?",
+        "en": "Why can we sip hot tea or milk faster from a saucer than a cup?"
+      },
+      "m": {
+        "hi": "कप की अपेक्षा प्लेट की सतह का क्षेत्रफल अधिक होता है। पृष्ठीय क्षेत्रफल अधिक होने से वाष्पन की दर बढ़ जाती है और अधिक ऊष्मा तेजी से बाहर निकलती है, जिससे चाय जल्दी ठंडी हो जाती है।",
+        "en": "A saucer has a much larger surface area than a cup. Greater surface area speeds up evaporation and heat loss, cooling the tea much faster."
+      },
+      "pts": [
+        {
+          "hi": "अधिक पृष्ठीय क्षेत्रफल",
+          "en": "Larger surface area"
+        },
+        {
+          "hi": "तेज वाष्पन से शीघ्र ठंडक",
+          "en": "Faster evaporation causing quicker cooling"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "गर्मी या शुष्क दिन में कूलर अधिक ठंडा क्यों करता है?",
+        "en": "Why does a desert cooler cool better on a hot dry day?"
+      },
+      "m": {
+        "hi": "गर्म व शुष्क दिन में ताप अधिक तथा वायु में आर्द्रता (नमी) बहुत कम होती है। इससे कूलर के पानी का वाष्पन अत्यंत तेजी से होता है और अधिक गुप्त ऊष्मा अवशोषित होने से कमरा अधिक ठंडा हो जाता है।",
+        "en": "On a hot dry day, temperature is high and humidity is very low. This greatly speeds up evaporation of water inside the cooler, producing stronger cooling."
+      },
+      "pts": [
+        {
+          "hi": "उच्च ताप व कम आर्द्रता",
+          "en": "High temperature and low humidity"
+        },
+        {
+          "hi": "तेज वाष्पन से अधिक ठंडक",
+          "en": "Faster evaporation producing more cooling"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "द्रवण की गुप्त ऊष्मा और वाष्पन की गुप्त ऊष्मा को परिभाषित करें।",
+        "en": "Define latent heat of fusion and latent heat of vaporisation."
+      },
+      "m": {
+        "hi": "वायुमंडलीय दाब पर 1 kg ठोस को उसके द्रवणांक पर बिना ताप बदले द्रव में बदलने हेतु आवश्यक ऊष्मा द्रवण की गुप्त ऊष्मा (बर्फ: 3.347 × 10⁵ J/kg) कहलाती है। 1 kg द्रव को क्वथनांक पर वाष्प में बदलने हेतु ऊष्मा वाष्पन की गुप्त ऊष्मा (जल: 22.59 × 10⁵ J/kg) कहलाती है।",
+        "en": "Latent heat of fusion is the heat needed to convert 1 kg solid into liquid at its melting point without temperature change (ice: 3.347 × 10⁵ J/kg). Latent heat of vaporisation is the heat to convert 1 kg liquid into vapour at boiling point (water: 22.59 × 10⁵ J/kg)."
+      },
+      "pts": [
+        {
+          "hi": "दोनों की सही परिभाषा (1 kg, स्थिर ताप)",
+          "en": "Both definitions (1 kg, constant temp)"
+        },
+        {
+          "hi": "बर्फ व जल के मान",
+          "en": "Values for ice and water"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "गैस जिस बर्तन में रखी जाती है उसे पूरी तरह क्यों भर देती है और दीवारों पर दबाव क्यों डालती है?",
+        "en": "Why does a gas completely fill its vessel and exert pressure on its walls?"
+      },
+      "m": {
+        "hi": "गैस के कणों के बीच आकर्षण बल नगण्य और रिक्त स्थान बहुत अधिक होता है, जिससे कण स्वतंत्र रूप से चारों दिशाओं में फैलकर पूरा बर्तन भर देते हैं। तीव्र गति से दीवारों से लगातार टकराने के कारण वे दबाव डालते हैं।",
+        "en": "Negligible attraction and huge spaces allow gas particles to move freely and fill the entire vessel. Continuous high-speed collisions of particles with the walls exert pressure."
+      },
+      "pts": [
+        {
+          "hi": "नगण्य आकर्षण बल से पूरा बर्तन भरना",
+          "en": "Negligible attraction filling whole vessel"
+        },
+        {
+          "hi": "दीवारों से टकराने से दाब",
+          "en": "Wall collisions creating pressure"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "LPG और CNG में क्या अंतर है? LPG में कौन-सा रसायन गंध के लिए मिलाया जाता है?",
+        "en": "Differentiate between LPG and CNG. Which chemical is added to LPG for smell?"
+      },
+      "m": {
+        "hi": "LPG (Liquefied Petroleum Gas) मुख्यतः ब्यूटेन व आइसोब्यूटेन का मिश्रण है जिसका उपयोग घरेलू रसोई सिलिंडर में होता है। CNG (Compressed Natural Gas) संपीडित प्राकृतिक गैस है जो वाहनों में स्वच्छ ईंधन के रूप में प्रयुक्त होती है। LPG में रिसाव पहचानने हेतु इथाइल मरकैप्टन (C₂H₅SH) मिलाया जाता है।",
+        "en": "LPG (Liquefied Petroleum Gas) is mainly butane/isobutane used in domestic kitchen cylinders. CNG (Compressed Natural Gas) is used as a clean vehicle fuel. Ethyl mercaptan (C₂H₅SH) is added to LPG to detect leaks."
+      },
+      "pts": [
+        {
+          "hi": "LPG व CNG का पूरा नाम व उपयोग",
+          "en": "Full forms and uses of LPG & CNG"
+        },
+        {
+          "hi": "इथाइल मरकैप्टन (C₂H₅SH) का उल्लेख",
+          "en": "Mention of ethyl mercaptan"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "ठोस, द्रव और गैस के गुणों की विस्तृत तुलना कीजिए।",
+        "en": "Make a detailed comparison of the properties of solids, liquids, and gases."
+      },
+      "m": {
+        "hi": "पदार्थ की तीनों अवस्थाओं में कणों की व्यवस्था के कारण स्पष्ट अंतर होता है: (1) आकृति व आयतन — ठोस में दोनों निश्चित, द्रव में आयतन निश्चित पर आकृति अनिश्चित, और गैस में दोनों अनिश्चित। (2) अंतरा-अणुक स्थान — ठोस में न्यूनतम, द्रव में मध्यम, गैस में सर्वाधिक। (3) अंतरा-अणुक आकर्षण बल — ठोस में सबसे प्रबल, द्रव में कमजोर, गैस में नगण्य। (4) घनत्व — ठोस में उच्च, द्रव में निम्न, गैस में अतिनिम्न। (5) संपीड्यता — ठोस असंपीड्य, द्रव बहुत कम संपीड्य, गैस अत्यधिक संपीड्य। (6) बहाव (तरलता) — ठोस नहीं बहते, जबकि द्रव व गैस में बहाव व तीव्र विसरण होता है।",
+        "en": "Solids, liquids, and gases differ due to particle arrangement: (1) Shape & Volume — both fixed in solids; fixed volume but indefinite shape in liquids; both indefinite in gases. (2) Intermolecular space — minimum in solids, moderate in liquids, maximum in gases. (3) Intermolecular attraction — strongest in solids, weaker in liquids, negligible in gases. (4) Density — high in solids, lower in liquids, very low in gases. (5) Compressibility — incompressible solids, slightly compressible liquids, highly compressible gases. (6) Fluidity — solids do not flow, while liquids and gases flow and diffuse."
+      },
+      "pts": [
+        {
+          "hi": "आकृति, आयतन व घनत्व तुलना",
+          "en": "Shape, volume & density comparison"
+        },
+        {
+          "hi": "अंतरा-अणुक स्थान व आकर्षण बल",
+          "en": "Intermolecular space & force"
+        },
+        {
+          "hi": "संपीड्यता व कणों की गति",
+          "en": "Compressibility & particle motion"
+        },
+        {
+          "hi": "बहाव व विसरण का अंतर",
+          "en": "Fluidity & diffusion difference"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "वाष्पन (Evaporation) किसे कहते हैं? वाष्पन को प्रभावित करने वाले पाँचों कारकों की उदाहरण सहित व्याख्या करें।",
+        "en": "What is evaporation? Explain the five factors affecting evaporation with examples."
+      },
+      "m": {
+        "hi": "किसी द्रव का उसके क्वथनांक के नीचे के तापों पर स्वतः धीरे-धीरे वाष्प बनकर वायुमंडल में जाना वाष्पन कहलाता है। इसे प्रभावित करने वाले 5 कारक हैं: (1) द्रव की प्रकृति — कम क्वथनांक वाले द्रव तेजी से वाष्पित होते हैं (जैसे ईथर 34°C, जल 100°C की अपेक्षा जल्दी उड़ता है)। (2) द्रव का ताप — ताप बढ़ने से कणों की गतिज ऊर्जा बढ़ती है और वाष्पन तेज होता है। (3) पृष्ठीय क्षेत्रफल — क्षेत्रफल बढ़ने पर अधिक कण सतह से वाष्पित होते हैं (फैलाए गए गीले कपड़े व प्लेट में चाय जल्दी ठंडी होना)। (4) वायु का वेग — तेज हवा वाष्प को दूर ले जाकर वाष्पन बढ़ाती है। (5) आर्द्रता — वायु में नमी अधिक होने पर वाष्पन धीमा हो जाता है (बरसात में कपड़े देर से सूखते हैं)।",
+        "en": "Evaporation is the spontaneous conversion of a liquid into vapour below its boiling point. Five factors govern it: (1) Nature of liquid — lower boiling point causes faster evaporation (ether 34°C vs water 100°C). (2) Temperature — higher temperature raises kinetic energy and evaporation rate. (3) Surface area — larger surface exposes more particles (spread clothes dry faster; tea cools faster in a saucer). (4) Wind speed — wind sweeps away vapour, speeding evaporation. (5) Humidity — high atmospheric moisture slows evaporation (clothes dry slowly on humid days)."
+      },
+      "pts": [
+        {
+          "hi": "वाष्पन की सटीक परिभाषा",
+          "en": "Accurate definition of evaporation"
+        },
+        {
+          "hi": "प्रकृति (ईथर 34°C बनाम जल 100°C) व ताप",
+          "en": "Nature (ether vs water) & temperature"
+        },
+        {
+          "hi": "पृष्ठीय क्षेत्रफल व वायु वेग",
+          "en": "Surface area & wind speed"
+        },
+        {
+          "hi": "आर्द्रता का प्रभाव व दैनिक उदाहरण",
+          "en": "Effect of humidity & daily examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "पदार्थ की अवस्था परिवर्तन पर ताप और दाब के प्रभाव तथा गुप्त ऊष्मा की व्याख्या करें।",
+        "en": "Explain the effect of temperature and pressure on change of state of matter along with latent heat."
+      },
+      "m": {
+        "hi": "पदार्थ की अवस्था ताप या दाब बदलकर परिवर्तित की जा सकती है। (1) ताप का प्रभाव: बर्फ (0°C) को गर्म करने पर जब तक पूरी बर्फ पिघलकर जल नहीं बनती, ताप 0°C स्थिर रहता है क्योंकि दी गई ऊष्मा अंतरा-अणुक बल तोड़ने में खर्च होती है — इसे द्रवण की गुप्त ऊष्मा (3.347 × 10⁵ J/kg) कहते हैं। इसी प्रकार 100°C पर जल के उबलते समय ताप स्थिर रहता है और ली गई ऊष्मा वाष्पन की गुप्त ऊष्मा (22.59 × 10⁵ J/kg) कहलाती है। (2) दाब का प्रभाव: दाब बढ़ाकर और ताप क्रांतिक ताप से कम रखकर गैस को द्रव में बदला जा सकता है (जैसे LPG, शुष्क बर्फ)। इसके विपरीत दाब घटने पर क्वथनांक घटता है — एवरेस्ट पर्वत पर जल 70°C पर उबलने लगता है।",
+        "en": "State of matter changes with temperature or pressure. (1) Temperature & Latent Heat: On heating ice at 0°C, temperature stays constant until all ice melts because heat breaks intermolecular forces — latent heat of fusion (3.347 × 10⁵ J/kg). Similarly, at 100°C water boils at constant temperature absorbing latent heat of vaporisation (22.59 × 10⁵ J/kg). (2) Pressure: Increasing pressure below critical temperature liquefies gases (LPG, solid CO₂). Conversely, lower atmospheric pressure reduces boiling point — water boils at 70°C on Mt. Everest."
+      },
+      "pts": [
+        {
+          "hi": "ताप द्वारा अवस्था परिवर्तन व स्थिर ताप का कारण",
+          "en": "Temperature change & constant temp reason"
+        },
+        {
+          "hi": "द्रवण व वाष्पन की गुप्त ऊष्मा के सटीक मान",
+          "en": "Exact latent heat values"
+        },
+        {
+          "hi": "दाब बढ़ाकर गैस द्रवीकरण व क्रांतिक ताप",
+          "en": "Gas liquefaction by pressure & critical temp"
+        },
+        {
+          "hi": "दाब घटने से क्वथनांक घटना (एवरेस्ट 70°C)",
+          "en": "Lower pressure lowering BP (Everest 70°C)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-LNG-004",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "पदार्थ की चौथी अवस्था (प्लाज्मा) और पाँचवीं अवस्था (बोस-आइंस्टाइन कंडेनसेट) पर विस्तृत टिप्पणी लिखें।",
+        "en": "Write a detailed note on the fourth state (Plasma) and fifth state (Bose-Einstein Condensate) of matter."
+      },
+      "m": {
+        "hi": "आधुनिक भौतिकी ने ठोस, द्रव और गैस के अलावा दो और अवस्थाओं की खोज की है: (1) प्लाज्मा अवस्था (चौथी अवस्था): इसमें पदार्थ अतिउच्च ताप पर अत्यधिक आयनीकृत (ionised) व अति-ऊर्जित गैस के रूप में रहता है। सूर्य और तारों में अत्यधिक ताप के कारण प्लाज्मा उत्पन्न होता है जिससे वे चमकते हैं। पृथ्वी पर इसका उपयोग प्रतिदीप्त ट्यूब (हीलियम गैस) और नियॉन संकेत बल्बों में होता है, जहाँ विद्युत धारा प्रवाहित करने पर गैस की प्रकृति के अनुसार विशेष रंग का प्रकाश निकलता है। (2) बोस-आइंस्टाइन कंडेनसेट (BEC — पाँचवीं अवस्था): 1920 में भारतीय वैज्ञानिक सत्येन्द्रनाथ बोस ने सांख्यिकी गणनाओं से इसकी अवधारणा दी और आइंस्टाइन ने इसकी भविष्यवाणी की। बाद में अमेरिकी वैज्ञानिकों ने वायु घनत्व के 10⁻⁵ भाग वाली गैस को लगभग 2 × 10⁻⁷ K ताप तक अतिशीतलित कर BEC प्राप्त किया।",
+        "en": "Modern physics identifies two more states beyond solid, liquid, and gas: (1) Plasma (4th state): Matter exists as super-energetic, super-excited ionised gas. High temperatures create plasma in the Sun and stars, making them glow. On Earth, fluorescent tubes (He) and neon sign bulbs use plasma, emitting gas-specific colours when electricity flows. (2) Bose-Einstein Condensate (BEC — 5th state): Proposed in 1920 by Indian physicist Satyendra Nath Bose and predicted by Albert Einstein. American scientists later achieved BEC by supercooling a gas at 10⁻⁵ air density down to ~2 × 10⁻⁷ K."
+      },
+      "pts": [
+        {
+          "hi": "प्लाज्मा की प्रकृति (आयनीकृत व अति-उत्तेजित गैस)",
+          "en": "Nature of plasma (ionised, super-excited)"
+        },
+        {
+          "hi": "सूर्य, तारे, फ्लोरोसेंट ट्यूब व नियॉन बल्ब उदाहरण",
+          "en": "Sun, stars, fluorescent tube & neon examples"
+        },
+        {
+          "hi": "1920 सत्येन्द्रनाथ बोस व आइंस्टाइन का योगदान",
+          "en": "1920 S. N. Bose & Einstein contribution"
+        },
+        {
+          "hi": "अतिनिम्न घनत्व (10⁻⁵) व अतिशीतलन (2 × 10⁻⁷ K)",
+          "en": "Ultra-low density & supercooling (~2×10⁻⁷ K)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-01-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "गर्मी के दिनों में सूती कपड़े पहनना, सफेद रंग पसंद करना और 100°C पर भाप से अधिक जलन होने के वैज्ञानिक कारण स्पष्ट करें।",
+        "en": "Explain the scientific reasons behind wearing cotton and white clothes in summer, and why steam at 100°C causes more severe burns than boiling water."
+      },
+      "m": {
+        "hi": "(1) सूती कपड़े पहनना: गर्मी में शरीर से पसीना निकलता है। सूती कपड़ा जल (पसीने) का अच्छा अवशोषक है; यह पसीने को सोखकर वायु के संपर्क में लाता है, जिससे पसीना शरीर से गुप्त ऊष्मा लेकर वाष्पित होता है और हमें ठंडक मिलती है। (2) सफेद कपड़े पहनना: प्रयोग द्वारा सिद्ध है कि काली या गहरे रंग की वस्तुएँ अधिक ऊष्मा अवशोषित करती हैं (इसीलिए सौर कुकर काला होता है), जबकि सफेद या हल्के रंग के कपड़े ऊष्मा का कम अवशोषण कर परावर्तित कर देते हैं। (3) 100°C पर भाप से अधिक जलन: यद्यपि उबलते जल और भाप दोनों का ताप 100°C है, पर भाप के कणों में 22.59 × 10⁵ J/kg अतिरिक्त वाष्पन की गुप्त ऊष्मा संचित रहती है, इसलिए भाप त्वचा पर अधिक जलन पैदा करती है।",
+        "en": "(1) Cotton clothes: In summer we perspire; cotton absorbs sweat and exposes it to air for easy evaporation, drawing latent heat from our body to keep us cool. (2) White clothes: Dark surfaces absorb more heat (hence solar cookers are painted black), whereas white/light clothes absorb minimal heat. (3) Severe steam burns: Though both boiling water and steam are at 100°C, steam carries an extra 22.59 × 10⁵ J/kg of latent heat of vaporisation, causing far worse burns on skin."
+      },
+      "pts": [
+        {
+          "hi": "सूती कपड़े द्वारा पसीना अवशोषण व वाष्पन से ठंडक",
+          "en": "Cotton absorbing sweat & evaporative cooling"
+        },
+        {
+          "hi": "सफेद बनाम काले रंग का ऊष्मा अवशोषण (सौर कुकर)",
+          "en": "White vs black heat absorption (solar cooker)"
+        },
+        {
+          "hi": "100°C भाप में अतिरिक्त वाष्पन की गुप्त ऊष्मा (22.59 × 10⁵ J/kg)",
+          "en": "Extra latent heat in 100°C steam"
+        },
+        {
+          "hi": "तीनों बिंदुओं का स्पष्ट वैज्ञानिक तर्क",
+          "en": "Clear scientific reasoning for all three"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "schema": 1,
+  "id": "9-SCI-07",
+  "cls": "9",
+  "sub": "science",
+  "part": "physics",
+  "ch": "07",
+  "v": 1,
+  "lang": "both",
+  "icon": "🚀",
+  "title": {
+    "hi": "गति",
+    "en": "Motion"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "विराम, गति (सापेक्षता), निर्देश बिंदु एवं गति के प्रकार",
+        "en": "Rest, Motion (Relativity), Reference Point & Types of Motion"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "अदिश व सदिश राशियाँ, दूरी बनाम विस्थापन, चाल बनाम वेग",
+        "en": "Scalar & Vector Quantities, Distance vs Displacement, Speed vs Velocity"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "त्वरण व मंदन तथा ग्राफीय निरूपण (दूरी-समय व वेग-समय ग्राफ)",
+        "en": "Acceleration & Retardation and Graphical Representation (s-t & v-t Graphs)"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "गति के तीनों समीकरण, एकसमान वृत्तीय गति, कोणीय राशियाँ व आँकिक प्रश्न",
+        "en": "Three Equations of Motion, Uniform Circular Motion, Angular Quantities & Numericals"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार — गति (Motion)",
+          "en": "Chapter Summary — Motion"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "यदि किसी वस्तु की स्थिति अन्य वस्तुओं (निर्देश बिंदु) की अपेक्षा समय के साथ बदले तो वह ==गति (Motion)== में है, अन्यथा ==विराम (Rest)== में है। विराम और गति दोनों **सापेक्षिक (Relative)** हैं। तय किए गए पथ की कुल लंबाई **दूरी** (अदिश, सदैव धनात्मक) है, जबकि प्रारंभिक और अंतिम स्थिति के बीच की न्यूनतम सीधी दूरी **विस्थापन** (सदिश — धनात्मक, ऋणात्मक या शून्य) है।",
+          "en": "If an object's position changes with time relative to a reference point, it is in ==Motion==; otherwise it is at ==Rest==. Both rest and motion are **relative**. The total path length is **distance** (scalar, always positive), while the shortest straight-line path from start to finish is **displacement** (vector — positive, negative, or zero)."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 165\" role=\"img\" aria-label=\"Velocity-Time Graph for Uniform Acceleration\">\n  <rect x=\"6\" y=\"6\" width=\"348\" height=\"153\" rx=\"10\" fill=\"#3b82f6\" fill-opacity=\"0.06\" stroke=\"#3b82f6\" stroke-width=\"1.3\"/>\n  <text x=\"180\" y=\"23\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#3b82f6\">वेग-समय ग्राफ (v-t Graph) — एकसमान त्वरण</text>\n  <line x1=\"48\" y1=\"132\" x2=\"215\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <line x1=\"48\" y1=\"132\" x2=\"48\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <polygon points=\"48,132 48,96 188,48 188,132\" fill=\"#14b8a6\" fill-opacity=\"0.16\"/>\n  <polygon points=\"48,96 188,48 188,96\" fill=\"#3b82f6\" fill-opacity=\"0.18\"/>\n  <line x1=\"48\" y1=\"96\" x2=\"188\" y2=\"48\" stroke=\"#ef4444\" stroke-width=\"2.4\"/>\n  <line x1=\"48\" y1=\"96\" x2=\"188\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"188\" y1=\"48\" x2=\"188\" y2=\"132\" stroke=\"#64748b\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"48\" cy=\"96\" r=\"3.5\" fill=\"#ef4444\"/>\n  <circle cx=\"188\" cy=\"48\" r=\"3.5\" fill=\"#ef4444\"/>\n  <text x=\"38\" y=\"99\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"end\" fill=\"currentColor\">u (A)</text>\n  <text x=\"38\" y=\"51\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"end\" fill=\"currentColor\">v (E)</text>\n  <text x=\"192\" y=\"47\" font-size=\"9.5\" font-weight=\"700\" fill=\"#ef4444\">B</text>\n  <text x=\"192\" y=\"99\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">C</text>\n  <text x=\"188\" y=\"145\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">t (D)</text>\n  <text x=\"42\" y=\"145\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"end\" fill=\"currentColor\">O</text>\n  <text x=\"130\" y=\"152\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\">समय (t) →</text>\n  <rect x=\"218\" y=\"38\" width=\"128\" height=\"106\" rx=\"8\" fill=\"#14b8a6\" fill-opacity=\"0.10\" stroke=\"#14b8a6\" stroke-width=\"1.2\"/>\n  <text x=\"282\" y=\"55\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#14b8a6\">मुख्य संबंध</text>\n  <text x=\"226\" y=\"73\" font-size=\"8.8\" fill=\"currentColor\">ढाल (Slope) = a</text>\n  <text x=\"226\" y=\"88\" font-size=\"8.8\" fill=\"currentColor\">a = (v - u) / t</text>\n  <text x=\"226\" y=\"106\" font-size=\"8.8\" fill=\"currentColor\">क्षेत्रफल = विस्थापन (s)</text>\n  <text x=\"226\" y=\"121\" font-size=\"8.8\" fill=\"currentColor\">s = ut + ½at²</text>\n  <text x=\"226\" y=\"136\" font-size=\"8.8\" fill=\"currentColor\">v² = u² + 2as</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 1: एकसमान त्वरित गति का वेग-समय (v-t) ग्राफ — ढाल त्वरण और क्षेत्रफल विस्थापन देता है",
+          "en": "Fig 1: Velocity-time (v-t) graph for uniform acceleration — slope gives acceleration and area gives displacement"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "इकाई समय में दूरी को **चाल** ($v = s/t$, अदिश) और इकाई समय में विस्थापन को **वेग** (सदिश) कहते हैं। वेग में परिवर्तन की दर ==त्वरण (a)== कहलाती है (ऋणात्मक त्वरण को **मंदन** कहते हैं)। एकसमान त्वरण के लिए गति के तीन समीकरण हैं: **v = u + at**, **s = ut + ½at²** और **v² = u² + 2as**। वृत्ताकार पथ पर एकसमान चाल से गति को **एकसमान वृत्तीय गति** कहते हैं, जो लगातार दिशा बदलने के कारण त्वरित गति है।",
+          "en": "Distance per unit time is **speed** (scalar) and displacement per unit time is **velocity** (vector). Rate of change of velocity is ==acceleration (a)== (negative acceleration is **retardation**). For uniform acceleration, the three equations are **v = u + at**, **s = ut + ½at²**, and **v² = u² + 2as**. Motion on a circular path at constant speed is **uniform circular motion**, which is accelerated because direction changes continuously."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "त्वरित पुनरावृत्ति बिंदु (Quick Revision)",
+          "en": "Quick Revision Notes"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==गति के 4 प्रकार==: रैखिक (सीधी सड़क पर बस), वृत्तीय (सूर्य के चारों ओर पृथ्वी), दोलनी (पेंडुलम/झूला), आवर्त (सिलाई मशीन की सुई)।",
+            "en": "==4 Types of Motion==: Linear (bus on straight road), Circular (Earth around Sun), Oscillatory (pendulum/swing), Periodic (sewing machine needle)."
+          },
+          {
+            "hi": "==अदिश बनाम सदिश==: अदिश में केवल परिमाण (दूरी, चाल, द्रव्यमान, समय, कार्य, ऊर्जा); सदिश में परिमाण + दिशा (विस्थापन, वेग, त्वरण, बल, संवेग)।",
+            "en": "==Scalar vs Vector==: Scalars have magnitude only (distance, speed, mass, time, work, energy); vectors have magnitude + direction (displacement, velocity, acceleration, force, momentum)."
+          },
+          {
+            "hi": "==चाल रूपांतरण ट्रिक==: 1 km/h = 5/18 m/s (अर्थात् 18 km/h = 5 m/s, 36 km/h = 10 m/s, 72 km/h = 20 m/s)। वाहनों में दूरी **ओडोमीटर** और चाल **स्पीडोमीटर** मापता है।",
+            "en": "==Speed Conversion Trick==: 1 km/h = 5/18 m/s (18 km/h = 5 m/s, 36 km/h = 10 m/s, 72 km/h = 20 m/s). Vehicles measure distance with an **odometer** and speed with a **speedometer**."
+          },
+          {
+            "hi": "==ग्राफ के मुख्य तथ्य==: (1) दूरी-समय ग्राफ की ढाल → चाल; (2) वेग-समय ग्राफ की ढाल → त्वरण; (3) वेग-समय ग्राफ के नीचे का क्षेत्रफल → विस्थापन।",
+            "en": "==Graph Key Rules==: (1) Slope of s-t graph → speed; (2) Slope of v-t graph → acceleration; (3) Area under v-t graph → displacement."
+          },
+          {
+            "hi": "==औसत वेग व वृत्तीय गति==: एकसमान त्वरण में औसत वेग v_av = (u + v) / 2। वृत्तीय गति में v = 2πr / t; कोणीय वेग ω = θ / t (rad/s); 1 रेडियन ≈ 57.3°।",
+            "en": "==Average Velocity & Circular Motion==: For uniform acceleration, v_av = (u + v) / 2. In circular motion, v = 2πr / t; angular velocity ω = θ / t (rad/s); 1 rad ≈ 57.3°."
+          }
+        ]
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "आधार",
+            "en": "Basis"
+          },
+          {
+            "hi": "दूरी (Distance)",
+            "en": "Distance"
+          },
+          {
+            "hi": "विस्थापन (Displacement)",
+            "en": "Displacement"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "परिभाषा",
+              "en": "Definition"
+            },
+            {
+              "hi": "तय किए गए वास्तविक पथ की कुल लंबाई।",
+              "en": "Total actual length of path travelled."
+            },
+            {
+              "hi": "प्रारंभिक व अंतिम स्थिति के बीच की न्यूनतम सीधी दूरी।",
+              "en": "Shortest straight distance between start and end."
+            }
+          ],
+          [
+            {
+              "hi": "राशि का प्रकार",
+              "en": "Quantity Type"
+            },
+            {
+              "hi": "अदिश राशि (केवल परिमाण)।",
+              "en": "Scalar quantity (magnitude only)."
+            },
+            {
+              "hi": "सदिश राशि (परिमाण + दिशा)।",
+              "en": "Vector quantity (magnitude + direction)."
+            }
+          ],
+          [
+            {
+              "hi": "मान (Sign)",
+              "en": "Sign/Value"
+            },
+            {
+              "hi": "गतिशील वस्तु के लिए सदैव धनात्मक (> 0)।",
+              "en": "Always positive (> 0) for a moving body."
+            },
+            {
+              "hi": "धनात्मक, ऋणात्मक या शून्य हो सकता है।",
+              "en": "Can be positive, negative, or zero."
+            }
+          ],
+          [
+            {
+              "hi": "संबंध",
+              "en": "Relation"
+            },
+            {
+              "hi": "दूरी ≥ |विस्थापन|",
+              "en": "Distance ≥ |Displacement|"
+            },
+            {
+              "hi": "1 पूर्ण चक्कर के बाद विस्थापन = 0",
+              "en": "Displacement = 0 after 1 full round"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. विराम, गति, अदिश-सदिश, दूरी-विस्थापन और चाल-वेग",
+          "en": "1. Rest, Motion, Scalars-Vectors, Distance-Displacement & Speed-Velocity"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "चलती रेलगाड़ी के डिब्बे में बैठा यात्री प्लेटफ़ॉर्म के सापेक्ष गति में है, किंतु डिब्बे के सापेक्ष विराम में है — इससे सिद्ध होता है कि ==विराम और गति सापेक्षिक हैं==। किसी कण की स्थिति बताने के लिए मूलबिंदु (Origin) से दूरी व दिशा आवश्यक है। **चाल के 4 प्रकार** हैं: एकसमान चाल, असमान चाल, तात्क्षणिक चाल (किसी खास क्षण की चाल) तथा औसत चाल (कुल दूरी / कुल समय)। इसी प्रकार **वेग के 4 प्रकार** हैं: एकसमान वेग, असमान वेग, तात्क्षणिक वेग तथा औसत वेग (कुल विस्थापन / कुल समय)। चाल व वेग दोनों का SI मात्रक ==m/s== और CGS मात्रक ==cm/s== है।",
+          "en": "A passenger in a moving train is in motion relative to the platform but at rest relative to the compartment, proving ==rest and motion are relative==. **Four types of speed**: uniform, non-uniform, instantaneous, and average speed (total distance / total time). Similarly, **four types of velocity**: uniform, non-uniform, instantaneous, and average velocity (total displacement / total time). Both have SI unit ==m/s== and CGS unit ==cm/s==."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. त्वरण, ग्राफीय निरूपण और गति के तीनों समीकरणों की व्युत्पत्ति",
+          "en": "2. Acceleration, Graphs & Graphical Derivation of Equations of Motion"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "वेग परिवर्तन की दर **त्वरण a = (v - u) / t** है (SI मात्रक **m/s²**, सदिश राशि)। यदि वेग घटे तो त्वरण ऋणात्मक होता है, जिसे **मंदन (Retardation)** कहते हैं। वेग-समय ग्राफ (चित्र 1) में X-अक्ष पर समय t और Y-अक्ष पर वेग (OA = u, OD = t, BD = v) लें: (1) **पहला समीकरण:** ढाल a = BC/AC = (v - u)/t → **v = u + at**। (2) **दूसरा समीकरण:** विस्थापन s = समलंब OABD का क्षेत्रफल = आयत OACD + ΔACB = (u × t) + ½ × t × (v - u) = **ut + ½at²** (क्योंकि v - u = at)। (3) **तीसरा समीकरण:** s = ½ (OA + BD) × OD = ½ (u + v) × (v - u)/a → 2as = v² - u² → **v² = u² + 2as**। एकसमान त्वरित गति का विस्थापन-समय ग्राफ **परवलय (Parabola)** होता है।",
+          "en": "Rate of change of velocity is **acceleration a = (v - u) / t** (SI unit **m/s²**, vector). Negative acceleration is **retardation**. On the v-t graph (Fig 1, OA = u, OD = t, BD = v): (1) **First equation:** slope a = BC/AC = (v - u)/t → **v = u + at**. (2) **Second equation:** displacement s = area of trapezium OABD = rectangle + triangle = ut + ½ t(v - u) = **ut + ½at²**. (3) **Third equation:** s = ½(u + v)·t = ½(u + v)(v - u)/a → **v² = u² + 2as**. The s-t graph for uniform acceleration is a **parabola**."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. एकसमान वृत्तीय गति और कोणीय राशियाँ",
+          "en": "3. Uniform Circular Motion & Angular Quantities"
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 155\" role=\"img\" aria-label=\"Uniform Circular Motion and Tangent Velocity\">\n  <defs>\n    <marker id=\"arr7\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\">\n      <path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#ef4444\"/>\n    </marker>\n  </defs>\n  <circle cx=\"105\" cy=\"80\" r=\"46\" fill=\"#a855f7\" fill-opacity=\"0.08\" stroke=\"#a855f7\" stroke-width=\"2\"/>\n  <circle cx=\"105\" cy=\"80\" r=\"3\" fill=\"currentColor\"/>\n  <line x1=\"105\" y1=\"80\" x2=\"151\" y2=\"80\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n  <text x=\"128\" y=\"75\" font-size=\"9.5\" font-weight=\"700\" fill=\"currentColor\">r</text>\n  <line x1=\"105\" y1=\"34\" x2=\"145\" y2=\"34\" stroke=\"#ef4444\" stroke-width=\"2\" marker-end=\"url(#arr7)\"/>\n  <line x1=\"151\" y1=\"80\" x2=\"151\" y2=\"120\" stroke=\"#ef4444\" stroke-width=\"2\" marker-end=\"url(#arr7)\"/>\n  <line x1=\"105\" y1=\"126\" x2=\"65\" y2=\"126\" stroke=\"#ef4444\" stroke-width=\"2\" marker-end=\"url(#arr7)\"/>\n  <line x1=\"59\" y1=\"80\" x2=\"59\" y2=\"40\" stroke=\"#ef4444\" stroke-width=\"2\" marker-end=\"url(#arr7)\"/>\n  <circle cx=\"105\" cy=\"34\" r=\"3.5\" fill=\"#14b8a6\"/>\n  <circle cx=\"151\" cy=\"80\" r=\"3.5\" fill=\"#14b8a6\"/>\n  <circle cx=\"105\" cy=\"126\" r=\"3.5\" fill=\"#14b8a6\"/>\n  <circle cx=\"59\" cy=\"80\" r=\"3.5\" fill=\"#14b8a6\"/>\n  <text x=\"148\" y=\"30\" font-size=\"9\" font-weight=\"700\" fill=\"#ef4444\">v</text>\n  <text x=\"158\" y=\"122\" font-size=\"9\" font-weight=\"700\" fill=\"#ef4444\">v</text>\n  <text x=\"58\" y=\"138\" font-size=\"9\" font-weight=\"700\" fill=\"#ef4444\">v</text>\n  <text x=\"48\" y=\"38\" font-size=\"9\" font-weight=\"700\" fill=\"#ef4444\">v</text>\n  <rect x=\"188\" y=\"22\" width=\"162\" height=\"114\" rx=\"9\" fill=\"#a855f7\" fill-opacity=\"0.09\" stroke=\"#a855f7\" stroke-width=\"1.3\"/>\n  <text x=\"269\" y=\"40\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#a855f7\">एकसमान वृत्तीय गति</text>\n  <text x=\"198\" y=\"60\" font-size=\"9\" fill=\"currentColor\">• चाल (v) अचर रहती है</text>\n  <text x=\"198\" y=\"77\" font-size=\"9\" fill=\"currentColor\">• दिशा हर बिंदु पर स्पर्शरेखा</text>\n  <text x=\"198\" y=\"94\" font-size=\"9\" fill=\"currentColor\">• अतः यह त्वरित गति है</text>\n  <text x=\"198\" y=\"113\" font-size=\"9.5\" font-weight=\"700\" fill=\"#14b8a6\">v = 2πr / t   •   ω = θ / t</text>\n  <text x=\"198\" y=\"129\" font-size=\"8.8\" fill=\"currentColor\">1 चक्कर में विस्थापन = 0</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 2: एकसमान वृत्तीय गति में हर बिंदु पर वेग की दिशा स्पर्शरेखा के अनुदिश बदलती है",
+          "en": "Fig 2: In uniform circular motion, velocity direction changes along the tangent at every point"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "जब कोई कण r त्रिज्या के वृत्त पर अचर चाल v से चलता है, तो एक चक्कर में 2πr दूरी तय करता है, अतः **v = 2πr / t**। यद्यपि चाल नियत है, हर बिंदु पर गति की दिशा स्पर्शरेखा (Tangent) के अनुदिश बदलती है, इसलिए वेग लगातार बदलता है और ==एकसमान वृत्तीय गति एक त्वरित गति है==। वृत्ताकार पथ पर केंद्र पर बना कोण **कोणीय विस्थापन (θ = l / r, मात्रक रेडियन)**, इसकी दर **कोणीय वेग (ω = θ / t, मात्रक rad/s)** तथा कोणीय वेग परिवर्तन की दर **कोणीय त्वरण (α = (ω₂ - ω₁)/t, मात्रक rad/s²)** कहलाती है।",
+          "en": "When a particle moves at constant speed v along a circle of radius r, it covers 2πr in time t, so **v = 2πr / t**. Even though speed is constant, direction changes continuously along the tangent, so velocity changes and ==uniform circular motion is accelerated motion==. Angle subtended at the centre is **angular displacement (θ = l / r, radian)**, its rate is **angular velocity (ω = θ / t, rad/s)**, and rate of change of ω is **angular acceleration (α, rad/s²)**."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. हल किए गए आँकिक उदाहरण (Solved Numericals)",
+          "en": "4. Solved Numerical Examples"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**उदाहरण 1 (औसत चाल):** एक वस्तु 16 m दूरी 4 s में और अगली 16 m दूरी 2 s में तय करती है। औसत चाल ज्ञात करें। **हल:** कुल दूरी = 32 m, कुल समय = 6 s → औसत चाल = 32 / 6 = **5.33 m/s**।",
+            "en": "**Ex 1 (Average Speed):** An object travels 16 m in 4 s and the next 16 m in 2 s. **Sol:** Total distance = 32 m, total time = 6 s → Average speed = 32 / 6 = **5.33 m/s**."
+          },
+          {
+            "hi": "**उदाहरण 2 (दूरी व विस्थापन):** एक कण पूर्व में 3 m और फिर उत्तर में 4 m चलता है। दूरी व विस्थापन निकालें। **हल:** दूरी = 3 + 4 = **7 m**; विस्थापन = √(3² + 4²) = √25 = **5 m** (उत्तर-पूर्व)।",
+            "en": "**Ex 2 (Distance & Displacement):** A particle walks 3 m East then 4 m North. **Sol:** Distance = 3 + 4 = **7 m**; Displacement = √(3² + 4²) = **5 m** (NE)."
+          },
+          {
+            "hi": "**उदाहरण 3 (गति समीकरण):** एक कार विराम से चलकर 5 s में 72 km/h वेग प्राप्त करती है। त्वरण और तय दूरी निकालें। **हल:** u = 0, v = 72 × 5/18 = 20 m/s, t = 5 s। a = (20 - 0)/5 = **4 m/s²**; s = ut + ½at² = 0 + ½ × 4 × 25 = **50 m**।",
+            "en": "**Ex 3 (Equations of Motion):** A car starts from rest and reaches 72 km/h in 5 s. **Sol:** u = 0, v = 20 m/s, t = 5 s → a = 20/5 = **4 m/s²**; s = ½ × 4 × 25 = **50 m**."
+          },
+          {
+            "hi": "**उदाहरण 4 (मंदन):** 20 m/s से चलती कार में ब्रेक लगाने पर 4 s में रुक जाती है। मंदन व रुकने से पहले तय दूरी निकालें। **हल:** a = (0 - 20)/4 = **-5 m/s²** (मंदन 5 m/s²); s = (v² - u²)/(2a) = -400 / (-10) = **40 m**।",
+            "en": "**Ex 4 (Retardation):** A car at 20 m/s brakes to rest in 4 s. **Sol:** a = -20/4 = **-5 m/s²**; s = (0 - 400)/(2 × -5) = **40 m**."
+          }
+        ]
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र अक्सर सोचते हैं कि एकसमान वृत्तीय गति में त्वरण शून्य होता है। याद रखें — !!वृत्तीय गति में चाल अचर होने पर भी दिशा हर क्षण बदलती है, अतः वेग बदलता है और त्वरण शून्य नहीं होता!!।",
+          "en": "Common Mistake: Students often think acceleration is zero in uniform circular motion. Remember — !!even with constant speed, direction changes at every point, so velocity changes and acceleration is non-zero!!."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली (Key Terms)",
+          "en": "Key Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==विस्थापन (Displacement)==: किसी निश्चित दिशा में प्रारंभिक व अंतिम स्थिति के बीच की न्यूनतम दूरी (सदिश)।",
+            "en": "==Displacement==: Shortest straight-line distance from initial to final position in a definite direction (vector)."
+          },
+          {
+            "hi": "==त्वरण (Acceleration)==: समय के साथ वेग में परिवर्तन की दर; a = (v - u)/t, SI मात्रक m/s²।",
+            "en": "==Acceleration==: Rate of change of velocity with time; a = (v - u)/t, SI unit m/s²."
+          },
+          {
+            "hi": "==मंदन (Retardation)==: जब वस्तु का वेग घटता है तो ऋणात्मक त्वरण को मंदन कहते हैं।",
+            "en": "==Retardation==: Negative acceleration when an object's velocity decreases."
+          },
+          {
+            "hi": "==ओडोमीटर व स्पीडोमीटर==: वाहनों में क्रमशः तय दूरी और तात्क्षणिक चाल मापने वाले यंत्र।",
+            "en": "==Odometer & Speedometer==: Vehicle instruments measuring distance covered and instantaneous speed respectively."
+          },
+          {
+            "hi": "==एकसमान वृत्तीय गति==: वृत्ताकार पथ पर अचर चाल से गति, जिसमें दिशा लगातार बदलने से वेग बदलता है।",
+            "en": "==Uniform Circular Motion==: Constant-speed motion on a circular path where velocity changes due to continuous change in direction."
+          },
+          {
+            "hi": "==कोणीय वेग (ω)==: वृत्तीय गति में कोणीय विस्थापन की दर (ω = θ/t, SI मात्रक rad/s)।",
+            "en": "==Angular Velocity (ω)==: Rate of angular displacement in circular motion (ω = θ/t, SI unit rad/s)."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SCI-07-FC-001",
+      "f": {
+        "hi": "विराम और गति कैसे पद हैं?",
+        "en": "What kind of terms are rest and motion?"
+      },
+      "b": {
+        "hi": "सापेक्षिक (Relative) — ये निर्देश बिंदु पर निर्भर करते हैं।",
+        "en": "Relative — they depend on the chosen reference point."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-002",
+      "f": {
+        "hi": "दूरी और विस्थापन में कौन अदिश और कौन सदिश है?",
+        "en": "Which of distance and displacement is scalar and which is vector?"
+      },
+      "b": {
+        "hi": "दूरी अदिश राशि है और विस्थापन सदिश राशि है।",
+        "en": "Distance is scalar; displacement is vector."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-003",
+      "f": {
+        "hi": "क्या किसी गतिशील वस्तु का विस्थापन शून्य हो सकता है?",
+        "en": "Can displacement of a moving object be zero?"
+      },
+      "b": {
+        "hi": "हाँ, यदि वस्तु घूमकर अपनी प्रारंभिक स्थिति पर लौट आए।",
+        "en": "Yes, if it returns to its starting point."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-004",
+      "f": {
+        "hi": "वाहनों में तय दूरी और चाल किस यंत्र से मापी जाती है?",
+        "en": "Which instruments measure distance and speed in vehicles?"
+      },
+      "b": {
+        "hi": "दूरी: ओडोमीटर (Odometer); चाल: स्पीडोमीटर (Speedometer)।",
+        "en": "Distance: Odometer; Speed: Speedometer."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-005",
+      "f": {
+        "hi": "1 km/h को m/s में बदलने का सूत्र क्या है?",
+        "en": "What is the formula to convert km/h to m/s?"
+      },
+      "b": {
+        "hi": "5/18 से गुणा करें (18 km/h = 5 m/s)।",
+        "en": "Multiply by 5/18 (18 km/h = 5 m/s)."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-006",
+      "f": {
+        "hi": "36 km/h और 72 km/h का मान m/s में कितना होता है?",
+        "en": "Convert 36 km/h and 72 km/h to m/s."
+      },
+      "b": {
+        "hi": "36 km/h = 10 m/s; 72 km/h = 20 m/s।",
+        "en": "36 km/h = 10 m/s; 72 km/h = 20 m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-007",
+      "f": {
+        "hi": "औसत चाल का सूत्र क्या है?",
+        "en": "What is the formula for average speed?"
+      },
+      "b": {
+        "hi": "औसत चाल = कुल तय दूरी / कुल लगा समय।",
+        "en": "Average speed = Total distance / Total time."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-008",
+      "f": {
+        "hi": "त्वरण (Acceleration) की परिभाषा व SI मात्रक बताइए।",
+        "en": "Define acceleration and state its SI unit."
+      },
+      "b": {
+        "hi": "वेग में परिवर्तन की दर a = (v - u)/t; SI मात्रक m/s²।",
+        "en": "Rate of change of velocity a = (v - u)/t; SI unit m/s²."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-009",
+      "f": {
+        "hi": "ऋणात्मक त्वरण को क्या कहते हैं?",
+        "en": "What is negative acceleration called?"
+      },
+      "b": {
+        "hi": "मंदन (Retardation / Deceleration)।",
+        "en": "Retardation (or deceleration)."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-010",
+      "f": {
+        "hi": "यदि कोई वस्तु एकसमान वेग से चल रही हो तो उसका त्वरण क्या होगा?",
+        "en": "What is the acceleration of a body moving with uniform velocity?"
+      },
+      "b": {
+        "hi": "शून्य (0 m/s²)।",
+        "en": "Zero (0 m/s²)."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-011",
+      "f": {
+        "hi": "दूरी-समय (s-t) ग्राफ की ढाल क्या दर्शाती है?",
+        "en": "What does the slope of a distance-time graph represent?"
+      },
+      "b": {
+        "hi": "वस्तु की चाल (Speed)।",
+        "en": "Speed of the object."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-012",
+      "f": {
+        "hi": "विराम में स्थित वस्तु का दूरी-समय ग्राफ कैसा होता है?",
+        "en": "What is the shape of the s-t graph for an object at rest?"
+      },
+      "b": {
+        "hi": "समय-अक्ष के समांतर एक सरल रेखा।",
+        "en": "A straight line parallel to the time axis."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-013",
+      "f": {
+        "hi": "वेग-समय (v-t) ग्राफ की ढाल क्या दर्शाती है?",
+        "en": "What does the slope of a velocity-time graph represent?"
+      },
+      "b": {
+        "hi": "वस्तु का त्वरण (Acceleration)।",
+        "en": "Acceleration of the object."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-014",
+      "f": {
+        "hi": "वेग-समय (v-t) ग्राफ और समय-अक्ष के बीच घिरा क्षेत्रफल क्या देता है?",
+        "en": "What does the area under a velocity-time graph give?"
+      },
+      "b": {
+        "hi": "वस्तु का विस्थापन (Displacement)।",
+        "en": "Displacement of the object."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-015",
+      "f": {
+        "hi": "एकसमान त्वरित गति का वेग-समय ग्राफ कैसा होता है?",
+        "en": "What is the shape of the v-t graph for uniform acceleration?"
+      },
+      "b": {
+        "hi": "झुकी हुई सीधी सरल रेखा।",
+        "en": "An inclined straight line."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-016",
+      "f": {
+        "hi": "एकसमान त्वरित गति का विस्थापन-समय ग्राफ कैसा होता है?",
+        "en": "What is the shape of the s-t graph for uniform acceleration?"
+      },
+      "b": {
+        "hi": "वक्र रेखा — परवलय (Parabola)।",
+        "en": "A curved line — parabola."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-017",
+      "f": {
+        "hi": "गति के तीनों समीकरण लिखिए।",
+        "en": "Write the three equations of motion."
+      },
+      "b": {
+        "hi": "(1) v = u + at; (2) s = ut + ½at²; (3) v² = u² + 2as।",
+        "en": "(1) v = u + at; (2) s = ut + ½at²; (3) v² = u² + 2as."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-018",
+      "f": {
+        "hi": "एकसमान त्वरण से गतिशील कण के औसत वेग का सूत्र क्या है?",
+        "en": "What is the formula for average velocity under uniform acceleration?"
+      },
+      "b": {
+        "hi": "v_av = (u + v) / 2।",
+        "en": "v_av = (u + v) / 2."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-019",
+      "f": {
+        "hi": "एकसमान वृत्तीय गति में चाल का सूत्र क्या है?",
+        "en": "What is the speed formula in uniform circular motion?"
+      },
+      "b": {
+        "hi": "v = 2πr / t (जहाँ r त्रिज्या व t एक चक्कर का समय है)।",
+        "en": "v = 2πr / t (r = radius, t = time for one round)."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-020",
+      "f": {
+        "hi": "एकसमान वृत्तीय गति त्वरित गति क्यों है?",
+        "en": "Why is uniform circular motion an accelerated motion?"
+      },
+      "b": {
+        "hi": "क्योंकि प्रत्येक बिंदु पर गति की दिशा (अतः वेग) लगातार बदलती है।",
+        "en": "Because direction (hence velocity) changes continuously at every point."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-021",
+      "f": {
+        "hi": "वृत्तीय पथ पर किसी क्षण वेग की दिशा क्या होती है?",
+        "en": "What is the direction of velocity at any point on a circular path?"
+      },
+      "b": {
+        "hi": "उस बिंदु पर वृत्त की स्पर्शरेखा (Tangent) के अनुदिश।",
+        "en": "Along the tangent to the circle at that point."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-022",
+      "f": {
+        "hi": "कोणीय विस्थापन (θ) का सूत्र व SI मात्रक बताइए।",
+        "en": "State formula and SI unit of angular displacement."
+      },
+      "b": {
+        "hi": "θ = चाप (l) / त्रिज्या (r); SI मात्रक रेडियन (1 rad ≈ 57.3°)।",
+        "en": "θ = arc (l) / radius (r); SI unit radian (1 rad ≈ 57.3°)."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-023",
+      "f": {
+        "hi": "कोणीय वेग (ω) का सूत्र व SI मात्रक क्या है?",
+        "en": "What is the formula and SI unit of angular velocity?"
+      },
+      "b": {
+        "hi": "ω = θ / t; SI मात्रक rad/s।",
+        "en": "ω = θ / t; SI unit rad/s."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-024",
+      "f": {
+        "hi": "सिलाई मशीन की सुई और झूले की गति किस प्रकार की गति हैं?",
+        "en": "What types of motion are shown by a sewing machine needle and a swing?"
+      },
+      "b": {
+        "hi": "दोलनी एवं आवर्त गति (Oscillatory and Periodic motion)।",
+        "en": "Oscillatory and Periodic motion."
+      }
+    },
+    {
+      "id": "B9-SCI-07-FC-025",
+      "f": {
+        "hi": "कण 3 m पूर्व और 4 m उत्तर चले तो दूरी व विस्थापन क्या होंगे?",
+        "en": "If a particle moves 3 m East and 4 m North, find distance & displacement."
+      },
+      "b": {
+        "hi": "दूरी = 7 m; विस्थापन = √(3² + 4²) = 5 m।",
+        "en": "Distance = 7 m; Displacement = √(3² + 4²) = 5 m."
+      }
+    }
+  ]
+}

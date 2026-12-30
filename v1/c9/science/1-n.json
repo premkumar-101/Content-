@@ -1,0 +1,703 @@
+{
+  "schema": 1,
+  "id": "9-SCI-01",
+  "cls": "9",
+  "sub": "science",
+  "part": "chemistry",
+  "ch": "01",
+  "v": 1,
+  "lang": "both",
+  "icon": "🧊",
+  "title": {
+    "hi": "हमारे परिवेश के पदार्थ",
+    "en": "Matter in Our Surroundings"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "पदार्थ, द्रव्य एवं कणों की भौतिक प्रकृति",
+        "en": "Matter, Substance & Physical Nature of Particles"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "पदार्थ की तीन अवस्थाएँ (ठोस, द्रव, गैस) तथा ऊर्ध्वपातन व विसरण",
+        "en": "Three States of Matter, Sublimation & Diffusion"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "वाष्पन, क्वथन, गुप्त ऊष्मा एवं केल्विन-सेल्सियस रूपांतरण",
+        "en": "Evaporation, Boiling, Latent Heat & Kelvin-Celsius Scale"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "प्लाज्मा एवं बोस-आइंस्टाइन कंडेनसेट (BEC), LPG व CNG",
+        "en": "Plasma, Bose-Einstein Condensate (BEC), LPG & CNG"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार — हमारे परिवेश के पदार्थ",
+          "en": "Chapter Summary — Matter in Our Surroundings"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "कोई भी वस्तु जो स्थान घेरे, जिसमें द्रव्यमान एवं आयतन हो और जो अवरोध उत्पन्न करे, ==पदार्थ (Matter)== कहलाती है। पदार्थ अत्यंत सूक्ष्म कणों से बना होता है जिनके बीच ==अंतरा-अणुक स्थान== तथा ==अंतरा-अणुक आकर्षण बल== होता है और ये कण निरंतर गतिशील रहते हैं।",
+          "en": "Anything that occupies space, has mass and volume, and offers resistance is called ==matter==. Matter is made of tiny particles with ==intermolecular space== and ==intermolecular force of attraction==, and these particles are in continuous motion."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "भौतिक अवस्था के आधार पर पदार्थ की मुख्यतः तीन अवस्थाएँ हैं — **ठोस, द्रव और गैस**, जबकि आधुनिक विज्ञान ने दो और अवस्थाएँ खोजी हैं: चौथी अवस्था ==प्लाज्मा (Plasma)== और पाँचवीं अवस्था ==बोस-आइंस्टाइन कंडेनसेट (BEC)==।",
+          "en": "Physically, matter exists mainly in three states — **Solid, Liquid, and Gas**, while modern science recognizes two more: the fourth state ==Plasma== and the fifth state ==Bose-Einstein Condensate (BEC)==."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 155\" role=\"img\" aria-label=\"States of Matter\">\n  <rect x=\"8\" y=\"10\" width=\"104\" height=\"106\" rx=\"10\" fill=\"#14b8a6\" fill-opacity=\"0.10\" stroke=\"#14b8a6\" stroke-width=\"1.6\"/>\n  <rect x=\"128\" y=\"10\" width=\"104\" height=\"106\" rx=\"10\" fill=\"#3b82f6\" fill-opacity=\"0.10\" stroke=\"#3b82f6\" stroke-width=\"1.6\"/>\n  <rect x=\"248\" y=\"10\" width=\"104\" height=\"106\" rx=\"10\" fill=\"#a855f7\" fill-opacity=\"0.10\" stroke=\"#a855f7\" stroke-width=\"1.6\"/>\n  <g fill=\"#14b8a6\">\n    <circle cx=\"32\" cy=\"36\" r=\"8\"/><circle cx=\"51\" cy=\"36\" r=\"8\"/><circle cx=\"70\" cy=\"36\" r=\"8\"/><circle cx=\"89\" cy=\"36\" r=\"8\"/>\n    <circle cx=\"32\" cy=\"55\" r=\"8\"/><circle cx=\"51\" cy=\"55\" r=\"8\"/><circle cx=\"70\" cy=\"55\" r=\"8\"/><circle cx=\"89\" cy=\"55\" r=\"8\"/>\n    <circle cx=\"32\" cy=\"74\" r=\"8\"/><circle cx=\"51\" cy=\"74\" r=\"8\"/><circle cx=\"70\" cy=\"74\" r=\"8\"/><circle cx=\"89\" cy=\"74\" r=\"8\"/>\n    <circle cx=\"32\" cy=\"93\" r=\"8\"/><circle cx=\"51\" cy=\"93\" r=\"8\"/><circle cx=\"70\" cy=\"93\" r=\"8\"/><circle cx=\"89\" cy=\"93\" r=\"8\"/>\n  </g>\n  <g fill=\"#3b82f6\">\n    <circle cx=\"150\" cy=\"48\" r=\"8\"/><circle cx=\"174\" cy=\"44\" r=\"8\"/><circle cx=\"198\" cy=\"52\" r=\"8\"/><circle cx=\"215\" cy=\"68\" r=\"8\"/>\n    <circle cx=\"146\" cy=\"72\" r=\"8\"/><circle cx=\"169\" cy=\"70\" r=\"8\"/><circle cx=\"191\" cy=\"76\" r=\"8\"/>\n    <circle cx=\"154\" cy=\"94\" r=\"8\"/><circle cx=\"178\" cy=\"92\" r=\"8\"/><circle cx=\"204\" cy=\"94\" r=\"8\"/>\n  </g>\n  <g fill=\"#a855f7\">\n    <circle cx=\"272\" cy=\"32\" r=\"7\"/><circle cx=\"326\" cy=\"40\" r=\"7\"/><circle cx=\"294\" cy=\"62\" r=\"7\"/><circle cx=\"268\" cy=\"88\" r=\"7\"/><circle cx=\"332\" cy=\"90\" r=\"7\"/>\n  </g>\n  <text x=\"60\" y=\"133\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">ठोस (Solid)</text>\n  <text x=\"60\" y=\"147\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.75\">अधिकतम आकर्षण</text>\n  <text x=\"180\" y=\"133\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">द्रव (Liquid)</text>\n  <text x=\"180\" y=\"147\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.75\">मध्यम स्थान व बल</text>\n  <text x=\"300\" y=\"133\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">गैस (Gas)</text>\n  <text x=\"300\" y=\"147\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"currentColor\" opacity=\"0.75\">अधिकतम रिक्त स्थान</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 1: ठोस, द्रव और गैस में कणों की व्यवस्था",
+          "en": "Fig 1: Arrangement of particles in Solid, Liquid, and Gas"
+        }
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: सेल्सियस से केल्विन का सूत्र (K = °C + 273.15), बर्फ की द्रवण गुप्त ऊष्मा (3.347 × 10⁵ J/kg), जल की वाष्पन गुप्त ऊष्मा (22.59 × 10⁵ J/kg) और 1 वायुमंडल = 1.01 × 10⁵ Pa हमेशा याद रखें।",
+          "en": "Exam Tip: Always remember K = °C + 273.15, latent heat of fusion of ice (3.347 × 10⁵ J/kg), latent heat of vaporisation of water (22.59 × 10⁵ J/kg), and 1 atm = 1.01 × 10⁵ Pa."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. पदार्थ के कणों के 5 मुख्य अभिलक्षण",
+          "en": "1. Five Key Characteristics of Particles of Matter"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "पदार्थ अत्यंत सूक्ष्म कणों से मिलकर बना होता है (जैसे कॉपर सल्फेट के एक रवे में लाखों कण)।",
+            "en": "Matter consists of extremely tiny particles (e.g., one copper sulphate crystal has millions of particles)."
+          },
+          {
+            "hi": "कणों के बीच रिक्त स्थान (अंतरा-अणुक स्थान) होता है।",
+            "en": "There is empty space (intermolecular space) between particles."
+          },
+          {
+            "hi": "पदार्थ के कण निरंतर गतिशील रहते हैं; ताप बढ़ने पर कणों का वेग बढ़ता है।",
+            "en": "Particles are in continuous motion; raising temperature increases their speed."
+          },
+          {
+            "hi": "कण एक-दूसरे को आकर्षित करते हैं (अंतरा-अणुक आकर्षण बल: ठोस > द्रव > गैस)।",
+            "en": "Particles attract each other (intermolecular attraction: Solid > Liquid > Gas)."
+          },
+          {
+            "hi": "दो विभिन्न पदार्थों के कणों का स्वतः मिलना विसरण (Diffusion) कहलाता है।",
+            "en": "Spontaneous intermixing of particles of two different substances is called diffusion."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. ठोस, द्रव और गैस की तुलना",
+          "en": "2. Comparison of Solid, Liquid & Gas"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "गुण",
+            "en": "Property"
+          },
+          {
+            "hi": "ठोस (Solid)",
+            "en": "Solid"
+          },
+          {
+            "hi": "द्रव (Liquid)",
+            "en": "Liquid"
+          },
+          {
+            "hi": "गैस (Gas)",
+            "en": "Gas"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "आकृति व आयतन",
+              "en": "Shape & Volume"
+            },
+            {
+              "hi": "दोनों निश्चित",
+              "en": "Both definite"
+            },
+            {
+              "hi": "आकृति अनिश्चित, आयतन निश्चित",
+              "en": "Indefinite shape, definite volume"
+            },
+            {
+              "hi": "दोनों अनिश्चित",
+              "en": "Both indefinite"
+            }
+          ],
+          [
+            {
+              "hi": "अंतरा-अणुक बल",
+              "en": "Intermolecular Force"
+            },
+            {
+              "hi": "सबसे अधिक",
+              "en": "Strongest"
+            },
+            {
+              "hi": "कमजोर",
+              "en": "Moderate/weak"
+            },
+            {
+              "hi": "नगण्य",
+              "en": "Negligible"
+            }
+          ],
+          [
+            {
+              "hi": "अंतरा-अणुक स्थान",
+              "en": "Intermolecular Space"
+            },
+            {
+              "hi": "बहुत कम",
+              "en": "Minimum"
+            },
+            {
+              "hi": "ठोस से अधिक",
+              "en": "More than solid"
+            },
+            {
+              "hi": "सबसे अधिक",
+              "en": "Maximum"
+            }
+          ],
+          [
+            {
+              "hi": "घनत्व व संपीड्यता",
+              "en": "Density & Compressibility"
+            },
+            {
+              "hi": "उच्च घनत्व, असंपीड्य",
+              "en": "High density, incompressible"
+            },
+            {
+              "hi": "मध्यम घनत्व, बहुत कम संपीड्य",
+              "en": "Medium density, slightly compressible"
+            },
+            {
+              "hi": "अतिनिम्न घनत्व, अत्यधिक संपीड्य",
+              "en": "Very low density, highly compressible"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. वाष्पन (Evaporation) बनाम क्वथन (Boiling)",
+          "en": "3. Evaporation vs Boiling"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "वाष्पन (Evaporation)",
+            "en": "Evaporation"
+          },
+          {
+            "hi": "क्वथन (Boiling)",
+            "en": "Boiling"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "यह स्वतः होने वाली प्रक्रिया है जो सभी तापों पर होती है।",
+              "en": "Spontaneous process occurring at all temperatures."
+            },
+            {
+              "hi": "यह एक निश्चित ताप (क्वथनांक) पर ही होता है।",
+              "en": "Occurs only at a fixed temperature (boiling point)."
+            }
+          ],
+          [
+            {
+              "hi": "केवल द्रव की ऊपरी सतह पर होता है।",
+              "en": "Surface phenomenon (top surface only)."
+            },
+            {
+              "hi": "संपूर्ण द्रव में होता है और बुलबुले उठते हैं।",
+              "en": "Bulk phenomenon with bubbles throughout."
+            }
+          ],
+          [
+            {
+              "hi": "इससे ठंडक उत्पन्न होती है (जैसे मिट्टी की सुराही)।",
+              "en": "Causes cooling (e.g., earthen pitcher)."
+            },
+            {
+              "hi": "इससे ठंडक उत्पन्न नहीं होती।",
+              "en": "Does not cause cooling."
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. महत्वपूर्ण सूत्र एवं मान",
+          "en": "4. Important Formulas & Constants"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "घनत्व = द्रव्यमान / आयतन (SI मात्रक: kg/m³ या g/mL)।",
+            "en": "Density = Mass / Volume (SI unit: kg/m³ or g/mL)."
+          },
+          {
+            "hi": "केल्विन–सेल्सियस संबंध: T(K) = t(°C) + 273.15 (जल का द्रवणांक 0°C = 273.15 K, क्वथनांक 100°C = 373.15 K)।",
+            "en": "Kelvin–Celsius relation: T(K) = t(°C) + 273.15 (Water MP 0°C = 273.15 K, BP 100°C = 373.15 K)."
+          },
+          {
+            "hi": "वायुमंडलीय दाब: 1 वायुमंडल (atm) = 1.01 × 10⁵ पास्कल (Pa)।",
+            "en": "Atmospheric pressure: 1 atm = 1.01 × 10⁵ Pascal (Pa)."
+          },
+          {
+            "hi": "LPG (द्रवीभूत पेट्रोलियम गैस): ब्यूटेन (C₄H₁₀) + आइसोब्यूटेन; गंध हेतु इथाइल मरकैप्टन (C₂H₅SH)। CNG: संपीडित प्राकृतिक गैस।",
+            "en": "LPG (Liquefied Petroleum Gas): Butane + Isobutane; odorant Ethyl Mercaptan (C₂H₅SH). CNG: Compressed Natural Gas."
+          }
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. पदार्थ, द्रव्य एवं अवस्थाओं का पारस्परिक परिवर्तन",
+          "en": "1. Matter, Substance & Interconversion of States"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==द्रव्य (Substance)== पदार्थ का वह शुद्ध रूप है जिसे किसी भी भौतिक विधि द्वारा अन्य पदार्थों में विभक्त नहीं किया जा सकता (जैसे चीनी, जल, सोडियम क्लोराइड)। दूध, मिट्टी और वायु मिश्रण हैं, शुद्ध द्रव्य नहीं। हमारे शरीर में भार के अनुसार लगभग ==70% जल== होता है।",
+          "en": "A ==substance== is a pure form of matter that cannot be separated into other kinds of matter by physical processes (e.g., sugar, water, sodium chloride). Milk, soil, and air are mixtures, not pure substances. By weight, our body contains about ==70% water==."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 175\" role=\"img\" aria-label=\"Interconversion of States of Matter\">\n  <defs>\n    <marker id=\"ar1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\"/>\n    </marker>\n  </defs>\n  <rect x=\"130\" y=\"10\" width=\"100\" height=\"34\" rx=\"8\" fill=\"#14b8a6\" fill-opacity=\"0.16\" stroke=\"#14b8a6\" stroke-width=\"1.8\"/>\n  <text x=\"180\" y=\"31\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">ठोस (Solid)</text>\n  <rect x=\"20\" y=\"124\" width=\"104\" height=\"34\" rx=\"8\" fill=\"#3b82f6\" fill-opacity=\"0.16\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/>\n  <text x=\"72\" y=\"145\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">द्रव (Liquid)</text>\n  <rect x=\"236\" y=\"124\" width=\"104\" height=\"34\" rx=\"8\" fill=\"#a855f7\" fill-opacity=\"0.16\" stroke=\"#a855f7\" stroke-width=\"1.8\"/>\n  <text x=\"288\" y=\"145\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">गैस (Gas)</text>\n  <line x1=\"145\" y1=\"46\" x2=\"88\" y2=\"120\" stroke=\"#ef4444\" stroke-width=\"1.6\" marker-end=\"url(#ar1)\"/>\n  <line x1=\"100\" y1=\"120\" x2=\"157\" y2=\"46\" stroke=\"#3b82f6\" stroke-width=\"1.6\" marker-end=\"url(#ar1)\"/>\n  <text x=\"86\" y=\"76\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"end\" fill=\"#ef4444\">द्रवण/गलन</text>\n  <text x=\"148\" y=\"96\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"start\" fill=\"#3b82f6\">जमना</text>\n  <line x1=\"215\" y1=\"46\" x2=\"272\" y2=\"120\" stroke=\"#a855f7\" stroke-width=\"1.6\" marker-end=\"url(#ar1)\"/>\n  <line x1=\"260\" y1=\"120\" x2=\"203\" y2=\"46\" stroke=\"#14b8a6\" stroke-width=\"1.6\" marker-end=\"url(#ar1)\"/>\n  <text x=\"274\" y=\"76\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"start\" fill=\"#a855f7\">ऊर्ध्वपातन</text>\n  <text x=\"214\" y=\"96\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"end\" fill=\"#14b8a6\">निक्षेपण</text>\n  <line x1=\"128\" y1=\"135\" x2=\"232\" y2=\"135\" stroke=\"#ef4444\" stroke-width=\"1.6\" marker-end=\"url(#ar1)\"/>\n  <line x1=\"232\" y1=\"148\" x2=\"128\" y2=\"148\" stroke=\"#3b82f6\" stroke-width=\"1.6\" marker-end=\"url(#ar1)\"/>\n  <text x=\"180\" y=\"130\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">वाष्पन (Vaporisation)</text>\n  <text x=\"180\" y=\"164\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#3b82f6\">संघनन (Condensation)</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 2: ताप व दाब द्वारा पदार्थ की अवस्थाओं का पारस्परिक परिवर्तन",
+          "en": "Fig 2: Interconversion of states of matter by temperature and pressure"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "कुछ ठोस गर्म करने पर बिना द्रव में बदले सीधे वाष्प में बदल जाते हैं — इस प्रक्रिया को ==ऊर्ध्वपातन (Sublimation)== और प्राप्त ठोस को ऊर्ध्वपात (Sublimate) कहते हैं। उदाहरण: अमोनियम क्लोराइड (नौसादर), कपूर, आयोडीन, नैफ्थैलीन और शुष्क बर्फ (ठोस CO₂)।",
+          "en": "Some solids convert directly into vapour on heating without turning into liquid — this is called ==sublimation== and the solid obtained on cooling is called sublimate. Examples: ammonium chloride, camphor, iodine, naphthalene, and dry ice (solid CO₂)."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. वाष्पन को प्रभावित करने वाले 5 कारक एवं दैनिक उदाहरण",
+          "en": "2. Five Factors Affecting Evaporation & Daily Examples"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "द्रव की प्रकृति: कम क्वथनांक वाला द्रव तेज वाष्पित होता है (जैसे ईथर का क्वथनांक 34°C, जल का 100°C)।",
+            "en": "Nature of liquid: Lower boiling point means faster evaporation (ether BP 34°C vs water 100°C)."
+          },
+          {
+            "hi": "द्रव का ताप व पृष्ठीय क्षेत्रफल: ताप व सतह क्षेत्रफल बढ़ने पर वाष्पन तेज होता है (कप की अपेक्षा प्लेट में चाय जल्दी ठंडी होती है)।",
+            "en": "Temperature & surface area: Higher temperature and larger area speed up evaporation (tea cools faster in a saucer than a cup)."
+          },
+          {
+            "hi": "वायु का वेग व आर्द्रता: तेज हवा में वाष्पन बढ़ता है, जबकि आर्द्र वायु (अधिक नमी) में गीले कपड़े देर से सूखते हैं।",
+            "en": "Wind speed & humidity: High wind speeds up evaporation, whereas high humidity slows drying of clothes."
+          },
+          {
+            "hi": "ठंडक के उदाहरण: मिट्टी के घड़े/सुराही के सूक्ष्म छिद्रों से वाष्पन, हथेली पर एसीटोन/पेट्रोल से ठंडक, गर्मी में सूती कपड़े (पसीने का अवशोषण) और शुष्क दिन में कूलर की अधिक ठंडक।",
+            "en": "Cooling examples: Earthen pitcher pores, acetone/petrol on palm, cotton clothes in summer, and desert cooler working best on dry hot days."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. गुप्त ऊष्मा, दाब का प्रभाव तथा प्लाज्मा व BEC",
+          "en": "3. Latent Heat, Effect of Pressure, Plasma & BEC"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "अवस्था परिवर्तन के समय ताप स्थिर रहता है क्योंकि दी गई ऊष्मा कणों के आकर्षण बल को तोड़ने में खर्च होती है — इसे ==गुप्त ऊष्मा (Latent Heat)== कहते हैं। बर्फ के द्रवण की गुप्त ऊष्मा ==3.347 × 10⁵ J/kg== तथा जल के वाष्पन की गुप्त ऊष्मा ==22.59 × 10⁵ J/kg== है। इसी कारण 100°C पर उबलते जल की अपेक्षा भाप अधिक जलन पैदा करती है। वायुमंडलीय दाब घटने पर क्वथनांक घटता है — एवरेस्ट पर्वत पर जल ==70°C== पर ही उबलने लगता है।",
+          "en": "During phase change, temperature stays constant because supplied heat breaks intermolecular attractions — called ==latent heat==. Latent heat of fusion of ice is ==3.347 × 10⁵ J/kg== and vaporisation of water is ==22.59 × 10⁵ J/kg==, which is why steam at 100°C causes more severe burns than boiling water. Lower atmospheric pressure lowers boiling point — on Mount Everest water boils at ==70°C==."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "**प्लाज्मा (4थी अवस्था)**: अतिउच्च ताप पर अत्यधिक आयनीकृत (ionised) व उत्तेजित गैस — सूर्य, तारों, प्रतिदीप्त ट्यूब (He) व नियॉन बल्ब में मिलती है। **बोस-आइंस्टाइन कंडेनसेट (BEC — 5वीं अवस्था)**: 1920 में भारतीय भौतिकविद् ==सत्येन्द्रनाथ बोस== की सांख्यिकी गणना व आइंस्टाइन की भविष्यवाणी पर आधारित; वायु घनत्व के 10⁻⁵ भाग वाली गैस को लगभग 2 × 10⁻⁷ K तक अतिशीतलित कर प्राप्त की गई।",
+          "en": "**Plasma (4th state)**: Super-energetic ionised gas at very high temperature — found in the Sun, stars, fluorescent tubes (He), and neon bulbs. **Bose-Einstein Condensate (BEC — 5th state)**: Predicted by Indian physicist ==Satyendra Nath Bose== (1920) and Albert Einstein; achieved by supercooling a gas at 10⁻⁵ air density down to ~2 × 10⁻⁷ K."
+        }
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र अक्सर बर्फ के पानी पर तैरने का कारण 'समान घनत्व' लिख देते हैं। याद रखें — !!बर्फ का घनत्व जल से कम होता है!! (बर्फ जल से हल्की होती है), इसलिए वह तैरती है।",
+          "en": "Common Mistake: Students often say ice floats because its density equals water. Remember — !!ice has lower density than water!! (ice is lighter than water), so it floats."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली (Key Terms)",
+          "en": "Key Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==ऊर्ध्वपातन (Sublimation)==: ठोस का बिना द्रव बने सीधे गैस में बदलना (कपूर, नौसादर, आयोडीन, शुष्क बर्फ)।",
+            "en": "==Sublimation==: Direct conversion of solid into gas without passing through liquid state (camphor, NH₄Cl, iodine, dry ice)."
+          },
+          {
+            "hi": "==विसरण (Diffusion)==: दो विभिन्न पदार्थों के कणों का स्वतः आपस में घुल-मिल जाना।",
+            "en": "==Diffusion==: Spontaneous intermixing of particles of two different substances."
+          },
+          {
+            "hi": "==द्रवण की गुप्त ऊष्मा==: 1 kg ठोस को द्रवणांक पर बिना ताप बदले द्रव में बदलने हेतु आवश्यक ऊष्मा (बर्फ: 3.347 × 10⁵ J/kg)।",
+            "en": "==Latent Heat of Fusion==: Heat needed to melt 1 kg solid at its melting point without temperature change (ice: 3.347 × 10⁵ J/kg)."
+          },
+          {
+            "hi": "==वाष्पन की गुप्त ऊष्मा==: 1 kg द्रव को क्वथनांक पर बिना ताप बदले वाष्प में बदलने हेतु ऊष्मा (जल: 22.59 × 10⁵ J/kg)।",
+            "en": "==Latent Heat of Vaporisation==: Heat needed to vaporise 1 kg liquid at boiling point (water: 22.59 × 10⁵ J/kg)."
+          },
+          {
+            "hi": "==क्रांतिक ताप (Critical Temperature)==: वह ताप जिससे अधिक ताप पर किसी गैस को कितना भी दाब बढ़ाकर द्रवित नहीं किया जा सकता।",
+            "en": "==Critical Temperature==: Temperature above which a gas cannot be liquefied regardless of pressure."
+          },
+          {
+            "hi": "==प्लाज्मा एवं BEC==: क्रमशः पदार्थ की चौथी (आयनीकृत गैस) और पाँचवीं (अतिशीतलित अतिनिम्न घनत्व गैस) अवस्थाएँ।",
+            "en": "==Plasma & BEC==: Respectively the 4th (ionised gas) and 5th (supercooled ultra-low density gas) states of matter."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SCI-01-FC-001",
+      "f": {
+        "hi": "पदार्थ (Matter) किसे कहते हैं?",
+        "en": "What is matter?"
+      },
+      "b": {
+        "hi": "जो स्थान घेरे, जिसमें द्रव्यमान व आयतन हो और अवरोध उत्पन्न करे।",
+        "en": "Anything that occupies space, has mass and volume, and offers resistance."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-002",
+      "f": {
+        "hi": "पदार्थ के कणों के बीच लगने वाले बल को क्या कहते हैं?",
+        "en": "What is the force acting between particles of matter called?"
+      },
+      "b": {
+        "hi": "अंतरा-अणुक आकर्षण बल (Intermolecular force of attraction)।",
+        "en": "Intermolecular force of attraction."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-003",
+      "f": {
+        "hi": "पदार्थ के कणों के बीच के खाली स्थान को क्या कहते हैं?",
+        "en": "What is the empty space between particles called?"
+      },
+      "b": {
+        "hi": "अंतरा-अणुक स्थान (Intermolecular space)।",
+        "en": "Intermolecular space."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-004",
+      "f": {
+        "hi": "किसी ठोस पदार्थ का सीधे वाष्प में बदलना क्या कहलाता है?",
+        "en": "What is the direct change of solid into vapour called?"
+      },
+      "b": {
+        "hi": "ऊर्ध्वपातन (Sublimation) — जैसे कपूर, नौसादर, आयोडीन, शुष्क बर्फ।",
+        "en": "Sublimation — e.g., camphor, NH₄Cl, iodine, dry ice."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-005",
+      "f": {
+        "hi": "गैस का द्रव में परिवर्तन क्या कहलाता है?",
+        "en": "What is the conversion of gas into liquid called?"
+      },
+      "b": {
+        "hi": "संघनन या द्रवीकरण (Condensation)।",
+        "en": "Condensation or liquefaction."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-006",
+      "f": {
+        "hi": "वाष्पन की प्रक्रिया से क्या उत्पन्न होती है?",
+        "en": "What is produced by the process of evaporation?"
+      },
+      "b": {
+        "hi": "ठंडक (Cooling)।",
+        "en": "Cooling."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-007",
+      "f": {
+        "hi": "बर्फ का टुकड़ा जल की सतह पर क्यों तैरता है?",
+        "en": "Why does a piece of ice float on water?"
+      },
+      "b": {
+        "hi": "क्योंकि बर्फ जल से हल्की होती है (घनत्व जल से कम)।",
+        "en": "Because ice is lighter than water (lower density)."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-008",
+      "f": {
+        "hi": "100°C ताप का केल्विन में मान कितना होता है?",
+        "en": "What is the value of 100°C in Kelvin?"
+      },
+      "b": {
+        "hi": "373.15 K (0°C = 273.15 K)।",
+        "en": "373.15 K (0°C = 273.15 K)."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-009",
+      "f": {
+        "hi": "673.15 K का सेल्सियस में मान कितना होगा?",
+        "en": "What is 673.15 K in Celsius?"
+      },
+      "b": {
+        "hi": "400°C (673.15 - 273.15 = 400)।",
+        "en": "400°C (673.15 - 273.15 = 400)."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-010",
+      "f": {
+        "hi": "बर्फ के द्रवण की गुप्त ऊष्मा कितनी होती है?",
+        "en": "What is the latent heat of fusion of ice?"
+      },
+      "b": {
+        "hi": "3.347 × 10⁵ J/kg।",
+        "en": "3.347 × 10⁵ J/kg."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-011",
+      "f": {
+        "hi": "जल के वाष्पन की गुप्त ऊष्मा कितनी होती है?",
+        "en": "What is the latent heat of vaporisation of water?"
+      },
+      "b": {
+        "hi": "22.59 × 10⁵ J/kg।",
+        "en": "22.59 × 10⁵ J/kg."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-012",
+      "f": {
+        "hi": "दाब का SI मात्रक क्या है और 1 वायुमंडल कितने पास्कल के बराबर है?",
+        "en": "What is the SI unit of pressure and 1 atm in Pascals?"
+      },
+      "b": {
+        "hi": "पास्कल (Pa); 1 वायुमंडल = 1.01 × 10⁵ Pa।",
+        "en": "Pascal (Pa); 1 atm = 1.01 × 10⁵ Pa."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-013",
+      "f": {
+        "hi": "घनत्व का सूत्र और SI मात्रक क्या है?",
+        "en": "What is the formula and SI unit of density?"
+      },
+      "b": {
+        "hi": "घनत्व = द्रव्यमान / आयतन; SI मात्रक kg/m³।",
+        "en": "Density = Mass / Volume; SI unit kg/m³."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-014",
+      "f": {
+        "hi": "वायु का दाब घटने पर द्रव के क्वथनांक पर क्या प्रभाव पड़ता है?",
+        "en": "How does decreasing air pressure affect boiling point?"
+      },
+      "b": {
+        "hi": "क्वथनांक घट जाता है (एवरेस्ट पर जल 70°C पर उबलता है)।",
+        "en": "Boiling point decreases (water boils at 70°C on Mt. Everest)."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-015",
+      "f": {
+        "hi": "जल में अशुद्धि (जैसे नमक) मिलाने पर क्वथनांक पर क्या प्रभाव पड़ता है?",
+        "en": "How do impurities like salt affect the boiling point of water?"
+      },
+      "b": {
+        "hi": "क्वथनांक बढ़ जाता है (100°C से अधिक)।",
+        "en": "Boiling point increases (above 100°C)."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-016",
+      "f": {
+        "hi": "पदार्थ की चौथी और पाँचवीं अवस्थाएँ कौन-सी हैं?",
+        "en": "What are the fourth and fifth states of matter?"
+      },
+      "b": {
+        "hi": "चौथी: प्लाज्मा (Plasma); पाँचवीं: बोस-आइंस्टाइन कंडेनसेट (BEC)।",
+        "en": "Fourth: Plasma; Fifth: Bose-Einstein Condensate (BEC)."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-017",
+      "f": {
+        "hi": "BEC की अवधारणा 1920 में किस भारतीय वैज्ञानिक ने दी थी?",
+        "en": "Which Indian scientist proposed the concept of BEC in 1920?"
+      },
+      "b": {
+        "hi": "सत्येन्द्रनाथ बोस ने।",
+        "en": "Satyendra Nath Bose."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-018",
+      "f": {
+        "hi": "सौरमंडल (सूर्य व तारों) में प्लाज्मा अवस्था किस कारण उत्पन्न होती है?",
+        "en": "What causes plasma state in the Sun and stars?"
+      },
+      "b": {
+        "hi": "अतिउच्च ताप (Very high temperature) के कारण।",
+        "en": "Very high temperature."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-019",
+      "f": {
+        "hi": "गर्म करने पर गैस के आयतन पर क्या प्रभाव पड़ता है?",
+        "en": "What happens to the volume of a gas on heating?"
+      },
+      "b": {
+        "hi": "आयतन बढ़ जाता है (प्रसार होता है)।",
+        "en": "Volume increases (expansion occurs)."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-020",
+      "f": {
+        "hi": "आर्द्र वायु में गीले कपड़े कैसे सूखते हैं?",
+        "en": "How do wet clothes dry in humid air?"
+      },
+      "b": {
+        "hi": "विलंब से (देरी से), क्योंकि वायु में पहले से जलवाष्प अधिक होती है।",
+        "en": "Slowly (with delay), because air already holds high water vapour."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-021",
+      "f": {
+        "hi": "LPG का पूरा नाम और रिसाव पता लगाने वाला रसायन क्या है?",
+        "en": "What is the full form of LPG and the leak-detection chemical added to it?"
+      },
+      "b": {
+        "hi": "Liquefied Petroleum Gas (ब्यूटेन + आइसोब्यूटेन); इथाइल मरकैप्टन (C₂H₅SH)।",
+        "en": "Liquefied Petroleum Gas (butane + isobutane); Ethyl mercaptan (C₂H₅SH)."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-022",
+      "f": {
+        "hi": "CNG का पूरा नाम और उपयोग क्या है?",
+        "en": "What is the full form and use of CNG?"
+      },
+      "b": {
+        "hi": "Compressed Natural Gas — वाहनों में प्रदूषण-रहित ईंधन के रूप में।",
+        "en": "Compressed Natural Gas — clean fuel for vehicles."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-023",
+      "f": {
+        "hi": "ईथर का क्वथनांक कितना होता है?",
+        "en": "What is the boiling point of ether?"
+      },
+      "b": {
+        "hi": "34°C (इसीलिए जल की तुलना में बहुत तेजी से वाष्पित होता है)।",
+        "en": "34°C (hence evaporates much faster than water)."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-024",
+      "f": {
+        "hi": "शुष्क बर्फ (Dry Ice) किसे कहते हैं?",
+        "en": "What is dry ice?"
+      },
+      "b": {
+        "hi": "ठोस कार्बन डाइऑक्साइड (Solid CO₂) को।",
+        "en": "Solid carbon dioxide (Solid CO₂)."
+      }
+    },
+    {
+      "id": "B9-SCI-01-FC-025",
+      "f": {
+        "hi": "गर्मी में हम सफेद और सूती कपड़े क्यों पहनते हैं?",
+        "en": "Why do we wear white and cotton clothes in summer?"
+      },
+      "b": {
+        "hi": "सफेद रंग ऊष्मा कम अवशोषित करता है और सूती कपड़ा पसीना सोखकर वाष्पन से ठंडक देता है।",
+        "en": "White absorbs less heat and cotton absorbs sweat for evaporative cooling."
+      }
+    }
+  ]
+}

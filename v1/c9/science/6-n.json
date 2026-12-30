@@ -1,0 +1,660 @@
+{
+  "schema": 1,
+  "id": "9-SCI-06",
+  "cls": "9",
+  "sub": "science",
+  "part": "physics",
+  "ch": "06",
+  "v": 1,
+  "lang": "both",
+  "icon": "📏",
+  "title": {
+    "hi": "विज्ञान और मापन",
+    "en": "Science and Measurement"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "विज्ञान, वैज्ञानिक विधि के पाँच चरण एवं विज्ञान की शाखाएँ",
+        "en": "Science, Five Steps of Scientific Method & Branches of Science"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "मापन, भौतिक राशियाँ (आधारी व व्युत्पन्न) एवं मात्रक पद्धतियाँ (FPS, CGS, MKS, SI)",
+        "en": "Measurement, Physical Quantities (Base & Derived) & Systems of Units"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "सात आधारी SI मात्रक, दो संपूरक मात्रक, मानक SI उपसर्ग व लेखन नियम",
+        "en": "Seven Base SI Units, Two Supplementary Units, Prefixes & Writing Rules"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "खगोलीय व व्यावहारिक मात्रक रूपांतरण तथा हल किए गए आँकिक प्रश्न",
+        "en": "Astronomical & Practical Unit Conversions and Solved Numericals"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार — विज्ञान और मापन",
+          "en": "Chapter Summary — Science and Measurement"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "सावधानीपूर्वक और क्रमबद्ध प्रयोगों व प्रेक्षणों से प्राप्त ज्ञान को ==विज्ञान (Science)== कहते हैं। विज्ञान की दो मुख्य शाखाएँ हैं — **भौतिक विज्ञान** (भौतिकी व रसायनशास्त्र) और **जीवविज्ञान** (वनस्पतिविज्ञान व प्राणिविज्ञान)। भौतिकी के नियमों को जिन पदों में व्यक्त किया जाता है, उन्हें ==भौतिक राशियाँ (Physical Quantities)== कहते हैं। किसी राशि के मापन के लिए दो बातें आवश्यक हैं: एक **मात्रक (Unit)** और एक **संख्यांक (Numeral)**।",
+          "en": "Systematic knowledge gained through careful observation and experimentation is called ==Science==. Its two main branches are **Physical Science** (Physics and Chemistry) and **Life Science** (Botany and Zoology). Terms used to express laws of physics are ==Physical Quantities==. A complete measurement requires two parts: a **Unit** and a **Numeral**."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"Seven Base SI Units and Two Supplementary Units\">\n  <rect x=\"6\" y=\"6\" width=\"348\" height=\"158\" rx=\"10\" fill=\"#14b8a6\" fill-opacity=\"0.06\" stroke=\"#14b8a6\" stroke-width=\"1.3\"/>\n  <text x=\"180\" y=\"24\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#14b8a6\">SI प्रणाली: 7 आधारी + 2 संपूरक मात्रक</text>\n  <g font-size=\"9.2\" fill=\"currentColor\">\n    <rect x=\"14\" y=\"34\" width=\"78\" height=\"44\" rx=\"7\" fill=\"#3b82f6\" fill-opacity=\"0.12\" stroke=\"#3b82f6\" stroke-width=\"1.2\"/>\n    <text x=\"53\" y=\"51\" font-weight=\"700\" text-anchor=\"middle\">लंबाई (Length)</text>\n    <text x=\"53\" y=\"67\" text-anchor=\"middle\" fill=\"#3b82f6\" font-weight=\"700\">मीटर (m)</text>\n\n    <rect x=\"99\" y=\"34\" width=\"78\" height=\"44\" rx=\"7\" fill=\"#3b82f6\" fill-opacity=\"0.12\" stroke=\"#3b82f6\" stroke-width=\"1.2\"/>\n    <text x=\"138\" y=\"51\" font-weight=\"700\" text-anchor=\"middle\">द्रव्यमान (Mass)</text>\n    <text x=\"138\" y=\"67\" text-anchor=\"middle\" fill=\"#3b82f6\" font-weight=\"700\">किलोग्राम (kg)</text>\n\n    <rect x=\"184\" y=\"34\" width=\"78\" height=\"44\" rx=\"7\" fill=\"#3b82f6\" fill-opacity=\"0.12\" stroke=\"#3b82f6\" stroke-width=\"1.2\"/>\n    <text x=\"223\" y=\"51\" font-weight=\"700\" text-anchor=\"middle\">समय (Time)</text>\n    <text x=\"223\" y=\"67\" text-anchor=\"middle\" fill=\"#3b82f6\" font-weight=\"700\">सेकंड (s)</text>\n\n    <rect x=\"269\" y=\"34\" width=\"78\" height=\"44\" rx=\"7\" fill=\"#3b82f6\" fill-opacity=\"0.12\" stroke=\"#3b82f6\" stroke-width=\"1.2\"/>\n    <text x=\"308\" y=\"51\" font-weight=\"700\" text-anchor=\"middle\">विद्युत-धारा</text>\n    <text x=\"308\" y=\"67\" text-anchor=\"middle\" fill=\"#3b82f6\" font-weight=\"700\">ऐम्पियर (A)</text>\n\n    <rect x=\"14\" y=\"86\" width=\"104\" height=\"42\" rx=\"7\" fill=\"#a855f7\" fill-opacity=\"0.12\" stroke=\"#a855f7\" stroke-width=\"1.2\"/>\n    <text x=\"66\" y=\"103\" font-weight=\"700\" text-anchor=\"middle\">ताप (Temperature)</text>\n    <text x=\"66\" y=\"119\" text-anchor=\"middle\" fill=\"#a855f7\" font-weight=\"700\">केल्विन (K)</text>\n\n    <rect x=\"128\" y=\"86\" width=\"104\" height=\"42\" rx=\"7\" fill=\"#a855f7\" fill-opacity=\"0.12\" stroke=\"#a855f7\" stroke-width=\"1.2\"/>\n    <text x=\"180\" y=\"103\" font-weight=\"700\" text-anchor=\"middle\">ज्योति तीव्रता</text>\n    <text x=\"180\" y=\"119\" text-anchor=\"middle\" fill=\"#a855f7\" font-weight=\"700\">कैंडेला (cd)</text>\n\n    <rect x=\"242\" y=\"86\" width=\"105\" height=\"42\" rx=\"7\" fill=\"#a855f7\" fill-opacity=\"0.12\" stroke=\"#a855f7\" stroke-width=\"1.2\"/>\n    <text x=\"294\" y=\"103\" font-weight=\"700\" text-anchor=\"middle\">पदार्थ का परिमाण</text>\n    <text x=\"294\" y=\"119\" text-anchor=\"middle\" fill=\"#a855f7\" font-weight=\"700\">मोल (mol)</text>\n\n    <rect x=\"14\" y=\"135\" width=\"160\" height=\"22\" rx=\"6\" fill=\"#f59e0b\" fill-opacity=\"0.15\" stroke=\"#f59e0b\" stroke-width=\"1.2\"/>\n    <text x=\"94\" y=\"149\" font-weight=\"700\" text-anchor=\"middle\">संपूरक 1: समतल कोण → रेडियन (rad)</text>\n\n    <rect x=\"186\" y=\"135\" width=\"161\" height=\"22\" rx=\"6\" fill=\"#f59e0b\" fill-opacity=\"0.15\" stroke=\"#f59e0b\" stroke-width=\"1.2\"/>\n    <text x=\"266\" y=\"149\" font-weight=\"700\" text-anchor=\"middle\">संपूरक 2: घन कोण → स्टेरेडियन (sr)</text>\n  </g>\n</svg>",
+        "cap": {
+          "hi": "चित्र 1: अंतरराष्ट्रीय मात्रक प्रणाली (SI) के 7 आधारी और 2 संपूरक मात्रक",
+          "en": "Fig 1: Seven base units and two supplementary units of the SI system"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "1960 में पेरिस के निकट सेव्रे में आयोजित 11वीं तौल एवं माप महासम्मेलन (CGPM) में ==SI प्रणाली (Systeme International d'Unites)== अपनाई गई, जिसमें ==7 आधारी मात्रक== (m, kg, s, A, K, cd, mol — मोल 1970 में जोड़ा गया) और ==2 संपूरक मात्रक== (रेडियन व स्टेरेडियन) हैं। दूरी के बड़े खगोलीय मात्रक प्रकाश वर्ष (9.46 × 10¹⁵ m) व पारसेक (3.26 प्रकाश वर्ष) हैं।",
+          "en": "The ==SI System== was adopted in 1960 at the 11th General Conference on Weights and Measures (CGPM) near Paris. It defines ==7 base units== (m, kg, s, A, K, cd, mol — mole added in 1970) and ==2 supplementary units== (radian and steradian). Large astronomical distances use light year (9.46 × 10¹⁵ m) and parsec (3.26 light years)."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "त्वरित पुनरावृत्ति बिंदु (Quick Revision)",
+          "en": "Quick Revision Notes"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==वैज्ञानिक विधि के 5 अंग==: (1) प्रेक्षण (Observation), (2) कारणों का अनुमान, (3) प्रयोग द्वारा जाँच, (4) निष्कर्ष पर पहुँचना, (5) आवश्यकतानुसार विचारों में संशोधन।",
+            "en": "==5 Steps of Scientific Method==: (1) Observation, (2) Hypothesis, (3) Experimental testing, (4) Conclusion, (5) Revising ideas when needed."
+          },
+          {
+            "hi": "==प्रमुख जनक==: भौतिकी — सर आइजक न्यूटन; रसायनशास्त्र — एंटोनी लेवोजियर; जीवविज्ञान व प्राणिविज्ञान — अरस्तू; वनस्पतिशास्त्र — थियोफ्रेस्टस।",
+            "en": "==Founding Figures==: Physics — Sir Isaac Newton; Chemistry — Antoine Lavoisier; Biology & Zoology — Aristotle; Botany — Theophrastus."
+          },
+          {
+            "hi": "==आधारी बनाम व्युत्पन्न राशियाँ==: स्वतंत्र राशियाँ **आधारी** (लंबाई, द्रव्यमान, समय आदि — 7) और उन पर निर्भर राशियाँ **व्युत्पन्न** (क्षेत्रफल, आयतन, वेग, बल, ऊर्जा आदि) कहलाती हैं।",
+            "en": "==Base vs Derived Quantities==: Independent quantities are **base** (length, mass, time, etc. — 7), while dependent ones are **derived** (area, volume, velocity, force, energy)."
+          },
+          {
+            "hi": "==मात्रक पद्धतियाँ==: FPS (ब्रिटिश: फुट-पाउंड-सेकंड), CGS (मीटरी/फ्रांसीसी: सेमी-ग्राम-सेकंड), MKS (मीटर-किलोग्राम-सेकंड), SI (MKS का संशोधित अंतरराष्ट्रीय रूप)।",
+            "en": "==Systems of Units==: FPS (British: foot-pound-second), CGS (Metric/French: cm-g-s), MKS (m-kg-s), SI (revised international form of MKS)."
+          },
+          {
+            "hi": "==महत्त्वपूर्ण मान==: 1 प्रकाश वर्ष = 9.46 × 10¹⁵ m; 1 पारसेक = 3.26 प्रकाश वर्ष; 1 Å = 10⁻¹⁰ m; 1 nm = 10⁻⁹ m; 1 कैलोरी = 4.2 J; 1 HP = 746 W।",
+            "en": "==Key Values==: 1 light year = 9.46 × 10¹⁵ m; 1 parsec = 3.26 ly; 1 Å = 10⁻¹⁰ m; 1 nm = 10⁻⁹ m; 1 calorie = 4.2 J; 1 HP = 746 W."
+          }
+        ]
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "आधारी राशि",
+            "en": "Base Quantity"
+          },
+          {
+            "hi": "SI मात्रक",
+            "en": "SI Unit"
+          },
+          {
+            "hi": "संकेत",
+            "en": "Symbol"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "लंबाई (Length)",
+              "en": "Length"
+            },
+            {
+              "hi": "मीटर",
+              "en": "metre"
+            },
+            {
+              "hi": "m",
+              "en": "m"
+            }
+          ],
+          [
+            {
+              "hi": "द्रव्यमान (Mass)",
+              "en": "Mass"
+            },
+            {
+              "hi": "किलोग्राम",
+              "en": "kilogram"
+            },
+            {
+              "hi": "kg",
+              "en": "kg"
+            }
+          ],
+          [
+            {
+              "hi": "समय (Time)",
+              "en": "Time"
+            },
+            {
+              "hi": "सेकंड",
+              "en": "second"
+            },
+            {
+              "hi": "s",
+              "en": "s"
+            }
+          ],
+          [
+            {
+              "hi": "विद्युत-धारा (Electric current)",
+              "en": "Electric current"
+            },
+            {
+              "hi": "ऐम्पियर",
+              "en": "ampere"
+            },
+            {
+              "hi": "A",
+              "en": "A"
+            }
+          ],
+          [
+            {
+              "hi": "ताप (Temperature)",
+              "en": "Temperature"
+            },
+            {
+              "hi": "केल्विन",
+              "en": "kelvin"
+            },
+            {
+              "hi": "K",
+              "en": "K"
+            }
+          ],
+          [
+            {
+              "hi": "ज्योति तीव्रता (Luminous intensity)",
+              "en": "Luminous intensity"
+            },
+            {
+              "hi": "कैंडेला",
+              "en": "candela"
+            },
+            {
+              "hi": "cd",
+              "en": "cd"
+            }
+          ],
+          [
+            {
+              "hi": "पदार्थ का परिमाण (Amount of substance)",
+              "en": "Amount of substance"
+            },
+            {
+              "hi": "मोल",
+              "en": "mole"
+            },
+            {
+              "hi": "mol",
+              "en": "mol"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. विज्ञान, शाखाएँ और वैज्ञानिक विधि",
+          "en": "1. Science, Its Branches & Scientific Method"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "‘भौतिकी (Physics)’ शब्द ग्रीक शब्द ==फ्यूसिस (Fusis)== से बना है जिसका अर्थ ‘प्रकृति’ है। भौतिक विज्ञान निर्जीव पदार्थों व ऊर्जा का अध्ययन करता है (भौतिकी व रसायनशास्त्र), जबकि जीवविज्ञान सजीवों का अध्ययन करता है (वनस्पतिशास्त्र व प्राणिविज्ञान)। **वैज्ञानिक विधि** में पाँच क्रमबद्ध चरण होते हैं: घटना का सावधानीपूर्वक प्रेक्षण, संभावित कारण का अनुमान (परिकल्पना), प्रयोगों द्वारा जाँच, निष्कर्ष निकालना, तथा नए साक्ष्य मिलने पर विचारों में अनिवार्य परिवर्तन करना। विज्ञान निरंतर चलने वाली मानव प्रक्रिया है।",
+          "en": "The word 'Physics' comes from the Greek ==Fusis== meaning 'nature'. Physical science studies non-living matter and energy (Physics and Chemistry), whereas life science studies living organisms (Botany and Zoology). The **scientific method** follows five systematic steps: careful observation, formulating a hypothesis, experimental testing, drawing conclusions, and revising ideas whenever new evidence requires."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. मापन, मात्रक पद्धतियाँ और SI लेखन के 6 अनिवार्य नियम",
+          "en": "2. Measurement, Unit Systems & 6 Mandatory SI Writing Rules"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "किसी अज्ञात राशि की तुलना एक निश्चित मानक (मात्रक) से करना ==मापन== कहलाता है। जैसे 2 मीटर = 2 × 1 मीटर (संख्यांक 2, मात्रक मीटर)। पूर्व में तीन पद्धतियाँ प्रचलित थीं: **FPS** (फुट-पाउंड-सेकंड, ब्रिटिश पद्धति), **CGS** (सेंटीमीटर-ग्राम-सेकंड, मीटरी पद्धति) और **MKS** (मीटर-किलोग्राम-सेकंड)। 1960 में 11वीं CGPM में **SI पद्धति** स्वीकार की गई और 1970 (14वीं CGPM) में सातवाँ आधारी मात्रक **मोल (mol)** जोड़ा गया। ज्यामिति की दो संपूरक राशियाँ हैं: समतल कोण (**रेडियन, rad**) और घन कोण (**स्टेरेडियन, sr**)।",
+          "en": "Comparing an unknown physical quantity with a chosen standard (unit) is ==measurement== (e.g., 2 m = 2 × 1 m, numeral 2, unit metre). Earlier systems were **FPS** (British), **CGS** (Metric), and **MKS**. In 1960 (11th CGPM), the **SI system** was adopted, and in 1970 (14th CGPM) the 7th base unit **mole (mol)** was added. Two supplementary geometrical units are plane angle (**radian, rad**) and solid angle (**steradian, sr**)."
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "SI संकेताक्षर हिंदी में भी अंग्रेज़ी के ही लिखे जाते हैं (kg लिखें, 'किग्रा' नहीं)।",
+            "en": "SI symbols remain in English letters even in Hindi text (write kg, not localized abbreviations)."
+          },
+          {
+            "hi": "पूरा नाम लिखते समय मात्रक को small letter से शुरू करें (जैसे ampere, kelvin — Ampere या Kelvin नहीं)।",
+            "en": "Full unit names start with a lowercase letter (ampere, kelvin — not Ampere or Kelvin)."
+          },
+          {
+            "hi": "मात्रकों का बहुवचन नहीं होता: 5 g या 5 ग्राम लिखें, 5 gms या 5 ग्राम्स नहीं।",
+            "en": "Units never take plural 's': write 5 g, never 5 gms."
+          },
+          {
+            "hi": "ग्राम का सही संकेत **g** है, gm नहीं (SI में gm का अर्थ ग्राम-मीटर हो जाएगा)।",
+            "en": "The correct symbol for gram is **g**, not gm (gm means gram-metre in SI)."
+          },
+          {
+            "hi": "किलो के लिए छोटा **k** और केल्विन के लिए बड़ा **K** लिखें (3 kg सही, 3 Kg गलत)।",
+            "en": "Use lowercase **k** for kilo and uppercase **K** for kelvin (3 kg is correct, 3 Kg is wrong)."
+          },
+          {
+            "hi": "केल्विन के साथ डिग्री (°) चिह्न कभी नहीं लगाते: **273 K** सही है, 273° K गलत है।",
+            "en": "Never use the degree (°) symbol with kelvin: **273 K** is right, 273° K is wrong."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. मानक SI उपसर्ग, व्युत्पन्न मात्रक और व्यावहारिक रूपांतरण",
+          "en": "3. Standard SI Prefixes, Derived Units & Practical Conversions"
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 140\" role=\"img\" aria-label=\"SI Prefixes Scale\">\n  <text x=\"180\" y=\"18\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">मानक SI उपसर्ग पैमाना (Standard SI Prefix Scale)</text>\n  <line x1=\"20\" y1=\"68\" x2=\"340\" y2=\"68\" stroke=\"#14b8a6\" stroke-width=\"2.5\"/>\n  <g text-anchor=\"middle\" font-size=\"8.5\" fill=\"currentColor\">\n    <circle cx=\"32\" cy=\"68\" r=\"5\" fill=\"#ef4444\"/><text x=\"32\" y=\"53\" font-weight=\"700\" fill=\"#ef4444\">10⁻¹²</text><text x=\"32\" y=\"88\">पिको (p)</text>\n    <circle cx=\"76\" cy=\"68\" r=\"5\" fill=\"#f97316\"/><text x=\"76\" y=\"53\" font-weight=\"700\" fill=\"#f97316\">10⁻⁹</text><text x=\"76\" y=\"88\">नैनो (n)</text>\n    <circle cx=\"120\" cy=\"68\" r=\"5\" fill=\"#f59e0b\"/><text x=\"120\" y=\"53\" font-weight=\"700\" fill=\"#f59e0b\">10⁻⁶</text><text x=\"120\" y=\"88\">माइक्रो (μ)</text>\n    <circle cx=\"160\" cy=\"68\" r=\"5\" fill=\"#eab308\"/><text x=\"160\" y=\"53\" font-weight=\"700\" fill=\"#eab308\">10⁻³</text><text x=\"160\" y=\"88\">मिली (m)</text>\n    <circle cx=\"196\" cy=\"68\" r=\"6.5\" fill=\"#14b8a6\"/><text x=\"196\" y=\"48\" font-weight=\"700\" fill=\"#14b8a6\">10⁰</text><text x=\"196\" y=\"89\" font-weight=\"700\" fill=\"#14b8a6\">मूल (1)</text>\n    <circle cx=\"232\" cy=\"68\" r=\"5\" fill=\"#3b82f6\"/><text x=\"232\" y=\"53\" font-weight=\"700\" fill=\"#3b82f6\">10³</text><text x=\"232\" y=\"88\">किलो (k)</text>\n    <circle cx=\"268\" cy=\"68\" r=\"5\" fill=\"#6366f1\"/><text x=\"268\" y=\"53\" font-weight=\"700\" fill=\"#6366f1\">10⁶</text><text x=\"268\" y=\"88\">मेगा (M)</text>\n    <circle cx=\"304\" cy=\"68\" r=\"5\" fill=\"#a855f7\"/><text x=\"304\" y=\"53\" font-weight=\"700\" fill=\"#a855f7\">10⁹</text><text x=\"304\" y=\"88\">गिगा (G)</text>\n    <circle cx=\"336\" cy=\"68\" r=\"5\" fill=\"#ec4899\"/><text x=\"336\" y=\"53\" font-weight=\"700\" fill=\"#ec4899\">10¹²</text><text x=\"336\" y=\"88\">टेरा (T)</text>\n  </g>\n  <rect x=\"28\" y=\"106\" width=\"304\" height=\"24\" rx=\"6\" fill=\"#3b82f6\" fill-opacity=\"0.10\" stroke=\"#3b82f6\" stroke-width=\"1\"/>\n  <text x=\"180\" y=\"121\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">1 Å = 10⁻¹⁰ m  •  1 प्रकाश वर्ष = 9.46 × 10¹⁵ m  •  1 पारसेक = 3.26 ly</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 2: मानक SI उपसर्ग (10⁻¹² से 10¹²) तथा प्रमुख दूरी रूपांतरण",
+          "en": "Fig 2: Standard SI prefixes (10⁻¹² to 10¹²) and key distance conversions"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "बड़े व छोटे मापों को सरल बनाने के लिए SI उपसर्ग उपयोग होते हैं: ==मिली (10⁻³), माइक्रो (10⁻⁶), नैनो (10⁻⁹), पिको (10⁻¹²), फेम्टो (10⁻¹⁵), ऐटो (10⁻¹⁸)== तथा ==किलो (10³), मेगा (10⁶), गिगा (10⁹), टेरा (10¹²), पेटा (10¹⁵), एक्सा (10¹⁸)==। व्युत्पन्न मात्रक परिभाषा समीकरण से बनते हैं: क्षेत्रफल = m², आयतन = m³, घनत्व = kg/m³, चाल/वेग = m/s, त्वरण = m/s², बल = kg·m/s² (न्यूटन, N)। अन्य उपयोगी मान: 1 फुट = 12 इंच, 1 इंच = 2.54 cm, 1 गज = 3 फुट, 1 मील = 1760 गज, 1 पाउंड = 0.453 kg, 1 कैरेट = 0.2 g, 1 क्विंटल = 100 kg, 1 टन = 1000 kg।",
+          "en": "SI prefixes simplify very small and large values: ==milli (10⁻³), micro (10⁻⁶), nano (10⁻⁹), pico (10⁻¹²), femto (10⁻¹⁵), atto (10⁻¹⁸)== and ==kilo (10³), mega (10⁶), giga (10⁹), tera (10¹²), peta (10¹⁵), exa (10¹⁸)==. Derived units follow defining equations: area (m²), volume (m³), density (kg/m³), speed (m/s), acceleration (m/s²), force (kg·m/s² or N). Practical conversions: 1 ft = 12 in, 1 in = 2.54 cm, 1 yd = 3 ft, 1 mile = 1760 yd, 1 lb = 0.453 kg, 1 carat = 0.2 g, 1 quintal = 100 kg, 1 tonne = 1000 kg."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. हल किए गए आँकिक उदाहरण (Solved Numericals)",
+          "en": "4. Solved Numerical Examples"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**उदाहरण 1:** 10 इंच को मीटर में बदलें। **हल:** 1 इंच = 2.54 cm → 10 इंच = 25.4 cm = 25.4 / 100 m = **0.254 m**।",
+            "en": "**Ex 1:** Convert 10 inches to metres. **Sol:** 1 in = 2.54 cm → 10 in = 25.4 cm = 25.4 / 100 m = **0.254 m**."
+          },
+          {
+            "hi": "**उदाहरण 2:** यदि H = 0.098 m तथा g = 9.8 m/s² हो, तो √(H/g) का मान व मात्रक निकालें। **हल:** √(0.098 / 9.8 s⁻²) = √(0.01 s²) = **0.1 s**।",
+            "en": "**Ex 2:** If H = 0.098 m and g = 9.8 m/s², find √(H/g). **Sol:** √(0.098 / 9.8 s⁻²) = √(0.01 s²) = **0.1 s**."
+          },
+          {
+            "hi": "**उदाहरण 3:** यदि 1 g बर्फ पिघलाने में 80 कैलोरी ऊष्मा लगे, तो 1 kg बर्फ के लिए आवश्यक ऊर्जा जूल में ज्ञात करें। **हल:** 1 kg = 1000 g → कुल ऊष्मा = 1000 × 80 = 80,000 cal। चूँकि 1 cal = 4.2 J, अतः ऊर्जा = 80,000 × 4.2 = **3,36,000 J (3.36 × 10⁵ J)**।",
+            "en": "**Ex 3:** Melting 1 g ice needs 80 cal. Find energy in Joules for 1 kg ice. **Sol:** 1 kg = 1000 g → Heat = 80,000 cal. Since 1 cal = 4.2 J, Energy = 80,000 × 4.2 = **336,000 J (3.36 × 10⁵ J)**."
+          },
+          {
+            "hi": "**उदाहरण 4:** 1 m² में कितने cm² और mm² होते हैं? **हल:** 1 m = 100 cm → 1 m² = 100 × 100 = **10⁴ cm²**; 1 m = 1000 mm → 1 m² = **10⁶ mm²**।",
+            "en": "**Ex 4:** Express 1 m² in cm² and mm². **Sol:** 1 m = 100 cm → 1 m² = **10⁴ cm²**; 1 m = 1000 mm → 1 m² = **10⁶ mm²**."
+          }
+        ]
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र अक्सर प्रकाश वर्ष को 'समय' का मात्रक समझ लेते हैं और केल्विन के साथ '°K' लिख देते हैं। याद रखें — !!प्रकाश वर्ष दूरी का मात्रक है (9.46 × 10¹⁵ m) और केल्विन को केवल K लिखते हैं, °K नहीं!!।",
+          "en": "Common Mistake: Students often mistake light year for a unit of time or write '°K' for kelvin. Remember — !!light year is a unit of distance (9.46 × 10¹⁵ m) and kelvin is written simply as K, never °K!!."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली (Key Terms)",
+          "en": "Key Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==भौतिक राशि (Physical Quantity)==: वह राशि जिसे प्रत्यक्ष या अप्रत्यक्ष रूप से मापा जा सके और जिसके पदों में भौतिकी के नियम व्यक्त हों।",
+            "en": "==Physical Quantity==: A quantity that can be measured and used to express the laws of physics."
+          },
+          {
+            "hi": "==आधारी मात्रक (Base Unit)==: स्वतंत्र मात्रक जो किसी अन्य मात्रक पर निर्भर नहीं करता (जैसे m, kg, s)।",
+            "en": "==Base Unit==: An independent unit that does not depend on any other unit (e.g., m, kg, s)."
+          },
+          {
+            "hi": "==व्युत्पन्न मात्रक (Derived Unit)==: आधारी मात्रकों की सहायता से प्राप्त मात्रक (जैसे m², m/s, N)।",
+            "en": "==Derived Unit==: A unit obtained by combining base units (e.g., m², m/s, N)."
+          },
+          {
+            "hi": "==संपूरक मात्रक (Supplementary Unit)==: समतल कोण (रेडियन) और घन कोण (स्टेरेडियन) के ज्यामितीय मात्रक।",
+            "en": "==Supplementary Unit==: Geometrical units for plane angle (radian) and solid angle (steradian)."
+          },
+          {
+            "hi": "==प्रकाश वर्ष (Light Year)==: निर्वात में प्रकाश द्वारा एक वर्ष में तय की गई दूरी (9.46 × 10¹⁵ m)।",
+            "en": "==Light Year==: Distance travelled by light in vacuum in one year (9.46 × 10¹⁵ m)."
+          },
+          {
+            "hi": "==पारसेक (Parsec)==: खगोलीय दूरी का सबसे बड़ा मात्रक, जो 3.26 प्रकाश वर्ष के बराबर होता है।",
+            "en": "==Parsec==: Largest astronomical unit of distance, equal to 3.26 light years."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SCI-06-FC-001",
+      "f": {
+        "hi": "विज्ञान की दो मुख्य शाखाएँ कौन-सी हैं?",
+        "en": "What are the two main branches of science?"
+      },
+      "b": {
+        "hi": "भौतिक विज्ञान (Physical Science) और जीवविज्ञान (Life Science)।",
+        "en": "Physical Science and Life Science."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-002",
+      "f": {
+        "hi": "‘भौतिकी (Physics)’ शब्द किस ग्रीक शब्द से बना है और इसका अर्थ क्या है?",
+        "en": "From which Greek word is 'Physics' derived and what does it mean?"
+      },
+      "b": {
+        "hi": "ग्रीक शब्द 'फ्यूसिस (Fusis)' से, जिसका अर्थ है प्रकृति।",
+        "en": "Greek word 'Fusis', meaning nature."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-003",
+      "f": {
+        "hi": "भौतिकी, रसायनशास्त्र, जीवविज्ञान और वनस्पतिशास्त्र के जनक कौन हैं?",
+        "en": "Who are considered the fathers of Physics, Chemistry, Biology, and Botany?"
+      },
+      "b": {
+        "hi": "भौतिकी: न्यूटन; रसायन: लेवोजियर; जीवविज्ञान/प्राणिविज्ञान: अरस्तू; वनस्पतिशास्त्र: थियोफ्रेस्टस।",
+        "en": "Physics: Newton; Chemistry: Lavoisier; Biology/Zoology: Aristotle; Botany: Theophrastus."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-004",
+      "f": {
+        "hi": "किसी भौतिक राशि के पूर्ण विवरण के लिए कौन-सी दो बातें आवश्यक हैं?",
+        "en": "What two elements are needed to completely specify a measurement?"
+      },
+      "b": {
+        "hi": "एक मात्रक (Unit) और एक संख्यांक (Numeral)।",
+        "en": "A Unit and a Numeral (numerical value)."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-005",
+      "f": {
+        "hi": "SI प्रणाली में कुल कितनी आधारी और कितनी संपूरक राशियाँ हैं?",
+        "en": "How many base and supplementary quantities exist in SI?"
+      },
+      "b": {
+        "hi": "7 आधारी राशियाँ और 2 संपूरक राशियाँ।",
+        "en": "7 base quantities and 2 supplementary quantities."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-006",
+      "f": {
+        "hi": "SI प्रणाली को आधिकारिक रूप से कब अपनाया गया?",
+        "en": "When was the SI system officially adopted?"
+      },
+      "b": {
+        "hi": "अक्टूबर 1960 में 11वीं CGPM (सेव्रे, पेरिस) में।",
+        "en": "In October 1960 at the 11th CGPM near Paris."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-007",
+      "f": {
+        "hi": "सातवाँ आधारी SI मात्रक 'मोल (mol)' कब जोड़ा गया?",
+        "en": "When was the seventh base SI unit 'mole (mol)' added?"
+      },
+      "b": {
+        "hi": "1970 में 14वीं CGPM में।",
+        "en": "In 1970 at the 14th CGPM."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-008",
+      "f": {
+        "hi": "ज्योति तीव्रता (Luminous Intensity) का SI मात्रक और संकेत क्या है?",
+        "en": "What is the SI unit and symbol of Luminous Intensity?"
+      },
+      "b": {
+        "hi": "कैंडेला (candela), संकेत cd।",
+        "en": "Candela, symbol cd."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-009",
+      "f": {
+        "hi": "समतल कोण और घन कोण के SI संपूरक मात्रक क्या हैं?",
+        "en": "What are the SI supplementary units of plane angle and solid angle?"
+      },
+      "b": {
+        "hi": "समतल कोण: रेडियन (rad); घन कोण: स्टेरेडियन (sr)।",
+        "en": "Plane angle: radian (rad); Solid angle: steradian (sr)."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-010",
+      "f": {
+        "hi": "FPS, CGS और MKS पद्धतियों के पूर्ण रूप बताइए।",
+        "en": "Give full forms of FPS, CGS, and MKS systems."
+      },
+      "b": {
+        "hi": "FPS: Foot-Pound-Second; CGS: Centimetre-Gram-Second; MKS: Metre-Kilogram-Second।",
+        "en": "FPS: Foot-Pound-Second; CGS: Centimetre-Gram-Second; MKS: Metre-Kilogram-Second."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-011",
+      "f": {
+        "hi": "किस पद्धति को ब्रिटिश पद्धति और किसे मीटरी पद्धति कहते हैं?",
+        "en": "Which system is called British and which is Metric?"
+      },
+      "b": {
+        "hi": "FPS को ब्रिटिश पद्धति और CGS को मीटरी पद्धति कहते हैं।",
+        "en": "FPS is British system; CGS is Metric system."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-012",
+      "f": {
+        "hi": "ताप का SI मात्रक क्या है और इसे कैसे लिखा जाता है?",
+        "en": "What is the SI unit of temperature and how is it written?"
+      },
+      "b": {
+        "hi": "केल्विन (K); इसके साथ डिग्री (°) चिह्न नहीं लगाया जाता (जैसे 273 K)।",
+        "en": "Kelvin (K); no degree (°) symbol is used (e.g., 273 K)."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-013",
+      "f": {
+        "hi": "ग्राम के लिए सही SI संकेत क्या है?",
+        "en": "What is the correct SI symbol for gram?"
+      },
+      "b": {
+        "hi": "केवल 'g' ('gm' नहीं)।",
+        "en": "Only 'g' (not 'gm')."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-014",
+      "f": {
+        "hi": "मिली, माइक्रो, नैनो और पिको के मान बताइए।",
+        "en": "State the values of milli, micro, nano, and pico."
+      },
+      "b": {
+        "hi": "मिली: 10⁻³, माइक्रो: 10⁻⁶, नैनो: 10⁻⁹, पिको: 10⁻¹²।",
+        "en": "milli: 10⁻³, micro: 10⁻⁶, nano: 10⁻⁹, pico: 10⁻¹²."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-015",
+      "f": {
+        "hi": "किलो, मेगा, गिगा और टेरा के मान बताइए।",
+        "en": "State the values of kilo, mega, giga, and tera."
+      },
+      "b": {
+        "hi": "किलो: 10³, मेगा: 10⁶, गिगा: 10⁹, टेरा: 10¹²।",
+        "en": "kilo: 10³, mega: 10⁶, giga: 10⁹, tera: 10¹²."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-016",
+      "f": {
+        "hi": "1 फेम्टो (f) और 1 ऐटो (a) का मान कितना होता है?",
+        "en": "What are the values of 1 femto (f) and 1 atto (a)?"
+      },
+      "b": {
+        "hi": "1 फेम्टो = 10⁻¹⁵ और 1 ऐटो = 10⁻¹⁸।",
+        "en": "1 femto = 10⁻¹⁵ and 1 atto = 10⁻¹⁸."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-017",
+      "f": {
+        "hi": "प्रकाश वर्ष किस राशि का मात्रक है और इसका मान क्या है?",
+        "en": "Light year is a unit of which quantity and what is its value?"
+      },
+      "b": {
+        "hi": "दूरी (Distance) का मात्रक; 1 प्रकाश वर्ष = 9.46 × 10¹⁵ m।",
+        "en": "Unit of distance; 1 light year = 9.46 × 10¹⁵ m."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-018",
+      "f": {
+        "hi": "1 पारसेक कितने प्रकाश वर्ष के बराबर होता है?",
+        "en": "How many light years equal 1 parsec?"
+      },
+      "b": {
+        "hi": "3.26 प्रकाश वर्ष।",
+        "en": "3.26 light years."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-019",
+      "f": {
+        "hi": "1 ऐंग्स्ट्रॉम (Å) कितने मीटर के बराबर होता है?",
+        "en": "How many metres equal 1 Angstrom (Å)?"
+      },
+      "b": {
+        "hi": "10⁻¹⁰ मीटर।",
+        "en": "10⁻¹⁰ metre."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-020",
+      "f": {
+        "hi": "1 इंच कितने सेंटीमीटर और 1 फुट कितने इंच के बराबर होता है?",
+        "en": "How many cm in 1 inch and inches in 1 foot?"
+      },
+      "b": {
+        "hi": "1 इंच = 2.54 cm; 1 फुट = 12 इंच।",
+        "en": "1 inch = 2.54 cm; 1 foot = 12 inches."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-021",
+      "f": {
+        "hi": "1 कैलोरी में कितने जूल और 1 अश्वशक्ति (HP) में कितने वाट होते हैं?",
+        "en": "How many Joules in 1 calorie and Watts in 1 Horsepower?"
+      },
+      "b": {
+        "hi": "1 कैलोरी = 4.2 जूल; 1 HP = 746 वाट।",
+        "en": "1 calorie = 4.2 Joules; 1 HP = 746 Watts."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-022",
+      "f": {
+        "hi": "1 पाउंड, 1 कैरेट, 1 क्विंटल और 1 टन के मान बताइए।",
+        "en": "State values of 1 pound, 1 carat, 1 quintal, and 1 tonne."
+      },
+      "b": {
+        "hi": "1 पाउंड = 0.453 kg; 1 कैरेट = 0.2 g; 1 क्विंटल = 100 kg; 1 टन = 1000 kg।",
+        "en": "1 lb = 0.453 kg; 1 carat = 0.2 g; 1 quintal = 100 kg; 1 tonne = 1000 kg."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-023",
+      "f": {
+        "hi": "1 m² कितने cm² और कितने mm² के बराबर होता है?",
+        "en": "How many cm² and mm² equal 1 m²?"
+      },
+      "b": {
+        "hi": "1 m² = 10⁴ cm² = 10⁶ mm²।",
+        "en": "1 m² = 10⁴ cm² = 10⁶ mm²."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-024",
+      "f": {
+        "hi": "क्षेत्रफल, आयतन और घनत्व के SI मात्रक क्या हैं?",
+        "en": "What are the SI units of area, volume, and density?"
+      },
+      "b": {
+        "hi": "क्षेत्रफल: m², आयतन: m³, घनत्व: kg/m³।",
+        "en": "Area: m², Volume: m³, Density: kg/m³."
+      }
+    },
+    {
+      "id": "B9-SCI-06-FC-025",
+      "f": {
+        "hi": "1 मील में कितने गज और 1 गज में कितने फुट होते हैं?",
+        "en": "How many yards in 1 mile and feet in 1 yard?"
+      },
+      "b": {
+        "hi": "1 मील = 1760 गज; 1 गज = 3 फुट।",
+        "en": "1 mile = 1760 yards; 1 yard = 3 feet."
+      }
+    }
+  ]
+}

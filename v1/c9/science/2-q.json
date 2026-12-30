@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SCI-02",
+  "cls": "9",
+  "sub": "science",
+  "part": "chemistry",
+  "ch": "02",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SCI-02-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन तत्त्व है?",
+        "en": "Which of the following is an element?"
+      },
+      "o": [
+        {
+          "hi": "पीतल",
+          "en": "Brass"
+        },
+        {
+          "hi": "स्टेनलेस स्टील",
+          "en": "Stainless steel"
+        },
+        {
+          "hi": "आर्सेनिक",
+          "en": "Arsenic"
+        },
+        {
+          "hi": "सिलिका",
+          "en": "Silica"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अभ्यास प्रश्न: आर्सेनिक एक उपधातु तत्त्व है; पीतल व स्टील मिश्रधातु और सिलिका यौगिक है।",
+        "en": "Arsenic is a metalloid element; brass & steel are alloys, silica is a compound."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन तत्त्व नहीं है?",
+        "en": "Which of the following is NOT an element?"
+      },
+      "o": [
+        {
+          "hi": "ऑक्सीजन",
+          "en": "Oxygen"
+        },
+        {
+          "hi": "ब्रोमीन",
+          "en": "Bromine"
+        },
+        {
+          "hi": "कागज",
+          "en": "Paper"
+        },
+        {
+          "hi": "जस्ता",
+          "en": "Zinc"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "कागज तत्त्व नहीं बल्कि मिश्रण/यौगिक पदार्थ है।",
+        "en": "Paper is not an element."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन यौगिक है?",
+        "en": "Which of the following is a compound?"
+      },
+      "o": [
+        {
+          "hi": "स्टील",
+          "en": "Steel"
+        },
+        {
+          "hi": "पीतल",
+          "en": "Brass"
+        },
+        {
+          "hi": "आयोडीन",
+          "en": "Iodine"
+        },
+        {
+          "hi": "संगमरमर",
+          "en": "Marble"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "संगमरमर (कैल्सियम कार्बोनेट, CaCO₃) एक यौगिक है।",
+        "en": "Marble (calcium carbonate, CaCO₃) is a compound."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन धातु है?",
+        "en": "Which of the following is a metal?"
+      },
+      "o": [
+        {
+          "hi": "ऐंटिमनी",
+          "en": "Antimony"
+        },
+        {
+          "hi": "ग्रैफाइट",
+          "en": "Graphite"
+        },
+        {
+          "hi": "आयरन",
+          "en": "Iron"
+        },
+        {
+          "hi": "आर्गन",
+          "en": "Argon"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "आयरन (लोहा) एक धातु है; ऐंटिमनी उपधातु और ग्रैफाइट/आर्गन अधातु हैं।",
+        "en": "Iron is a metal."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन मिश्रण है?",
+        "en": "Which of the following is a mixture?"
+      },
+      "o": [
+        {
+          "hi": "बारूद",
+          "en": "Gunpowder"
+        },
+        {
+          "hi": "चूना-पत्थर",
+          "en": "Limestone"
+        },
+        {
+          "hi": "कार्बन डाइऑक्साइड",
+          "en": "Carbon dioxide"
+        },
+        {
+          "hi": "नाइट्रोजन",
+          "en": "Nitrogen"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "बारूद शोरा, गंधक और चारकोल का मिश्रण है।",
+        "en": "Gunpowder is a mixture of nitre, sulphur, and charcoal."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन ठोस-द्रव मिश्रण का प्रतिनिधित्व करता है?",
+        "en": "Which represents a solid-liquid mixture?"
+      },
+      "o": [
+        {
+          "hi": "चीनी और बालू का मिश्रण",
+          "en": "Sugar and sand"
+        },
+        {
+          "hi": "वायु",
+          "en": "Air"
+        },
+        {
+          "hi": "मिट्टी के कणों में वायु",
+          "en": "Air in soil"
+        },
+        {
+          "hi": "नमक का जल में विलयन",
+          "en": "Salt solution in water"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "नमक (ठोस) और जल (द्रव) का विलयन ठोस-द्रव मिश्रण है।",
+        "en": "Salt (solid) in water (liquid) is a solid-liquid mixture."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित मिश्रणों में कौन विलयन (Solution) है?",
+        "en": "Which of the following mixtures is a solution?"
+      },
+      "o": [
+        {
+          "hi": "मिट्टी",
+          "en": "Soil"
+        },
+        {
+          "hi": "समुद्र का जल",
+          "en": "Sea water"
+        },
+        {
+          "hi": "वायु",
+          "en": "Air"
+        },
+        {
+          "hi": "सोडावाटर",
+          "en": "Soda water"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "अभ्यास प्रश्न: सोडावाटर (तथा समुद्र का जल व वायु भी समांग हैं, पाठ्यपुस्तक में सोडावाटर/समुद्री जल प्रमुख विलयन हैं; यहाँ सोडावाटर कार्बन डाइऑक्साइड का जल में वास्तविक विलयन है)।",
+        "en": "Soda water is a true solution of CO₂ in water."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन भौतिक परिवर्तन है?",
+        "en": "Which of the following is a physical change?"
+      },
+      "o": [
+        {
+          "hi": "लोहे में जंग लगना",
+          "en": "Rusting of iron"
+        },
+        {
+          "hi": "मोमबत्ती का जलना",
+          "en": "Burning of candle"
+        },
+        {
+          "hi": "जल का जमना",
+          "en": "Freezing of water"
+        },
+        {
+          "hi": "कोयले का जलना",
+          "en": "Burning of coal"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "जल का जमकर बर्फ बनना अस्थायी व उत्क्रमणीय भौतिक परिवर्तन है।",
+        "en": "Freezing of water is a reversible physical change."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन रासायनिक परिवर्तन का उदाहरण है?",
+        "en": "Which is an example of a chemical change?"
+      },
+      "o": [
+        {
+          "hi": "जल का उबलना",
+          "en": "Boiling of water"
+        },
+        {
+          "hi": "लोहे का पिघलना",
+          "en": "Melting of iron"
+        },
+        {
+          "hi": "जलवाष्प का संघनन",
+          "en": "Condensation of steam"
+        },
+        {
+          "hi": "कोयले का जलना",
+          "en": "Burning of coal"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "कोयले का जलकर CO₂ बनाना एक स्थायी रासायनिक परिवर्तन है।",
+        "en": "Burning of coal to form CO₂ is a chemical change."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "खड़िया (Chalk) क्या है?",
+        "en": "What is chalk?"
+      },
+      "o": [
+        {
+          "hi": "मिश्रण",
+          "en": "Mixture"
+        },
+        {
+          "hi": "तत्त्व",
+          "en": "Element"
+        },
+        {
+          "hi": "यौगिक",
+          "en": "Compound"
+        },
+        {
+          "hi": "उपधातु",
+          "en": "Metalloid"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "खड़िया (कैल्सियम कार्बोनेट, CaCO₃) एक यौगिक है।",
+        "en": "Chalk (CaCO₃) is a compound."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "रेत के सूक्ष्म कणों का जल में मिश्रण निम्नलिखित में किसका उदाहरण है?",
+        "en": "A mixture of fine sand particles in water is an example of:"
+      },
+      "o": [
+        {
+          "hi": "विलयन",
+          "en": "Solution"
+        },
+        {
+          "hi": "कोलॉइड",
+          "en": "Colloid"
+        },
+        {
+          "hi": "निलंबन",
+          "en": "Suspension"
+        },
+        {
+          "hi": "संतृप्त विलयन",
+          "en": "Saturated solution"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "रेत के कण जल में घुलते नहीं बल्कि निलंबित रहते हैं और नीचे बैठ जाते हैं।",
+        "en": "Fine sand in water forms a suspension."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कोलॉइडी विलयन में कणों का टेढ़े-मेढ़े मार्गों से गमन क्या कहलाता है?",
+        "en": "Zig-zag motion of particles in a colloidal solution is called:"
+      },
+      "o": [
+        {
+          "hi": "टिंडल प्रभाव",
+          "en": "Tyndall effect"
+        },
+        {
+          "hi": "ब्राउनी गति",
+          "en": "Brownian motion"
+        },
+        {
+          "hi": "पैल्टियर प्रभाव",
+          "en": "Peltier effect"
+        },
+        {
+          "hi": "इनमें कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कोलॉइड कणों की अनवरत टेढ़ी-मेढ़ी गति ब्राउनी गति कहलाती है।",
+        "en": "Zig-zag movement of colloidal particles is Brownian motion."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भूपर्पटी में ज्ञात कुल तत्त्वों की संख्या कितनी है?",
+        "en": "What is the total number of known elements?"
+      },
+      "o": [
+        {
+          "hi": "92",
+          "en": "92"
+        },
+        {
+          "hi": "108",
+          "en": "108"
+        },
+        {
+          "hi": "118",
+          "en": "118"
+        },
+        {
+          "hi": "125",
+          "en": "125"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अब तक 118 तत्त्व खोजे जा चुके हैं जिनमें 92 प्राकृतिक हैं।",
+        "en": "118 elements are known so far, of which 92 are natural."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कमरे के ताप पर द्रव अवस्था में पाई जाने वाली धातु कौन-सी है?",
+        "en": "Which metal exists in liquid state at room temperature?"
+      },
+      "o": [
+        {
+          "hi": "सोडियम",
+          "en": "Sodium"
+        },
+        {
+          "hi": "पारा (Mercury)",
+          "en": "Mercury (Hg)"
+        },
+        {
+          "hi": "ताँबा",
+          "en": "Copper"
+        },
+        {
+          "hi": "सोना",
+          "en": "Gold"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पारा (Hg) एकमात्र धातु है जो कमरे के ताप पर द्रव अवस्था में मिलती है।",
+        "en": "Mercury (Hg) is the only metal liquid at room temperature."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कमरे के ताप पर द्रव अवस्था में पाई जाने वाली अधातु कौन-सी है?",
+        "en": "Which non-metal exists in liquid state at room temperature?"
+      },
+      "o": [
+        {
+          "hi": "क्लोरीन",
+          "en": "Chlorine"
+        },
+        {
+          "hi": "आयोडीन",
+          "en": "Iodine"
+        },
+        {
+          "hi": "ब्रोमीन (Br)",
+          "en": "Bromine (Br)"
+        },
+        {
+          "hi": "सल्फर",
+          "en": "Sulphur"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "ब्रोमीन एकमात्र अधातु है जो द्रव अवस्था में पाई जाती है।",
+        "en": "Bromine is the only liquid non-metal."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कौन-सी अधातु ऊष्मा एवं विद्युत की सुचालक होती है?",
+        "en": "Which non-metal conducts heat and electricity?"
+      },
+      "o": [
+        {
+          "hi": "हीरा",
+          "en": "Diamond"
+        },
+        {
+          "hi": "ग्रेफाइट",
+          "en": "Graphite"
+        },
+        {
+          "hi": "गंधक",
+          "en": "Sulphur"
+        },
+        {
+          "hi": "फॉस्फोरस",
+          "en": "Phosphorus"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कार्बन का अपरूप ग्रेफाइट अधातु होते हुए भी विद्युत का सुचालक है।",
+        "en": "Graphite, an allotrope of carbon, is a conducting non-metal."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कौन-सी अधातु चमकीली (Lustrous) होती है?",
+        "en": "Which non-metal is lustrous?"
+      },
+      "o": [
+        {
+          "hi": "आयोडीन",
+          "en": "Iodine"
+        },
+        {
+          "hi": "नाइट्रोजन",
+          "en": "Nitrogen"
+        },
+        {
+          "hi": "सल्फर",
+          "en": "Sulphur"
+        },
+        {
+          "hi": "ऑक्सीजन",
+          "en": "Oxygen"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अधातुओं में सामान्यतः चमक नहीं होती, पर आयोडीन इसका अपवाद है।",
+        "en": "Iodine is an exception among non-metals as it has lustre."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ऊष्मा एवं विद्युत का सर्वोत्तम चालक धातु कौन-सा है?",
+        "en": "Which metal is the best conductor of heat and electricity?"
+      },
+      "o": [
+        {
+          "hi": "लोहा",
+          "en": "Iron"
+        },
+        {
+          "hi": "ताँबा",
+          "en": "Copper"
+        },
+        {
+          "hi": "चाँदी (Silver)",
+          "en": "Silver (Ag)"
+        },
+        {
+          "hi": "ऐलुमिनियम",
+          "en": "Aluminium"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "चाँदी (Ag) ऊष्मा और विद्युत की सर्वोत्तम सुचालक है।",
+        "en": "Silver (Ag) is the best conductor of heat and electricity."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्न में से कौन-सी धातु चाकू से आसानी से काटी जा सकती है?",
+        "en": "Which metal can be easily cut with a knife?"
+      },
+      "o": [
+        {
+          "hi": "लोहा",
+          "en": "Iron"
+        },
+        {
+          "hi": "सोडियम (Na)",
+          "en": "Sodium (Na)"
+        },
+        {
+          "hi": "ताँबा",
+          "en": "Copper"
+        },
+        {
+          "hi": "जस्ता",
+          "en": "Zinc"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सोडियम (Na), पोटैशियम (K) और लिथियम (Li) मुलायम धातुएँ हैं जो चाकू से कट जाती हैं।",
+        "en": "Na, K, and Li are soft metals easily cut with a knife."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जल (H₂O) में हाइड्रोजन और ऑक्सीजन के भारों का अनुपात सदैव कितना रहता है?",
+        "en": "In water (H₂O), the mass ratio of hydrogen to oxygen is always:"
+      },
+      "o": [
+        {
+          "hi": "1 : 2",
+          "en": "1 : 2"
+        },
+        {
+          "hi": "1 : 8",
+          "en": "1 : 8"
+        },
+        {
+          "hi": "3 : 8",
+          "en": "3 : 8"
+        },
+        {
+          "hi": "2 : 1",
+          "en": "2 : 1"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जल के किसी भी स्रोत में H और O का भारानुपात सदैव 1:8 रहता है।",
+        "en": "The mass ratio of H to O in water is always 1:8."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कार्बन डाइऑक्साइड (CO₂) में कार्बन और ऑक्सीजन का भारानुपात कितना होता है?",
+        "en": "What is the mass ratio of carbon to oxygen in CO₂?"
+      },
+      "o": [
+        {
+          "hi": "1 : 8",
+          "en": "1 : 8"
+        },
+        {
+          "hi": "3 : 8",
+          "en": "3 : 8"
+        },
+        {
+          "hi": "1 : 2",
+          "en": "1 : 2"
+        },
+        {
+          "hi": "4 : 3",
+          "en": "4 : 3"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "CO₂ में कार्बन (12) और ऑक्सीजन (32) का भारानुपात 12:32 = 3:8 होता है।",
+        "en": "In CO₂, C:O by mass is 12:32 = 3:8."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "फेरस सल्फाइड (FeS) बनाने के लिए लोहे और गंधक को किस भारानुपात में गर्म किया जाता है?",
+        "en": "In what mass ratio are iron and sulphur heated to form ferrous sulphide (FeS)?"
+      },
+      "o": [
+        {
+          "hi": "1 : 8",
+          "en": "1 : 8"
+        },
+        {
+          "hi": "3 : 8",
+          "en": "3 : 8"
+        },
+        {
+          "hi": "7 : 4",
+          "en": "7 : 4"
+        },
+        {
+          "hi": "2 : 3",
+          "en": "2 : 3"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पाठ्यपुस्तक के अनुसार लौहचूर्ण और गंधक को 7:4 के भारानुपात में गर्म करने पर FeS बनता है।",
+        "en": "Heating iron and sulphur in 7:4 mass ratio forms FeS."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्न में से कौन-सा शुद्ध नमक में मिलाकर बाजार में आयोडीनयुक्त नमक के रूप में बेचा जाता है?",
+        "en": "What is added to pure salt to make iodised salt?"
+      },
+      "o": [
+        {
+          "hi": "सोडियम आयोडेट",
+          "en": "Sodium iodate"
+        },
+        {
+          "hi": "पोटैशियम क्लोराइड",
+          "en": "Potassium chloride"
+        },
+        {
+          "hi": "कॉपर सल्फेट",
+          "en": "Copper sulphate"
+        },
+        {
+          "hi": "कैल्सियम ऑक्साइड",
+          "en": "Calcium oxide"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पाठ्यपुस्तक (पृ. 25) के अनुसार शुद्ध नमक में सोडियम आयोडेट मिलाकर आयोडीनयुक्त नमक बनाते हैं।",
+        "en": "Per textbook p. 25, sodium iodate is added to make iodised salt."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अशुद्ध पोटाश एलम (फिटकरी) को किस विधि द्वारा शुद्ध किया जाता है?",
+        "en": "How is impure potash alum purified?"
+      },
+      "o": [
+        {
+          "hi": "ऊर्ध्वपातन",
+          "en": "Sublimation"
+        },
+        {
+          "hi": "रवाकरण (Crystallisation)",
+          "en": "Crystallisation"
+        },
+        {
+          "hi": "क्रोमैटोग्राफी",
+          "en": "Chromatography"
+        },
+        {
+          "hi": "चुंबकीय पृथक्करण",
+          "en": "Magnetic separation"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अशुद्ध फिटकरी के विलयन से शुद्ध रवे प्राप्त करने हेतु रवाकरण विधि अपनाई जाती है।",
+        "en": "Crystallisation purifies impure potash alum."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "तेल और जल के मिश्रण को किस उपकरण द्वारा अलग किया जाता है?",
+        "en": "Which apparatus separates oil and water?"
+      },
+      "o": [
+        {
+          "hi": "लीबिग संघनक",
+          "en": "Liebig condenser"
+        },
+        {
+          "hi": "पृथक्कारी कीप",
+          "en": "Separating funnel"
+        },
+        {
+          "hi": "छन्नन पत्र",
+          "en": "Filter paper"
+        },
+        {
+          "hi": "प्रभाजक स्तंभ",
+          "en": "Fractionating column"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दो अमिश्रणीय द्रवों (तेल व जल) को पृथक्कारी कीप से अलग किया जाता है।",
+        "en": "Separating funnel separates immiscible liquids like oil and water."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मेथिल ऐल्कोहॉल (65°C) और एसीटोन (56°C) के मिश्रण को किस विधि से पृथक करते हैं?",
+        "en": "How is a mixture of methanol (65°C) and acetone (56°C) separated?"
+      },
+      "o": [
+        {
+          "hi": "साधारण स्रवण",
+          "en": "Simple distillation"
+        },
+        {
+          "hi": "प्रभाजी स्रवण (Fractional distillation)",
+          "en": "Fractional distillation"
+        },
+        {
+          "hi": "ऊर्ध्वपातन",
+          "en": "Sublimation"
+        },
+        {
+          "hi": "छानना",
+          "en": "Filtration"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जब दो मिश्रणीय द्रवों के क्वथनांक का अंतर 10°C या कम हो, तो प्रभाजी स्रवण प्रयुक्त होता है।",
+        "en": "Fractional distillation separates miscible liquids whose BPs differ by ≤10°C."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पेट्रोलियम के विभिन्न अवयवों को अलग करने के लिए कौन-सी विधि अपनाई जाती है?",
+        "en": "Which method separates different fractions of petroleum?"
+      },
+      "o": [
+        {
+          "hi": "प्रभाजी स्रवण",
+          "en": "Fractional distillation"
+        },
+        {
+          "hi": "रवाकरण",
+          "en": "Crystallisation"
+        },
+        {
+          "hi": "अपकेंद्रीकरण",
+          "en": "Centrifugation"
+        },
+        {
+          "hi": "निथारना",
+          "en": "Decantation"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पेट्रोलियम शोधन में प्रभाजी स्रवण विधि का उपयोग होता है।",
+        "en": "Fractional distillation is used in petroleum refining."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-028",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "स्याही में मौजूद विभिन्न रंगों को पृथक करने की तकनीक क्या कहलाती है?",
+        "en": "Which technique separates different coloured dyes in ink?"
+      },
+      "o": [
+        {
+          "hi": "क्रोमैटोग्राफी",
+          "en": "Chromatography"
+        },
+        {
+          "hi": "ऊर्ध्वपातन",
+          "en": "Sublimation"
+        },
+        {
+          "hi": "चुंबकीय पृथक्करण",
+          "en": "Magnetic separation"
+        },
+        {
+          "hi": "स्रवण",
+          "en": "Distillation"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "ग्रीक 'Chroma' (रंग) से बनी क्रोमैटोग्राफी विधि से स्याही के रंग अलग होते हैं।",
+        "en": "Chromatography separates coloured components of ink."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "द्रवीभूत वायु (-200°C) को गर्म करने पर सबसे पहले कौन-सी गैस अलग होती है?",
+        "en": "On warming liquid air (-200°C), which gas separates first?"
+      },
+      "o": [
+        {
+          "hi": "ऑक्सीजन (-183°C)",
+          "en": "Oxygen (-183°C)"
+        },
+        {
+          "hi": "नाइट्रोजन (-196°C)",
+          "en": "Nitrogen (-196°C)"
+        },
+        {
+          "hi": "कार्बन डाइऑक्साइड (-78°C)",
+          "en": "CO₂ (-78°C)"
+        },
+        {
+          "hi": "आर्गन",
+          "en": "Argon"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नाइट्रोजन का क्वथनांक (-196°C) ऑक्सीजन (-183°C) से कम है, अतः नाइट्रोजन पहले अलग होती है।",
+        "en": "Nitrogen boils off first at -196°C before oxygen at -183°C."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "वायु को ठंडा करने पर किस ताप पर कार्बन डाइऑक्साइड शुष्क बर्फ के रूप में अलग हो जाती है?",
+        "en": "At what temperature does CO₂ separate as dry ice when cooling air?"
+      },
+      "o": [
+        {
+          "hi": "0°C",
+          "en": "0°C"
+        },
+        {
+          "hi": "-78°C",
+          "en": "-78°C"
+        },
+        {
+          "hi": "-183°C",
+          "en": "-183°C"
+        },
+        {
+          "hi": "-196°C",
+          "en": "-196°C"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "-78°C पर कार्बन डाइऑक्साइड ठोस (शुष्क बर्फ) बनकर अलग हो जाती है।",
+        "en": "CO₂ freezes as dry ice at -78°C."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जल शुद्धिकरण में थिराने की टंकी में कौन-सा पदार्थ निलंबित अशुद्धियाँ नीचे बैठाने के लिए मिलाया जाता है?",
+        "en": "Which substance is added in the sedimentation tank to settle impurities during water purification?"
+      },
+      "o": [
+        {
+          "hi": "पोटाश एलम (फिटकरी)",
+          "en": "Potash alum"
+        },
+        {
+          "hi": "नमक",
+          "en": "Salt"
+        },
+        {
+          "hi": "चीनी",
+          "en": "Sugar"
+        },
+        {
+          "hi": "पेट्रोल",
+          "en": "Petrol"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "फिटकरी (पोटाश एलम) से निलंबित गंदगी तलछट बनकर नीचे बैठ जाती है।",
+        "en": "Potash alum coagulates and settles suspended impurities."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-032",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जल शुद्धिकरण की अंतिम टंकी (क्लोरीनीकरण टंकी) में जीवाणु नष्ट करने हेतु क्या मिलाया जाता है?",
+        "en": "What is added in the chlorination tank to kill germs in drinking water?"
+      },
+      "o": [
+        {
+          "hi": "क्लोरीन या विरंजक चूर्ण",
+          "en": "Chlorine or bleaching powder"
+        },
+        {
+          "hi": "बालू",
+          "en": "Sand"
+        },
+        {
+          "hi": "कोयला",
+          "en": "Coal"
+        },
+        {
+          "hi": "सल्फर",
+          "en": "Sulphur"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "क्लोरीन या विरंजक चूर्ण (CaOCl₂) से जल के हानिकारक जीवाणु नष्ट होते हैं।",
+        "en": "Chlorine or bleaching powder disinfects water."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गंधक (Sulphur) किस विलायक में घुलनशील है?",
+        "en": "In which solvent is sulphur soluble?"
+      },
+      "o": [
+        {
+          "hi": "जल",
+          "en": "Water"
+        },
+        {
+          "hi": "कार्बन डाइसल्फाइड (CS₂)",
+          "en": "Carbon disulphide (CS₂)"
+        },
+        {
+          "hi": "दूध",
+          "en": "Milk"
+        },
+        {
+          "hi": "नमक विलयन",
+          "en": "Salt solution"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गंधक जल में अघुलनशील पर कार्बन डाइसल्फाइड में घुलनशील है।",
+        "en": "Sulphur dissolves in carbon disulphide (CS₂)."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-034",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दूध से मक्खन (क्रीम) निकालने की विधि क्या कहलाती है?",
+        "en": "Which method is used to separate cream from milk?"
+      },
+      "o": [
+        {
+          "hi": "छानना",
+          "en": "Filtration"
+        },
+        {
+          "hi": "अपकेंद्रीकरण / मंथन",
+          "en": "Centrifugation"
+        },
+        {
+          "hi": "ऊर्ध्वपातन",
+          "en": "Sublimation"
+        },
+        {
+          "hi": "रवाकरण",
+          "en": "Crystallisation"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अपकेंद्रीकरण से हल्का मक्खन ऊपर तैरकर अलग हो जाता है।",
+        "en": "Centrifugation separates lighter cream from milk."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "वास्तविक विलयन के कणों का व्यास कितना होता है?",
+        "en": "What is the diameter of particles in a true solution?"
+      },
+      "o": [
+        {
+          "hi": "10⁻⁸ cm से कम",
+          "en": "Less than 10⁻⁸ cm"
+        },
+        {
+          "hi": "10⁻⁷ से 10⁻⁵ cm",
+          "en": "10⁻⁷ to 10⁻⁵ cm"
+        },
+        {
+          "hi": "10⁻⁵ cm से बड़ा",
+          "en": "Larger than 10⁻⁵ cm"
+        },
+        {
+          "hi": "1 mm",
+          "en": "1 mm"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "वास्तविक विलयन के कण अत्यंत सूक्ष्म (10⁻⁸ cm से कम) होते हैं।",
+        "en": "True solution particles are smaller than 10⁻⁸ cm."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-036",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कोलॉइड विलयन के कणों का आकार किस सीमा में होता है?",
+        "en": "Particle size in a colloidal solution lies in the range:"
+      },
+      "o": [
+        {
+          "hi": "< 10⁻⁸ cm",
+          "en": "< 10⁻⁸ cm"
+        },
+        {
+          "hi": "10⁻⁷ cm से 10⁻⁵ cm",
+          "en": "10⁻⁷ cm to 10⁻⁵ cm"
+        },
+        {
+          "hi": "> 10⁻³ cm",
+          "en": "> 10⁻³ cm"
+        },
+        {
+          "hi": "1 cm",
+          "en": "1 cm"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कोलॉइड कण वास्तविक विलयन और निलंबन के बीच (10⁻⁷ से 10⁻⁵ cm) के होते हैं।",
+        "en": "Colloidal particles range from 10⁻⁷ cm to 10⁻⁵ cm."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निलंबन (Suspension) के कणों का व्यास होता है:",
+        "en": "Particle diameter of a suspension is:"
+      },
+      "o": [
+        {
+          "hi": "10⁻⁸ cm से कम",
+          "en": "Less than 10⁻⁸ cm"
+        },
+        {
+          "hi": "10⁻⁷ cm",
+          "en": "10⁻⁷ cm"
+        },
+        {
+          "hi": "10⁻⁵ cm या अधिक",
+          "en": "10⁻⁵ cm or larger"
+        },
+        {
+          "hi": "शून्य",
+          "en": "Zero"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "निलंबन के कण 10⁻⁵ cm या बड़े होने के कारण नग्न आँखों से दिखते हैं।",
+        "en": "Suspension particles are 10⁻⁵ cm or larger and visible to naked eyes."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-038",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कोलॉइड विलयन से प्रकाश की किरण गुजारने पर प्रकाश का फैलना क्या कहलाता है?",
+        "en": "Scattering of a beam of light passing through a colloid is called:"
+      },
+      "o": [
+        {
+          "hi": "ब्राउनी गति",
+          "en": "Brownian motion"
+        },
+        {
+          "hi": "टिंडल प्रभाव",
+          "en": "Tyndall effect"
+        },
+        {
+          "hi": "परावर्तन",
+          "en": "Reflection"
+        },
+        {
+          "hi": "अपवर्तन",
+          "en": "Refraction"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कोलॉइड कणों द्वारा प्रकाश का प्रकीर्णन टिंडल प्रभाव कहलाता है।",
+        "en": "Scattering of light by colloids is the Tyndall effect."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन पायस (Emulsion) का उदाहरण है?",
+        "en": "Which of the following is an example of an emulsion?"
+      },
+      "o": [
+        {
+          "hi": "धुआँ",
+          "en": "Smoke"
+        },
+        {
+          "hi": "मक्खन",
+          "en": "Butter"
+        },
+        {
+          "hi": "दूध",
+          "en": "Milk"
+        },
+        {
+          "hi": "स्याही",
+          "en": "Ink"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "दूध व हेयर क्रीम पायस (द्रव में द्रव) के उदाहरण हैं।",
+        "en": "Milk and hair cream are emulsions (liquid in liquid)."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "धुआँ, बादल और कुहासा किस प्रकार के कोलॉइड हैं?",
+        "en": "Smoke, clouds, and fog belong to which type of colloid?"
+      },
+      "o": [
+        {
+          "hi": "सोल",
+          "en": "Sol"
+        },
+        {
+          "hi": "जेल",
+          "en": "Gel"
+        },
+        {
+          "hi": "पायस",
+          "en": "Emulsion"
+        },
+        {
+          "hi": "एरोसोल (Aerosol)",
+          "en": "Aerosol"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "गैस में ठोस या द्रव का परिक्षेपण एरोसोल कहलाता है।",
+        "en": "Solid or liquid dispersed in gas forms an aerosol."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मक्खन और पनीर किस प्रकार के कोलॉइड हैं?",
+        "en": "Butter and cheese are examples of:"
+      },
+      "o": [
+        {
+          "hi": "जेल (Gel)",
+          "en": "Gel"
+        },
+        {
+          "hi": "एरोसोल",
+          "en": "Aerosol"
+        },
+        {
+          "hi": "सोल",
+          "en": "Sol"
+        },
+        {
+          "hi": "वास्तविक विलयन",
+          "en": "True solution"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मक्खन व पनीर जेल (ठोस में द्रव) हैं।",
+        "en": "Butter and cheese are gels."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-042",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "विद्युत क्षेत्र के प्रभाव से आवेशित कोलॉइड कणों का विपरीत इलेक्ट्रोड की ओर गमन कहलाता है:",
+        "en": "Movement of charged colloidal particles under an electric field is called:"
+      },
+      "o": [
+        {
+          "hi": "टिंडल प्रभाव",
+          "en": "Tyndall effect"
+        },
+        {
+          "hi": "ब्राउनी गति",
+          "en": "Brownian motion"
+        },
+        {
+          "hi": "वैद्युतकण-संचलन (Electrophoresis)",
+          "en": "Electrophoresis"
+        },
+        {
+          "hi": "रवाकरण",
+          "en": "Crystallisation"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "इसे वैद्युतकण-संचलन कहते हैं।",
+        "en": "This is called electrophoresis."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "90 g जल में 10 g यूरिया घोलने पर विलयन का द्रव्यमान प्रतिशत सांद्रण कितना होगा?",
+        "en": "If 10 g urea is dissolved in 90 g water, what is the mass % concentration?"
+      },
+      "o": [
+        {
+          "hi": "9%",
+          "en": "9%"
+        },
+        {
+          "hi": "10%",
+          "en": "10%"
+        },
+        {
+          "hi": "11.1%",
+          "en": "11.1%"
+        },
+        {
+          "hi": "90%",
+          "en": "90%"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सांद्रण = [10 / (90 + 10)] × 100 = 10%।",
+        "en": "Concentration = [10 / (90 + 10)] × 100 = 10%."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-044",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "25°C पर 35 g संतृप्त सोडियम नाइट्रेट विलयन को वाष्पित करने पर 9 g ठोस बचता है। इसकी विलेयता क्या है?",
+        "en": "35 g saturated NaNO₃ solution at 25°C leaves 9 g solid on evaporation. What is its solubility?"
+      },
+      "o": [
+        {
+          "hi": "25.7 g",
+          "en": "25.7 g"
+        },
+        {
+          "hi": "34.6 g",
+          "en": "34.6 g"
+        },
+        {
+          "hi": "45.0 g",
+          "en": "45.0 g"
+        },
+        {
+          "hi": "9.0 g",
+          "en": "9.0 g"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "विलायक = 35 - 9 = 26 g; विलेयता = (9 / 26) × 100 = 34.6 g / 100 g जल (पाठ्यपुस्तक उदाहरण)।",
+        "en": "Solvent = 35 - 9 = 26 g; Solubility = (9/26)×100 = 34.6 g per 100 g water."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ताप बढ़ाने पर द्रव में गैस की विलेयता पर क्या प्रभाव पड़ता है?",
+        "en": "How does increasing temperature affect the solubility of a gas in a liquid?"
+      },
+      "o": [
+        {
+          "hi": "बढ़ती है",
+          "en": "Increases"
+        },
+        {
+          "hi": "घटती है",
+          "en": "Decreases"
+        },
+        {
+          "hi": "स्थिर रहती है",
+          "en": "Stays constant"
+        },
+        {
+          "hi": "अनंत हो जाती है",
+          "en": "Becomes infinite"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ताप बढ़ने पर द्रव में ठोस की विलेयता बढ़ती है, पर गैस की विलेयता घटती है।",
+        "en": "Gas solubility in liquid decreases as temperature increases."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "दाब बढ़ाने पर द्रव में गैस की विलेयता पर क्या प्रभाव पड़ता है?",
+        "en": "How does increasing pressure affect gas solubility in a liquid?"
+      },
+      "o": [
+        {
+          "hi": "बढ़ती है",
+          "en": "Increases"
+        },
+        {
+          "hi": "घटती है",
+          "en": "Decreases"
+        },
+        {
+          "hi": "शून्य हो जाती है",
+          "en": "Becomes zero"
+        },
+        {
+          "hi": "कोई प्रभाव नहीं",
+          "en": "No effect"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "दाब बढ़ाने पर गैस की विलेयता बढ़ती है; इसी से सोडावाटर में उच्च दाब पर CO₂ घोली जाती है।",
+        "en": "Higher pressure increases gas solubility (e.g., CO₂ in soda water)."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "टिंचर आयोडीन किन दो पदार्थों का समांग मिश्रण है?",
+        "en": "Tincture of iodine is a homogeneous mixture of:"
+      },
+      "o": [
+        {
+          "hi": "आयोडीन व जल",
+          "en": "Iodine and water"
+        },
+        {
+          "hi": "आयोडीन व एथेनॉल (ऐल्कोहॉल)",
+          "en": "Iodine and ethanol"
+        },
+        {
+          "hi": "नमक व जल",
+          "en": "Salt and water"
+        },
+        {
+          "hi": "गंधक व जल",
+          "en": "Sulphur and water"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आयोडीन का एथेनॉल में विलयन टिंचर आयोडीन कहलाता है।",
+        "en": "Iodine dissolved in ethanol is tincture of iodine."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-048",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पीतल (Brass) किन धातुओं की मिश्रधातु है?",
+        "en": "Brass is an alloy of which metals?"
+      },
+      "o": [
+        {
+          "hi": "लोहा और कार्बन",
+          "en": "Iron and carbon"
+        },
+        {
+          "hi": "ताँबा और जस्ता",
+          "en": "Copper and zinc"
+        },
+        {
+          "hi": "सोना और चाँदी",
+          "en": "Gold and silver"
+        },
+        {
+          "hi": "ताँबा और टिन",
+          "en": "Copper and tin"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पीतल ताँबा और जस्ता का समांग मिश्रण (मिश्रधातु) है।",
+        "en": "Brass is an alloy of copper and zinc."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-049",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भौतिक परिवर्तन के बारे में कौन-सा कथन सही है?",
+        "en": "Which statement is true about a physical change?"
+      },
+      "o": [
+        {
+          "hi": "यह स्थायी होता है",
+          "en": "It is permanent"
+        },
+        {
+          "hi": "इसमें नया पदार्थ बनता है",
+          "en": "A new substance is formed"
+        },
+        {
+          "hi": "यह अस्थायी व उत्क्रमणीय होता है",
+          "en": "It is temporary and reversible"
+        },
+        {
+          "hi": "द्रव्यमान बदल जाता है",
+          "en": "Mass changes"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "भौतिक परिवर्तन अस्थायी व उत्क्रमणीय होता है तथा इसमें कोई नया पदार्थ नहीं बनता।",
+        "en": "A physical change is temporary and reversible with no new substance."
+      }
+    },
+    {
+      "id": "B9-SCI-02-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "स्रवण (Distillation) विधि में वाष्प को ठंडा कर द्रव में बदलने वाले उपकरण को क्या कहते हैं?",
+        "en": "What is the apparatus that cools vapour into liquid in distillation called?"
+      },
+      "o": [
+        {
+          "hi": "पृथक्कारी कीप",
+          "en": "Separating funnel"
+        },
+        {
+          "hi": "लीबिग संघनक (Liebig condenser)",
+          "en": "Liebig condenser"
+        },
+        {
+          "hi": "अपकेंद्रित्र",
+          "en": "Centrifuge"
+        },
+        {
+          "hi": "बीकर",
+          "en": "Beaker"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्रवण उपकरण में वाष्प को ठंडा करने हेतु लीबिग संघनक जुड़ा रहता है।",
+        "en": "A Liebig condenser condenses vapour back to liquid in distillation."
+      }
+    },
+    {
+      "id": "B9-SCI-02-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "तत्त्व और यौगिक में तीन प्रमुख अंतर लिखिए।",
+        "en": "Write three main differences between an element and a compound."
+      },
+      "m": {
+        "hi": "1. तत्त्व को किसी भी विधि से सरल पदार्थों में नहीं बाँटा जा सकता, जबकि यौगिक को रासायनिक विधि से बाँटा जा सकता है। 2. तत्त्व एक ही प्रकार के परमाणुओं से बना होता है, जबकि यौगिक विभिन्न प्रकार के परमाणुओं से। 3. तत्त्व का सूक्ष्मतम कण परमाणु और यौगिक का अणु होता है।",
+        "en": "1. An element cannot be split further, whereas a compound can be decomposed chemically. 2. An element has one kind of atom; a compound has different atoms. 3. Smallest unit of an element is an atom; of a compound is a molecule."
+      },
+      "pts": [
+        {
+          "hi": "विभाजन व परमाणुओं का अंतर",
+          "en": "Decomposition & atom-type difference"
+        },
+        {
+          "hi": "सूक्ष्मतम कण (परमाणु बनाम अणु)",
+          "en": "Smallest particle (atom vs molecule)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मिश्रण और यौगिक में कोई तीन अंतर स्पष्ट करें।",
+        "en": "State any three differences between a mixture and a compound."
+      },
+      "m": {
+        "hi": "1. मिश्रण में अवयव किसी भी अनुपात में होते हैं, यौगिक में निश्चित भारानुपात में। 2. मिश्रण को भौतिक विधि से अलग किया जा सकता है, यौगिक को नहीं। 3. मिश्रण में अवयवों के गुण कायम रहते हैं और ऊर्जा परिवर्तन नहीं होता, जबकि यौगिक के गुण भिन्न होते हैं और ऊर्जा परिवर्तन होता है।",
+        "en": "1. Mixture has variable composition; compound has fixed ratio. 2. Mixture is separable physically; compound is not. 3. Mixture retains component properties without energy change; compound has new properties with energy change."
+      },
+      "pts": [
+        {
+          "hi": "अनुपात व पृथक्करण का अंतर",
+          "en": "Ratio & separation difference"
+        },
+        {
+          "hi": "गुणों व ऊर्जा परिवर्तन का अंतर",
+          "en": "Properties & energy change difference"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "धातु और अधातु के कोई चार भौतिक गुणों में अंतर लिखें।",
+        "en": "Write four physical differences between metals and non-metals."
+      },
+      "m": {
+        "hi": "1. धातुएँ ऊष्मा व विद्युत की सुचालक होती हैं, अधातुएँ कुचालक (अपवाद ग्रेफाइट)। 2. धातुएँ आघातवर्धनीय व तन्य होती हैं, अधातुएँ भंगुर। 3. धातुओं में धात्वीय चमक होती है, अधातुओं में नहीं (अपवाद आयोडीन)। 4. धातुएँ प्रायः ठोस (अपवाद पारा), अधातुएँ ठोस, द्रव (ब्रोमीन) व गैस तीनों रूप में मिलती हैं।",
+        "en": "1. Metals conduct heat/electricity; non-metals don't (except graphite). 2. Metals are malleable/ductile; non-metals are brittle. 3. Metals have lustre; non-metals don't (except iodine). 4. Metals are mostly solid (except Hg); non-metals occur in all 3 states."
+      },
+      "pts": [
+        {
+          "hi": "चालकता व आघातवर्धनीयता",
+          "en": "Conductivity & malleability"
+        },
+        {
+          "hi": "चमक व भौतिक अवस्था",
+          "en": "Lustre & physical state"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भौतिक परिवर्तन और रासायनिक परिवर्तन में क्या अंतर है? दो-दो उदाहरण दें।",
+        "en": "Differentiate between physical and chemical changes with two examples each."
+      },
+      "m": {
+        "hi": "भौतिक परिवर्तन अस्थायी व उत्क्रमणीय होता है और नया पदार्थ नहीं बनता (जैसे जल का जमना, मोम का पिघलना)। रासायनिक परिवर्तन स्थायी व अनुत्क्रमणीय होता है और नए गुणों वाला पदार्थ बनता है (जैसे लोहे में जंग लगना, कोयले का जलना)।",
+        "en": "Physical change is temporary/reversible with no new substance (freezing water, melting wax). Chemical change is permanent/irreversible forming a new substance (rusting of iron, burning coal)."
+      },
+      "pts": [
+        {
+          "hi": "स्थायित्व व नए पदार्थ का अंतर",
+          "en": "Permanence & new substance difference"
+        },
+        {
+          "hi": "दो-दो सही उदाहरण",
+          "en": "Two correct examples each"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "टिंडल प्रभाव (Tyndall Effect) और ब्राउनी गति (Brownian Motion) क्या हैं?",
+        "en": "What are Tyndall effect and Brownian motion?"
+      },
+      "m": {
+        "hi": "किसी कोलॉइड विलयन से प्रकाश की किरण गुजारने पर कणों द्वारा प्रकाश के प्रकीर्णन से किरण का पथ चमकता दिखना टिंडल प्रभाव कहलाता है। कोलॉइड कणों का विलयन के भीतर टेढ़े-मेढ़े (zig-zag) मार्ग से अनवरत गमन ब्राउनी गति कहलाता है।",
+        "en": "Scattering of a light beam by colloidal particles making the light path visible is the Tyndall effect. Continuous zig-zag motion of colloidal particles in the medium is Brownian motion."
+      },
+      "pts": [
+        {
+          "hi": "टिंडल प्रभाव (प्रकाश प्रकीर्णन)",
+          "en": "Tyndall effect (light scattering)"
+        },
+        {
+          "hi": "ब्राउनी गति (टेढ़ी-मेढ़ी गति)",
+          "en": "Brownian motion (zig-zag motion)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "वायु एक मिश्रण है, यौगिक नहीं — तीन तर्क दीजिए।",
+        "en": "Air is a mixture, not a compound — give three reasons."
+      },
+      "m": {
+        "hi": "1. वायु में ऑक्सीजन, नाइट्रोजन व CO₂ के अपने गुण कायम रहते हैं (जैसे CO₂ चूना-जल को दूधिया करती है)। 2. वायु का संघटन स्थान-स्थान पर बदलता रहता है। 3. द्रवीभूत वायु के प्रभाजी स्रवण से N₂ (-196°C) व O₂ (-183°C) भौतिक विधि से अलग हो जाती हैं।",
+        "en": "1. Air retains properties of O₂, N₂, and CO₂ (CO₂ turns limewater milky). 2. Air's composition varies by place. 3. Fractional distillation of liquid air physically separates N₂ (-196°C) and O₂ (-183°C)."
+      },
+      "pts": [
+        {
+          "hi": "अवयवों के गुण कायम रहना",
+          "en": "Retaining component properties"
+        },
+        {
+          "hi": "अनिश्चित संघटन व भौतिक पृथक्करण",
+          "en": "Variable composition & physical separation"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "जल एक यौगिक है, मिश्रण नहीं — सिद्ध करें।",
+        "en": "Prove that water is a compound, not a mixture."
+      },
+      "m": {
+        "hi": "1. जल में H और O का भारानुपात सदैव निश्चित (1:8) रहता है। 2. जल के गुण इसके अवयवों (ज्वलनशील H₂ व दहन-पोषक O₂) से बिल्कुल भिन्न (आग बुझाने वाला द्रव) हैं। 3. इसके अवयवों को भौतिक विधि से अलग नहीं किया जा सकता और इसका क्वथनांक निश्चित (100°C) होता है।",
+        "en": "1. H and O are always in a fixed 1:8 mass ratio. 2. Water's properties differ totally from combustible H₂ and combustion-supporting O₂. 3. Components cannot be separated physically and it has a fixed boiling point (100°C)."
+      },
+      "pts": [
+        {
+          "hi": "निश्चित 1:8 भारानुपात व निश्चित क्वथनांक",
+          "en": "Fixed 1:8 ratio & 100°C BP"
+        },
+        {
+          "hi": "अवयवों से भिन्न गुण व भौतिक पृथक्करण असंभव",
+          "en": "Different properties & no physical separation"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "क्रोमैटोग्राफी (Chromatography) क्या है? इसका एक उपयोग लिखें।",
+        "en": "What is chromatography? Write one application."
+      },
+      "m": {
+        "hi": "क्रोमैटोग्राफी मिश्रण के ऐसे अवयवों को पृथक करने की तकनीक है जो एक ही विलायक में घुलनशील हों। अधिक घुलनशील अवयव छन्नन पत्र पर तेजी से ऊपर चढ़ता है। इसका उपयोग स्याही के विभिन्न रंगों को अलग करने में किया जाता है।",
+        "en": "Chromatography separates mixture components soluble in the same solvent; more soluble components rise faster on filter paper. It is used to separate dyes in ink."
+      },
+      "pts": [
+        {
+          "hi": "एक ही विलायक में घुलनशील अवयवों का पृथक्करण",
+          "en": "Separating solutes in same solvent"
+        },
+        {
+          "hi": "स्याही के रंग अलग करने का उपयोग",
+          "en": "Application: separating ink dyes"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "संतृप्त, असंतृप्त और अतिसंतृप्त विलयन क्या हैं?",
+        "en": "What are saturated, unsaturated, and supersaturated solutions?"
+      },
+      "m": {
+        "hi": "निश्चित ताप पर जब विलयन में और अधिक विलेय न घुल सके तो वह संतृप्त विलयन है; यदि और विलेय घुल सके तो असंतृप्त विलयन है; और यदि विशेष परिस्थिति में संतृप्त मात्रा से भी अधिक विलेय घुला हो तो वह अस्थायी अतिसंतृप्त विलयन कहलाता है।",
+        "en": "At a given temperature, a solution dissolving no more solute is saturated; one that can dissolve more is unsaturated; an unstable solution holding more than saturation level is supersaturated."
+      },
+      "pts": [
+        {
+          "hi": "संतृप्त व असंतृप्त की परिभाषा",
+          "en": "Definitions of saturated & unsaturated"
+        },
+        {
+          "hi": "अतिसंतृप्त विलयन का स्पष्टीकरण",
+          "en": "Explanation of supersaturated solution"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "यदि 125 g विलयन में 29.2 g पदार्थ घुला हो, तो विलयन का सांद्रण (द्रव्यमान %) ज्ञात करें।",
+        "en": "If 29.2 g of a substance is dissolved in 125 g of solution, find its mass % concentration."
+      },
+      "m": {
+        "hi": "विलयन का सांद्रण (%) = (विलेय का द्रव्यमान / विलयन का द्रव्यमान) × 100 = (29.2 / 125) × 100 = 23.36%।",
+        "en": "Concentration (%) = (Mass of solute / Mass of solution) × 100 = (29.2 / 125) × 100 = 23.36%."
+      },
+      "pts": [
+        {
+          "hi": "सही सूत्र का प्रयोग",
+          "en": "Use of correct formula"
+        },
+        {
+          "hi": "सही गणना 23.36%",
+          "en": "Correct calculation 23.36%"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "वास्तविक विलयन, कोलॉइड विलयन और निलंबन के बीच विस्तृत तुलनात्मक अंतर स्पष्ट करें।",
+        "en": "Give a detailed comparative distinction among true solution, colloidal solution, and suspension."
+      },
+      "m": {
+        "hi": "इन तीनों की तुलना निम्नलिखित बिंदुओं पर की जा सकती है: (1) संघटन — वास्तविक विलयन समांग होता है, जबकि कोलॉइड और निलंबन विषमांग होते हैं। (2) कण का व्यास — वास्तविक विलयन में < 10⁻⁸ cm, कोलॉइड में 10⁻⁷ से 10⁻⁵ cm, तथा निलंबन में > 10⁻⁵ cm होता है। (3) छन्नन पत्र — वास्तविक विलयन व कोलॉइड के कण आर-पार निकल जाते हैं, पर निलंबन के कण रुक जाते हैं। (4) दृश्यता — वास्तविक विलयन के कण अदृश्य, कोलॉइड के अल्ट्रा-माइक्रोस्कोप से व निलंबन के नग्न आँखों से दिखते हैं। (5) टिंडल प्रभाव व ब्राउनी गति — वास्तविक विलयन में नहीं, कोलॉइड में दोनों स्पष्ट दिखते हैं, निलंबन में ब्राउनी गति नहीं होती। (6) स्थायित्व — वास्तविक विलयन व कोलॉइड स्थायी (कण नीचे नहीं बैठते), निलंबन अस्थायी (कण नीचे बैठ जाते हैं)।",
+        "en": "They compare as follows: (1) Nature — true solution is homogeneous; colloid and suspension are heterogeneous. (2) Particle size — true solution <10⁻⁸ cm; colloid 10⁻⁷ to 10⁻⁵ cm; suspension >10⁻⁵ cm. (3) Filtration — true solution and colloid pass through filter paper; suspension particles are retained. (4) Visibility — invisible in true solution, seen under ultra-microscope in colloid, visible to naked eye in suspension. (5) Tyndall & Brownian — absent in true solution, both prominent in colloid, no Brownian motion in suspension. (6) Stability — true solution and colloid are stable; suspension settles down."
+      },
+      "pts": [
+        {
+          "hi": "संघटन व कणों के सटीक व्यास",
+          "en": "Nature & exact particle sizes"
+        },
+        {
+          "hi": "छन्नन पत्र व दृश्यता का अंतर",
+          "en": "Filtration & visibility"
+        },
+        {
+          "hi": "टिंडल प्रभाव व ब्राउनी गति",
+          "en": "Tyndall effect & Brownian motion"
+        },
+        {
+          "hi": "स्थायित्व व उदाहरण",
+          "en": "Stability & examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "मिश्रण के अवयवों को पृथक करने की किन्हीं पाँच प्रमुख विधियों का सिद्धांत एवं उदाहरण सहित वर्णन करें।",
+        "en": "Describe any five major separation techniques for mixtures with principles and examples."
+      },
+      "m": {
+        "hi": "(1) ऊर्ध्वपातन: जब एक अवयव गर्म करने पर सीधे वाष्प बन जाए (जैसे नमक + अमोनियम क्लोराइड या बालू + आयोडीन)। (2) चुंबकीय पृथक्करण: जब एक अवयव चुंबकीय हो (लौहचूर्ण + गंधक)। (3) पृथक्कारी कीप: दो अमिश्रणीय द्रवों (तेल + जल) को घनत्व के अंतर से अलग करना। (4) प्रभाजी स्रवण: दो या अधिक मिश्रणीय द्रवों जिनके क्वथनांक का अंतर कम हो (एसीटोन 56°C + मेथिल ऐल्कोहॉल 65°C, पेट्रोलियम, द्रवीभूत वायु)। (5) क्रोमैटोग्राफी: एक ही विलायक में भिन्न घुलनशीलता वाले अवयवों (स्याही के रंग) को छन्नन पत्र पर अलग करना।",
+        "en": "(1) Sublimation: When one component turns directly to vapour on heating (salt + NH₄Cl or sand + iodine). (2) Magnetic separation: When one component is magnetic (iron filings + sulphur). (3) Separating funnel: Separates immiscible liquids (oil + water) by density difference. (4) Fractional distillation: Separates miscible liquids with close boiling points (acetone 56°C + methanol 65°C, petroleum, liquid air). (5) Chromatography: Separates components with different solubilities in one solvent (ink dyes)."
+      },
+      "pts": [
+        {
+          "hi": "ऊर्ध्वपातन व चुंबकीय पृथक्करण",
+          "en": "Sublimation & magnetic separation"
+        },
+        {
+          "hi": "पृथक्कारी कीप (तेल + जल)",
+          "en": "Separating funnel (oil + water)"
+        },
+        {
+          "hi": "प्रभाजी स्रवण (पेट्रोलियम/वायु)",
+          "en": "Fractional distillation (petroleum/air)"
+        },
+        {
+          "hi": "क्रोमैटोग्राफी (स्याही के रंग)",
+          "en": "Chromatography (ink dyes)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "बड़े शहरों में पीने के जल के शुद्धिकरण की तीनों चरणों की प्रक्रिया का वर्णन करें।",
+        "en": "Describe the three-stage process of purifying drinking water in large cities."
+      },
+      "m": {
+        "hi": "नदियों, तालाबों या झीलों के अशुद्ध जल को पीने योग्य बनाने के लिए तीन टंकियों से गुजारा जाता है: (1) थिराने की टंकी (Sedimentation Tank): जल को स्थिर छोड़कर उसमें थोड़ा पोटाश एलम (फिटकरी) मिलाया जाता है, जिससे निलंबित गंदे कण तलछट (sediment) बनकर नीचे बैठ जाते हैं। (2) निस्पंदक टंकी (Filtration Tank): ऊपर के स्वच्छ जल को पंप से इस टंकी में लाकर चारकोल, कंकड़ और महीन बालू के स्तरों से गुजारा जाता है, जिससे शेष निलंबित अशुद्धियाँ छन जाती हैं। (3) क्लोरीनीकरण टंकी (Chlorination Tank): छने जल में क्लोरीन गैस या विरंजक चूर्ण मिलाया जाता है, जिससे हानिकारक जीवाणु नष्ट हो जाते हैं और शुद्ध पेयजल पाइपों द्वारा घरों में भेजा जाता है।",
+        "en": "Impure river/lake water undergoes three stages: (1) Sedimentation Tank: Water is left undisturbed with potash alum so suspended dirt settles as sediment. (2) Filtration Tank: Clear upper water passes through layers of charcoal, gravel, and fine sand to filter remaining suspended impurities. (3) Chlorination Tank: Chlorine gas or bleaching powder is added to destroy harmful germs before supplying potable water via pipes."
+      },
+      "pts": [
+        {
+          "hi": "थिराने की टंकी व फिटकरी का कार्य",
+          "en": "Sedimentation tank & role of alum"
+        },
+        {
+          "hi": "निस्पंदक टंकी (चारकोल, कंकड़, बालू)",
+          "en": "Filtration tank (charcoal, gravel, sand)"
+        },
+        {
+          "hi": "क्लोरीनीकरण टंकी (क्लोरीन/विरंजक चूर्ण)",
+          "en": "Chlorination tank (chlorine/bleaching powder)"
+        },
+        {
+          "hi": "तीनों चरणों का सही क्रम",
+          "en": "Correct sequence of all three stages"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-LNG-004",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "बारूद के अवयवों तथा वायु के अवयवों को पृथक करने की विधियों की व्याख्या करें।",
+        "en": "Explain how the components of gunpowder and components of air are separated."
+      },
+      "m": {
+        "hi": "(क) बारूद (शोरा + गंधक + चारकोल) का पृथक्करण: पहले बारूद को जल में मिलाकर हिलाने पर शोरा (KNO₃) घुल जाता है; छानने पर छनित द्रव के वाष्पन से शोरा मिलता है। शेष अवशेष (गंधक + चारकोल) में कार्बन डाइसल्फाइड (CS₂) डालकर हिलाने पर गंधक घुल जाता है और छानने पर चारकोल अवशेष बचता है; छनित के वाष्पन से गंधक प्राप्त होता है। (ख) वायु का पृथक्करण (प्रभाजी स्रवण): वायु को ठंडा करने पर 0°C पर जलवाष्प बर्फ बनकर तथा -78°C पर CO₂ शुष्क बर्फ बनकर अलग होती है। दाब बढ़ाकर -200°C पर वायु द्रवीभूत हो जाती है। इसे धीरे-धीरे गर्म करने पर पहले नाइट्रोजन (-196°C) गैस बनकर अलग होती है और ऑक्सीजन (-183°C) शेष रह जाती है।",
+        "en": "(a) Gunpowder (nitre + sulphur + charcoal): Dissolving in water and filtering separates soluble nitre (recovered by evaporation). Adding carbon disulphide (CS₂) to the residue dissolves sulphur, leaving charcoal on the filter; evaporating CS₂ yields sulphur. (b) Air (Fractional distillation): Cooling removes water vapour at 0°C and CO₂ as dry ice at -78°C. Compressing and cooling to -200°C liquefies air. Gradual warming boils off nitrogen first at -196°C, leaving oxygen (-183°C)."
+      },
+      "pts": [
+        {
+          "hi": "बारूद: जल से शोरा (KNO₃) अलग करना",
+          "en": "Gunpowder: separating nitre with water"
+        },
+        {
+          "hi": "बारूद: CS₂ से गंधक व चारकोल अलग करना",
+          "en": "Gunpowder: separating sulphur & charcoal with CS₂"
+        },
+        {
+          "hi": "वायु: -78°C शुष्क बर्फ व -200°C द्रवीकरण",
+          "en": "Air: -78°C dry ice & -200°C liquefaction"
+        },
+        {
+          "hi": "वायु: -196°C नाइट्रोजन व -183°C ऑक्सीजन",
+          "en": "Air: -196°C nitrogen & -183°C oxygen"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-02-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "विलेयता (Solubility) किसे कहते हैं? विलेयता पर ताप और दाब के प्रभाव तथा कोलॉइड के चार प्रकारों का वर्णन करें।",
+        "en": "What is solubility? Explain the effects of temperature and pressure on solubility and describe four types of colloids."
+      },
+      "m": {
+        "hi": "निश्चित ताप पर 100 g विलायक में घुलकर संतृप्त विलयन बनाने वाले विलेय की अधिकतम मात्रा उस पदार्थ की विलेयता कहलाती है। ताप का प्रभाव: सामान्यतः ताप बढ़ाने पर द्रव में ठोस की विलेयता बढ़ती है, परंतु गैस की विलेयता घटती है। दाब का प्रभाव: ठोस की विलेयता पर दाब का प्रभाव नगण्य होता है, किंतु दाब बढ़ाने पर द्रव में गैस की विलेयता बढ़ती है (जैसे सोडावाटर की बोतल खोलने पर दाब घटते ही CO₂ बुलबुलों के रूप में निकलती है)। कोलॉइड के चार प्रकार: (1) सोल (द्रव में ठोस — स्याही, मिल्क ऑफ मैग्नीशिया), (2) पायस/Emulsion (द्रव में द्रव — दूध, हेयर क्रीम), (3) जेल (ठोस में द्रव — मक्खन, पनीर), (4) एरोसोल (गैस में ठोस/द्रव — धुआँ, बादल, कुहासा)।",
+        "en": "Solubility is the maximum mass of solute dissolving in 100 g solvent at a given temperature to form a saturated solution. Temperature effect: Usually increases solid solubility but decreases gas solubility in liquids. Pressure effect: Negligible on solids, but higher pressure increases gas solubility in liquids (opening a soda bottle lowers pressure, releasing CO₂ bubbles). Four colloid types: (1) Sol (solid in liquid — ink), (2) Emulsion (liquid in liquid — milk, hair cream), (3) Gel (liquid in solid — butter, cheese), (4) Aerosol (solid/liquid in gas — smoke, clouds, fog)."
+      },
+      "pts": [
+        {
+          "hi": "विलेयता की परिभाषा (100 g विलायक)",
+          "en": "Definition of solubility (100 g solvent)"
+        },
+        {
+          "hi": "ताप का प्रभाव (ठोस बनाम गैस)",
+          "en": "Temperature effect (solid vs gas)"
+        },
+        {
+          "hi": "दाब का प्रभाव व सोडावाटर उदाहरण",
+          "en": "Pressure effect & soda water example"
+        },
+        {
+          "hi": "कोलॉइड के 4 प्रकार: सोल, पायस, जेल, एरोसोल",
+          "en": "4 colloid types: sol, emulsion, gel, aerosol"
+        }
+      ]
+    }
+  ]
+}

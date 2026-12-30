@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SCI-14",
+  "cls": "9",
+  "sub": "science",
+  "part": "biology",
+  "ch": "14",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SCI-14-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वर्गिकी (Taxonomy) का जनक किसे कहा जाता है?",
+        "en": "Who is known as the Father of Taxonomy?"
+      },
+      "o": [
+        {
+          "hi": "अरस्तु",
+          "en": "Aristotle"
+        },
+        {
+          "hi": "कैरोलस लिनियस",
+          "en": "Carolus Linnaeus"
+        },
+        {
+          "hi": "चार्ल्स डार्विन",
+          "en": "Charles Darwin"
+        },
+        {
+          "hi": "आर. ह्विटेकर",
+          "en": "R. Whittaker"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कैरोलस लिनियस ने आधुनिक वर्गिकी और द्विनाम पद्धति की स्थापना की।",
+        "en": "Carolus Linnaeus founded modern taxonomy and binomial nomenclature."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जीवों का पाँच जगत वर्गीकरण किसने प्रतिपादित किया?",
+        "en": "Who proposed the Five Kingdom classification?"
+      },
+      "o": [
+        {
+          "hi": "अरस्तु",
+          "en": "Aristotle"
+        },
+        {
+          "hi": "लिनियस",
+          "en": "Linnaeus"
+        },
+        {
+          "hi": "आर. ह्विटेकर (1969)",
+          "en": "R. Whittaker (1969)"
+        },
+        {
+          "hi": "हैकेल",
+          "en": "Haeckel"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "आर. ह्विटेकर ने 1969 में मोनेरा, प्रोटिस्टा, फंजाई, प्लांटी और एनिमेलिया पाँच जगत बनाए।",
+        "en": "R. Whittaker proposed the five kingdoms in 1969."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'द ओरिजिन ऑफ स्पीशीज' (1859) पुस्तक के लेखक कौन हैं?",
+        "en": "Who wrote 'The Origin of Species' (1859)?"
+      },
+      "o": [
+        {
+          "hi": "चार्ल्स डार्विन",
+          "en": "Charles Darwin"
+        },
+        {
+          "hi": "कैरोलस लिनियस",
+          "en": "Carolus Linnaeus"
+        },
+        {
+          "hi": "मेंडल",
+          "en": "Mendel"
+        },
+        {
+          "hi": "लैमार्क",
+          "en": "Lamarck"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "विकासवाद के जनक चार्ल्स डार्विन ने 1859 में यह पुस्तक प्रकाशित की।",
+        "en": "Charles Darwin published The Origin of Species in 1859."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वर्गीकरण की सबसे छोटी और आधारभूत इकाई क्या है?",
+        "en": "What is the basic unit of classification?"
+      },
+      "o": [
+        {
+          "hi": "जगत",
+          "en": "Kingdom"
+        },
+        {
+          "hi": "संघ",
+          "en": "Phylum"
+        },
+        {
+          "hi": "वंश",
+          "en": "Genus"
+        },
+        {
+          "hi": "जाति (Species)",
+          "en": "Species"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "जाति (स्पीशीज) वर्गीकरण की आधारभूत इकाई है।",
+        "en": "Species is the fundamental unit of biological classification."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-005",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "प्रोटिस्टा जगत का प्रस्ताव 1866 में किस वैज्ञानिक ने रखा था?",
+        "en": "Who proposed Kingdom Protista in 1866?"
+      },
+      "o": [
+        {
+          "hi": "अर्न्स्ट हैकेल",
+          "en": "Ernst Haeckel"
+        },
+        {
+          "hi": "कार्ल वोस",
+          "en": "Carl Woese"
+        },
+        {
+          "hi": "आइकलर",
+          "en": "Eichler"
+        },
+        {
+          "hi": "लिनियस",
+          "en": "Linnaeus"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "जर्मन वैज्ञानिक ई. एच. हैकेल ने 1866 में तृतीय जगत प्रोटिस्टा का प्रस्ताव रखा।",
+        "en": "Ernst Haeckel proposed Kingdom Protista in 1866."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सभी प्रोकैरियोटिक जीवों को किस जगत में रखा गया है?",
+        "en": "All prokaryotic organisms belong to which kingdom?"
+      },
+      "o": [
+        {
+          "hi": "प्रोटिस्टा",
+          "en": "Protista"
+        },
+        {
+          "hi": "मोनेरा (Monera)",
+          "en": "Monera"
+        },
+        {
+          "hi": "फंजाई",
+          "en": "Fungi"
+        },
+        {
+          "hi": "प्लांटी",
+          "en": "Plantae"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जीवाणु और सायनोबैक्टीरिया जैसे प्रोकैरियोटिक जीव मोनेरा जगत में आते हैं।",
+        "en": "Bacteria and cyanobacteria are placed in Kingdom Monera."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "यूग्लीना और पैरामीशियम को किस जगत में रखा गया है?",
+        "en": "Euglena and Paramecium belong to which kingdom?"
+      },
+      "o": [
+        {
+          "hi": "मोनेरा",
+          "en": "Monera"
+        },
+        {
+          "hi": "प्रोटिस्टा (Protista)",
+          "en": "Protista"
+        },
+        {
+          "hi": "प्लांटी",
+          "en": "Plantae"
+        },
+        {
+          "hi": "एनिमेलिया",
+          "en": "Animalia"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एककोशिकीय यूकैरियोटिक जीव प्रोटिस्टा जगत में रखे जाते हैं।",
+        "en": "Unicellular eukaryotes are placed in Kingdom Protista."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कवक (Fungi) में किसका अभाव होता है?",
+        "en": "What is absent in Fungi?"
+      },
+      "o": [
+        {
+          "hi": "कोशिकाभित्ति",
+          "en": "Cell wall"
+        },
+        {
+          "hi": "केंद्रक",
+          "en": "Nucleus"
+        },
+        {
+          "hi": "क्लोरोफिल (पर्णहरित)",
+          "en": "Chlorophyll"
+        },
+        {
+          "hi": "कवकजाल",
+          "en": "Mycelium"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "कवक में क्लोरोफिल नहीं होता, अतः ये स्वपोषी नहीं बल्कि परपोषी/मृतजीवी होते हैं।",
+        "en": "Fungi lack chlorophyll and are heterotrophic/saprophytic."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मशरूम (कुकुरमुत्ता) और यीस्ट किस जगत के जीव हैं?",
+        "en": "Mushroom and Yeast belong to which kingdom?"
+      },
+      "o": [
+        {
+          "hi": "प्लांटी",
+          "en": "Plantae"
+        },
+        {
+          "hi": "फंजाई (कवक)",
+          "en": "Fungi"
+        },
+        {
+          "hi": "प्रोटिस्टा",
+          "en": "Protista"
+        },
+        {
+          "hi": "मोनेरा",
+          "en": "Monera"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मशरूम, म्यूकर, पेनिसिलियम और यीस्ट फंजाई जगत के सदस्य हैं।",
+        "en": "Mushroom, Mucor, Penicillium, and Yeast are fungi."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-010",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कवक की कोशिकाभित्ति किस पदार्थ की बनी होती है?",
+        "en": "The cell wall of fungi is made of:"
+      },
+      "o": [
+        {
+          "hi": "सेलुलोज",
+          "en": "Cellulose"
+        },
+        {
+          "hi": "काइटिन (Chitin)",
+          "en": "Chitin"
+        },
+        {
+          "hi": "लिग्निन",
+          "en": "Lignin"
+        },
+        {
+          "hi": "सुबेरिन",
+          "en": "Suberin"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कवकों की कोशिकाभित्ति काइटिन नामक जटिल शर्करा से बनी होती है।",
+        "en": "Fungal cell walls are composed of chitin."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "शैवाल और कवक के सहजीवी संबंध से क्या बनता है?",
+        "en": "Symbiotic association of algae and fungi forms:"
+      },
+      "o": [
+        {
+          "hi": "मॉस",
+          "en": "Moss"
+        },
+        {
+          "hi": "लाइकेन (Lichen)",
+          "en": "Lichen"
+        },
+        {
+          "hi": "फर्न",
+          "en": "Fern"
+        },
+        {
+          "hi": "यीस्ट",
+          "en": "Yeast"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लाइकेन में शैवाल भोजन बनाता है और कवक उसे जल, खनिज व आश्रय देता है।",
+        "en": "Lichens are symbiotic partnerships between algae and fungi."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-012",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "आइकलर (1883) ने पादप जगत को किन दो उपजगतों में बाँटा?",
+        "en": "Eichler (1883) divided Plantae into which two subkingdoms?"
+      },
+      "o": [
+        {
+          "hi": "मोनेरा व प्रोटिस्टा",
+          "en": "Monera & Protista"
+        },
+        {
+          "hi": "क्रिप्टोगैम्स व फैनरोगैम्स",
+          "en": "Cryptogams & Phanerogams"
+        },
+        {
+          "hi": "कॉर्डेटा व नॉन-कॉर्डेटा",
+          "en": "Chordata & Non-chordata"
+        },
+        {
+          "hi": "एकबीजपत्री व द्विबीजपत्री",
+          "en": "Monocots & Dicots"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "क्रिप्टोगैम्स बीजरहित और फैनरोगैम्स बीजयुक्त पौधे हैं।",
+        "en": "Cryptogams are seedless and Phanerogams are seed-bearing plants."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वैसे पौधे जिनका शरीर जड़, तना एवं पत्ती में विभेदित नहीं होता, क्या कहलाते हैं?",
+        "en": "Plants whose body is not differentiated into root, stem, and leaves are called:"
+      },
+      "o": [
+        {
+          "hi": "थैलोफाइटा (थैलस)",
+          "en": "Thallophyta (Thallus)"
+        },
+        {
+          "hi": "टेरिडोफाइटा",
+          "en": "Pteridophyta"
+        },
+        {
+          "hi": "जिम्नोस्पर्म",
+          "en": "Gymnosperms"
+        },
+        {
+          "hi": "एंजियोस्पर्म",
+          "en": "Angiosperms"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "थैलोफाइटा (शैवाल आदि) का शरीर थैलस जैसा होता है और संवहन ऊतक अनुपस्थित रहता है।",
+        "en": "Thallophytes have a thallus body without vascular tissues."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस प्रभाग के पौधों को 'पादप वर्ग का उभयचर' कहा जाता है?",
+        "en": "Which division is called the 'amphibians of the plant kingdom'?"
+      },
+      "o": [
+        {
+          "hi": "थैलोफाइटा",
+          "en": "Thallophyta"
+        },
+        {
+          "hi": "ब्रायोफाइटा (Bryophyta)",
+          "en": "Bryophyta"
+        },
+        {
+          "hi": "टेरिडोफाइटा",
+          "en": "Pteridophyta"
+        },
+        {
+          "hi": "जिम्नोस्पर्म",
+          "en": "Gymnosperms"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ब्रायोफाइटा (मॉस, रिक्सिया, मार्केंशिया) नम भूमि पर उगते हैं और निषेचन हेतु जल पर निर्भर हैं।",
+        "en": "Bryophytes live on damp land but need water for fertilization."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मॉस, रिक्सिया और मार्केंशिया किस वर्ग के पौधे हैं?",
+        "en": "Moss, Riccia, and Marchantia belong to:"
+      },
+      "o": [
+        {
+          "hi": "थैलोफाइटा",
+          "en": "Thallophyta"
+        },
+        {
+          "hi": "ब्रायोफाइटा",
+          "en": "Bryophyta"
+        },
+        {
+          "hi": "टेरिडोफाइटा",
+          "en": "Pteridophyta"
+        },
+        {
+          "hi": "एंजियोस्पर्म",
+          "en": "Angiosperms"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ये सभी ब्रायोफाइटा के प्रमुख उदाहरण हैं।",
+        "en": "They are classic examples of Bryophyta."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन बीजरहित संवहनी पौधा है?",
+        "en": "Which of the following is a seedless vascular plant?"
+      },
+      "o": [
+        {
+          "hi": "मॉस",
+          "en": "Moss"
+        },
+        {
+          "hi": "फर्न (टेरिडोफाइटा)",
+          "en": "Fern (Pteridophyta)"
+        },
+        {
+          "hi": "साइकस",
+          "en": "Cycas"
+        },
+        {
+          "hi": "स्पाइरोगाइरा",
+          "en": "Spirogyra"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "टेरिडोफाइटा (फर्न) में जड़, तना, पत्ती और संवहन ऊतक होते हैं पर बीज नहीं बनते।",
+        "en": "Ferns (Pteridophyta) have vascular tissues but no seeds."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "साइकस और पाइनस किस प्रकार के पौधे हैं?",
+        "en": "Cycas and Pinus are examples of:"
+      },
+      "o": [
+        {
+          "hi": "ब्रायोफाइटा",
+          "en": "Bryophyta"
+        },
+        {
+          "hi": "टेरिडोफाइटा",
+          "en": "Pteridophyta"
+        },
+        {
+          "hi": "जिम्नोस्पर्म (नग्नबीजी)",
+          "en": "Gymnosperms"
+        },
+        {
+          "hi": "एंजियोस्पर्म",
+          "en": "Angiosperms"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "जिम्नोस्पर्म में बीज फल के बाहर नग्न अवस्था में होते हैं।",
+        "en": "Cycas and Pinus are naked-seeded gymnosperms."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-018",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पुष्पीय पौधे जिनमें बीज फल के भीतर बंद रहते हैं, क्या कहलाते हैं?",
+        "en": "Flowering plants with seeds enclosed inside fruits are called:"
+      },
+      "o": [
+        {
+          "hi": "जिम्नोस्पर्म",
+          "en": "Gymnosperms"
+        },
+        {
+          "hi": "एंजियोस्पर्म (आवृतबीजी)",
+          "en": "Angiosperms"
+        },
+        {
+          "hi": "थैलोफाइटा",
+          "en": "Thallophyta"
+        },
+        {
+          "hi": "ब्रायोफाइटा",
+          "en": "Bryophyta"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एंजियोस्पर्म पादप जगत का सबसे बड़ा समूह है जिनमें बीज अंडाशय/फल के अंदर बनते हैं।",
+        "en": "Angiosperms are flowering plants with seeds enclosed in fruits."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस प्रकार के पौधों की पत्तियों में समानांतर शिराविन्यास और रेशेदार जड़ होती है?",
+        "en": "Which plants have parallel leaf venation and fibrous roots?"
+      },
+      "o": [
+        {
+          "hi": "द्विबीजपत्री",
+          "en": "Dicots"
+        },
+        {
+          "hi": "एकबीजपत्री (Monocots)",
+          "en": "Monocots"
+        },
+        {
+          "hi": "जिम्नोस्पर्म",
+          "en": "Gymnosperms"
+        },
+        {
+          "hi": "फर्न",
+          "en": "Ferns"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एकबीजपत्री (धान, गेहूँ, मक्का, बाँस) में 1 बीजपत्र, समानांतर शिराविन्यास व रेशेदार जड़ होती है।",
+        "en": "Monocots (rice, wheat, maize) have parallel venation and fibrous roots."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आम, चना और सरसों किस प्रकार के पौधे हैं?",
+        "en": "Mango, gram, and mustard are examples of:"
+      },
+      "o": [
+        {
+          "hi": "एकबीजपत्री",
+          "en": "Monocots"
+        },
+        {
+          "hi": "द्विबीजपत्री (Dicots)",
+          "en": "Dicots"
+        },
+        {
+          "hi": "जिम्नोस्पर्म",
+          "en": "Gymnosperms"
+        },
+        {
+          "hi": "ब्रायोफाइटा",
+          "en": "Bryophyta"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "इनके बीजों में 2 बीजपत्र, पत्तियों में जालिकावत शिराविन्यास व मूसला जड़ होती है।",
+        "en": "They have two cotyledons, reticulate venation, and taproots."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-021",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "प्रयोगशाला में सूक्ष्मजीवों के कल्चर हेतु 'ऐगार (Agar)' किससे प्राप्त होता है?",
+        "en": "Agar used for microbial culture is obtained from:"
+      },
+      "o": [
+        {
+          "hi": "हरा शैवाल",
+          "en": "Green algae"
+        },
+        {
+          "hi": "लाल शैवाल (Red algae)",
+          "en": "Red algae"
+        },
+        {
+          "hi": "मॉस",
+          "en": "Moss"
+        },
+        {
+          "hi": "फर्न",
+          "en": "Fern"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "समुद्री लाल शैवाल से ऐगार का उत्पादन होता है।",
+        "en": "Agar is produced from marine red algae."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "स्पंज (साइकन, स्पंजिला) किस जंतु संघ के अंतर्गत आते हैं?",
+        "en": "Sponges (Sycon, Spongilla) belong to which phylum?"
+      },
+      "o": [
+        {
+          "hi": "पॉरिफेरा (Porifera)",
+          "en": "Porifera"
+        },
+        {
+          "hi": "सीलेंटरेटा",
+          "en": "Coelenterata"
+        },
+        {
+          "hi": "मोलस्का",
+          "en": "Mollusca"
+        },
+        {
+          "hi": "एनीलिडा",
+          "en": "Annelida"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पॉरिफेरा छिद्रयुक्त, स्थानबद्ध व ऊतकरहित जलीय जंतु हैं।",
+        "en": "Sponges belong to Phylum Porifera."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-023",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पॉरिफेरा में जल शरीर के भीतर किन छोटे छिद्रों से प्रवेश करता है?",
+        "en": "Through which tiny pores does water enter a sponge's body?"
+      },
+      "o": [
+        {
+          "hi": "ऑस्कुलम",
+          "en": "Osculum"
+        },
+        {
+          "hi": "ऑस्टिया (Ostia)",
+          "en": "Ostia"
+        },
+        {
+          "hi": "नेफ्रीडिया",
+          "en": "Nephridia"
+        },
+        {
+          "hi": "क्लोम छिद्र",
+          "en": "Gill slits"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ऑस्टिया से जल स्पंजोसील में जाता है और बड़े छिद्र ऑस्कुलम से बाहर निकलता है।",
+        "en": "Water enters through ostia and exits through the osculum."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हाइड्रा, ऑरीलिया (जेलीफिश) और कोरल किस संघ के जंतु हैं?",
+        "en": "Hydra, Aurelia (jellyfish), and corals belong to:"
+      },
+      "o": [
+        {
+          "hi": "पॉरिफेरा",
+          "en": "Porifera"
+        },
+        {
+          "hi": "सीलेंटरेटा / नाइडेरिया",
+          "en": "Coelenterata / Cnidaria"
+        },
+        {
+          "hi": "मोलस्का",
+          "en": "Mollusca"
+        },
+        {
+          "hi": "इकाइनोडर्मेटा",
+          "en": "Echinodermata"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नाइडेरिया द्विस्तरीय जंतु हैं जिनमें दंशकोशिकाएँ (निमैटोसिस्ट) पाई जाती हैं।",
+        "en": "Hydra, jellyfish, and corals belong to Cnidaria."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फीताकृमि (टीनिया) और प्लेनेरिया किस संघ के उदाहरण हैं?",
+        "en": "Tapeworm (Taenia) and Planaria belong to:"
+      },
+      "o": [
+        {
+          "hi": "प्लेटीहेल्मिन्थीज",
+          "en": "Platyhelminthes"
+        },
+        {
+          "hi": "निमेटोडा",
+          "en": "Nematoda"
+        },
+        {
+          "hi": "एनीलिडा",
+          "en": "Annelida"
+        },
+        {
+          "hi": "मोलस्का",
+          "en": "Mollusca"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "प्लेटीहेल्मिन्थीज पृष्ठ-अधर दिशा में चपटे और देहगुहारहित कृमि हैं।",
+        "en": "Platyhelminthes are dorsoventrally flattened acoelomate worms."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "एस्केरिस और फाइलेरिया उत्पन्न करने वाला वुचेरेरिया किस संघ के जंतु हैं?",
+        "en": "Ascaris and Wuchereria (filaria worm) belong to:"
+      },
+      "o": [
+        {
+          "hi": "प्लेटीहेल्मिन्थीज",
+          "en": "Platyhelminthes"
+        },
+        {
+          "hi": "एस्केल्मिन्थीज (निमेटोडा)",
+          "en": "Aschelminthes (Nematoda)"
+        },
+        {
+          "hi": "एनीलिडा",
+          "en": "Annelida"
+        },
+        {
+          "hi": "आर्थ्रोपोडा",
+          "en": "Arthropoda"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "निमेटोडा बेलनाकार गोलकृमि हैं जिनमें कूटसीलोम (मिथ्या देहगुहा) पाया जाता है।",
+        "en": "Nematodes are roundworms with a pseudocoelom."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "केंचुआ, जोंक और नेरीस किस संघ के सदस्य हैं?",
+        "en": "Earthworm, leech, and Nereis belong to:"
+      },
+      "o": [
+        {
+          "hi": "निमेटोडा",
+          "en": "Nematoda"
+        },
+        {
+          "hi": "एनीलिडा (Annelida)",
+          "en": "Annelida"
+        },
+        {
+          "hi": "आर्थ्रोपोडा",
+          "en": "Arthropoda"
+        },
+        {
+          "hi": "मोलस्का",
+          "en": "Mollusca"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एनीलिडा में खंडित शरीर, वास्तविक सीलोम और नेफ्रीडिया उत्सर्जी अंग होते हैं।",
+        "en": "Annelids have segmented bodies, true coelom, and nephridia."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "नेफ्रीडिया (Nephridia) किस संघ का उत्सर्जी अंग है?",
+        "en": "Nephridia are the excretory organs of which phylum?"
+      },
+      "o": [
+        {
+          "hi": "पॉरिफेरा",
+          "en": "Porifera"
+        },
+        {
+          "hi": "एनीलिडा",
+          "en": "Annelida"
+        },
+        {
+          "hi": "आर्थ्रोपोडा",
+          "en": "Arthropoda"
+        },
+        {
+          "hi": "इकाइनोडर्मेटा",
+          "en": "Echinodermata"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "संघ एनीलिडा में उत्सर्जन नेफ्रीडिया द्वारा होता है।",
+        "en": "Excretion in Annelida occurs via nephridia."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जंतु जगत का सबसे बड़ा संघ कौन-सा है?",
+        "en": "Which is the largest phylum in Kingdom Animalia?"
+      },
+      "o": [
+        {
+          "hi": "मोलस्का",
+          "en": "Mollusca"
+        },
+        {
+          "hi": "आर्थ्रोपोडा (Arthropoda)",
+          "en": "Arthropoda"
+        },
+        {
+          "hi": "कॉर्डेटा",
+          "en": "Chordata"
+        },
+        {
+          "hi": "एनीलिडा",
+          "en": "Annelida"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ज्ञात जंतुओं की लगभग 75% प्रजातियाँ आर्थ्रोपोडा संघ में हैं।",
+        "en": "About 75% of all known animal species belong to Arthropoda."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-030",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "संधित उपांग (Jointed legs) और काइटिन का बाह्यकंकाल किस संघ की पहचान है?",
+        "en": "Jointed appendages and chitinous exoskeleton characterize:"
+      },
+      "o": [
+        {
+          "hi": "एनीलिडा",
+          "en": "Annelida"
+        },
+        {
+          "hi": "आर्थ्रोपोडा",
+          "en": "Arthropoda"
+        },
+        {
+          "hi": "मोलस्का",
+          "en": "Mollusca"
+        },
+        {
+          "hi": "इकाइनोडर्मेटा",
+          "en": "Echinodermata"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आर्थ्रोपोडा (कीट, मकड़ी, झींगा) में संधित पैर व खुला रक्त परिसंचरण (हीमोसील) होता है।",
+        "en": "Arthropods have jointed legs, chitin exoskeleton, and haemocoel."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कीटों (जैसे तिलचट्टा, मच्छर) का श्वसन अंग क्या होता है?",
+        "en": "What is the respiratory organ of insects like cockroach and mosquito?"
+      },
+      "o": [
+        {
+          "hi": "फेफड़ा",
+          "en": "Lungs"
+        },
+        {
+          "hi": "ट्रैकिया (श्वासनली)",
+          "en": "Trachea"
+        },
+        {
+          "hi": "त्वचा",
+          "en": "Skin"
+        },
+        {
+          "hi": "नेफ्रीडिया",
+          "en": "Nephridia"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्थलीय आर्थ्रोपोडा में ट्रैकिया या बुक लंग तथा जलीय में गिल्स द्वारा श्वसन होता है।",
+        "en": "Insects breathe through tracheal tubes."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "घोंघा (पाइला), सीप और ऑक्टोपस किस संघ के जंतु हैं?",
+        "en": "Snail (Pila), Unio, and Octopus belong to:"
+      },
+      "o": [
+        {
+          "hi": "आर्थ्रोपोडा",
+          "en": "Arthropoda"
+        },
+        {
+          "hi": "मोलस्का (Mollusca)",
+          "en": "Mollusca"
+        },
+        {
+          "hi": "इकाइनोडर्मेटा",
+          "en": "Echinodermata"
+        },
+        {
+          "hi": "पॉरिफेरा",
+          "en": "Porifera"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मोलस्का जंतु जगत का दूसरा सबसे बड़ा संघ है जिसमें कोमल शरीर मेंटल व कवच से ढँका रहता है।",
+        "en": "Mollusca is the second largest phylum, with soft bodies, mantle, and shells."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "तारा मछली (Starfish) वास्तव में किस संघ का जंतु है?",
+        "en": "Starfish actually belongs to which phylum?"
+      },
+      "o": [
+        {
+          "hi": "पीसीज (मत्स्य)",
+          "en": "Pisces"
+        },
+        {
+          "hi": "इकाइनोडर्मेटा (Echinodermata)",
+          "en": "Echinodermata"
+        },
+        {
+          "hi": "मोलस्का",
+          "en": "Mollusca"
+        },
+        {
+          "hi": "सीलेंटरेटा",
+          "en": "Coelenterata"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तारा मछली काँटेदार त्वचा और जल संवहन तंत्र वाला समुद्री इकाइनोडर्म है, वास्तविक मछली नहीं।",
+        "en": "Starfish is a marine echinoderm, not a true fish."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बैलैनोग्लोसस, हर्डमैनिया और एम्फीऑक्सस किस संघ के उदाहरण हैं?",
+        "en": "Balanoglossus, Herdmania, and Amphioxus belong to:"
+      },
+      "o": [
+        {
+          "hi": "इकाइनोडर्मेटा",
+          "en": "Echinodermata"
+        },
+        {
+          "hi": "प्रोटोकॉर्डेटा (Protochordata)",
+          "en": "Protochordata"
+        },
+        {
+          "hi": "मोलस्का",
+          "en": "Mollusca"
+        },
+        {
+          "hi": "एनीलिडा",
+          "en": "Annelida"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ये समुद्री प्रोटोकॉर्डेटा हैं जिनमें जीवन की किसी अवस्था में नोटोकॉर्ड होता है।",
+        "en": "They are marine protochordates possessing a notochord."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कॉर्डेटा जंतुओं का प्रमुख लक्षण निम्नलिखित में से कौन-सा है?",
+        "en": "Which is a defining feature of Phylum Chordata?"
+      },
+      "o": [
+        {
+          "hi": "नोटोकॉर्ड की उपस्थिति",
+          "en": "Presence of notochord"
+        },
+        {
+          "hi": "पृष्ठीय खोखली तंत्रिका रज्जु",
+          "en": "Dorsal hollow nerve cord"
+        },
+        {
+          "hi": "ग्रसनी क्लोम छिद्र",
+          "en": "Pharyngeal gill slits"
+        },
+        {
+          "hi": "उपर्युक्त सभी",
+          "en": "All of the above"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "नोटोकॉर्ड, पृष्ठीय तंत्रिका रज्जु, क्लोम छिद्र व बंद परिसंचरण कॉर्डेटा के प्रमुख लक्षण हैं।",
+        "en": "All three are fundamental chordate characteristics."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मछलियों (वर्ग पीसीज) में श्वसन किस अंग द्वारा होता है?",
+        "en": "Fishes (Class Pisces) respire through:"
+      },
+      "o": [
+        {
+          "hi": "फेफड़ों द्वारा",
+          "en": "Lungs"
+        },
+        {
+          "hi": "गिल्स (क्लोम) द्वारा",
+          "en": "Gills"
+        },
+        {
+          "hi": "ट्रैकिया द्वारा",
+          "en": "Trachea"
+        },
+        {
+          "hi": "त्वचा द्वारा",
+          "en": "Skin"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मछलियाँ गिल्स द्वारा जल में घुली ऑक्सीजन से श्वसन करती हैं।",
+        "en": "Fishes breathe dissolved oxygen using gills."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-037",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मछली (पीसीज) के हृदय में कितने कोष्ठ होते हैं?",
+        "en": "How many chambers are in a fish heart?"
+      },
+      "o": [
+        {
+          "hi": "दो (2)",
+          "en": "Two (2)"
+        },
+        {
+          "hi": "तीन (3)",
+          "en": "Three (3)"
+        },
+        {
+          "hi": "चार (4)",
+          "en": "Four (4)"
+        },
+        {
+          "hi": "एक (1)",
+          "en": "One (1)"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मछलियों का हृदय द्विकोष्ठीय (1 अलिंद, 1 निलय) होता है।",
+        "en": "Fishes have a 2-chambered heart."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन उपास्थि (Cartilaginous) मछली का उदाहरण है?",
+        "en": "Which of the following is a cartilaginous fish?"
+      },
+      "o": [
+        {
+          "hi": "रोहू",
+          "en": "Rohu"
+        },
+        {
+          "hi": "कतला",
+          "en": "Catla"
+        },
+        {
+          "hi": "स्कोलिओडोन (शार्क) / इलेक्ट्रिक रे",
+          "en": "Scoliodon (Shark) / Electric ray"
+        },
+        {
+          "hi": "समुद्री घोड़ा",
+          "en": "Seahorse"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "स्कोलिओडोन (डॉगफिश/शार्क) व इलेक्ट्रिक रे का अंतःकंकाल उपास्थि का बना होता है।",
+        "en": "Scoliodon and electric ray have cartilaginous endoskeletons."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मेंढक, टोड और सैलामैंडर किस वर्ग में आते हैं?",
+        "en": "Frog, toad, and salamander belong to:"
+      },
+      "o": [
+        {
+          "hi": "पीसीज",
+          "en": "Pisces"
+        },
+        {
+          "hi": "एम्फिबिया (उभयचर)",
+          "en": "Amphibia"
+        },
+        {
+          "hi": "रेप्टीलिया",
+          "en": "Reptilia"
+        },
+        {
+          "hi": "मैमेलिया",
+          "en": "Mammalia"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एम्फिबिया जल और थल दोनों में रहते हैं; त्वचा ग्रंथिमय व शल्करहित होती है।",
+        "en": "Amphibians live in both water and on land with moist scaleless skin."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-040",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मेंढक (एम्फिबिया) के हृदय में कितने कोष्ठ होते हैं?",
+        "en": "How many chambers are in an amphibian heart?"
+      },
+      "o": [
+        {
+          "hi": "2",
+          "en": "2"
+        },
+        {
+          "hi": "3",
+          "en": "3"
+        },
+        {
+          "hi": "4",
+          "en": "4"
+        },
+        {
+          "hi": "1",
+          "en": "1"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उभयचरों के हृदय में 3 कोष्ठ (2 अलिंद व 1 निलय) होते हैं।",
+        "en": "Amphibians have a 3-chambered heart."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से किस सरीसृप (रेप्टीलिया) के हृदय में चार कोष्ठ होते हैं?",
+        "en": "Which reptile has a 4-chambered heart?"
+      },
+      "o": [
+        {
+          "hi": "छिपकली",
+          "en": "Lizard"
+        },
+        {
+          "hi": "कछुआ",
+          "en": "Tortoise"
+        },
+        {
+          "hi": "मगरमच्छ (Crocodile)",
+          "en": "Crocodile"
+        },
+        {
+          "hi": "कोबरा",
+          "en": "Cobra"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "सामान्यतः सरीसृपों में 3 कोष्ठीय हृदय होता है, पर मगरमच्छ में 4 कोष्ठ होते हैं।",
+        "en": "Crocodiles are the exception among reptiles with a 4-chambered heart."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पक्षी वर्ग (एवीज) की प्रमुख विशेषता क्या है?",
+        "en": "Which is a key feature of Class Aves (Birds)?"
+      },
+      "o": [
+        {
+          "hi": "अग्रपाद पंखों में रूपांतरित",
+          "en": "Forelimbs modified into wings"
+        },
+        {
+          "hi": "हल्की व खोखली (स्पंजी) हड्डियाँ",
+          "en": "Light hollow/spongy bones"
+        },
+        {
+          "hi": "नियततापी व 4 कोष्ठीय हृदय",
+          "en": "Warm-blooded & 4-chambered heart"
+        },
+        {
+          "hi": "उपर्युक्त सभी",
+          "en": "All of the above"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "उड़ने के अनुकूलन हेतु पक्षियों में पर, पंख, खोखली हड्डियाँ, दंतरहित चोंच व 4 कोष्ठीय हृदय होता है।",
+        "en": "All listed features are characteristic of birds."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन उड़ने वाला स्तनधारी (Mammal) है?",
+        "en": "Which of the following is a flying mammal?"
+      },
+      "o": [
+        {
+          "hi": "कबूतर",
+          "en": "Pigeon"
+        },
+        {
+          "hi": "चमगादड़ (Bat)",
+          "en": "Bat"
+        },
+        {
+          "hi": "ऑस्ट्रिच",
+          "en": "Ostrich"
+        },
+        {
+          "hi": "ड्रेको",
+          "en": "Draco"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "चमगादड़ पक्षी नहीं बल्कि स्तनधारी (मैमेलिया) है।",
+        "en": "Bats are mammals, not birds."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-044",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अंडे देने वाला स्तनधारी जंतु कौन-सा है?",
+        "en": "Which of the following is an egg-laying mammal?"
+      },
+      "o": [
+        {
+          "hi": "कंगारू",
+          "en": "Kangaroo"
+        },
+        {
+          "hi": "बतखचोंचा (Platypus) व इकिडना",
+          "en": "Platypus & Echidna"
+        },
+        {
+          "hi": "चमगादड़",
+          "en": "Bat"
+        },
+        {
+          "hi": "व्हेल",
+          "en": "Whale"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्लैटिपस और इकिडना अंडे देने वाले स्तनधारी हैं।",
+        "en": "Platypus and echidna are egg-laying mammals (monotremes)."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-045",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन नियततापी (Warm-blooded) जंतु हैं?",
+        "en": "Which of the following groups are warm-blooded?"
+      },
+      "o": [
+        {
+          "hi": "मत्स्य और उभयचर",
+          "en": "Pisces and Amphibia"
+        },
+        {
+          "hi": "उभयचर और सरीसृप",
+          "en": "Amphibia and Reptilia"
+        },
+        {
+          "hi": "पक्षी (एवीज) और स्तनी (मैमेलिया)",
+          "en": "Aves and Mammalia"
+        },
+        {
+          "hi": "केवल मछलियाँ",
+          "en": "Fishes only"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पक्षी और स्तनधारी नियततापी होते हैं; शेष वर्टिब्रेटा शीतरक्ती हैं।",
+        "en": "Birds and mammals are warm-blooded."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मनुष्य और आम के वैज्ञानिक नाम क्रमशः क्या हैं?",
+        "en": "What are the scientific names of human and mango respectively?"
+      },
+      "o": [
+        {
+          "hi": "Homo sapiens व Mangifera indica",
+          "en": "Homo sapiens & Mangifera indica"
+        },
+        {
+          "hi": "Panthera tigris व Rana tigrina",
+          "en": "Panthera tigris & Rana tigrina"
+        },
+        {
+          "hi": "Homo erectus व Ficus indica",
+          "en": "Homo erectus & Ficus indica"
+        },
+        {
+          "hi": "Panthera leo व Oryza sativa",
+          "en": "Panthera leo & Oryza sativa"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "मनुष्य = Homo sapiens तथा आम = Mangifera indica।",
+        "en": "Human is Homo sapiens and mango is Mangifera indica."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बाघ (Tiger) का वैज्ञानिक नाम क्या है?",
+        "en": "What is the scientific name of the tiger?"
+      },
+      "o": [
+        {
+          "hi": "Panthera leo",
+          "en": "Panthera leo"
+        },
+        {
+          "hi": "Panthera tigris",
+          "en": "Panthera tigris"
+        },
+        {
+          "hi": "Panthera pardus",
+          "en": "Panthera pardus"
+        },
+        {
+          "hi": "Canis familiaris",
+          "en": "Canis familiaris"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बाघ = Panthera tigris, शेर = Panthera leo, तेंदुआ = Panthera pardus।",
+        "en": "Tiger is Panthera tigris."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अमीबा और पैरामीशियम के प्रचलन अंग क्रमशः कौन-से हैं?",
+        "en": "What are the locomotory organs of Amoeba and Paramecium respectively?"
+      },
+      "o": [
+        {
+          "hi": "कूटपाद व सीलिया",
+          "en": "Pseudopodia & Cilia"
+        },
+        {
+          "hi": "फ्लैजिला व पंख",
+          "en": "Flagella & Fins"
+        },
+        {
+          "hi": "सीलिया व शूक",
+          "en": "Cilia & Setae"
+        },
+        {
+          "hi": "पाद व टेंटेकल्स",
+          "en": "Foot & Tentacles"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अमीबा कूटपाद (Pseudopodia) से और पैरामीशियम सीलिया (Cilia) से चलता है।",
+        "en": "Amoeba moves with pseudopodia and Paramecium with cilia."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "किस वर्ग के जंतुओं में बाह्यकर्ण (Pinna) और दुग्ध ग्रंथियाँ (Mammary glands) पाई जाती हैं?",
+        "en": "External ear (pinna) and mammary glands are unique to:"
+      },
+      "o": [
+        {
+          "hi": "एवीज",
+          "en": "Aves"
+        },
+        {
+          "hi": "रेप्टीलिया",
+          "en": "Reptilia"
+        },
+        {
+          "hi": "मैमेलिया (स्तनधारी)",
+          "en": "Mammalia"
+        },
+        {
+          "hi": "एम्फिबिया",
+          "en": "Amphibia"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "त्वचा पर बाल, बाह्यकर्ण, दुग्ध ग्रंथियाँ व डायफ्राम स्तनधारियों की पहचान हैं।",
+        "en": "Hair, pinna, and mammary glands characterize Class Mammalia."
+      }
+    },
+    {
+      "id": "B9-SCI-14-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मेंढक के लार्वा को क्या कहते हैं?",
+        "en": "What is the larva of a frog called?"
+      },
+      "o": [
+        {
+          "hi": "प्यूपा",
+          "en": "Pupa"
+        },
+        {
+          "hi": "टैडपोल (Tadpole)",
+          "en": "Tadpole"
+        },
+        {
+          "hi": "निम्फ",
+          "en": "Nymph"
+        },
+        {
+          "hi": "जेम्यूल",
+          "en": "Gemmule"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मेंढक का टैडपोल लार्वा गिल्स से श्वसन करता है और कायांतरण द्वारा वयस्क बनता है।",
+        "en": "Frog larva is called a tadpole, which metamorphoses into an adult."
+      }
+    },
+    {
+      "id": "B9-SCI-14-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "जीवों का वर्गीकरण क्यों आवश्यक है? इसके दो लाभ लिखिए।",
+        "en": "Why is classification of organisms necessary? Write two benefits."
+      },
+      "m": {
+        "hi": "पृथ्वी पर लाखों प्रजातियाँ हैं जिनका अलग-अलग अध्ययन असंभव है। वर्गीकरण के लाभ: (1) जीवों के व्यवस्थित अध्ययन में सुविधा होती है; (2) जीवों के पारस्परिक संबंधों तथा जैव विकास के क्रम की जानकारी मिलती है।",
+        "en": "With millions of species on Earth, studying each individually is impossible. Benefits: (1) Makes study systematic and easy; (2) Reveals evolutionary relationships among organisms."
+      },
+      "pts": [
+        {
+          "hi": "लाखों जीवों के अध्ययन में सुगमता",
+          "en": "Simplifies study of vast diversity"
+        },
+        {
+          "hi": "पारस्परिक संबंध व जैव विकास का ज्ञान",
+          "en": "Reveals relationships and evolution"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "आर. ह्विटेकर के पाँच जगतों के नाम और वर्गीकरण के मुख्य आधार लिखिए।",
+        "en": "Name Whittaker's Five Kingdoms and the main criteria used."
+      },
+      "m": {
+        "hi": "पाँच जगत: मोनेरा, प्रोटिस्टा, फंजाई, प्लांटी और एनिमेलिया। मुख्य आधार: (1) कोशिकीय संरचना (प्रोकैरियोटिक/यूकैरियोटिक), (2) शारीरिक संगठन (एककोशिकीय/बहुकोशिकीय), (3) कोशिकाभित्ति की उपस्थिति, तथा (4) पोषण विधि (स्वपोषी/परपोषी)।",
+        "en": "Five kingdoms: Monera, Protista, Fungi, Plantae, Animalia. Criteria: (1) Cell structure, (2) Body organization, (3) Presence of cell wall, (4) Mode of nutrition."
+      },
+      "pts": [
+        {
+          "hi": "पाँचों जगतों के सही नाम",
+          "en": "Correct names of all 5 kingdoms"
+        },
+        {
+          "hi": "वर्गीकरण के 3–4 वैज्ञानिक आधार",
+          "en": "3–4 scientific classification criteria"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "ब्रायोफाइटा को 'पादप वर्ग का उभयचर' क्यों कहा जाता है? दो उदाहरण दीजिए।",
+        "en": "Why are bryophytes called 'amphibians of the plant kingdom'? Give two examples."
+      },
+      "m": {
+        "hi": "ब्रायोफाइटा के पौधे नम भूमि और छायादार स्थलों पर उगते हैं, परंतु लैंगिक जनन (निषेचन) के लिए इन्हें जल की आवश्यकता होती है। इसलिए इन्हें पादप वर्ग का उभयचर कहते हैं। उदाहरण: मॉस (फ्यूनेरिया), रिक्सिया, मार्केंशिया।",
+        "en": "Bryophytes grow on moist land but require water for fertilization, hence are called amphibians of the plant kingdom. Examples: Moss (Funaria), Riccia, Marchantia."
+      },
+      "pts": [
+        {
+          "hi": "स्थल पर आवास किंतु निषेचन हेतु जल की अनिवार्यता",
+          "en": "Land habitat yet water required for fertilization"
+        },
+        {
+          "hi": "दो सही उदाहरण (मॉस/रिक्सिया/मार्केंशिया)",
+          "en": "Two correct examples (Moss/Riccia/Marchantia)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "जिम्नोस्पर्म और एंजियोस्पर्म में तीन प्रमुख अंतर उदाहरण सहित लिखिए।",
+        "en": "Write three key differences between gymnosperms and angiosperms with examples."
+      },
+      "m": {
+        "hi": "(1) जिम्नोस्पर्म में बीज नग्न होते हैं (फल के बाहर), एंजियोस्पर्म में बीज फल के भीतर बंद रहते हैं। (2) जिम्नोस्पर्म में पुष्प नहीं होते, एंजियोस्पर्म पुष्पीय पौधे हैं। (3) उदाहरण: साइकस व पाइनस (जिम्नोस्पर्म) बनाम आम, गेहूँ व चना (एंजियोस्पर्म)।",
+        "en": "(1) Gymnosperms bear naked seeds; angiosperms bear seeds enclosed in fruits. (2) Gymnosperms lack flowers; angiosperms are flowering plants. (3) Examples: Cycas, Pinus vs Mango, Wheat, Gram."
+      },
+      "pts": [
+        {
+          "hi": "नग्न बीज बनाम फल के भीतर बीज व पुष्प",
+          "en": "Naked vs enclosed seeds & flowers"
+        },
+        {
+          "hi": "दोनों के सही उदाहरण",
+          "en": "Correct examples of both"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "एकबीजपत्री और द्विबीजपत्री पौधों में तीन अंतर लिखिए।",
+        "en": "Write three differences between monocot and dicot plants."
+      },
+      "m": {
+        "hi": "(1) एकबीजपत्री के बीज में 1 बीजपत्र होता है, द्विबीजपत्री में 2 बीजपत्र। (2) एकबीजपत्री में समानांतर शिराविन्यास व रेशेदार जड़ होती है, द्विबीजपत्री में जालिकावत शिराविन्यास व मूसला जड़। (3) उदाहरण: धान, गेहूँ, मक्का बनाम चना, आम, सरसों।",
+        "en": "(1) Monocots have 1 cotyledon; dicots have 2. (2) Monocots have parallel venation & fibrous roots; dicots have reticulate venation & taproots. (3) Examples: Rice, wheat vs Gram, mango."
+      },
+      "pts": [
+        {
+          "hi": "बीजपत्र संख्या व शिराविन्यास में अंतर",
+          "en": "Cotyledon count & leaf venation"
+        },
+        {
+          "hi": "जड़ तंत्र व सही उदाहरण",
+          "en": "Root system & correct examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "आदिम (Primitive) और उन्नत (Advanced) जीव किसे कहते हैं?",
+        "en": "What are primitive and advanced organisms?"
+      },
+      "m": {
+        "hi": "वैसे जीव जिनकी शारीरिक संरचना प्राचीन काल से अब तक बहुत कम बदली है और सरल बनी हुई है, आदिम जीव (जैसे जीवाणु, स्पंज) कहलाते हैं। जबकि विकास के क्रम में जटिल व विशिष्ट संरचना विकसित करने वाले जीव उन्नत जीव (जैसे पक्षी, स्तनधारी) कहलाते हैं।",
+        "en": "Organisms retaining ancient, simple body designs with little change over time are primitive (e.g., bacteria, sponges), whereas those that evolved complex specialized structures are advanced (e.g., birds, mammals)."
+      },
+      "pts": [
+        {
+          "hi": "आदिम जीव की परिभाषा व उदाहरण",
+          "en": "Definition & example of primitive organisms"
+        },
+        {
+          "hi": "उन्नत जीव की परिभाषा व उदाहरण",
+          "en": "Definition & example of advanced organisms"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-SHT-007",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "पॉरिफेरा और सीलेंटरेटा (नाइडेरिया) संघ में तीन अंतर स्पष्ट कीजिए।",
+        "en": "State three differences between Phylum Porifera and Phylum Coelenterata (Cnidaria)."
+      },
+      "m": {
+        "hi": "(1) पॉरिफेरा में ऊतक नहीं बनते (कोशिकीय स्तर), सीलेंटरेटा में ऊतक स्तर का संगठन होता है। (2) पॉरिफेरा का शरीर छिद्रयुक्त (ऑस्टिया/ऑस्कुलम) है, सीलेंटरेटा में सीलेंट्रॉन गुहा व दंशकोशिकाएँ होती हैं। (3) उदाहरण: साइकन/स्पंज बनाम हाइड्रा/जेलीफिश।",
+        "en": "(1) Porifera have cellular grade (no tissues); Cnidaria have tissue grade. (2) Porifera have porous bodies (ostia/osculum); Cnidaria have coelenteron & stinging cells. (3) Examples: Sycon vs Hydra/Aurelia."
+      },
+      "pts": [
+        {
+          "hi": "ऊतक संगठन व देह संरचना (छिद्र बनाम दंशकोशिका)",
+          "en": "Tissue organization & body features"
+        },
+        {
+          "hi": "दोनों संघों के सही उदाहरण",
+          "en": "Correct examples of both phyla"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "आर्थ्रोपोडा संघ के चार प्रमुख लक्षण और दो उदाहरण लिखिए।",
+        "en": "Write four main features and two examples of Phylum Arthropoda."
+      },
+      "m": {
+        "hi": "(1) यह जंतु जगत का सबसे बड़ा संघ (~75%) है। (2) शरीर खंडित, द्विपार्श्व सममित व संधित उपांग (Jointed legs) युक्त होता है। (3) शरीर काइटिन के बाह्यकंकाल से ढँका होता है। (4) खुला रक्त परिसंचरण (हीमोसील) होता है। उदाहरण: तिलचट्टा, झींगा, मकड़ी, तितली।",
+        "en": "(1) Largest phylum (~75% of animals). (2) Segmented, bilaterally symmetrical with jointed appendages. (3) Chitinous exoskeleton. (4) Open circulatory system (haemocoel). Examples: Cockroach, prawn, butterfly."
+      },
+      "pts": [
+        {
+          "hi": "संधित उपांग, काइटिन बाह्यकंकाल व खुला परिसंचरण",
+          "en": "Jointed legs, chitin exoskeleton & open circulation"
+        },
+        {
+          "hi": "सबसे बड़ा संघ व दो उदाहरण",
+          "en": "Largest phylum & two examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-SHT-009",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "उभयचर (एम्फिबिया) और सरीसृप (रेप्टीलिया) में तीन प्रमुख अंतर लिखिए।",
+        "en": "Write three key differences between Amphibia and Reptilia."
+      },
+      "m": {
+        "hi": "(1) उभयचर की त्वचा नम, ग्रंथिमय व शल्करहित होती है; सरीसृप की त्वचा शुष्क व शल्कों से ढँकी। (2) उभयचर में बाह्य निषेचन व टैडपोल लार्वा होता है; सरीसृप में अंतःनिषेचन व लार्वा अनुपस्थित। (3) उभयचर जल में अंडे देते हैं, सरीसृप स्थल पर कवचयुक्त अंडे देते हैं।",
+        "en": "(1) Amphibians have moist scaleless skin; reptiles have dry scaly skin. (2) Amphibians show external fertilization with tadpole larva; reptiles show internal fertilization without larva. (3) Amphibians lay eggs in water; reptiles lay shelled eggs on land."
+      },
+      "pts": [
+        {
+          "hi": "त्वचा की प्रकृति (नम बनाम शुष्क शल्कीय)",
+          "en": "Skin nature (moist vs dry scaly)"
+        },
+        {
+          "hi": "निषेचन प्रकार, लार्वा व अंडे देने का स्थान",
+          "en": "Fertilization, larva & egg-laying habitat"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-SHT-010",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "पक्षी वर्ग (एवीज) और स्तनधारी वर्ग (मैमेलिया) में तीन अंतर लिखिए।",
+        "en": "Write three differences between Class Aves and Class Mammalia."
+      },
+      "m": {
+        "hi": "(1) पक्षियों का शरीर परों (पंखों) से ढँका होता है और अग्रपाद पंख बनाते हैं; स्तनधारियों में बाल/रोम, बाह्यकर्ण व दुग्ध ग्रंथियाँ होती हैं। (2) पक्षियों की हड्डियाँ खोखली व जबड़े दंतरहित होते हैं; स्तनधारियों में ठोस हड्डियाँ व दाँत होते हैं। (3) पक्षी अंडज हैं; अधिकांश स्तनी शिशु को जन्म देते हैं।",
+        "en": "(1) Birds have feathers & wings; mammals have hair, pinna, and mammary glands. (2) Birds have hollow bones & toothless beaks; mammals have solid bones & teeth. (3) Birds are oviparous; most mammals are viviparous."
+      },
+      "pts": [
+        {
+          "hi": "बाह्य आवरण (पर बनाम बाल/स्तन ग्रंथि)",
+          "en": "Body covering (feathers vs hair/mammary glands)"
+        },
+        {
+          "hi": "कंकाल/दाँत व अंडज बनाम जरायुज अंतर",
+          "en": "Skeleton/teeth & oviparous vs viviparous"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "आर. ह्विटेकर के पाँच जगत वर्गीकरण की प्रमुख विशेषताओं का उदाहरण सहित विस्तृत वर्णन कीजिए।",
+        "en": "Describe Whittaker's Five Kingdom classification with key features and examples of each kingdom."
+      },
+      "m": {
+        "hi": "आर. ह्विटेकर (1969) ने कोशिका संरचना, शारीरिक संगठन, कोशिकाभित्ति व पोषण के आधार पर पाँच जगत बनाए: (1) मोनेरा — प्रोकैरियोटिक, एककोशिकीय, केंद्रकझिल्ली रहित; स्वपोषी या परपोषी (जीवाणु, सायनोबैक्टीरिया)। (2) प्रोटिस्टा — यूकैरियोटिक, एककोशिकीय, जलीय; प्रचलन हेतु सीलिया/फ्लैजिला/कूटपाद (अमीबा, पैरामीशियम, यूग्लीना)। (3) फंजाई — यूकैरियोटिक, बहुकोशिकीय (यीस्ट अपवाद), क्लोरोफिल रहित, काइटिन भित्ति, मृतजीवी/परजीवी (मशरूम, म्यूकर, पेनिसिलियम)। (4) प्लांटी — यूकैरियोटिक, बहुकोशिकीय, सेलुलोज भित्ति, क्लोरोफिल युक्त स्वपोषी (शैवाल, मॉस, फर्न, आम)। (5) एनिमेलिया — यूकैरियोटिक, बहुकोशिकीय, भित्तिरहित, परपोषी व गतिशील (स्पंज से मनुष्य तक)।",
+        "en": "Whittaker (1969) classified organisms into 5 kingdoms: (1) Monera — prokaryotic, unicellular (bacteria, cyanobacteria). (2) Protista — unicellular eukaryotes with cilia/flagella/pseudopodia (Amoeba, Paramecium, Euglena). (3) Fungi — eukaryotic, chitin cell wall, heterotrophic/saprophytic (mushroom, yeast, Penicillium). (4) Plantae — multicellular, cellulose wall, chlorophyll-bearing autotrophs (algae to flowering plants). (5) Animalia — multicellular, no cell wall, heterotrophic, motile (sponges to mammals)."
+      },
+      "pts": [
+        {
+          "hi": "वर्गीकरण के आधार व प्रस्तावक (ह्विटेकर, 1969)",
+          "en": "Basis & proposer (Whittaker, 1969)"
+        },
+        {
+          "hi": "मोनेरा व प्रोटिस्टा के लक्षण व उदाहरण",
+          "en": "Monera & Protista features with examples"
+        },
+        {
+          "hi": "फंजाई (काइटिन, परपोषी) के लक्षण व उदाहरण",
+          "en": "Fungi features & examples"
+        },
+        {
+          "hi": "प्लांटी व एनिमेलिया के लक्षण व उदाहरण",
+          "en": "Plantae & Animalia features with examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "पादप जगत का पूर्ण वर्गीकरण कीजिए तथा थैलोफाइटा, ब्रायोफाइटा, टेरिडोफाइटा, जिम्नोस्पर्म और एंजियोस्पर्म के मुख्य लक्षण व उदाहरण लिखिए।",
+        "en": "Classify the Plant Kingdom completely and describe all five divisions with examples."
+      },
+      "m": {
+        "hi": "पादप जगत दो उपजगतों में बँटा है — क्रिप्टोगैम्स (बीजरहित) व फैनरोगैम्स (बीजयुक्त): (1) थैलोफाइटा: थैलस शरीर (जड़-तना-पत्ती नहीं), संवहन ऊतक नहीं — शैवाल (स्पाइरोगाइरा) व लाइकेन। (2) ब्रायोफाइटा: नम भूमि पर, वास्तविक जड़ व संवहन ऊतक नहीं, पादप वर्ग के उभयचर — मॉस, रिक्सिया। (3) टेरिडोफाइटा: जड़-तना-पत्ती व संवहन ऊतक उपस्थित, बीजरहित — फर्न। (4) जिम्नोस्पर्म: नग्न बीज (फल के बाहर), पुष्प नहीं, काष्ठीय — साइकस, पाइनस। (5) एंजियोस्पर्म: पुष्पीय पौधे, फल के भीतर बंद बीज; एकबीजपत्री (धान, गेहूँ) व द्विबीजपत्री (आम, चना)।",
+        "en": "Plantae splits into Cryptogams (seedless) and Phanerogams (seed-bearing): (1) Thallophyta: undifferentiated thallus, non-vascular (Spirogyra, lichens). (2) Bryophyta: moist land, no true roots/vascular tissue, plant amphibians (Moss, Riccia). (3) Pteridophyta: true roots/stem/leaves & vascular tissue, seedless (Ferns). (4) Gymnosperms: naked seeds, no flowers (Cycas, Pinus). (5) Angiosperms: flowering, seeds inside fruits — Monocots (rice, wheat) & Dicots (mango, gram)."
+      },
+      "pts": [
+        {
+          "hi": "क्रिप्टोगैम्स बनाम फैनरोगैम्स विभाजन",
+          "en": "Cryptogams vs Phanerogams split"
+        },
+        {
+          "hi": "थैलोफाइटा, ब्रायोफाइटा व टेरिडोफाइटा के लक्षण",
+          "en": "Features of Thallophyta, Bryophyta & Pteridophyta"
+        },
+        {
+          "hi": "जिम्नोस्पर्म व एंजियोस्पर्म के लक्षण",
+          "en": "Features of Gymnosperms & Angiosperms"
+        },
+        {
+          "hi": "एकबीजपत्री-द्विबीजपत्री व सभी के उदाहरण",
+          "en": "Monocot/Dicot & examples for all divisions"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "संघ कॉर्डेटा के चार मूलभूत लक्षण लिखिए तथा उपसंघ वर्टिब्रेटा के पाँचों वर्गों (पीसीज, एम्फिबिया, रेप्टीलिया, एवीज, मैमेलिया) की तुलना कीजिए।",
+        "en": "State four fundamental features of Phylum Chordata and compare the five classes of Subphylum Vertebrata."
+      },
+      "m": {
+        "hi": "कॉर्डेटा के 4 मूल लक्षण: (1) पृष्ठीय नोटोकॉर्ड (मेरुदंड), (2) पृष्ठीय खोखली तंत्रिका रज्जु, (3) ग्रसनी क्लोम छिद्र, (4) बंद परिसंचरण व गुदा-पश्च पुच्छ। वर्टिब्रेटा के 5 वर्ग: (1) पीसीज: जलीय, शल्क, गिल्स, 2 कोष्ठीय हृदय, शीतरक्ती (रोहू, शार्क)। (2) एम्फिबिया: जल-थलचर, नम शल्करहित त्वचा, 3 कोष्ठीय हृदय, बाह्य निषेचन (मेंढक)। (3) रेप्टीलिया: रेंगने वाले, शुष्क शल्कीय त्वचा, 3 कोष्ठीय हृदय (मगरमच्छ में 4), फेफड़े (साँप, छिपकली)। (4) एवीज: पर व पंख, खोखली हड्डी, 4 कोष्ठीय हृदय, नियततापी, अंडज (कबूतर, मोर)। (5) मैमेलिया: बाल, बाह्यकर्ण, दुग्ध ग्रंथि, 4 कोष्ठीय हृदय, नियततापी, जरायुज (मनुष्य, बाघ)।",
+        "en": "Four chordate features: (1) Dorsal notochord, (2) Dorsal hollow nerve cord, (3) Pharyngeal gill slits, (4) Closed blood system & post-anal tail. Five vertebrate classes: (1) Pisces: scales, gills, 2-chambered heart, cold-blooded (Rohu, shark). (2) Amphibia: moist scaleless skin, 3-chambered heart, external fertilization (frog). (3) Reptilia: dry scaly skin, lungs, 3-chambered heart (crocodile 4) (snake, lizard). (4) Aves: feathers, hollow bones, 4-chambered heart, warm-blooded, oviparous (pigeon). (5) Mammalia: hair, pinna, mammary glands, 4-chambered heart, warm-blooded, viviparous (human, tiger)."
+      },
+      "pts": [
+        {
+          "hi": "कॉर्डेटा के चारों मूलभूत लक्षण",
+          "en": "All four fundamental chordate features"
+        },
+        {
+          "hi": "पीसीज व एम्फिबिया के लक्षण व हृदय कोष्ठ",
+          "en": "Pisces & Amphibia features & heart chambers"
+        },
+        {
+          "hi": "रेप्टीलिया व एवीज के लक्षण व अपवाद",
+          "en": "Reptilia & Aves features & exceptions"
+        },
+        {
+          "hi": "मैमेलिया के विशिष्ट लक्षण व उदाहरण",
+          "en": "Mammalia defining features & examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "अकशेरुकी जंतुओं के किन्हीं चार प्रमुख संघों (एनीलिडा, आर्थ्रोपोडा, मोलस्का, इकाइनोडर्मेटा) के विशिष्ट लक्षण व दो-दो उदाहरण लिखिए।",
+        "en": "Describe the characteristic features and two examples each of Annelida, Arthropoda, Mollusca, and Echinodermata."
+      },
+      "m": {
+        "hi": "(1) एनीलिडा: खंडित शरीर, वास्तविक सीलोम, बंद रक्त परिसंचरण, शूक द्वारा प्रचलन व नेफ्रीडिया द्वारा उत्सर्जन (केंचुआ, जोंक)। (2) आर्थ्रोपोडा: सबसे बड़ा संघ, संधित उपांग, काइटिन बाह्यकंकाल, खुला परिसंचरण (हीमोसील), ट्रैकिया/गिल्स श्वसन (तिलचट्टा, झींगा)। (3) मोलस्का: कोमल अखंडित शरीर, मेंटल झिल्ली व CaCO₃ कवच, पेशीय पाद, खुला परिसंचरण (घोंघा, ऑक्टोपस)। (4) इकाइनोडर्मेटा: पूर्णतः समुद्री, काँटेदार त्वचा, अरीय सममित वयस्क, जल संवहन नाल तंत्र (तारा मछली, सी अर्चिन)।",
+        "en": "(1) Annelida: segmented body, true coelom, closed circulation, setae & nephridia (earthworm, leech). (2) Arthropoda: largest phylum, jointed appendages, chitin exoskeleton, open circulation/haemocoel (cockroach, prawn). (3) Mollusca: soft unsegmented body, mantle & CaCO₃ shell, muscular foot (snail, octopus). (4) Echinodermata: exclusively marine, spiny skin, radial adults, water vascular system (starfish, sea urchin)."
+      },
+      "pts": [
+        {
+          "hi": "एनीलिडा (खंडित शरीर, सीलोम, नेफ्रीडिया)",
+          "en": "Annelida features & examples"
+        },
+        {
+          "hi": "आर्थ्रोपोडा (संधित उपांग, काइटिन, हीमोसील)",
+          "en": "Arthropoda features & examples"
+        },
+        {
+          "hi": "मोलस्का (मेंटल, कवच, पेशीय पाद)",
+          "en": "Mollusca features & examples"
+        },
+        {
+          "hi": "इकाइनोडर्मेटा (समुद्री, काँटेदार त्वचा, जल संवहन तंत्र)",
+          "en": "Echinodermata features & examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-14-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "जंतुओं के वर्गीकरण में प्रयुक्त चार प्रमुख आधारों (सममिति, जनन-स्तर, देहगुहा/सीलोम, नोटोकॉर्ड) को उदाहरण सहित समझाइए।",
+        "en": "Explain four major criteria used in classifying animals (symmetry, germ layers, coelom, notochord) with examples."
+      },
+      "m": {
+        "hi": "(1) शारीरिक सममिति: असममित (स्पंज, घोंघा), अरीय सममित (हाइड्रा, तारा मछली — किसी भी केंद्रीय तल से दो समान भाग), द्विपार्श्व सममित (मेंढक, कीट, मनुष्य — एक ही तल से दायाँ-बायाँ समान भाग)। (2) जनन-स्तर: द्विस्तरीय/डिप्लोब्लास्टिक (एक्टोडर्म व एंडोडर्म — नाइडेरिया) बनाम त्रिस्तरीय/ट्रिप्लोब्लास्टिक (मध्य में मीसोडर्म भी — प्लेटीहेल्मिन्थीज से कॉर्डेटा)। (3) देहगुहा (सीलोम): देहगुहारहित (प्लेटीहेल्मिन्थीज), कूटसीलोम (निमेटोडा), वास्तविक सीलोम (एनीलिडा से कॉर्डेटा)। (4) नोटोकॉर्ड: अनुपस्थित (अकशेरुकी) बनाम उपस्थित (प्रोटोकॉर्डेटा व कॉर्डेटा)।",
+        "en": "(1) Symmetry: asymmetrical (sponges), radial (Hydra, starfish), bilateral (insects, frog, humans). (2) Germ layers: diploblastic (ectoderm & endoderm — Cnidaria) vs triploblastic (adds mesoderm — Platyhelminthes to Chordata). (3) Coelom: acoelomate (flatworms), pseudocoelomate (roundworms), true coelomate (Annelida to Chordata). (4) Notochord: absent (non-chordates) vs present (Protochordata & Chordata)."
+      },
+      "pts": [
+        {
+          "hi": "सममिति के तीनों प्रकार उदाहरण सहित",
+          "en": "Three types of symmetry with examples"
+        },
+        {
+          "hi": "द्विस्तरीय बनाम त्रिस्तरीय जनन-स्तर",
+          "en": "Diploblastic vs triploblastic germ layers"
+        },
+        {
+          "hi": "देहगुहा (असीलोमेट, कूटसीलोम, वास्तविक सीलोम)",
+          "en": "Coelom types with examples"
+        },
+        {
+          "hi": "नोटोकॉर्ड की उपस्थिति व महत्व",
+          "en": "Presence and role of notochord"
+        }
+      ]
+    }
+  ]
+}

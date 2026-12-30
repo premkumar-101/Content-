@@ -1,0 +1,565 @@
+{
+  "schema": 1,
+  "id": "9-SCI-09",
+  "cls": "9",
+  "sub": "science",
+  "part": "physics",
+  "ch": "09",
+  "v": 1,
+  "lang": "both",
+  "icon": "🌍",
+  "title": {
+    "hi": "गुरुत्वाकर्षण",
+    "en": "Gravitation"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "गुरुत्वाकर्षण का सार्वत्रिक नियम, केप्लर के तीन नियम एवं अभिकेंद्र बल",
+        "en": "Universal Law of Gravitation, Kepler's Three Laws & Centripetal Force"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "मुक्त पतन, गुरुत्वीय त्वरण (g = GM/R²), G व g में अंतर, g का परिवर्तन व गति समीकरण",
+        "en": "Free Fall, Acceleration Due to Gravity (g), G vs g, Variation of g & Equations"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "द्रव्यमान बनाम भार (W = mg), चंद्रमा पर भार (1/6) तथा दंड व कमानीदार तुला",
+        "en": "Mass vs Weight (W = mg), Weight on Moon (1/6) & Beam vs Spring Balance"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "प्रणोद व दाब (पास्कल नियम), उत्प्लावकता, आर्किमिडीज सिद्धांत, प्लवन, घनत्व व आँकिक प्रश्न",
+        "en": "Thrust & Pressure (Pascal's Law), Buoyancy, Archimedes' Principle, Floatation, Density & Numericals"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार — गुरुत्वाकर्षण (Gravitation)",
+          "en": "Chapter Summary — Gravitation"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "न्यूटन के ==सार्वत्रिक गुरुत्वाकर्षण नियम (1687)== के अनुसार ब्रह्मांड के हर दो कणों के बीच आकर्षण बल द्रव्यमानों के गुणनफल के समानुपाती और बीच की दूरी के वर्ग के व्युत्क्रमानुपाती होता है (F = G·m₁m₂/r²)। जहाँ **G (6.67 × 10⁻¹¹ N·m²/kg²)** सार्वत्रिक नियतांक है (खोज: हेनरी कैवेंडिश, 1798)। पृथ्वी की सतह पर गुरुत्वीय त्वरण **g = GM/R² ≈ 9.8 m/s²** होता है, जो वस्तु के द्रव्यमान से स्वतंत्र है।",
+          "en": "By Newton's ==Universal Law of Gravitation (1687)==, every two particles attract with force F = G·m₁m₂/r², where **G (6.67 × 10⁻¹¹ N·m²/kg²)** is the universal constant (measured by Henry Cavendish, 1798). On Earth's surface, acceleration due to gravity **g = GM/R² ≈ 9.8 m/s²**, independent of the falling object's mass."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 155\" role=\"img\" aria-label=\"Universal Law of Gravitation and Earth Polar vs Equatorial Radius\">\n  <defs>\n    <marker id=\"a9r\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#ef4444\"/></marker>\n  </defs>\n  <rect x=\"6\" y=\"6\" width=\"184\" height=\"143\" rx=\"10\" fill=\"#3b82f6\" fill-opacity=\"0.07\" stroke=\"#3b82f6\" stroke-width=\"1.3\"/>\n  <text x=\"98\" y=\"23\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#3b82f6\">सार्वत्रिक गुरुत्वाकर्षण नियम</text>\n  <circle cx=\"44\" cy=\"68\" r=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.22\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/>\n  <text x=\"44\" y=\"71\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">m₁</text>\n  <circle cx=\"152\" cy=\"68\" r=\"15\" fill=\"#a855f7\" fill-opacity=\"0.22\" stroke=\"#a855f7\" stroke-width=\"1.5\"/>\n  <text x=\"152\" y=\"71\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">m₂</text>\n  <line x1=\"66\" y1=\"62\" x2=\"96\" y2=\"62\" stroke=\"#ef4444\" stroke-width=\"1.8\" marker-end=\"url(#a9r)\"/>\n  <line x1=\"135\" y1=\"62\" x2=\"105\" y2=\"62\" stroke=\"#ef4444\" stroke-width=\"1.8\" marker-end=\"url(#a9r)\"/>\n  <text x=\"100\" y=\"56\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">F  ←→  F</text>\n  <line x1=\"44\" y1=\"98\" x2=\"152\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n  <text x=\"98\" y=\"94\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">दूरी r</text>\n  <text x=\"98\" y=\"120\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#14b8a6\">F = G · m₁m₂ / r²</text>\n  <text x=\"98\" y=\"137\" font-size=\"8.2\" text-anchor=\"middle\" fill=\"currentColor\">G = 6.67 × 10⁻¹¹ N·m²/kg²</text>\n\n  <rect x=\"198\" y=\"6\" width=\"156\" height=\"143\" rx=\"10\" fill=\"#14b8a6\" fill-opacity=\"0.07\" stroke=\"#14b8a6\" stroke-width=\"1.3\"/>\n  <text x=\"276\" y=\"23\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#14b8a6\">पृथ्वी पर g का परिवर्तन</text>\n  <ellipse cx=\"276\" cy=\"70\" rx=\"46\" ry=\"34\" fill=\"#14b8a6\" fill-opacity=\"0.18\" stroke=\"#14b8a6\" stroke-width=\"1.6\"/>\n  <line x1=\"276\" y1=\"36\" x2=\"276\" y2=\"104\" stroke=\"#ef4444\" stroke-width=\"1.3\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"230\" y1=\"70\" x2=\"322\" y2=\"70\" stroke=\"#3b82f6\" stroke-width=\"1.3\" stroke-dasharray=\"3 2\"/>\n  <text x=\"276\" y=\"33\" font-size=\"8.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">ध्रुव (R_p कम → g अधिकतम)</text>\n  <text x=\"276\" y=\"117\" font-size=\"8.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#3b82f6\">विषुवत (R_e अधिक → g कम)</text>\n  <text x=\"276\" y=\"134\" font-size=\"8.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">g = GM/R²  •  g_p &gt; g_e</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 1: सार्वत्रिक गुरुत्वाकर्षण नियम और ध्रुवों व विषुवत रेखा पर g का परिवर्तन",
+          "en": "Fig 1: Universal Law of Gravitation and variation of g at poles vs equator"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "किसी वस्तु का **द्रव्यमान (m)** हर जगह नियत रहता है (SI: kg), जबकि **भार (W = mg)** स्थान के साथ बदलता है (SI: N; चंद्रमा पर पृथ्वी का **1/6**)। सतह के लंबवत कुल बल को **प्रणोद (Thrust)** और प्रति एकांक क्षेत्रफल पर प्रणोद को **दाब (P = F/A, SI: पास्कल Pa)** कहते हैं। द्रव में डूबी वस्तु पर ऊपर की ओर **उत्प्लावन बल** लगता है जो विस्थापित द्रव के भार के बराबर होता है (**आर्किमिडीज का सिद्धांत**)।",
+          "en": "An object's **mass (m)** stays constant everywhere (SI: kg), while its **weight (W = mg)** varies with location (SI: N; on Moon it is **1/6** of Earth's). Total perpendicular force is **thrust**, and thrust per unit area is **pressure (P = F/A, SI: pascal Pa)**. An immersed body experiences an upward **buoyant force** equal to the weight of displaced fluid (**Archimedes' Principle**)."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "त्वरित पुनरावृत्ति बिंदु (Quick Revision)",
+          "en": "Quick Revision Notes"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==केप्लर के 3 ग्रहीय नियम==: (1) ग्रह दीर्घवृत्ताकार कक्षा में चलते हैं और सूर्य एक फोकस पर होता है; (2) सूर्य-ग्रह रेखा समान समय में समान क्षेत्रफल पार करती है; (3) T² ∝ r³।",
+            "en": "==Kepler's 3 Laws==: (1) Planets orbit in ellipses with Sun at one focus; (2) Line joining Sun and planet sweeps equal areas in equal times; (3) T² ∝ r³."
+          },
+          {
+            "hi": "==g के मान में परिवर्तन==: ध्रुवों पर अधिकतम (9.83 m/s²), विषुवत रेखा पर न्यूनतम (9.78 m/s²); ऊँचाई बढ़ने, गहराई में जाने पर घटता है; **पृथ्वी के केंद्र पर g = 0**।",
+            "en": "==Variation of g==: Maximum at poles (9.83 m/s²), minimum at equator (9.78 m/s²); decreases with height and depth; **zero at Earth's centre**."
+          },
+          {
+            "hi": "==मुक्त पतन व ऊर्ध्वाधर गति==: नीचे गिरने पर (+g): v = u + gt, h = ut + ½gt², v² = u² + 2gh। ऊपर फेंकने पर (-g): महत्तम ऊँचाई H = u²/(2g), ऊपर जाने का समय t = u/g, कुल समय = 2u/g।",
+            "en": "==Free Fall & Vertical Motion==: Downward (+g): v = u + gt, h = ut + ½gt², v² = u² + 2gh. Upward (-g): max height H = u²/(2g), ascent time u/g, total time 2u/g."
+          },
+          {
+            "hi": "==द्रव्यमान बनाम भार==: द्रव्यमान दंड तुला से (अदिश, kg, कभी शून्य नहीं); भार कमानीदार तुला से (सदिश, N, केंद्र पर शून्य)। 1 kg wt = 9.8 N; W_moon = (1/6) W_earth।",
+            "en": "==Mass vs Weight==: Mass by beam balance (scalar, kg, never zero); Weight by spring balance (vector, N, zero at Earth's centre). 1 kg wt = 9.8 N; W_moon = W_earth / 6."
+          },
+          {
+            "hi": "==दाब, पास्कल व घनत्व==: P = F/A (1 Pa = 1 N/m²)। पास्कल का नियम: बंद द्रव पर दाब सभी दिशाओं में समान संचरित होता है। घनत्व = द्रव्यमान/आयतन (kg/m³); आपेक्षिक घनत्व = पदार्थ का घनत्व / 4°C पर पानी का घनत्व (मात्रकहीन)। हाइड्रोमीटर (घनत्व), लैक्टोमीटर (दूध की शुद्धता)।",
+            "en": "==Pressure, Pascal & Density==: P = F/A (1 Pa = 1 N/m²). Pascal's Law: pressure in an enclosed fluid transmits equally in all directions. Density (kg/m³); Relative density has no unit. Hydrometer (density), Lactometer (milk purity)."
+          }
+        ]
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "आधार",
+            "en": "Basis"
+          },
+          {
+            "hi": "सार्वत्रिक नियतांक (G)",
+            "en": "Universal Constant (G)"
+          },
+          {
+            "hi": "गुरुत्वीय त्वरण (g)",
+            "en": "Acceleration due to gravity (g)"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "प्रकृति व मात्रक",
+              "en": "Nature & Unit"
+            },
+            {
+              "hi": "अदिश; N·m²/kg²",
+              "en": "Scalar; N·m²/kg²"
+            },
+            {
+              "hi": "सदिश; m/s²",
+              "en": "Vector; m/s²"
+            }
+          ],
+          [
+            {
+              "hi": "मान",
+              "en": "Value"
+            },
+            {
+              "hi": "6.67 × 10⁻¹¹ (सर्वत्र नियत)",
+              "en": "6.67 × 10⁻¹¹ (constant everywhere)"
+            },
+            {
+              "hi": "9.8 m/s² (स्थान के अनुसार बदलता है)",
+              "en": "9.8 m/s² (varies with place)"
+            }
+          ],
+          [
+            {
+              "hi": "शून्य होना",
+              "en": "Can it be zero?"
+            },
+            {
+              "hi": "कभी शून्य नहीं होता।",
+              "en": "Never zero."
+            },
+            {
+              "hi": "पृथ्वी के केंद्र पर शून्य।",
+              "en": "Zero at Earth's centre."
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. गुरुत्वाकर्षण का सार्वत्रिक नियम, केप्लर नियम और g = GM/R²",
+          "en": "1. Universal Law of Gravitation, Kepler's Laws & g = GM/R²"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "न्यूटन के गुरुत्वाकर्षण नियम (F = G·m₁m₂/r²) को व्युत्क्रम वर्ग नियम भी कहते हैं। इसका महत्त्व: (1) सौरमंडल में ग्रहों की सूर्य के चारों ओर गति, (2) पृथ्वी के चारों ओर चंद्रमा की परिक्रमा (अभिकेंद्र बल = mv²/r), (3) समुद्र में ज्वार-भाटा, (4) पृथ्वी पर वायुमंडल का बंधा रहना और वर्षा का गिरना। पृथ्वी की सतह पर m द्रव्यमान की वस्तु पर mg = GMm/R² → **g = GM/R²**। पृथ्वी का द्रव्यमान M = 6 × 10²⁴ kg व त्रिज्या R = 6.4 × 10⁶ m रखने पर g ≈ **9.8 m/s²** आता है। निर्वात में (रॉबर्ट बॉयल का सिक्का-पंख प्रयोग) सभी वस्तुएँ समान त्वरण से गिरती हैं। चंद्रमा (M' = 7.4 × 10²² kg, R' = 1.74 × 10⁶ m) पर g_moon ≈ 1.63 m/s² ≈ **(1/6) g_earth**।",
+          "en": "Newton's law F = G·m₁m₂/r² explains planetary orbits around the Sun, Moon's orbit (centripetal force mv²/r), ocean tides, rainfall, and Earth's atmosphere. Equating mg = GMm/R² yields **g = GM/R²**. Putting M = 6 × 10²⁴ kg and R = 6.4 × 10⁶ m gives g ≈ **9.8 m/s²**. In vacuum (Robert Boyle's feather-coin experiment), all objects fall equally fast. On the Moon, g_moon ≈ 1.63 m/s² ≈ **(1/6) g_earth**."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. प्रणोद, दाब, पास्कल का नियम, उत्प्लावकता और आर्किमिडीज का सिद्धांत",
+          "en": "2. Thrust, Pressure, Pascal's Law, Buoyancy & Archimedes' Principle"
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 152\" role=\"img\" aria-label=\"Laws of Floatation and Archimedes Principle\">\n  <rect x=\"8\" y=\"8\" width=\"108\" height=\"136\" rx=\"10\" fill=\"#ef4444\" fill-opacity=\"0.08\" stroke=\"#ef4444\" stroke-width=\"1.3\"/>\n  <rect x=\"18\" y=\"42\" width=\"88\" height=\"62\" rx=\"4\" fill=\"#3b82f6\" fill-opacity=\"0.18\" stroke=\"#3b82f6\" stroke-width=\"1.2\"/>\n  <rect x=\"46\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#ef4444\" fill-opacity=\"0.55\" stroke=\"#ef4444\" stroke-width=\"1.4\"/>\n  <text x=\"62\" y=\"25\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">डूब जाएगी</text>\n  <text x=\"62\" y=\"121\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">W₁ &gt; W₂</text>\n  <text x=\"62\" y=\"135\" font-size=\"8.2\" text-anchor=\"middle\" fill=\"currentColor\">ρ_वस्तु &gt; ρ_द्रव</text>\n\n  <rect x=\"126\" y=\"8\" width=\"108\" height=\"136\" rx=\"10\" fill=\"#f59e0b\" fill-opacity=\"0.08\" stroke=\"#f59e0b\" stroke-width=\"1.3\"/>\n  <rect x=\"136\" y=\"42\" width=\"88\" height=\"62\" rx=\"4\" fill=\"#3b82f6\" fill-opacity=\"0.18\" stroke=\"#3b82f6\" stroke-width=\"1.2\"/>\n  <rect x=\"164\" y=\"60\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.55\" stroke=\"#f59e0b\" stroke-width=\"1.4\"/>\n  <text x=\"180\" y=\"25\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#f59e0b\">डूबकर तैरेगी</text>\n  <text x=\"180\" y=\"121\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">W₁ = W₂</text>\n  <text x=\"180\" y=\"135\" font-size=\"8.2\" text-anchor=\"middle\" fill=\"currentColor\">ρ_वस्तु = ρ_द्रव</text>\n\n  <rect x=\"244\" y=\"8\" width=\"108\" height=\"136\" rx=\"10\" fill=\"#14b8a6\" fill-opacity=\"0.08\" stroke=\"#14b8a6\" stroke-width=\"1.3\"/>\n  <rect x=\"254\" y=\"42\" width=\"88\" height=\"62\" rx=\"4\" fill=\"#3b82f6\" fill-opacity=\"0.18\" stroke=\"#3b82f6\" stroke-width=\"1.2\"/>\n  <rect x=\"282\" y=\"32\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#14b8a6\" fill-opacity=\"0.55\" stroke=\"#14b8a6\" stroke-width=\"1.4\"/>\n  <text x=\"298\" y=\"25\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#14b8a6\">सतह पर तैरेगी</text>\n  <text x=\"298\" y=\"121\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">W₁ &lt; W₂</text>\n  <text x=\"298\" y=\"135\" font-size=\"8.2\" text-anchor=\"middle\" fill=\"currentColor\">ρ_वस्तु &lt; ρ_द्रव</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 2: वस्तुओं के प्लवन के तीन नियम — डूबना, डूबकर तैरना और सतह पर तैरना",
+          "en": "Fig 2: Three laws of floatation — sinking, suspended, and floating at the surface"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "दाब P = प्रणोद / क्षेत्रफल (SI मात्रक पास्कल, Pa = N/m²)। क्षेत्रफल कम करने पर दाब बढ़ता है (तेज चाकू, सुई की नोक) और क्षेत्रफल बढ़ाने पर दाब घटता है (ट्रक के चौड़े टायर, ऊँट के चौड़े पैर, मकान की चौड़ी नींव, स्कूल बैग की चौड़ी पट्टियाँ)। ==आर्किमिडीज का सिद्धांत==: जब कोई ठोस किसी द्रव या गैस में पूर्णतः या अंशतः डुबोया जाता है, तो उसके भार में आभासी कमी आती है जो वस्तु द्वारा विस्थापित द्रव के भार के बराबर होती है। **अनुप्रयोग**: (1) लोहे की कील पानी में डूब जाती है पर लोहे का जहाज खोखले आकार के कारण अपने भार से अधिक पानी विस्थापित कर तैरता है; (2) समुद्र के पानी का घनत्व नदी से अधिक होने से समुद्र में तैरना आसान है; (3) बर्फ का घनत्व पानी से कम होने से इसका 11/12 भाग जल में डूबा व 1/12 भाग ऊपर रहता है; (4) पानी का घनत्व ==4°C पर अधिकतम (1000 kg/m³)== होता है।",
+          "en": "Pressure P = Thrust / Area (SI unit pascal, Pa = N/m²). Smaller area increases pressure (sharp knife, needle), while larger area reduces pressure (wide truck tyres, camel feet, wide building foundations, broad bag straps). ==Archimedes' Principle==: A body immersed partially or wholly in a fluid experiences an apparent loss in weight equal to the weight of fluid displaced. **Applications**: (1) a steel ship floats by displacing huge water volume due to its hollow hull, while an iron nail sinks; (2) denser sea water makes swimming easier than river water; (3) icebergs float with 11/12 submerged and 1/12 above; (4) water has maximum density at ==4°C (1000 kg/m³)==."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. हल किए गए आँकिक उदाहरण (Solved Numericals)",
+          "en": "3. Solved Numerical Examples"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**उदाहरण 1 (गुरुत्वाकर्षण बल):** 10 kg और 20 kg की दो वस्तुएँ 5 m की दूरी पर हैं। गुरुत्वाकर्षण बल निकालें। **हल:** F = (6.67 × 10⁻¹¹ × 10 × 20) / 5² = 6.67 × 10⁻¹¹ × 8 = **5.336 × 10⁻¹⁰ N**।",
+            "en": "**Ex 1 (Gravity Force):** Two masses 10 kg and 20 kg are 5 m apart. **Sol:** F = (6.67 × 10⁻¹¹ × 200)/25 = **5.336 × 10⁻¹⁰ N**."
+          },
+          {
+            "hi": "**उदाहरण 2 (मंगल ग्रह पर g):** मंगल का द्रव्यमान 6.4 × 10²³ kg व त्रिज्या 3.4 × 10⁶ m है। g निकालें। **हल:** g = (6.67 × 10⁻¹¹ × 6.4 × 10²³) / (3.4 × 10⁶)² ≈ **3.7 m/s²**।",
+            "en": "**Ex 2 (g on Mars):** Mars mass 6.4 × 10²³ kg, radius 3.4 × 10⁶ m. **Sol:** g = GM/R² ≈ **3.7 m/s²**."
+          },
+          {
+            "hi": "**उदाहरण 3 (चंद्रमा पर भार):** पृथ्वी पर किसी व्यक्ति का भार 600 N है। चंद्रमा पर भार व द्रव्यमान क्या होगा (g = 10 m/s²)? **हल:** चंद्रमा पर भार = 600 / 6 = **100 N**; द्रव्यमान m = 600 / 10 = **60 kg** (सर्वत्र समान)।",
+            "en": "**Ex 3 (Weight on Moon):** Earth weight = 600 N (g = 10 m/s²). **Sol:** Moon weight = 600/6 = **100 N**; Mass = **60 kg** everywhere."
+          },
+          {
+            "hi": "**उदाहरण 4 (ऊर्ध्वाधर गति):** एक गेंद 20 m/s से ऊपर फेंकी जाती है (g = 10 m/s²)। महत्तम ऊँचाई व कुल समय निकालें। **हल:** H = u²/(2g) = 400/20 = **20 m**; ऊपर जाने का समय = u/g = 2 s → कुल समय = **4 s**।",
+            "en": "**Ex 4 (Vertical Throw):** Ball thrown up at 20 m/s (g = 10 m/s²). **Sol:** H = 400/20 = **20 m**; total flight time = 2u/g = **4 s**."
+          },
+          {
+            "hi": "**उदाहरण 5 (आपेक्षिक घनत्व):** चाँदी का आपेक्षिक घनत्व 10.8 है। SI में घनत्व क्या होगा? **हल:** घनत्व = 10.8 × 1000 = **10,800 kg/m³ (10.8 × 10³ kg/m³)**।",
+            "en": "**Ex 5 (Relative Density):** Relative density of silver is 10.8. **Sol:** Density = 10.8 × 1000 = **10.8 × 10³ kg/m³**."
+          }
+        ]
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र चंद्रमा पर द्रव्यमान (kg) को भी 1/6 कर देते हैं और आपेक्षिक घनत्व के साथ kg/m³ लिख देते हैं। याद रखें — !!द्रव्यमान चंद्रमा पर कभी नहीं बदलता (केवल भार 1/6 होता है) और आपेक्षिक घनत्व का कोई मात्रक नहीं होता!!।",
+          "en": "Common Mistake: Students divide mass by 6 on the Moon or attach kg/m³ to relative density. Remember — !!mass never changes on the Moon (only weight becomes 1/6) and relative density is unitless!!."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली (Key Terms)",
+          "en": "Key Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==मुक्त पतन (Free Fall)==: किसी माध्यम के प्रतिरोध के बिना केवल गुरुत्व बल के अधीन वस्तु का गिरना।",
+            "en": "==Free Fall==: Falling of an object solely under gravity without air/medium resistance."
+          },
+          {
+            "hi": "==प्रणोद (Thrust)==: किसी सतह के संपूर्ण क्षेत्रफल पर लंबवत लगने वाला कुल बल (SI मात्रक न्यूटन, N)।",
+            "en": "==Thrust==: Total force acting perpendicular to a surface (SI unit newton, N)."
+          },
+          {
+            "hi": "==दाब (Pressure)==: प्रति एकांक क्षेत्रफल पर लंबवत लगने वाला बल (P = F/A, SI मात्रक पास्कल Pa)।",
+            "en": "==Pressure==: Thrust per unit area (P = F/A, SI unit pascal Pa)."
+          },
+          {
+            "hi": "==उत्प्लावन बल (Buoyant Force)==: द्रव या गैस में डूबी वस्तु पर नीचे से ऊपर की ओर लगने वाला बल।",
+            "en": "==Buoyant Force==: Upward force exerted by a fluid on an immersed object."
+          },
+          {
+            "hi": "==घनत्व (Density)==: किसी पदार्थ के एकांक आयतन का द्रव्यमान (ρ = m/V, SI मात्रक kg/m³)।",
+            "en": "==Density==: Mass per unit volume of a substance (ρ = m/V, SI unit kg/m³)."
+          },
+          {
+            "hi": "==आपेक्षिक घनत्व (Relative Density)==: पदार्थ के घनत्व और 4°C पर पानी के घनत्व का अनुपात (मात्रकहीन)।",
+            "en": "==Relative Density==: Ratio of substance density to density of water at 4°C (unitless)."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SCI-09-FC-001",
+      "f": {
+        "hi": "सार्वत्रिक गुरुत्वाकर्षण नियम किसने और कब दिया?",
+        "en": "Who gave the Universal Law of Gravitation and when?"
+      },
+      "b": {
+        "hi": "सर आइजक न्यूटन ने 1687 में।",
+        "en": "Sir Isaac Newton in 1687."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-002",
+      "f": {
+        "hi": "सार्वत्रिक गुरुत्वाकर्षण नियतांक G का मान व SI मात्रक क्या है?",
+        "en": "State the value and SI unit of G."
+      },
+      "b": {
+        "hi": "G = 6.67 × 10⁻¹¹ N·m²/kg² (खोज: हेनरी कैवेंडिश, 1798)।",
+        "en": "G = 6.67 × 10⁻¹¹ N·m²/kg² (Henry Cavendish, 1798)."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-003",
+      "f": {
+        "hi": "पृथ्वी की सतह पर गुरुत्वीय त्वरण (g) का सूत्र व मान क्या है?",
+        "en": "State the formula and value of g on Earth's surface."
+      },
+      "b": {
+        "hi": "g = GM/R² ≈ 9.8 m/s²।",
+        "en": "g = GM/R² ≈ 9.8 m/s²."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-004",
+      "f": {
+        "hi": "पृथ्वी की सतह पर g का मान कहाँ अधिकतम और कहाँ न्यूनतम होता है?",
+        "en": "Where is g maximum and minimum on Earth's surface?"
+      },
+      "b": {
+        "hi": "ध्रुवों पर अधिकतम (9.83 m/s²) और विषुवत रेखा पर न्यूनतम (9.78 m/s²)।",
+        "en": "Maximum at poles (9.83 m/s²), minimum at equator (9.78 m/s²)."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-005",
+      "f": {
+        "hi": "पृथ्वी के केंद्र पर g और किसी वस्तु का भार कितना होता है?",
+        "en": "What are g and weight at the centre of Earth?"
+      },
+      "b": {
+        "hi": "दोनों शून्य (0) होते हैं।",
+        "en": "Both are zero (0)."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-006",
+      "f": {
+        "hi": "यदि दो वस्तुओं के बीच की दूरी दुगुनी कर दी जाए तो गुरुत्वाकर्षण बल कितना होगा?",
+        "en": "If distance between two bodies is doubled, what happens to gravitational force?"
+      },
+      "b": {
+        "hi": "एक-चौथाई (1/4) रह जाएगा (F ∝ 1/r²)।",
+        "en": "Becomes one-fourth (1/4), since F ∝ 1/r²."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-007",
+      "f": {
+        "hi": "निर्वात में सिक्का और पंख एक साथ गिरते हैं — यह प्रयोग किसने किया?",
+        "en": "Who demonstrated experimentally that a coin and feather fall together in vacuum?"
+      },
+      "b": {
+        "hi": "रॉबर्ट बॉयल ने वायु-पंप के जार द्वारा।",
+        "en": "Robert Boyle using a vacuum pump jar."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-008",
+      "f": {
+        "hi": "केप्लर का तृतीय ग्रहीय नियम क्या है?",
+        "en": "State Kepler's Third Law of Planetary Motion."
+      },
+      "b": {
+        "hi": "सूर्य से ग्रह की औसत दूरी r का घन परिक्रमण काल T के वर्ग के समानुपाती होता है (T² ∝ r³)।",
+        "en": "Square of orbital period is proportional to cube of mean distance (T² ∝ r³)."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-009",
+      "f": {
+        "hi": "द्रव्यमान और भार के SI मात्रक क्या हैं?",
+        "en": "What are the SI units of mass and weight?"
+      },
+      "b": {
+        "hi": "द्रव्यमान: किलोग्राम (kg); भार: न्यूटन (N)।",
+        "en": "Mass: kilogram (kg); Weight: newton (N)."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-010",
+      "f": {
+        "hi": "1 किलोग्राम भार (1 kg wt) कितने न्यूटन के बराबर होता है?",
+        "en": "1 kg wt equals how many newtons?"
+      },
+      "b": {
+        "hi": "9.8 न्यूटन (9.8 N)।",
+        "en": "9.8 newtons (9.8 N)."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-011",
+      "f": {
+        "hi": "चंद्रमा पर किसी वस्तु का भार पृथ्वी के भार का कितना गुना होता है?",
+        "en": "Weight on Moon is what fraction of weight on Earth?"
+      },
+      "b": {
+        "hi": "1/6 गुना (पर द्रव्यमान समान रहता है)।",
+        "en": "1/6th (while mass stays unchanged)."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-012",
+      "f": {
+        "hi": "द्रव्यमान और भार किस-किस तुला से मापे जाते हैं?",
+        "en": "Which balances measure mass and weight?"
+      },
+      "b": {
+        "hi": "द्रव्यमान: दंड तुला (Beam balance); भार: कमानीदार तुला (Spring balance)।",
+        "en": "Mass: Beam balance; Weight: Spring balance."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-013",
+      "f": {
+        "hi": "ऊपर फेंकी गई वस्तु की महत्तम ऊँचाई व कुल समय के सूत्र लिखिए।",
+        "en": "Write formulas for max height and total flight time of a body thrown up."
+      },
+      "b": {
+        "hi": "महत्तम ऊँचाई H = u²/(2g); कुल समय = 2u/g।",
+        "en": "Max height H = u²/(2g); total time = 2u/g."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-014",
+      "f": {
+        "hi": "प्रणोद (Thrust) का SI मात्रक क्या है?",
+        "en": "What is the SI unit of thrust?"
+      },
+      "b": {
+        "hi": "न्यूटन (N), क्योंकि प्रणोद लंबवत बल है।",
+        "en": "Newton (N), since thrust is a perpendicular force."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-015",
+      "f": {
+        "hi": "दाब (Pressure) का सूत्र और SI मात्रक लिखिए।",
+        "en": "Write the formula and SI unit of pressure."
+      },
+      "b": {
+        "hi": "P = F/A; SI मात्रक पास्कल (Pa = N/m²), अदिश राशि।",
+        "en": "P = F/A; SI unit pascal (Pa = N/m²), scalar."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-016",
+      "f": {
+        "hi": "पास्कल का नियम क्या है?",
+        "en": "State Pascal's Law."
+      },
+      "b": {
+        "hi": "बंद द्रव या गैस के किसी भाग पर आरोपित दाब सभी दिशाओं में समान रूप से संचरित होता है।",
+        "en": "Pressure applied to an enclosed fluid is transmitted equally in all directions."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-017",
+      "f": {
+        "hi": "आर्किमिडीज का सिद्धांत क्या बताता है?",
+        "en": "What does Archimedes' Principle state?"
+      },
+      "b": {
+        "hi": "द्रव में डूबी वस्तु के भार में आभासी कमी उसके द्वारा विस्थापित द्रव के भार के बराबर होती है।",
+        "en": "Apparent weight loss of an immersed body equals the weight of displaced fluid."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-018",
+      "f": {
+        "hi": "कोई वस्तु द्रव में कब डूबती और कब तैरती है?",
+        "en": "When does an object sink or float in a liquid?"
+      },
+      "b": {
+        "hi": "जब वस्तु का घनत्व द्रव से अधिक हो तो डूबती है; कम या बराबर हो तो तैरती है।",
+        "en": "Sinks if its density > liquid density; floats if ≤ liquid density."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-019",
+      "f": {
+        "hi": "पानी का घनत्व किस तापमान पर सर्वाधिक होता है?",
+        "en": "At what temperature is the density of water maximum?"
+      },
+      "b": {
+        "hi": "4°C पर (1000 kg/m³ या 1 g/cm³)।",
+        "en": "At 4°C (1000 kg/m³ or 1 g/cm³)."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-020",
+      "f": {
+        "hi": "आपेक्षिक घनत्व (Relative Density) का मात्रक क्या होता है?",
+        "en": "What is the unit of relative density?"
+      },
+      "b": {
+        "hi": "इसका कोई मात्रक नहीं होता (दो समान राशियों का अनुपात)।",
+        "en": "It has no unit (ratio of two identical quantities)."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-021",
+      "f": {
+        "hi": "द्रव का घनत्व और दूध की शुद्धता किस यंत्र से मापी जाती है?",
+        "en": "Which instruments measure liquid density and milk purity?"
+      },
+      "b": {
+        "hi": "घनत्व: हाइड्रोमीटर (Hydrometer); दूध की शुद्धता: लैक्टोमीटर (Lactometer)।",
+        "en": "Density: Hydrometer; Milk purity: Lactometer."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-022",
+      "f": {
+        "hi": "नदी की अपेक्षा समुद्र के पानी में तैरना क्यों आसान होता है?",
+        "en": "Why is swimming easier in sea water than river water?"
+      },
+      "b": {
+        "hi": "समुद्र के खारे पानी का घनत्व अधिक होने से उत्प्लावन बल अधिक लगता है।",
+        "en": "Higher density of sea water produces greater buoyant force."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-023",
+      "f": {
+        "hi": "पृथ्वी का द्रव्यमान और त्रिज्या लगभग कितनी होती है?",
+        "en": "What are the approximate mass and radius of Earth?"
+      },
+      "b": {
+        "hi": "द्रव्यमान M ≈ 6 × 10²⁴ kg; त्रिज्या R ≈ 6400 km (6.4 × 10⁶ m)।",
+        "en": "Mass M ≈ 6 × 10²⁴ kg; Radius R ≈ 6400 km (6.4 × 10⁶ m)."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-024",
+      "f": {
+        "hi": "अभिकेंद्र बल (Centripetal Force) का सूत्र क्या है?",
+        "en": "What is the formula for centripetal force?"
+      },
+      "b": {
+        "hi": "F = mv²/r (दिशा वृत्त के केंद्र की ओर)।",
+        "en": "F = mv²/r (directed towards the centre)."
+      }
+    },
+    {
+      "id": "B9-SCI-09-FC-025",
+      "f": {
+        "hi": "पानी में तैरती बर्फ का कितना भाग पानी के बाहर दिखाई देता है?",
+        "en": "What fraction of floating ice stays above water?"
+      },
+      "b": {
+        "hi": "लगभग 1/12 भाग ऊपर और 11/12 भाग पानी के भीतर डूबा रहता है।",
+        "en": "About 1/12 above and 11/12 submerged below water."
+      }
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "schema": 1,
+  "id": "9-SCI-03",
+  "cls": "9",
+  "sub": "science",
+  "part": "chemistry",
+  "ch": "03",
+  "v": 1,
+  "lang": "both",
+  "icon": "⚛️",
+  "title": {
+    "hi": "परमाणु, अणु और आयन",
+    "en": "Atoms, Molecules and Ions"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "रासायनिक संयोग के नियम एवं डाल्टन का परमाणु सिद्धांत",
+        "en": "Laws of Chemical Combination & Dalton's Atomic Theory"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "परमाणु, आधुनिक संकेत (बर्जीलियस), अणु, परमाणुकता एवं आयन",
+        "en": "Atoms, Modern Symbols (Berzelius), Molecules, Atomicity & Ions"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "संयोजकता, सरल/अणुसूत्र, मूलक एवं रासायनिक समीकरण",
+        "en": "Valency, Empirical/Molecular Formula, Radicals & Chemical Equations"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "परमाणु द्रव्यमान (amu), आण्विक द्रव्यमान एवं मोल संकल्पना (ऐवोगैड्रो संख्या)",
+        "en": "Atomic Mass (amu), Molecular Mass & Mole Concept (Avogadro Number)"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार — परमाणु, अणु और आयन",
+          "en": "Chapter Summary — Atoms, Molecules and Ions"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "भारतीय दार्शनिक ==कणाद (600 BC)== ने सूक्ष्मतम कण को 'परमाणु' और ग्रीक दार्शनिक ==डेमोक्रिटस== ने 'एटोमोस (Atomos)' कहा। रासायनिक संयोग के दो मुख्य नियम हैं — ==द्रव्यमान संरक्षण का नियम (लभ्वाजे, 1774)== और ==निश्चित अनुपात का नियम (प्राउस्ट, 1789)==।",
+          "en": "Indian philosopher ==Kanada (600 BC)== called the tiniest particle 'Paramanu' and Greek philosopher ==Democritus== called it 'Atomos'. Two core laws of chemical combination are ==Law of Conservation of Mass (Lavoisier, 1774)== and ==Law of Constant Proportions (Proust, 1789)==."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==जॉन डाल्टन (1801)== ने परमाणु सिद्धांत दिया और ==जे. जे. बर्जीलियस== ने तत्त्वों के आधुनिक संकेत दिए। किसी पदार्थ के 1 मोल में कणों की संख्या सदैव ==6.022 × 10²³== (ऐवोगैड्रो स्थिरांक) होती है और 1 amu = C-12 परमाणु के द्रव्यमान का 1/12वाँ भाग (1.66 × 10⁻²⁴ g) होता है।",
+          "en": "==John Dalton (1801)== proposed Atomic Theory and ==J. J. Berzelius== introduced modern element symbols. One mole of any substance always contains ==6.022 × 10²³== particles (Avogadro constant) and 1 amu = 1/12th the mass of a C-12 atom (1.66 × 10⁻²⁴ g)."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 140\" role=\"img\" aria-label=\"Models of Atoms and Molecules\">\n  <rect x=\"10\" y=\"12\" width=\"106\" height=\"92\" rx=\"9\" fill=\"#3b82f6\" fill-opacity=\"0.10\" stroke=\"#3b82f6\" stroke-width=\"1.4\"/>\n  <circle cx=\"48\" cy=\"58\" r=\"14\" fill=\"#3b82f6\" fill-opacity=\"0.7\"/>\n  <circle cx=\"78\" cy=\"58\" r=\"14\" fill=\"#3b82f6\" fill-opacity=\"0.7\"/>\n  <text x=\"48\" y=\"62\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ffffff\">H</text>\n  <text x=\"78\" y=\"62\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ffffff\">H</text>\n  <text x=\"63\" y=\"122\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">H₂ (द्विपरमाणुक)</text>\n\n  <rect x=\"127\" y=\"12\" width=\"106\" height=\"92\" rx=\"9\" fill=\"#14b8a6\" fill-opacity=\"0.10\" stroke=\"#14b8a6\" stroke-width=\"1.4\"/>\n  <circle cx=\"180\" cy=\"48\" r=\"16\" fill=\"#ef4444\" fill-opacity=\"0.8\"/>\n  <circle cx=\"158\" cy=\"74\" r=\"11\" fill=\"#3b82f6\" fill-opacity=\"0.8\"/>\n  <circle cx=\"202\" cy=\"74\" r=\"11\" fill=\"#3b82f6\" fill-opacity=\"0.8\"/>\n  <text x=\"180\" y=\"52\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ffffff\">O</text>\n  <text x=\"158\" y=\"78\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ffffff\">H</text>\n  <text x=\"202\" y=\"78\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ffffff\">H</text>\n  <text x=\"180\" y=\"122\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">H₂O (त्रिपरमाणुक)</text>\n\n  <rect x=\"244\" y=\"12\" width=\"106\" height=\"92\" rx=\"9\" fill=\"#f59e0b\" fill-opacity=\"0.10\" stroke=\"#f59e0b\" stroke-width=\"1.4\"/>\n  <circle cx=\"297\" cy=\"58\" r=\"15\" fill=\"#1f2937\"/>\n  <circle cx=\"268\" cy=\"58\" r=\"13\" fill=\"#ef4444\" fill-opacity=\"0.85\"/>\n  <circle cx=\"326\" cy=\"58\" r=\"13\" fill=\"#ef4444\" fill-opacity=\"0.85\"/>\n  <text x=\"297\" y=\"62\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ffffff\">C</text>\n  <text x=\"268\" y=\"62\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ffffff\">O</text>\n  <text x=\"326\" y=\"62\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ffffff\">O</text>\n  <text x=\"297\" y=\"122\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">CO₂ (रैखिक अणु)</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 1: तत्त्व (H₂) एवं यौगिकों (H₂O, CO₂) के अणुओं का प्रारूप",
+          "en": "Fig 1: Models of elemental (H₂) and compound (H₂O, CO₂) molecules"
+        }
+      },
+      {
+        "t": "tip",
+        "text": {
+          "hi": "परीक्षा टिप: लैटिन नामों से बने संकेत (Na, K, Fe, Cu, Ag, Au, Hg, Pb), आण्विक द्रव्यमान (H₂O: 18, H₂SO₄: 98, CaCO₃: 100) और ऐवोगैड्रो संख्या (6.022 × 10²³) बोर्ड परीक्षा में जरूर आते हैं।",
+          "en": "Exam Tip: Latin symbols (Na, K, Fe, Cu, Ag, Au, Hg, Pb), molecular masses (H₂O: 18, H₂SO₄: 98, CaCO₃: 100), and Avogadro number (6.022 × 10²³) are board-exam favourites."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. रासायनिक संयोग के प्रमुख नियम",
+          "en": "1. Key Laws of Chemical Combination"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "द्रव्यमान संरक्षण का नियम (लभ्वाजे, 1774): रासायनिक अभिक्रिया में अभिकारकों का कुल द्रव्यमान = प्रतिफलों का कुल द्रव्यमान (a + b = c + d)।",
+            "en": "Law of Conservation of Mass (Lavoisier, 1774): Total mass of reactants equals total mass of products."
+          },
+          {
+            "hi": "निश्चित अनुपात का नियम (प्राउस्ट, 1789): किसी शुद्ध यौगिक के अवयवी तत्त्व सदैव निश्चित भारानुपात में होते हैं (H₂O में 1:8; CO₂ में 3:8)।",
+            "en": "Law of Constant Proportions (Proust, 1789): Elements in a pure compound always combine in a fixed mass ratio (H₂O 1:8; CO₂ 3:8)."
+          },
+          {
+            "hi": "डाल्टन का परमाणु सिद्धांत (1801): परमाणु अविभाज्य बताया (बाद में इलेक्ट्रॉन, प्रोटॉन, न्यूट्रॉन तथा समस्थानिक/समभारिक मिलने से दोष सिद्ध हुए)।",
+            "en": "Dalton's Atomic Theory (1801): Claimed atoms are indivisible (later disproved by subatomic particles, isotopes, and isobars)."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. लैटिन नामों पर आधारित प्रमुख संकेत (सारणी 3.3)",
+          "en": "2. Element Symbols from Latin Names"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "तत्त्व",
+            "en": "Element"
+          },
+          {
+            "hi": "लैटिन नाम",
+            "en": "Latin Name"
+          },
+          {
+            "hi": "संकेत",
+            "en": "Symbol"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "सोडियम / पोटैशियम",
+              "en": "Sodium / Potassium"
+            },
+            {
+              "hi": "नाट्रियम / कालियम",
+              "en": "Natrium / Kalium"
+            },
+            {
+              "hi": "Na / K",
+              "en": "Na / K"
+            }
+          ],
+          [
+            {
+              "hi": "आयरन / कॉपर",
+              "en": "Iron / Copper"
+            },
+            {
+              "hi": "फेरम / क्यूप्रम",
+              "en": "Ferrum / Cuprum"
+            },
+            {
+              "hi": "Fe / Cu",
+              "en": "Fe / Cu"
+            }
+          ],
+          [
+            {
+              "hi": "गोल्ड / सिल्वर",
+              "en": "Gold / Silver"
+            },
+            {
+              "hi": "औरम / आर्जेंटम",
+              "en": "Aurum / Argentum"
+            },
+            {
+              "hi": "Au / Ag",
+              "en": "Au / Ag"
+            }
+          ],
+          [
+            {
+              "hi": "मरकरी / लेड / टिन",
+              "en": "Mercury / Lead / Tin"
+            },
+            {
+              "hi": "हाइड्रारजाइरम / प्लंबम / स्टैनम",
+              "en": "Hydrargyrum / Plumbum / Stannum"
+            },
+            {
+              "hi": "Hg / Pb / Sn",
+              "en": "Hg / Pb / Sn"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. परमाणु और अणु में अंतर (सारणी 3.5)",
+          "en": "3. Atom vs Molecule"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "गुण",
+            "en": "Property"
+          },
+          {
+            "hi": "परमाणु (Atom)",
+            "en": "Atom"
+          },
+          {
+            "hi": "अणु (Molecule)",
+            "en": "Molecule"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "अस्तित्व",
+              "en": "Existence"
+            },
+            {
+              "hi": "प्रायः मुक्त अवस्था में नहीं रहता (उत्कृष्ट गैसें अपवाद)।",
+              "en": "Usually not free (except noble gases)."
+            },
+            {
+              "hi": "मुक्त अवस्था में रह सकता है।",
+              "en": "Can exist freely."
+            }
+          ],
+          [
+            {
+              "hi": "आकृति व सक्रियता",
+              "en": "Shape & Reactivity"
+            },
+            {
+              "hi": "गोलीय; अत्यंत क्रियाशील।",
+              "en": "Spherical; highly reactive."
+            },
+            {
+              "hi": "रैखिक/कोणीय/त्रिकोणीय; कम क्रियाशील।",
+              "en": "Linear/angular/triangular; less reactive."
+            }
+          ],
+          [
+            {
+              "hi": "विभाजन",
+              "en": "Division"
+            },
+            {
+              "hi": "रासायनिक अभिक्रिया में विभाजित नहीं होता।",
+              "en": "Not split in chemical reactions."
+            },
+            {
+              "hi": "परमाणुओं में विभाजित हो सकता है।",
+              "en": "Can split into atoms."
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. महत्वपूर्ण रासायनिक सूत्र (आपकी नोट्स से)",
+          "en": "4. Important Chemical Formulas (from Your Notes)"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "प्लास्टर ऑफ पेरिस: CaSO₄·½H₂O | जिप्सम: CaSO₄·2H₂O | विरंजक चूर्ण: CaOCl₂",
+            "en": "Plaster of Paris: CaSO₄·½H₂O | Gypsum: CaSO₄·2H₂O | Bleaching Powder: CaOCl₂"
+          },
+          {
+            "hi": "कास्टिक सोडा: NaOH | कास्टिक पोटाश: KOH | लाल दवा: KMnO₄ | भारी जल: D₂O",
+            "en": "Caustic Soda: NaOH | Caustic Potash: KOH | Potassium Permanganate: KMnO₄ | Heavy Water: D₂O"
+          },
+          {
+            "hi": "नीला थोथा: CuSO₄·5H₂O | हरा कसीस: FeSO₄·7H₂O | उजला थोथा: ZnSO₄·7H₂O | फिटकरी: K₂SO₄·Al₂(SO₄)₃·24H₂O",
+            "en": "Blue Vitriol: CuSO₄·5H₂O | Green Vitriol: FeSO₄·7H₂O | White Vitriol: ZnSO₄·7H₂O | Potash Alum: K₂SO₄·Al₂(SO₄)₃·24H₂O"
+          },
+          {
+            "hi": "अम्लराज (Aqua Regia): सांद्र HCl : सांद्र HNO₃ (3 : 1 अनुपात)।",
+            "en": "Aqua Regia: Conc. HCl : Conc. HNO₃ in 3 : 1 ratio."
+          }
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. परमाणुकता, आयन, संयोजकता और सूत्र निर्माण",
+          "en": "1. Atomicity, Ions, Valency & Formula Writing"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "किसी अणु में उपस्थित परमाणुओं की संख्या ==परमाणुकता (Atomicity)== कहलाती है: एकपरमाणुक (He, Ne, Ar), द्विपरमाणुक (H₂, O₂, N₂, Cl₂), त्रिपरमाणुक (O₃, H₂O, CO₂), चतुष्परमाणुक (NH₃, P₄), बहुपरमाणुक (S₈, CH₄, H₂SO₄)। कार्बन का नया अपरूप ==बकमिंस्टरफुलेरीन (C₆₀)== फुटबॉल जैसी संरचना वाला है।",
+          "en": "The number of atoms in a molecule is its ==atomicity==: monoatomic (He, Ne, Ar), diatomic (H₂, O₂, N₂, Cl₂), triatomic (O₃, H₂O, CO₂), tetra-atomic (NH₃, P₄), polyatomic (S₈, CH₄, H₂SO₄). ==Buckminsterfullerene (C₆₀)== has a football-like structure."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 155\" role=\"img\" aria-label=\"Criss-Cross Method for Chemical Formulas\">\n  <defs>\n    <marker id=\"ccAr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"currentColor\"/>\n    </marker>\n  </defs>\n  <rect x=\"10\" y=\"10\" width=\"162\" height=\"135\" rx=\"10\" fill=\"#14b8a6\" fill-opacity=\"0.10\" stroke=\"#14b8a6\" stroke-width=\"1.5\"/>\n  <text x=\"91\" y=\"29\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">सोडियम सल्फेट (Na₂SO₄)</text>\n  <text x=\"54\" y=\"58\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#14b8a6\">Na</text>\n  <text x=\"128\" y=\"58\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#3b82f6\">SO₄</text>\n  <line x1=\"62\" y1=\"66\" x2=\"118\" y2=\"96\" stroke=\"currentColor\" stroke-width=\"1.4\" marker-end=\"url(#ccAr)\"/>\n  <line x1=\"120\" y1=\"66\" x2=\"64\" y2=\"96\" stroke=\"currentColor\" stroke-width=\"1.4\" marker-end=\"url(#ccAr)\"/>\n  <text x=\"54\" y=\"114\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">1</text>\n  <text x=\"128\" y=\"114\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">2</text>\n  <text x=\"91\" y=\"135\" font-size=\"11.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">सूत्र → Na₂SO₄</text>\n\n  <rect x=\"188\" y=\"10\" width=\"162\" height=\"135\" rx=\"10\" fill=\"#a855f7\" fill-opacity=\"0.10\" stroke=\"#a855f7\" stroke-width=\"1.5\"/>\n  <text x=\"269\" y=\"29\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">अमोनिया (NH₃)</text>\n  <text x=\"232\" y=\"58\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#a855f7\">N</text>\n  <text x=\"306\" y=\"58\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#3b82f6\">H</text>\n  <line x1=\"240\" y1=\"66\" x2=\"296\" y2=\"96\" stroke=\"currentColor\" stroke-width=\"1.4\" marker-end=\"url(#ccAr)\"/>\n  <line x1=\"298\" y1=\"66\" x2=\"242\" y2=\"96\" stroke=\"currentColor\" stroke-width=\"1.4\" marker-end=\"url(#ccAr)\"/>\n  <text x=\"232\" y=\"114\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">3</text>\n  <text x=\"306\" y=\"114\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">1</text>\n  <text x=\"269\" y=\"135\" font-size=\"11.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">सूत्र → NH₃</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 2: संयोजकता की अदला-बदली (Criss-Cross) द्वारा रासायनिक सूत्र निर्माण",
+          "en": "Fig 2: Writing chemical formulas by criss-cross exchange of valencies"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "**आयन**: आवेशयुक्त परमाणु या समूह — धन आवेशित **धनायन (Cation)** जैसे Na⁺, Ca²⁺ (धातुएँ इलेक्ट्रॉन त्यागकर बनाती हैं) तथा ऋण आवेशित **ऋणायन (Anion)** जैसे Cl⁻, SO₄²⁻ (अधातुएँ इलेक्ट्रॉन ग्रहण कर बनाती हैं)। Na परमाणु (2,8,1) का आकार Na⁺ (2,8) से बड़ा होता है, जबकि Cl⁻ (2,8,8) का आकार Cl (2,8,7) से बड़ा होता है। कुछ तत्त्व **परिवर्तनशील संयोजकता** दिखाते हैं: Cu (1, 2 → Cu₂O क्यूप्रस, CuO क्यूप्रिक), Fe (2, 3), Au (1, 3)।",
+          "en": "**Ions**: Charged atoms/groups — positive **Cations** (Na⁺, Ca²⁺ formed by metals losing electrons) and negative **Anions** (Cl⁻, SO₄²⁻ formed by non-metals gaining electrons). Na atom (2,8,1) is larger than Na⁺ (2,8), whereas Cl⁻ (2,8,8) is larger than Cl (2,8,7). Variable valency: Cu (1,2 → Cu₂O cuprous, CuO cupric), Fe (2,3), Au (1,3)."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. सरल सूत्र, अणुसूत्र, amu और मोल संकल्पना",
+          "en": "2. Empirical Formula, Molecular Formula, amu & Mole Concept"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "**सरल सूत्र (Empirical Formula)** परमाणुओं का सरलतम अनुपात दर्शाता है, जबकि **अणुसूत्र** वास्तविक संख्या: जैसे बेंजीन C₆H₆ का सरल सूत्र CH, हाइड्रोजन परॉक्साइड H₂O₂ का HO, तथा एसिटिक अम्ल C₂H₄O₂ का CH₂O है। **1961** में अंतरराष्ट्रीय मानक के अनुसार ==1 amu (या 1 डाल्टन Da)== = C-12 परमाणु के द्रव्यमान का 1/12वाँ भाग = ==1.66 × 10⁻²⁴ g== (1.66 × 10⁻²⁷ kg)।",
+          "en": "**Empirical formula** shows the simplest ratio while **molecular formula** shows actual atom counts: Benzene C₆H₆ → CH; H₂O₂ → HO; Acetic acid C₂H₄O₂ → CH₂O. Since **1961**, ==1 amu (1 Da)== = 1/12th mass of a C-12 atom = ==1.66 × 10⁻²⁴ g== (1.66 × 10⁻²⁷ kg)."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "**मोल (Mole)**: लैटिन में 'मोल' का अर्थ 'ढेर' है। किसी पदार्थ का 1 मोल वह मात्रा है जिसमें ==6.022 × 10²³== कण (ऐवोगैड्रो स्थिरांक) हों। STP/NTP पर किसी भी गैस के 1 मोल का आयतन ==22.4 लीटर== होता है। प्रमुख आण्विक द्रव्यमान: H₂O (18 amu), NaCl सूत्र द्रव्यमान (23+35.5 → 58.5 amu), H₂SO₄ (98 amu), CaCO₃ (100 amu)।",
+          "en": "**Mole**: Means 'heap' in Latin. One mole of any substance contains ==6.022 × 10²³== particles (Avogadro constant) and any gas occupies ==22.4 L== at STP/NTP. Key masses: H₂O (18 amu), NaCl formula mass (58.5 amu), H₂SO₄ (98 amu), CaCO₃ (100 amu)."
+        }
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र अक्सर NaCl का 'आण्विक द्रव्यमान' लिखते हैं। आयनिक यौगिकों (जैसे NaCl) के लिए सही शब्द !!सूत्र द्रव्यमान (Formula Mass — 58.5 amu)!! है क्योंकि ये स्वतंत्र अणु नहीं बल्कि आयनों के जालक से बने होते हैं।",
+          "en": "Common Mistake: Students call NaCl's mass 'molecular mass'. For ionic compounds like NaCl, the accurate term is !!Formula Mass (58.5 amu)!! because they consist of an ionic lattice."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली (Key Terms)",
+          "en": "Key Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==परमाणु द्रव्यमान इकाई (amu)==: C-12 परमाणु के द्रव्यमान का 1/12वाँ भाग (1.66 × 10⁻²⁴ g)।",
+            "en": "==Atomic Mass Unit (amu)==: 1/12th the mass of one Carbon-12 atom (1.66 × 10⁻²⁴ g)."
+          },
+          {
+            "hi": "==ऐवोगैड्रो स्थिरांक (N₀)==: 1 मोल में कणों की संख्या (6.022 × 10²³)।",
+            "en": "==Avogadro Constant (N₀)==: Number of particles in 1 mole (6.022 × 10²³)."
+          },
+          {
+            "hi": "==परमाणुकता (Atomicity)==: किसी अणु में उपस्थित कुल परमाणुओं की संख्या।",
+            "en": "==Atomicity==: Total number of atoms present in one molecule."
+          },
+          {
+            "hi": "==संयोजकता (Valency)==: किसी तत्त्व के परमाणु की अन्य तत्त्वों से संयोग करने की क्षमता।",
+            "en": "==Valency==: Combining capacity of an atom of an element."
+          },
+          {
+            "hi": "==मूलक (Radicals)==: आवेशयुक्त परमाणु या समूह जो रासायनिक अभिक्रिया में अपना अस्तित्व बनाए रखते हैं।",
+            "en": "==Radicals==: Charged atoms or groups acting as a single unit in chemical reactions."
+          },
+          {
+            "hi": "==बकमिंस्टरफुलेरीन (C₆₀)==: कार्बन के 60 परमाणुओं से बना फुटबॉल जैसा अणु।",
+            "en": "==Buckminsterfullerene (C₆₀)==: Football-shaped molecule of 60 carbon atoms."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SCI-03-FC-001",
+      "f": {
+        "hi": "किस भारतीय दार्शनिक ने 600 BC में सूक्ष्मतम कण को 'परमाणु' कहा?",
+        "en": "Which Indian philosopher named the smallest particle 'Paramanu' in 600 BC?"
+      },
+      "b": {
+        "hi": "महर्षि कणाद ने (ग्रीक डेमोक्रिटस ने 'एटोमोस')।",
+        "en": "Maharishi Kanada (Greek Democritus called it 'Atomos')."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-002",
+      "f": {
+        "hi": "पदार्थ की अनश्वरता (द्रव्यमान संरक्षण) का नियम किसने और कब दिया?",
+        "en": "Who gave the Law of Conservation of Mass and when?"
+      },
+      "b": {
+        "hi": "लभ्वाजे (Lavoisier) ने 1774 में।",
+        "en": "Lavoisier in 1774."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-003",
+      "f": {
+        "hi": "निश्चित अनुपात का नियम किसने और कब प्रतिपादित किया?",
+        "en": "Who formulated the Law of Constant Proportions and when?"
+      },
+      "b": {
+        "hi": "प्राउस्ट (Proust) ने 1789 में।",
+        "en": "Proust in 1789."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-004",
+      "f": {
+        "hi": "परमाणु सिद्धांत किसने और कब प्रस्तुत किया?",
+        "en": "Who proposed Atomic Theory and when?"
+      },
+      "b": {
+        "hi": "जॉन डाल्टन ने 1801 में।",
+        "en": "John Dalton in 1801."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-005",
+      "f": {
+        "hi": "तत्त्वों के आधुनिक संकेतों की प्रणाली किसने दी?",
+        "en": "Who introduced the modern system of chemical symbols?"
+      },
+      "b": {
+        "hi": "जे. जे. बर्जीलियस (Berzelius) ने।",
+        "en": "J. J. Berzelius."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-006",
+      "f": {
+        "hi": "परमाणु का औसत व्यास लगभग कितना होता है?",
+        "en": "What is the approximate diameter of an atom?"
+      },
+      "b": {
+        "hi": "10⁻¹⁰ मीटर (1 Å)।",
+        "en": "10⁻¹⁰ metre (1 Å)."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-007",
+      "f": {
+        "hi": "सोडियम, पोटैशियम, आयरन और लेड के लैटिन नाम व संकेत क्या हैं?",
+        "en": "What are the Latin names and symbols of Na, K, Fe, Pb?"
+      },
+      "b": {
+        "hi": "नाट्रियम (Na), कालियम (K), फेरम (Fe), प्लंबम (Pb)।",
+        "en": "Natrium (Na), Kalium (K), Ferrum (Fe), Plumbum (Pb)."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-008",
+      "f": {
+        "hi": "गोल्ड, सिल्वर, मरकरी और टिन के संकेत क्या हैं?",
+        "en": "What are the symbols of Gold, Silver, Mercury, and Tin?"
+      },
+      "b": {
+        "hi": "Au (औरम), Ag (आर्जेंटम), Hg (हाइड्रारजाइरम), Sn (स्टैनम)।",
+        "en": "Au, Ag, Hg, Sn."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-009",
+      "f": {
+        "hi": "बकमिंस्टरफुलेरीन का अणुसूत्र क्या है?",
+        "en": "What is the molecular formula of Buckminsterfullerene?"
+      },
+      "b": {
+        "hi": "C₆₀ (फुटबॉल जैसी संरचना)।",
+        "en": "C₆₀ (football-like structure)."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-010",
+      "f": {
+        "hi": "फॉस्फोरस (P₄), गंधक (S₈) और ओजोन (O₃) की परमाणुकता क्या है?",
+        "en": "What is the atomicity of P₄, S₈, and O₃?"
+      },
+      "b": {
+        "hi": "P₄: 4 (चतुष्परमाणुक), S₈: 8 (बहुपरमाणुक), O₃: 3 (त्रिपरमाणुक)।",
+        "en": "P₄: 4, S₈: 8, O₃: 3."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-011",
+      "f": {
+        "hi": "चीनी (Sucrose) का अणुसूत्र क्या है?",
+        "en": "What is the molecular formula of sugar (sucrose)?"
+      },
+      "b": {
+        "hi": "C₁₂H₂₂O₁₁।",
+        "en": "C₁₂H₂₂O₁₁."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-012",
+      "f": {
+        "hi": "क्यूप्रस ऑक्साइड और क्यूप्रिक ऑक्साइड के सूत्र क्या हैं?",
+        "en": "What are the formulas of cuprous oxide and cupric oxide?"
+      },
+      "b": {
+        "hi": "क्यूप्रस ऑक्साइड: Cu₂O (संयोजकता 1); क्यूप्रिक ऑक्साइड: CuO (संयोजकता 2)।",
+        "en": "Cuprous oxide: Cu₂O (valency 1); Cupric oxide: CuO (valency 2)."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-013",
+      "f": {
+        "hi": "बेंजीन (C₆H₆) और हाइड्रोजन परॉक्साइड (H₂O₂) के सरल सूत्र क्या हैं?",
+        "en": "What are the empirical formulas of benzene (C₆H₆) and H₂O₂?"
+      },
+      "b": {
+        "hi": "बेंजीन का CH और H₂O₂ का HO।",
+        "en": "CH for benzene and HO for H₂O₂."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-014",
+      "f": {
+        "hi": "1 amu (1 डाल्टन) कितने ग्राम के बराबर होता है?",
+        "en": "1 amu (1 Dalton) equals how many grams?"
+      },
+      "b": {
+        "hi": "1.66 × 10⁻²⁴ g (या 1.66 × 10⁻²⁷ kg; C-12 का 1/12वाँ भाग)।",
+        "en": "1.66 × 10⁻²⁴ g (or 1.66 × 10⁻²⁷ kg; 1/12th of C-12)."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-015",
+      "f": {
+        "hi": "ऐवोगैड्रो स्थिरांक (1 मोल में कणों की संख्या) का मान क्या है?",
+        "en": "What is the value of Avogadro constant?"
+      },
+      "b": {
+        "hi": "6.022 × 10²³।",
+        "en": "6.022 × 10²³."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-016",
+      "f": {
+        "hi": "STP/NTP पर किसी भी गैस के 1 मोल का आयतन कितना होता है?",
+        "en": "What is the molar volume of any gas at STP/NTP?"
+      },
+      "b": {
+        "hi": "22.4 लीटर।",
+        "en": "22.4 litres."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-017",
+      "f": {
+        "hi": "जल (H₂O), सल्फ्यूरिक अम्ल (H₂SO₄) और CaCO₃ के आण्विक द्रव्यमान क्या हैं?",
+        "en": "What are the molecular masses of H₂O, H₂SO₄, and CaCO₃?"
+      },
+      "b": {
+        "hi": "H₂O: 18 amu, H₂SO₄: 98 amu, CaCO₃: 100 amu।",
+        "en": "H₂O: 18 amu, H₂SO₄: 98 amu, CaCO₃: 100 amu."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-018",
+      "f": {
+        "hi": "NaCl का सूत्र द्रव्यमान (Formula Mass) कितना होता है?",
+        "en": "What is the formula mass of NaCl?"
+      },
+      "b": {
+        "hi": "23 + 35.5 = 58.5 amu।",
+        "en": "23 + 35.5 = 58.5 amu."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-019",
+      "f": {
+        "hi": "46 g सोडियम (परमाणु द्रव्यमान 23) में कितने ग्राम-परमाणु (मोल) होंगे?",
+        "en": "How many moles are in 46 g of sodium (atomic mass 23)?"
+      },
+      "b": {
+        "hi": "46 / 23 = 2 मोल।",
+        "en": "46 / 23 = 2 moles."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-020",
+      "f": {
+        "hi": "प्लास्टर ऑफ पेरिस और जिप्सम के रासायनिक सूत्र क्या हैं?",
+        "en": "What are the formulas of Plaster of Paris and Gypsum?"
+      },
+      "b": {
+        "hi": "प्लास्टर ऑफ पेरिस: CaSO₄·½H₂O; जिप्सम: CaSO₄·2H₂O।",
+        "en": "Plaster of Paris: CaSO₄·½H₂O; Gypsum: CaSO₄·2H₂O."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-021",
+      "f": {
+        "hi": "अम्लराज (Aqua Regia) किन अम्लों का मिश्रण है?",
+        "en": "Aqua Regia is a mixture of which acids?"
+      },
+      "b": {
+        "hi": "सांद्र HCl और सांद्र HNO₃ का 3:1 अनुपात।",
+        "en": "Conc. HCl and Conc. HNO₃ in 3:1 ratio."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-022",
+      "f": {
+        "hi": "नीला थोथा, हरा कसीस और उजला थोथा के सूत्र क्या हैं?",
+        "en": "What are the formulas of Blue, Green, and White Vitriol?"
+      },
+      "b": {
+        "hi": "नीला: CuSO₄·5H₂O, हरा: FeSO₄·7H₂O, उजला: ZnSO₄·7H₂O।",
+        "en": "Blue: CuSO₄·5H₂O, Green: FeSO₄·7H₂O, White: ZnSO₄·7H₂O."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-023",
+      "f": {
+        "hi": "पोटाश एलम (फिटकरी) और लाल दवा के सूत्र क्या हैं?",
+        "en": "What are the formulas of Potash Alum and Potassium Permanganate?"
+      },
+      "b": {
+        "hi": "फिटकरी: K₂SO₄·Al₂(SO₄)₃·24H₂O; लाल दवा: KMnO₄।",
+        "en": "Alum: K₂SO₄·Al₂(SO₄)₃·24H₂O; Red medicine: KMnO₄."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-024",
+      "f": {
+        "hi": "Na परमाणु और Na⁺ आयन में किसका आकार बड़ा होता है?",
+        "en": "Which is larger: Na atom or Na⁺ ion?"
+      },
+      "b": {
+        "hi": "Na परमाणु (2,8,1) का आकार Na⁺ (2,8) से बड़ा होता है।",
+        "en": "Na atom (2,8,1) is larger than Na⁺ ion (2,8)."
+      }
+    },
+    {
+      "id": "B9-SCI-03-FC-025",
+      "f": {
+        "hi": "Cl परमाणु और Cl⁻ आयन में किसका आकार बड़ा होता है?",
+        "en": "Which is larger: Cl atom or Cl⁻ ion?"
+      },
+      "b": {
+        "hi": "Cl⁻ आयन (18 e⁻) का आकार Cl परमाणु (17 e⁻) से बड़ा होता है।",
+        "en": "Cl⁻ ion (18 e⁻) is larger than Cl atom (17 e⁻)."
+      }
+    }
+  ]
+}

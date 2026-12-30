@@ -1,0 +1,511 @@
+{
+  "schema": 1,
+  "id": "9-SCI-17",
+  "cls": "9",
+  "sub": "science",
+  "part": "biology",
+  "ch": "17",
+  "v": 1,
+  "lang": "both",
+  "icon": "🐄",
+  "title": {
+    "hi": "खाद्य संसाधन — पशु",
+    "en": "Food Resources — Animals"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "पशुपालन के लाभ व दुधारू पशु (गाय एवं भैंस की नस्लें)",
+        "en": "Animal Husbandry & Cattle/Buffalo Breeds"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "प्रजनन, कृत्रिम वीर्यसेचन, पशु आहार व रोग सुरक्षा",
+        "en": "Breeding, Artificial Insemination, Feed & Diseases"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "कुक्कुटपालन (लेयर बनाम ब्रॉयलर, नस्लें व रोग)",
+        "en": "Poultry Farming (Layers vs Broilers, Breeds & Diseases)"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "मत्स्यपालन (समुद्री, अंतःस्थली व मिश्रित मछली संवर्धन)",
+        "en": "Fisheries (Marine, Inland & Composite Fish Culture)"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "मधुमक्खीपालन (एपीकल्चर) एवं प्रमुख कृषि क्रांतियाँ",
+        "en": "Beekeeping (Apiculture) & Major Agricultural Revolutions"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार",
+          "en": "Chapter Summary"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "पालतू पशुओं के भोजन, आवास, स्वास्थ्य, प्रजनन और प्रबंधन का वैज्ञानिक अध्ययन ==पशुपालन (Animal Husbandry)== कहलाता है। भारतीय गाय (*Bos indicus*) की प्रमुख नस्लें साहीवाल, गीर, रेड सिंधी व थारपार्कर हैं; विदेशी नस्लें जर्सी, होल्स्टाइन-फ्रीसियन व ब्राउन स्विस हैं। **NDRI (करनाल)** द्वारा संकर नस्लें — **करन स्विस, करन फ्राइस व फ्रीसवाल** विकसित की गई हैं। भारतीय भैंस (*Bos bubalis*) की सर्वाधिक दुधारू नस्ल **मुर्राह** है।",
+          "en": "Scientific management of livestock feeding, shelter, health, and breeding is ==Animal Husbandry==. Indigenous cows (*Bos indicus*) include Sahiwal, Gir, Red Sindhi; exotic breeds include Jersey, Holstein-Friesian, Brown Swiss. **NDRI Karnal** developed hybrids like **Karan Swiss, Karan Fries, and Frieswal**. Among Indian buffaloes (*Bos bubalis*), **Murrah** yields the most milk."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==कुक्कुटपालन (Poultry)== में अंडा देने वाली मुर्गियाँ **लेयर (Layers)** और मांस हेतु पाली जाने वाली **ब्रॉयलर (Broilers)** कहलाती हैं। देसी नस्ल **असील** व विदेशी **व्हाइट लेगहॉर्न** के संकरण से उन्नत नस्लें (ILS-82, HH-260, B-77) बनी हैं। मुर्गियों का भयंकर वायरल रोग **रानीखेत** है।",
+          "en": "In ==Poultry Farming==, egg-laying hens are **Layers** and meat birds are **Broilers**. Crossbreeding indigenous **Aseel** with exotic **White Leghorn** yielded improved strains (ILS-82, HH-260, B-77). **Ranikhet** is a severe viral poultry disease."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "मछलियों का उत्पादन ==पीसीकल्चर (Pisciculture)== कहलाता है। **मिश्रित मछली संवर्धन (Composite Fish Culture)** में एक ही तालाब में सतह (कतला), मध्य (रोहू) व तली (मृगल, कॉमन कार्प) में भोजन करने वाली 5–6 प्रजातियाँ बिना प्रतिस्पर्धा के पाली जाती हैं। ==मधुमक्खीपालन (Apiculture)== से शहद (प्राकृतिक रोगाणुरोधक) व मधुमोम मिलता है।",
+          "en": "Fish farming is ==Pisciculture==. In **Composite Fish Culture**, 5–6 compatible species feed at different pond depths without competing (surface: Catla; middle: Rohu; bottom: Mrigal, Common Carp). ==Apiculture (Beekeeping)== yields nutritious honey (natural antiseptic) and beeswax."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "त्वरित पुनरावृत्ति बिंदु",
+          "en": "Quick Revision Points"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==वैज्ञानिक नाम व नस्लें==: भारतीय गाय = *Bos indicus* (साहीवाल, गीर, रेड सिंधी); भैंस = *Bos bubalis* (मुर्राह — 2000 L/दुग्धस्राव काल, मेहसाना, सुरती, जाफराबादी)।",
+            "en": "==Scientific Names & Breeds==: Indian cow = *Bos indicus* (Sahiwal, Gir, Red Sindhi); Buffalo = *Bos bubalis* (Murrah — 2000 L/lactation, Mehsana, Surti)."
+          },
+          {
+            "hi": "==पशु आहार के 3 घटक==: **रुक्षांश** (भूसा, हरा चारा — 15–20 kg), **सांद्र/कंसंट्रेट्स** (अनाज, खली, चोकर — 4–5 kg), और **स्वच्छ पेयजल** (27–36 L प्रतिदिन)। हरे चारे के कैरोटीन से विटामिन A मिलता है।",
+            "en": "==Cattle Feed==: **Roughage** (hay, green fodder — 15–20 kg), **Concentrates** (grains, oilcakes — 4–5 kg), and **Water** (27–36 L/day). Green fodder carotene provides Vitamin A."
+          },
+          {
+            "hi": "==पशुओं व मुर्गियों के रोग==: पशु — खुर व मुँह का रोग (वायरस), चेचक (वायरस), क्षयरोग व एंथ्रैक्स (बैक्टीरिया), रिंगवर्म (कवक)। मुर्गी — **रानीखेत** (वायरस), फाउल कॉलरा (बैक्टीरिया)।",
+            "en": "==Animal & Poultry Diseases==: Cattle — FMD & pox (virus), TB & anthrax (bacteria), ringworm (fungi). Poultry — **Ranikhet** (virus), fowl cholera (bacteria)."
+          },
+          {
+            "hi": "==मत्स्यपालन==: समुद्री मछलियाँ — सार्डिन, टूना, बॉम्बे डक, पॉमफ्रेट (समुद्री संवर्धन = मैरीकल्चर); मृदुजलीय — कतला, रोहू, मृगल, माँगुर, सिंगी। **प्रेरित प्रजनन** में पीयूष ग्रंथि के गोनेडोट्रोपिन हॉर्मोन से अंडजनन कराया जाता है।",
+            "en": "==Fisheries==: Marine — sardine, tuna, Bombay duck, pomfret (mariculture); Inland — Catla, Rohu, Mrigal. **Induced breeding** uses pituitary gonadotropin hormone."
+          },
+          {
+            "hi": "==मधुमक्खीपालन==: छत्ते की 3 जातियाँ — रानी (1, अंडे देना), नर/ड्रोन (निषेचन), कार्यकर्ता/सेवक (छत्ता, मकरंद, शहद व मधुमोम)। फूलों वाले क्षेत्र को **चरागाह (Pasturage)** कहते हैं।",
+            "en": "==Apiculture==: 3 castes — Queen (lays eggs), Drones (fertilize queen), Workers (hive, nectar, honey, beeswax). Floral source area is **Pasturage**."
+          },
+          {
+            "hi": "==प्रमुख कृषि क्रांतियाँ==: हरित (खाद्यान्न), श्वेत (दूध), नीली (मत्स्य), पीली (तिलहन), रजत (अंडा), लाल (मांस/टमाटर), सुनहरी (फल/शहद), गोल (आलू), भूरी (उर्वरक)।",
+            "en": "==Agricultural Revolutions==: Green (crops), White (milk), Blue (fish), Yellow (oilseeds), Silver (eggs), Red (meat/tomato), Golden (fruits/honey), Round (potato), Brown (fertilizers)."
+          }
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. पशुधन प्रबंधन: गाय, भैंस, कृत्रिम वीर्यसेचन एवं आहार",
+          "en": "1. Cattle & Buffalo Farming, Artificial Insemination & Feed"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "पशुपालन से दूध, मांस, अंडा, ऊन, मछली, कृषि श्रम (बैल) और गोबर से बायोगैस व खाद प्राप्त होती है। देसी गायों में रोग-प्रतिरोधक क्षमता अधिक और विदेशी नस्लों (जर्सी, होल्स्टाइन-फ्रीसियन) में दुग्धस्राव काल व उत्पादन अधिक होता है। इनके संकरण से NDRI करनाल ने **करन स्विस** (साहीवाल × ब्राउन स्विस), **करन फ्राइस** (थारपार्कर × होल्स्टाइन-फ्रीसियन) व **फ्रीसवाल** विकसित कीं। गाय के दूध में प्रोटीन, कैल्शियम, विटामिन D, K, B₂, B₁₂ व आयोडीन होते हैं, जबकि भैंस के दूध में वसा, विटामिन E व कैल्शियम अधिक और कोलेस्ट्रॉल कम होता है। ==कृत्रिम वीर्यसेचन (Artificial Insemination)== के 3 चरण हैं: (1) उत्तम साँड़ से वीर्य संचयन, (2) अतिनिम्न ताप (द्रव नाइट्रोजन) पर वीर्य बैंक में परिरक्षण, (3) मादा की योनि में निषेचन हेतु प्रवेश। एक साँड़ के वीर्य से 3000 गायों तक का निषेचन संभव है।",
+          "en": "Livestock supplies milk, meat, eggs, wool, draught labour, biogas, and manure. Crossing disease-resistant indigenous cows with high-yielding exotic breeds at NDRI Karnal produced **Karan Swiss**, **Karan Fries**, and **Frieswal**. Buffalo milk has higher fat, Vitamin E, and calcium with lower cholesterol. ==Artificial Insemination== involves 3 steps: (1) semen collection from superior bulls, (2) preservation by deep freezing in semen banks, and (3) introduction into the female reproductive tract — one bull's semen can fertilize up to 3000 cows."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. कुक्कुटपालन (Poultry Farming)",
+          "en": "2. Poultry Farming"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "अंडे और मांस के लिए मुर्गी, बतख व टर्की का पालन ==कुक्कुटपालन== है। अंडे देने वाली मुर्गियाँ **लेयर** (विदेशी: व्हाइट लेगहॉर्न, रोड आइलैंड रेड; भारतीय संकर: **ILS-82** व **B-77** ~200 अंडे, **HH-260** ~260 अंडे/वर्ष; जबकि देसी **असील** ~60 अंडे) और मांस हेतु **ब्रॉयलर** कहलाती हैं। ब्रॉयलर को प्रोटीन व वसा युक्त और लेयर को कैल्शियम/खनिज (बोनमील, पत्थर चूर्ण) व विटामिन A युक्त आहार दिया जाता है। स्वच्छ हवादार आवास, रोगाणुनाशी छिड़काव और समय पर टीकाकरण से **रानीखेत** (वायरस) व **फाउल कॉलरा** (बैक्टीरिया) जैसे घातक रोगों से बचाव होता है।",
+          "en": "Raising fowl for eggs and meat is ==Poultry Farming==. Egg producers are **Layers** (exotic White Leghorn, Rhode Island Red; Indian hybrids **ILS-82, B-77** ~200 eggs, **HH-260** ~260 eggs/year vs desi **Aseel** ~60 eggs); meat producers are **Broilers**. Broilers need protein/fat-rich feed; layers need mineral/calcium-rich feed (for shells) and Vitamin A. Hygiene and vaccination prevent viral **Ranikhet** and bacterial **fowl cholera**."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. मत्स्यपालन एवं मिश्रित मछली संवर्धन",
+          "en": "3. Fisheries and Composite Fish Culture"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "मत्स्य उत्पादन में भारत का विश्व में प्रमुख स्थान है। इसमें वास्तविक मछलियों के अतिरिक्त कवचीय मछलियाँ (झींगा, केकड़ा, महाचिंगट, सीप) भी शामिल हैं। **समुद्री मत्स्यकी (मैरीकल्चर)** में सार्डिन, टूना, बॉम्बे डक, पॉमफ्रेट, भेंटकी व मोती हेतु ऑयस्टर का संवर्धन होता है। **अंतःस्थली मत्स्यकी** में नदियों, तालाबों व धान के खेतों में रोहू, कतला, मृगल, माँगुर व सिंगी पाली जाती हैं। ==मिश्रित मछली संवर्धन== में एक ही तालाब में 5–6 ऐसी प्रजातियाँ पाली जाती हैं जो अलग-अलग गहराई से भोजन ग्रहण करती हैं (चित्र 17.1)। चूँकि अधिकांश भारतीय कार्प केवल मानसून में अंडे देती हैं, अतः पीयूष ग्रंथि के **गोनेडोट्रोपिन हॉर्मोन** द्वारा ==प्रेरित प्रजनन (Induced breeding)== से शुद्ध व उच्च जीवित-दर (95% तक) वाले मत्स्य-बीज प्राप्त किए जाते हैं।",
+          "en": "Fisheries include true fishes plus shellfish (prawns, crabs, oysters for pearls). **Marine fisheries (mariculture)** harvest sardine, tuna, Bombay duck, pomfret, and bhetki. **Inland fisheries** culture Rohu, Catla, Mrigal, Magur, and Singhi in ponds and paddy fields. **Composite Fish Culture** stocks 5–6 species feeding at different depths (Fig 17.1) without competing. To obtain pure fish seed year-round, **induced breeding** uses pituitary **gonadotropin hormone**, boosting survival up to 95%."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 640 230\">\n  <rect x=\"4\" y=\"4\" width=\"632\" height=\"222\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">मिश्रित मछली संवर्धन: तालाब के 3 आहार क्षेत्र (Composite Fish Culture)</text>\n  <rect x=\"24\" y=\"44\" width=\"592\" height=\"52\" rx=\"8\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#0369a1\">1. सतही क्षेत्र (Surface)</text>\n  <text x=\"120\" y=\"84\" text-anchor=\"middle\" font-size=\"9\" fill=\"#0c4a6e\">कतला (Catla) / सिल्वर कार्प</text>\n  <ellipse cx=\"320\" cy=\"70\" rx=\"28\" ry=\"11\" fill=\"#0284c7\"/>\n  <polygon points=\"348,70 364,61 364,79\" fill=\"#0284c7\"/>\n  <circle cx=\"304\" cy=\"68\" r=\"2.5\" fill=\"#ffffff\"/>\n  <text x=\"494\" y=\"74\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#0369a1\">सतह से भोजन ग्रहण</text>\n  <rect x=\"24\" y=\"102\" width=\"592\" height=\"52\" rx=\"8\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#0c4a6e\">2. मध्य क्षेत्र (Middle)</text>\n  <text x=\"120\" y=\"142\" text-anchor=\"middle\" font-size=\"9\" fill=\"#075985\">रोहू (Rohu) व ग्रास कार्प</text>\n  <ellipse cx=\"320\" cy=\"128\" rx=\"30\" ry=\"11\" fill=\"#0369a1\"/>\n  <polygon points=\"350,128 366,119 366,137\" fill=\"#0369a1\"/>\n  <circle cx=\"303\" cy=\"126\" r=\"2.5\" fill=\"#ffffff\"/>\n  <text x=\"494\" y=\"132\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#0c4a6e\">मध्य भाग व जलीय खरपतवार</text>\n  <rect x=\"24\" y=\"160\" width=\"592\" height=\"52\" rx=\"8\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e3a8a\">3. तली क्षेत्र (Bottom)</text>\n  <text x=\"120\" y=\"200\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1e40af\">मृगल (Mrigal) व कॉमन कार्प</text>\n  <ellipse cx=\"320\" cy=\"186\" rx=\"28\" ry=\"11\" fill=\"#1d4ed8\"/>\n  <polygon points=\"348,186 364,177 364,195\" fill=\"#1d4ed8\"/>\n  <circle cx=\"304\" cy=\"184\" r=\"2.5\" fill=\"#ffffff\"/>\n  <text x=\"494\" y=\"190\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e3a8a\">तली से भोजन — बिना प्रतिस्पर्धा</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 17.1: मिश्रित मछली संवर्धन में तालाब के तीनों आहार क्षेत्रों का उपयोग",
+          "en": "Fig 17.1: Three feeding zones in Composite Fish Culture"
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. मधुमक्खीपालन (Apiculture) एवं प्रमुख कृषि क्रांतियाँ",
+          "en": "4. Beekeeping (Apiculture) and Major Revolutions"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "आर्थिक लाभ हेतु मधुमक्खियों का पालन ==मधुमक्खीपालन (एपीकल्चर)== है। यह कम लागत वाला उद्यम है और फसलों के **परागण (Pollination)** में भी सहायक है। छत्ते में तीन जातियाँ होती हैं — रानी, नर (ड्रोन) और कार्यकर्ता (चित्र 17.2)। शहद में 20–40% शक्कर, खनिज, एंजाइम व विटामिन होते हैं और यह प्राकृतिक **रोगाणुरोधक (Antiseptic)** है। छत्ते से प्राप्त **मधुमोम (Beeswax)** मोमबत्ती, पॉलिश व सौंदर्य क्रीम में उपयोगी है। शहद की गुणवत्ता व स्वाद **चरागाह (Pasturage)** के फूलों पर निर्भर करता है।",
+          "en": "Rearing honeybees commercially is ==Apiculture== — low-investment and vital for crop **pollination**. A colony has three castes: Queen, Drones, and Workers (Fig 17.2). Honey contains 20–40% sugars, minerals, enzymes, and vitamins and acts as a natural **antiseptic**. **Beeswax** is used in candles, polishes, and creams. Honey taste and quality depend on available **pasturage** (flowers)."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 640 210\">\n  <rect x=\"4\" y=\"4\" width=\"632\" height=\"202\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">मधुमक्खी छत्ते की तीन जातियाँ एवं श्रम-विभाजन (Beehive Castes)</text>\n  <rect x=\"20\" y=\"44\" width=\"188\" height=\"148\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <text x=\"114\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400e\">1. रानी मधुमक्खी</text>\n  <text x=\"114\" y=\"82\" text-anchor=\"middle\" font-size=\"9\" fill=\"#b45309\">(Queen Bee — छत्ते में 1)</text>\n  <text x=\"114\" y=\"114\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#78350f\">कार्य: केवल अंडे देना</text>\n  <text x=\"114\" y=\"136\" text-anchor=\"middle\" font-size=\"9\" fill=\"#92400e\">सबसे बड़ी व जननक्षम मादा</text>\n  <text x=\"114\" y=\"156\" text-anchor=\"middle\" font-size=\"9\" fill=\"#92400e\">कॉलोनी की जनक</text>\n  <rect x=\"226\" y=\"44\" width=\"188\" height=\"148\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1d4ed8\">2. नर मधुमक्खी (ड्रोन)</text>\n  <text x=\"320\" y=\"82\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1e40af\">(Drone — कुछ संख्या)</text>\n  <text x=\"320\" y=\"114\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e3a8a\">कार्य: रानी को निषेचित करना</text>\n  <text x=\"320\" y=\"136\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1d4ed8\">डंक नहीं होता</text>\n  <text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1d4ed8\">शहद निर्माण नहीं करते</text>\n  <rect x=\"432\" y=\"44\" width=\"188\" height=\"148\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <text x=\"526\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#166534\">3. कार्यकर्ता / सेवक</text>\n  <text x=\"526\" y=\"82\" text-anchor=\"middle\" font-size=\"9\" fill=\"#15803d\">(Workers — सर्वाधिक)</text>\n  <text x=\"526\" y=\"110\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#14532d\">• छत्ता निर्माण (मधुमोम)</text>\n  <text x=\"526\" y=\"128\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#14532d\">• मकरंद व परागकण लाना</text>\n  <text x=\"526\" y=\"146\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#14532d\">• शहद बनाना व लार्वा पोषण</text>\n  <text x=\"526\" y=\"166\" text-anchor=\"middle\" font-size=\"9\" fill=\"#166534\">छत्ते की सफाई व रक्षा</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 17.2: मधुमक्खी के छत्ते में तीन जातियाँ एवं श्रम-विभाजन",
+          "en": "Fig 17.2: Three castes and division of labour in a honeybee colony"
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख पारिभाषिक शब्द",
+          "en": "Key Glossary Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==दुग्धस्राव काल (Lactation Period)==: बछड़ा जन्म के बाद वह अवधि जब तक गाय या भैंस दूध देती है।",
+            "en": "==Lactation Period==: Period of milk production following the birth of a calf."
+          },
+          {
+            "hi": "==कृत्रिम वीर्यसेचन (Artificial Insemination)==: उत्तम नस्ल के साँड़ के परिरक्षित वीर्य को कृत्रिम विधि से मादा में प्रवेश कराकर निषेचन कराना।",
+            "en": "==Artificial Insemination==: Introducing preserved semen of a superior male into the female tract for breeding."
+          },
+          {
+            "hi": "==लेयर व ब्रॉयलर==: अंडा उत्पादन हेतु पाली मुर्गियाँ लेयर और मांस उत्पादन हेतु पाली मुर्गियाँ ब्रॉयलर कहलाती हैं।",
+            "en": "==Layers & Broilers==: Poultry raised for eggs are layers; those raised for meat are broilers."
+          },
+          {
+            "hi": "==मिश्रित मछली संवर्धन==: एक ही तालाब में विभिन्न गहराई पर भोजन करने वाली 5–6 मत्स्य प्रजातियों का एक साथ पालन।",
+            "en": "==Composite Fish Culture==: Culturing 5–6 compatible fish species feeding at different pond zones together."
+          },
+          {
+            "hi": "==प्रेरित प्रजनन (Induced Breeding)==: पीयूष ग्रंथि के गोनेडोट्रोपिन हॉर्मोन के इंजेक्शन द्वारा मछलियों से शुद्ध अंड-शुक्राणु प्राप्त करने की तकनीक।",
+            "en": "==Induced Breeding==: Using pituitary gonadotropin injections to induce spawning and obtain pure fish seed."
+          },
+          {
+            "hi": "==चरागाह (Pasturage)==: वे पुष्पीय पौधे व बागान जहाँ से मधुमक्खियाँ मकरंद व परागकण एकत्र करती हैं।",
+            "en": "==Pasturage==: Flowers available to honeybees for nectar and pollen collection."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SCI-17-FC-001",
+      "f": {
+        "hi": "भारतीय गाय और भैंस के वैज्ञानिक नाम क्या हैं?",
+        "en": "What are the scientific names of Indian cow and buffalo?"
+      },
+      "b": {
+        "hi": "गाय: बॉस इंडिकस (*Bos indicus*); भैंस: बॉस बुबैलिस (*Bos bubalis*)।",
+        "en": "Cow: *Bos indicus*; Buffalo: *Bos bubalis*."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-002",
+      "f": {
+        "hi": "गाय की तीन देसी और तीन विदेशी नस्लों के नाम लिखें।",
+        "en": "Name three indigenous and three exotic cow breeds."
+      },
+      "b": {
+        "hi": "देसी: साहीवाल, गीर, रेड सिंधी; विदेशी: जर्सी, होल्स्टाइन-फ्रीसियन, ब्राउन स्विस।",
+        "en": "Indigenous: Sahiwal, Gir, Red Sindhi; Exotic: Jersey, Holstein-Friesian, Brown Swiss."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-003",
+      "f": {
+        "hi": "NDRI (करनाल) द्वारा विकसित तीन संकर गाय नस्लें कौन-सी हैं?",
+        "en": "Name three hybrid cow breeds developed at NDRI Karnal."
+      },
+      "b": {
+        "hi": "करन स्विस, करन फ्राइस और फ्रीसवाल (फ्रीसियन-साहीवाल)।",
+        "en": "Karan Swiss, Karan Fries, and Frieswal."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-004",
+      "f": {
+        "hi": "भारत में सर्वाधिक दूध देने वाली भैंस की नस्ल कौन-सी है?",
+        "en": "Which Indian buffalo breed yields the highest milk?"
+      },
+      "b": {
+        "hi": "मुर्राह (Murrah) — अपने दुग्धस्राव काल में लगभग 2000 लीटर दूध देती है।",
+        "en": "Murrah — yields ~2000 litres per lactation period."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-005",
+      "f": {
+        "hi": "दुधारू गाय के दैनिक आहार में रुक्षांश, सांद्र व जल की मात्रा कितनी होनी चाहिए?",
+        "en": "Daily roughage, concentrate, and water requirement for a dairy cow?"
+      },
+      "b": {
+        "hi": "रुक्षांश: 15–20 kg, सांद्र (कंसंट्रेट्स): 4–5 kg, स्वच्छ जल: 27–36 लीटर।",
+        "en": "Roughage: 15–20 kg, Concentrates: 4–5 kg, Water: 27–36 litres."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-006",
+      "f": {
+        "hi": "हरे चारे में उपस्थित किस रंजक से पशुओं को विटामिन A मिलता है?",
+        "en": "Which pigment in green fodder converts to Vitamin A?"
+      },
+      "b": {
+        "hi": "कैरोटीन (Carotene) — इससे दूध में विटामिन A भरपूर होता है।",
+        "en": "Carotene — enriches milk with Vitamin A."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-007",
+      "f": {
+        "hi": "खुर व मुँह का रोग (FMD) और एंथ्रैक्स के कारक कौन हैं?",
+        "en": "What cause Foot & Mouth Disease (FMD) and Anthrax?"
+      },
+      "b": {
+        "hi": "खुर व मुँह का रोग: वायरस; एंथ्रैक्स व क्षयरोग: बैक्टीरिया।",
+        "en": "FMD: Virus; Anthrax & TB: Bacteria."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-008",
+      "f": {
+        "hi": "कृत्रिम वीर्यसेचन के तीन प्रमुख चरण क्या हैं?",
+        "en": "What are the three steps of artificial insemination?"
+      },
+      "b": {
+        "hi": "(1) वीर्य संचयन, (2) अतिनिम्न ताप पर परिरक्षण (वीर्य बैंक), (3) निषेचन हेतु प्रवेश।",
+        "en": "(1) Semen collection, (2) Preservation by freezing, (3) Introduction for fertilization."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-009",
+      "f": {
+        "hi": "लेयर (Layers) और ब्रॉयलर (Broilers) में क्या अंतर है?",
+        "en": "Difference between Layers and Broilers?"
+      },
+      "b": {
+        "hi": "लेयर अंडा उत्पादन के लिए और ब्रॉयलर मांस उत्पादन के लिए पाली जाती हैं।",
+        "en": "Layers are raised for eggs; broilers are raised for meat."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-010",
+      "f": {
+        "hi": "भारत में सर्वाधिक अंडे देने वाली दो संकर मुर्गी नस्लें कौन-सी हैं?",
+        "en": "Name two high egg-yielding hybrid poultry strains in India."
+      },
+      "b": {
+        "hi": "ILS-82, B-77 (~200 अंडे) और HH-260 (~260 अंडे प्रतिवर्ष)।",
+        "en": "ILS-82, B-77 (~200 eggs) and HH-260 (~260 eggs/year)."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-011",
+      "f": {
+        "hi": "मुर्गी की एक देसी और एक विदेशी नस्ल का नाम लिखें।",
+        "en": "Name one indigenous and one exotic poultry breed."
+      },
+      "b": {
+        "hi": "देसी: असील (Aseel); विदेशी: व्हाइट लेगहॉर्न (White Leghorn), रोड आइलैंड रेड।",
+        "en": "Indigenous: Aseel; Exotic: White Leghorn, Rhode Island Red."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-012",
+      "f": {
+        "hi": "मुर्गियों में होने वाला भयंकर वायरल रोग कौन-सा है?",
+        "en": "Name a severe viral disease of poultry."
+      },
+      "b": {
+        "hi": "रानीखेत (Ranikhet) — यह महामारी की तरह फैलता है।",
+        "en": "Ranikhet — spreads rapidly as an epidemic."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-013",
+      "f": {
+        "hi": "मछलियों का उत्पादन एवं प्रबंधन क्या कहलाता है?",
+        "en": "What is fish farming called?"
+      },
+      "b": {
+        "hi": "पीसीकल्चर (Pisciculture) या मत्स्यपालन।",
+        "en": "Pisciculture."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-014",
+      "f": {
+        "hi": "समुद्री मछलियों का संवर्धन क्या कहलाता है?",
+        "en": "What is marine fish culture called?"
+      },
+      "b": {
+        "hi": "मैरीकल्चर (Mariculture) — सार्डिन, टूना, पॉमफ्रेट, भेंटकी, ऑयस्टर।",
+        "en": "Mariculture — sardine, tuna, pomfret, bhetki, pearl oysters."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-015",
+      "f": {
+        "hi": "मोती (Pearl) उत्पादन के लिए किसका संवर्धन किया जाता है?",
+        "en": "Which organism is cultured for pearl production?"
+      },
+      "b": {
+        "hi": "ऑयस्टर्स (Oysters / सीप) का।",
+        "en": "Oysters."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-016",
+      "f": {
+        "hi": "मिश्रित मछली संवर्धन में सतह, मध्य और तली से भोजन करने वाली मछलियाँ कौन हैं?",
+        "en": "Name surface, middle, and bottom feeders in composite fish culture."
+      },
+      "b": {
+        "hi": "सतह: कतला; मध्य: रोहू; तली: मृगल व कॉमन कार्प (खरपतवार: ग्रास कार्प)।",
+        "en": "Surface: Catla; Middle: Rohu; Bottom: Mrigal & Common Carp (weeds: Grass Carp)."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-017",
+      "f": {
+        "hi": "मछलियों में प्रेरित प्रजनन (Induced breeding) हेतु कौन-सा हॉर्मोन उपयोग होता है?",
+        "en": "Which hormone is used for induced breeding in fish?"
+      },
+      "b": {
+        "hi": "पीयूष ग्रंथि का गोनेडोट्रोपिन हॉर्मोन (GTH)।",
+        "en": "Pituitary Gonadotropin Hormone (GTH)."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-018",
+      "f": {
+        "hi": "मधुमक्खीपालन को विज्ञान में क्या कहते हैं?",
+        "en": "What is beekeeping scientifically called?"
+      },
+      "b": {
+        "hi": "एपीकल्चर (Apiculture) — शहद व मधुमोम प्राप्त होता है।",
+        "en": "Apiculture — yields honey and beeswax."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-019",
+      "f": {
+        "hi": "मधुमक्खी के छत्ते में पाई जाने वाली तीन जातियाँ कौन-सी हैं?",
+        "en": "What are the three castes in a honeybee hive?"
+      },
+      "b": {
+        "hi": "रानी मधुमक्खी (1), नर मधुमक्खी/ड्रोन (कुछ) और कार्यकर्ता/सेवक (हजारों)।",
+        "en": "Queen (1), Drones (few males), and Workers (thousands)."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-020",
+      "f": {
+        "hi": "शहद बनाने और छत्ता बनाने का कार्य कौन-सी मधुमक्खी करती है?",
+        "en": "Which bee builds the hive and makes honey?"
+      },
+      "b": {
+        "hi": "कार्यकर्ता या सेवक मधुमक्खी (Workers)।",
+        "en": "Worker bees."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-021",
+      "f": {
+        "hi": "शहद की गुणवत्ता व स्वाद किस पर निर्भर करता है?",
+        "en": "What determines the taste and quality of honey?"
+      },
+      "b": {
+        "hi": "चरागाह (Pasturage) यानी आसपास उपलब्ध फूलों की किस्म पर।",
+        "en": "Pasturage — the types of flowers available nearby."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-022",
+      "f": {
+        "hi": "नीली क्रांति (Blue Revolution) और श्वेत क्रांति (White Revolution) किससे संबंधित हैं?",
+        "en": "What are Blue and White Revolutions related to?"
+      },
+      "b": {
+        "hi": "नीली क्रांति: मत्स्य उत्पादन; श्वेत क्रांति: दूध उत्पादन।",
+        "en": "Blue Revolution: fish production; White Revolution: milk production."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-023",
+      "f": {
+        "hi": "रजत क्रांति (Silver) और पीली क्रांति (Yellow) किससे संबंधित हैं?",
+        "en": "What are Silver and Yellow Revolutions related to?"
+      },
+      "b": {
+        "hi": "रजत क्रांति: अंडा उत्पादन; पीली क्रांति: तिलहन उत्पादन।",
+        "en": "Silver Revolution: egg production; Yellow Revolution: oilseed production."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-024",
+      "f": {
+        "hi": "लाल क्रांति, गोल क्रांति और भूरी क्रांति किससे संबंधित हैं?",
+        "en": "What are Red, Round, and Brown Revolutions related to?"
+      },
+      "b": {
+        "hi": "लाल: मांस/टमाटर; गोल: आलू; भूरी: उर्वरक उत्पादन।",
+        "en": "Red: meat/tomato; Round: potato; Brown: fertilizer production."
+      }
+    },
+    {
+      "id": "B9-SCI-17-FC-025",
+      "f": {
+        "hi": "अंडा देने वाली मुर्गियों (लेयर) के आहार में कैल्शियम क्यों आवश्यक है?",
+        "en": "Why is calcium essential in layers' diet?"
+      },
+      "b": {
+        "hi": "अंडे के कठोर कवच (खोल) के निर्माण के लिए (बोनमील या पत्थर चूर्ण से)।",
+        "en": "For forming strong eggshells (supplied via bonemeal/limestone)."
+      }
+    }
+  ]
+}

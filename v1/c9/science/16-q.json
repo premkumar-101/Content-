@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SCI-16",
+  "cls": "9",
+  "sub": "science",
+  "part": "biology",
+  "ch": "16",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SCI-16-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भारत में हरित क्रांति (Green Revolution) का सबसे मुख्य कारण क्या है?",
+        "en": "What was the primary driver of the Green Revolution in India?"
+      },
+      "o": [
+        {
+          "hi": "केवल वर्षा बढ़ना",
+          "en": "Increased rainfall only"
+        },
+        {
+          "hi": "समुन्नत प्रजातियों (HYV) व वैज्ञानिक कृषि का उपयोग",
+          "en": "Use of high-yielding varieties (HYV) & scientific farming"
+        },
+        {
+          "hi": "वनों की कटाई",
+          "en": "Deforestation"
+        },
+        {
+          "hi": "केवल हल बदलना",
+          "en": "Changing ploughs only"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उन्नत बीजों (HYV), सिंचाई व उर्वरकों से अनाज उत्पादन में भारी वृद्धि हुई।",
+        "en": "HYV seeds, irrigation, and scientific methods drove the Green Revolution."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन खरीफ फसल का उदाहरण है?",
+        "en": "Which of the following is a Kharif crop?"
+      },
+      "o": [
+        {
+          "hi": "गेहूँ",
+          "en": "Wheat"
+        },
+        {
+          "hi": "चना",
+          "en": "Gram"
+        },
+        {
+          "hi": "धान, मक्का व सोयाबीन",
+          "en": "Paddy, Maize & Soybean"
+        },
+        {
+          "hi": "सरसों",
+          "en": "Mustard"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "खरीफ फसलें वर्षा ऋतु (जून–जुलाई) में बोई जाती हैं — धान, मक्का, कपास, सोयाबीन।",
+        "en": "Kharif crops are sown in monsoon (June–July): paddy, maize, soybean."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन रबी फसल का उदाहरण है?",
+        "en": "Which of the following is a Rabi crop?"
+      },
+      "o": [
+        {
+          "hi": "धान",
+          "en": "Paddy"
+        },
+        {
+          "hi": "गेहूँ, चना व सरसों",
+          "en": "Wheat, Gram & Mustard"
+        },
+        {
+          "hi": "मक्का",
+          "en": "Maize"
+        },
+        {
+          "hi": "कपास",
+          "en": "Cotton"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रबी फसलें शीत ऋतु (अक्टूबर–नवंबर) में बोई जाती हैं — गेहूँ, चना, मटर, सरसों।",
+        "en": "Rabi crops are grown in winter (Oct–Nov): wheat, gram, mustard."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मार्च से जून के बीच बोई जाने वाली मूँग, उड़द, खीरा व ककड़ी कैसी फसलें हैं?",
+        "en": "Moong, urad, and cucumber grown between March and June are:"
+      },
+      "o": [
+        {
+          "hi": "खरीफ फसल",
+          "en": "Kharif crops"
+        },
+        {
+          "hi": "रबी फसल",
+          "en": "Rabi crops"
+        },
+        {
+          "hi": "ग्रीष्म या जायद फसल",
+          "en": "Summer / Zaid crops"
+        },
+        {
+          "hi": "चारा फसल",
+          "en": "Fodder crops"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "ग्रीष्म/जायद फसलें कम अवधि में मार्च से जून के बीच उगाई जाती हैं।",
+        "en": "Summer/Zaid crops grow quickly between March and June."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्रोटीन की मुख्य आपूर्ति किन फसलों से होती है?",
+        "en": "Which crops are the main source of plant proteins?"
+      },
+      "o": [
+        {
+          "hi": "धान व गेहूँ",
+          "en": "Rice and wheat"
+        },
+        {
+          "hi": "दलहनी फसलें (चना, मटर, अरहर, मूँग)",
+          "en": "Pulses (gram, pea, pigeon pea, moong)"
+        },
+        {
+          "hi": "सरसों व तिल",
+          "en": "Mustard and sesame"
+        },
+        {
+          "hi": "बरसीम व जई",
+          "en": "Berseem and oats"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "दालें प्रोटीन का प्रमुख स्रोत हैं।",
+        "en": "Pulses are rich sources of dietary protein."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "तिलहन फसलें (जैसे सरसों, मूँगफली, सूरजमुखी) मुख्यतः क्या प्रदान करती हैं?",
+        "en": "Oilseed crops (mustard, groundnut, sunflower) mainly supply:"
+      },
+      "o": [
+        {
+          "hi": "कार्बोहाइड्रेट",
+          "en": "Carbohydrates"
+        },
+        {
+          "hi": "वसा (तेल)",
+          "en": "Fats (oils)"
+        },
+        {
+          "hi": "केवल विटामिन",
+          "en": "Vitamins only"
+        },
+        {
+          "hi": "सेलुलोज",
+          "en": "Cellulose"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तिलहन फसलों से आवश्यक वसा/खाद्य तेल प्राप्त होता है।",
+        "en": "Oilseeds supply edible fats and oils."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बरसीम, जई और सूडान घास किस प्रकार की फसलें हैं?",
+        "en": "Berseem, oats, and Sudan grass are grown as:"
+      },
+      "o": [
+        {
+          "hi": "अनाज फसलें",
+          "en": "Cereal crops"
+        },
+        {
+          "hi": "चारा फसलें (Fodder crops)",
+          "en": "Fodder crops"
+        },
+        {
+          "hi": "तिलहन फसलें",
+          "en": "Oilseed crops"
+        },
+        {
+          "hi": "मसाले",
+          "en": "Spices"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पशुओं के हरे चारे के लिए बरसीम, जई व सूडान घास उगाई जाती हैं।",
+        "en": "They are cultivated as fodder crops for livestock."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-008",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पौधों में पुष्पण तथा वृद्धि सूर्य-प्रकाश की अवधि पर निर्भर करती है, जिसे कहते हैं:",
+        "en": "Flowering and growth depending on duration of sunlight is called:"
+      },
+      "o": [
+        {
+          "hi": "परासरण",
+          "en": "Osmosis"
+        },
+        {
+          "hi": "दीप्तिकाल (Photoperiod)",
+          "en": "Photoperiod"
+        },
+        {
+          "hi": "धूमन",
+          "en": "Fumigation"
+        },
+        {
+          "hi": "संकरण",
+          "en": "Hybridization"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सूर्य के प्रकाश की उपलब्धता की अवधि दीप्तिकाल कहलाती है।",
+        "en": "Duration of daily sunlight exposure is called photoperiod."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दो भिन्न वांछित गुणों वाली प्रजातियों के कृत्रिम प्रजनन से नई किस्म विकसित करना कहलाता है:",
+        "en": "Crossing two genetically dissimilar plants for desired traits is:"
+      },
+      "o": [
+        {
+          "hi": "फसल-चक्रण",
+          "en": "Crop rotation"
+        },
+        {
+          "hi": "पादप संकरण (Hybridization)",
+          "en": "Plant hybridization"
+        },
+        {
+          "hi": "सिंचाई",
+          "en": "Irrigation"
+        },
+        {
+          "hi": "धूमन",
+          "en": "Fumigation"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पादप संकरण से उच्च उपज व रोगरोधी संकर (Hybrid) बीज बनते हैं।",
+        "en": "Hybridization produces superior hybrid varieties."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पादप प्रजनन द्वारा विकसित समुन्नत किस्मों (HYV) का मुख्य उद्देश्य है:",
+        "en": "The main aim of developing HYV crops through plant breeding is:"
+      },
+      "o": [
+        {
+          "hi": "उच्च उपज व पूर्व परिपक्वता",
+          "en": "High yield & early maturation"
+        },
+        {
+          "hi": "रोगरोधी व बौनी प्रजातियाँ",
+          "en": "Disease resistance & dwarf varieties"
+        },
+        {
+          "hi": "विस्तृत अनुकूलनशीलता",
+          "en": "Wider adaptability"
+        },
+        {
+          "hi": "उपर्युक्त सभी",
+          "en": "All of the above"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "सभी गुण अधिक और सुरक्षित फसल उत्पादन सुनिश्चित करते हैं।",
+        "en": "All these traits improve yield and resilience."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पौधों की वृद्धि एवं विकास के लिए कुल कितने पोषक तत्व आवश्यक हैं?",
+        "en": "How many essential nutrients are required for plant growth?"
+      },
+      "o": [
+        {
+          "hi": "6",
+          "en": "6"
+        },
+        {
+          "hi": "10",
+          "en": "10"
+        },
+        {
+          "hi": "13",
+          "en": "13"
+        },
+        {
+          "hi": "16",
+          "en": "16"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "पौधों को 16 आवश्यक पोषक तत्व चाहिए — 3 वायु-जल से और 13 मृदा से।",
+        "en": "Plants need 16 essential nutrients (3 from air/water, 13 from soil)."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मृदा से प्राप्त वृहत पोषक तत्वों (Macronutrients) की संख्या कितनी है?",
+        "en": "How many macronutrients are supplied by soil?"
+      },
+      "o": [
+        {
+          "hi": "3",
+          "en": "3"
+        },
+        {
+          "hi": "6 (N, P, K, Ca, Mg, S)",
+          "en": "6 (N, P, K, Ca, Mg, S)"
+        },
+        {
+          "hi": "7",
+          "en": "7"
+        },
+        {
+          "hi": "13",
+          "en": "13"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मृदा से 6 वृहत पोषक (N, P, K, Ca, Mg, S) और 7 सूक्ष्म पोषक तत्व मिलते हैं।",
+        "en": "Soil supplies 6 macronutrients and 7 micronutrients."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा पौधे का सूक्ष्म पोषक तत्व (Micronutrient) है?",
+        "en": "Which of the following is a plant micronutrient?"
+      },
+      "o": [
+        {
+          "hi": "नाइट्रोजन (N)",
+          "en": "Nitrogen (N)"
+        },
+        {
+          "hi": "फॉस्फोरस (P)",
+          "en": "Phosphorus (P)"
+        },
+        {
+          "hi": "जस्ता (Zn) / लोहा (Fe)",
+          "en": "Zinc (Zn) / Iron (Fe)"
+        },
+        {
+          "hi": "पोटैशियम (K)",
+          "en": "Potassium (K)"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "Fe, Mn, B, Zn, Cu, Mo और Cl सूक्ष्म पोषक तत्व हैं।",
+        "en": "Zinc and iron are micronutrients needed in trace amounts."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पौधों को वायु से कौन-से दो पोषक तत्व प्राप्त होते हैं?",
+        "en": "Which two nutrients do plants obtain from air?"
+      },
+      "o": [
+        {
+          "hi": "नाइट्रोजन व सल्फर",
+          "en": "Nitrogen & sulphur"
+        },
+        {
+          "hi": "कार्बन व ऑक्सीजन",
+          "en": "Carbon & oxygen"
+        },
+        {
+          "hi": "हाइड्रोजन व लोहा",
+          "en": "Hydrogen & iron"
+        },
+        {
+          "hi": "पोटैशियम व कैल्शियम",
+          "en": "Potassium & calcium"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वायु से कार्बन व ऑक्सीजन तथा जल से हाइड्रोजन मिलता है।",
+        "en": "Air supplies carbon and oxygen; water supplies hydrogen."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "केंचुओं की सहायता से तैयार की जाने वाली जैविक खाद क्या कहलाती है?",
+        "en": "Organic manure prepared with the help of earthworms is called:"
+      },
+      "o": [
+        {
+          "hi": "हरी खाद",
+          "en": "Green manure"
+        },
+        {
+          "hi": "वर्मीकम्पोस्ट (Vermicompost)",
+          "en": "Vermicompost"
+        },
+        {
+          "hi": "यूरिया",
+          "en": "Urea"
+        },
+        {
+          "hi": "पोटाश",
+          "en": "Potash"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "केंचुए जैविक कचरे को तेजी से पोषक वर्मीकम्पोस्ट में बदल देते हैं।",
+        "en": "Earthworms accelerate organic decomposition to produce vermicompost."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फसल उगाने से पहले खेत में सनई, ढैंचा या मूँग जोतकर दबा देने से कौन-सी खाद बनती है?",
+        "en": "Ploughing sunn hemp, guar, or moong into soil before sowing makes:"
+      },
+      "o": [
+        {
+          "hi": "वर्मीकम्पोस्ट",
+          "en": "Vermicompost"
+        },
+        {
+          "hi": "हरी खाद (Green manure)",
+          "en": "Green manure"
+        },
+        {
+          "hi": "रासायनिक उर्वरक",
+          "en": "Chemical fertilizer"
+        },
+        {
+          "hi": "धूमक",
+          "en": "Fumigant"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "हरी खाद मिट्टी को नाइट्रोजन और फॉस्फोरस से समृद्ध करती है।",
+        "en": "Green manure enriches soil with nitrogen and phosphorus."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "यूरिया, अमोनियम सल्फेट और सुपरफॉस्फेट किस श्रेणी में आते हैं?",
+        "en": "Urea, ammonium sulphate, and superphosphate are:"
+      },
+      "o": [
+        {
+          "hi": "प्राकृतिक खाद",
+          "en": "Organic manure"
+        },
+        {
+          "hi": "रासायनिक उर्वरक (Fertilizers)",
+          "en": "Chemical fertilizers"
+        },
+        {
+          "hi": "खरपतवारनाशी",
+          "en": "Weedicides"
+        },
+        {
+          "hi": "जैव-पीड़कनाशी",
+          "en": "Bio-pesticides"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ये कारखानों में बने पोषक-विशिष्ट रासायनिक उर्वरक हैं।",
+        "en": "They are factory-manufactured chemical fertilizers."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रासायनिक उर्वरकों के अत्यधिक प्रयोग से क्या हानि होती है?",
+        "en": "What is a major drawback of excessive chemical fertilizers?"
+      },
+      "o": [
+        {
+          "hi": "मृदा में ह्यूमस बढ़ता है",
+          "en": "Increases humus"
+        },
+        {
+          "hi": "मृदा की उर्वरा शक्ति घटती है व जल प्रदूषण होता है",
+          "en": "Degrades soil fertility & causes water pollution"
+        },
+        {
+          "hi": "केंचुए बढ़ते हैं",
+          "en": "Increases earthworms"
+        },
+        {
+          "hi": "कोई हानि नहीं",
+          "en": "No harm"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अत्यधिक रसायन मिट्टी के सूक्ष्मजीवों को नष्ट करते हैं और जल स्रोतों को प्रदूषित करते हैं।",
+        "en": "Excess fertilizers harm soil microflora and pollute water bodies."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "रासायनिक उर्वरक व पीड़कनाशी के बिना की जाने वाली पर्यावरण-मित्र खेती कहलाती है:",
+        "en": "Eco-friendly farming without chemical fertilizers or pesticides is:"
+      },
+      "o": [
+        {
+          "hi": "मिश्रित खेती",
+          "en": "Mixed farming"
+        },
+        {
+          "hi": "कार्बनिक खेती (Organic farming)",
+          "en": "Organic farming"
+        },
+        {
+          "hi": "झूम खेती",
+          "en": "Shifting cultivation"
+        },
+        {
+          "hi": "रासायनिक खेती",
+          "en": "Chemical farming"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कार्बनिक खेती में जैविक खाद, जैव-उर्वरक व नीम आदि का उपयोग होता है।",
+        "en": "Organic farming uses organic manures, bio-fertilizers, and bio-pesticides."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कार्बनिक खेती में जैव-उर्वरक के रूप में किसका उपयोग किया जाता है?",
+        "en": "Which organism is used as a bio-fertilizer in organic farming?"
+      },
+      "o": [
+        {
+          "hi": "नील-हरित शैवाल (सायनोबैक्टीरिया)",
+          "en": "Blue-green algae (Cyanobacteria)"
+        },
+        {
+          "hi": "पार्थेनियम",
+          "en": "Parthenium"
+        },
+        {
+          "hi": "वायरस",
+          "en": "Virus"
+        },
+        {
+          "hi": "टिड्डा",
+          "en": "Locust"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "नील-हरित शैवाल वायुमंडलीय नाइट्रोजन को स्थिरीकृत कर मिट्टी की उर्वरता बढ़ाते हैं।",
+        "en": "Blue-green algae fix atmospheric nitrogen in paddy fields."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कम वर्षा वाले क्षेत्रों में वर्षाजल संग्रहण के लिए छोटे बाँध (चेक-डैम) बनाने से क्या लाभ होता है?",
+        "en": "Building check-dams for rainwater harvesting helps by:"
+      },
+      "o": [
+        {
+          "hi": "भूजल स्तर बढ़ाना व मृदा अपरदन रोकना",
+          "en": "Raising groundwater level & preventing soil erosion"
+        },
+        {
+          "hi": "खरपतवार बढ़ाना",
+          "en": "Increasing weeds"
+        },
+        {
+          "hi": "मृदा को बंजर बनाना",
+          "en": "Making soil barren"
+        },
+        {
+          "hi": "नमी घटाना",
+          "en": "Reducing moisture"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "चेक-डैम बहते वर्षाजल को रोककर भूजल पुनर्भरण करते हैं और मिट्टी का कटाव रोकते हैं।",
+        "en": "Check-dams recharge groundwater and prevent soil erosion."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "एक ही खेत में बिना निश्चित कतार के दो फसलों (जैसे गेहूँ + चना) को एक साथ उगाना कहलाता है:",
+        "en": "Growing two crops (e.g., wheat + gram) together without fixed rows is:"
+      },
+      "o": [
+        {
+          "hi": "फसल-चक्रण",
+          "en": "Crop rotation"
+        },
+        {
+          "hi": "मिश्रित फसल उत्पादन (Mixed cropping)",
+          "en": "Mixed cropping"
+        },
+        {
+          "hi": "अंतरफसल उत्पादन",
+          "en": "Intercropping"
+        },
+        {
+          "hi": "कार्बनिक खेती",
+          "en": "Organic farming"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मिश्रित फसल से मौसम खराब होने पर भी पूरी फसल नष्ट होने का जोखिम घटता है।",
+        "en": "Mixed cropping reduces the risk of total crop failure."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निश्चित कतार पैटर्न में दो फसलों (जैसे सोयाबीन + मक्का) को एक साथ उगाना क्या कहलाता है?",
+        "en": "Growing two crops (e.g., soybean + maize) in definite row patterns is:"
+      },
+      "o": [
+        {
+          "hi": "मिश्रित फसल",
+          "en": "Mixed cropping"
+        },
+        {
+          "hi": "अंतरफसल उत्पादन (Intercropping)",
+          "en": "Intercropping"
+        },
+        {
+          "hi": "फसल-चक्रण",
+          "en": "Crop rotation"
+        },
+        {
+          "hi": "संकरण",
+          "en": "Hybridization"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अंतरफसल उत्पादन में विभिन्न पोषक माँग वाली फसलें कतारों में उगाई जाती हैं।",
+        "en": "Intercropping uses definite row patterns for optimal nutrient use."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "एक ही खेत में पूर्व-नियोजित क्रम से बदल-बदल कर फसलें उगाने की विधि कहलाती है:",
+        "en": "Growing different crops in pre-planned succession on the same land is:"
+      },
+      "o": [
+        {
+          "hi": "मिश्रित फसल",
+          "en": "Mixed cropping"
+        },
+        {
+          "hi": "अंतरफसल",
+          "en": "Intercropping"
+        },
+        {
+          "hi": "फसल-चक्रण (Crop rotation)",
+          "en": "Crop rotation"
+        },
+        {
+          "hi": "संकरण",
+          "en": "Hybridization"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "फसल-चक्रण (विशेषकर दलहन शामिल कर) से मिट्टी की उर्वरा शक्ति बनी रहती है।",
+        "en": "Crop rotation maintains soil fertility and breaks pest cycles."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दलहनी फसलों की जड़ की गाँठों में कौन-सा जीवाणु नाइट्रोजन स्थिरीकरण करता है?",
+        "en": "Which bacterium in legume root nodules fixes nitrogen?"
+      },
+      "o": [
+        {
+          "hi": "साल्मोनेला",
+          "en": "Salmonella"
+        },
+        {
+          "hi": "राइजोबियम (Rhizobium)",
+          "en": "Rhizobium"
+        },
+        {
+          "hi": "ई. कोलाई",
+          "en": "E. coli"
+        },
+        {
+          "hi": "वाइब्रियो",
+          "en": "Vibrio"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "राइजोबियम वायुमंडलीय नाइट्रोजन को नाइट्रेट में बदलकर मिट्टी को उपजाऊ बनाता है।",
+        "en": "Rhizobium converts atmospheric nitrogen into usable nitrates."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फसल के साथ उग आने वाले अवांछित पौधे जो पोषक व जल छीनते हैं, क्या कहलाते हैं?",
+        "en": "Unwanted plants growing along with crops are called:"
+      },
+      "o": [
+        {
+          "hi": "संकर फसल",
+          "en": "Hybrid crops"
+        },
+        {
+          "hi": "खरपतवार (Weeds)",
+          "en": "Weeds"
+        },
+        {
+          "hi": "दलहन",
+          "en": "Legumes"
+        },
+        {
+          "hi": "तिलहन",
+          "en": "Oilseeds"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गाजर घास (पार्थेनियम), गोखरू व मोथा प्रमुख खरपतवार हैं।",
+        "en": "Weeds like Parthenium and Cyperus compete with crops."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन एक प्रमुख खरपतवार (Weed) है?",
+        "en": "Which of the following is a common weed?"
+      },
+      "o": [
+        {
+          "hi": "गाजर घास (पार्थेनियम) व मोथा",
+          "en": "Parthenium & Cyperus (Motha)"
+        },
+        {
+          "hi": "गेहूँ",
+          "en": "Wheat"
+        },
+        {
+          "hi": "चना",
+          "en": "Gram"
+        },
+        {
+          "hi": "सरसों",
+          "en": "Mustard"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पार्थेनियम, जैंथियम (गोखरू) और साइपेरस (मोथा) आम खरपतवार हैं।",
+        "en": "Parthenium, Xanthium, and Cyperus are common weeds."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "2,4-D निम्नलिखित में से क्या है?",
+        "en": "2,4-D is a:"
+      },
+      "o": [
+        {
+          "hi": "रासायनिक उर्वरक",
+          "en": "Chemical fertilizer"
+        },
+        {
+          "hi": "खरपतवारनाशी (Weedicide)",
+          "en": "Weedicide"
+        },
+        {
+          "hi": "कवकनाशी",
+          "en": "Fungicide"
+        },
+        {
+          "hi": "विटामिन",
+          "en": "Vitamin"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "2,4-D (2,4-डाइक्लोरोफिनॉक्सी एसिटिक अम्ल) एक प्रमुख रासायनिक खरपतवारनाशी है।",
+        "en": "2,4-D is a widely used chemical weedicide."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्रध्वंस या ब्लास्ट (Blast) नामक रोग किस फसल से संबंधित है?",
+        "en": "Blast disease affects which crop?"
+      },
+      "o": [
+        {
+          "hi": "गेहूँ",
+          "en": "Wheat"
+        },
+        {
+          "hi": "धान (चावल)",
+          "en": "Paddy (Rice)"
+        },
+        {
+          "hi": "आलू",
+          "en": "Potato"
+        },
+        {
+          "hi": "सरसों",
+          "en": "Mustard"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ब्लास्ट (प्रध्वंस) धान की फसल को भारी क्षति पहुँचाने वाला रोग है।",
+        "en": "Blast is a destructive disease of paddy (rice)."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कीट-पीड़क (Insect pests) फसलों को किन तरीकों से नुकसान पहुँचाते हैं?",
+        "en": "How do insect pests damage crops?"
+      },
+      "o": [
+        {
+          "hi": "जड़, तना व पत्ती काटकर",
+          "en": "Chewing roots, stems & leaves"
+        },
+        {
+          "hi": "कोशिका रस चूसकर",
+          "en": "Sucking cell sap"
+        },
+        {
+          "hi": "तने व फलों में छेद करके",
+          "en": "Boring into stems & fruits"
+        },
+        {
+          "hi": "उपर्युक्त सभी",
+          "en": "All of the above"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "कीट-पीड़क काटने, चूसने और छेद करने — तीनों विधियों से फसल नष्ट करते हैं।",
+        "en": "Insect pests attack by chewing, sucking sap, and boring."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "खाद्य शृंखला में पीड़कनाशी रसायनों की सांद्रता का बढ़ते जाना क्या कहलाता है?",
+        "en": "Increasing concentration of pesticides along a food chain is called:"
+      },
+      "o": [
+        {
+          "hi": "सुपोषण",
+          "en": "Eutrophication"
+        },
+        {
+          "hi": "जैव-आवर्धन (Biomagnification)",
+          "en": "Biomagnification"
+        },
+        {
+          "hi": "वाष्पोत्सर्जन",
+          "en": "Transpiration"
+        },
+        {
+          "hi": "विभेदन",
+          "en": "Differentiation"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "DDT जैसे गैर-जैवनिम्नीकरणीय रसायन खाद्य शृंखला में ऊपर जाने पर संचित होते जाते हैं।",
+        "en": "Non-biodegradable pesticides accumulate up the food chain via biomagnification."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अनाजों के सुरक्षित भंडारण के लिए उनमें नमी की मात्रा कितनी होनी चाहिए?",
+        "en": "Safe moisture content for storing food grains is:"
+      },
+      "o": [
+        {
+          "hi": "25% से अधिक",
+          "en": "Above 25%"
+        },
+        {
+          "hi": "18–20%",
+          "en": "18–20%"
+        },
+        {
+          "hi": "14% से कम",
+          "en": "Less than 14%"
+        },
+        {
+          "hi": "50%",
+          "en": "50%"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "14% से अधिक नमी होने पर कवक व कीट तेजी से पनपते हैं और अनाज सड़ जाता है।",
+        "en": "Grains must be dried below 14% moisture before storage."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भंडारण के समय अनाज को क्षति पहुँचाने वाले अजैविक (Abiotic) कारक कौन-से हैं?",
+        "en": "Which are abiotic factors damaging stored grains?"
+      },
+      "o": [
+        {
+          "hi": "चूहे व पक्षी",
+          "en": "Rodents & birds"
+        },
+        {
+          "hi": "अत्यधिक नमी व अनुचित तापमान",
+          "en": "Excess moisture & improper temperature"
+        },
+        {
+          "hi": "घुन व बीटल",
+          "en": "Weevils & beetles"
+        },
+        {
+          "hi": "कवक व जीवाणु",
+          "en": "Fungi & bacteria"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नमी और तापमान अजैविक कारक हैं, जबकि कीट, कवक व चूहे जैविक कारक हैं।",
+        "en": "Moisture and temperature are abiotic; pests and fungi are biotic."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-034",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भंडारण में अनाज को नुकसान पहुँचाने वाले जैविक (Biotic) कारक हैं:",
+        "en": "Biotic factors causing storage losses in grains include:"
+      },
+      "o": [
+        {
+          "hi": "कीट (घुन, बीटल), कवक, जीवाणु व चूहे",
+          "en": "Insects (weevils, beetles), fungi, bacteria & rodents"
+        },
+        {
+          "hi": "केवल ताप",
+          "en": "Temperature only"
+        },
+        {
+          "hi": "केवल वर्षा",
+          "en": "Rain only"
+        },
+        {
+          "hi": "केवल हवा",
+          "en": "Wind only"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "सूक्ष्मजीव, कीट, चूहे और पक्षी जैविक कारक हैं।",
+        "en": "Insects, fungi, bacteria, rodents, and birds are biotic storage pests."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "भंडारगृहों में धूमन (Fumigation) के लिए किस रसायन की गोलियाँ प्रयुक्त होती हैं?",
+        "en": "Which chemical tablets are used for fumigation of stored grains?"
+      },
+      "o": [
+        {
+          "hi": "सोडियम क्लोराइड",
+          "en": "Sodium chloride"
+        },
+        {
+          "hi": "एल्युमिनियम फॉस्फाइड",
+          "en": "Aluminium phosphide"
+        },
+        {
+          "hi": "कैल्शियम कार्बोनेट",
+          "en": "Calcium carbonate"
+        },
+        {
+          "hi": "यूरिया",
+          "en": "Urea"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एल्युमिनियम फॉस्फाइड से निकलने वाली वाष्प अनाज के कीटों को नष्ट करती है।",
+        "en": "Aluminium phosphide releases vapour that kills stored-grain pests."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "घरेलू स्तर पर अनाज भंडारण में कीट भगाने हेतु किस प्राकृतिक पत्ती का उपयोग होता है?",
+        "en": "Which natural leaf is traditionally used to protect stored grains at home?"
+      },
+      "o": [
+        {
+          "hi": "आम की पत्ती",
+          "en": "Mango leaf"
+        },
+        {
+          "hi": "नीम की सूखी पत्तियाँ व हल्दी",
+          "en": "Dried neem leaves & turmeric"
+        },
+        {
+          "hi": "केले की पत्ती",
+          "en": "Banana leaf"
+        },
+        {
+          "hi": "पीपल की पत्ती",
+          "en": "Peepal leaf"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नीम की सूखी पत्तियाँ सुरक्षित जैव-कीटनाशी का काम करती हैं।",
+        "en": "Dried neem leaves act as a safe natural insect repellent."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गेहूँ व धान जैसी अनाज फसलों में बौनी प्रजातियाँ (Dwarf varieties) क्यों लाभदायक हैं?",
+        "en": "Why are dwarf varieties advantageous in cereal crops?"
+      },
+      "o": [
+        {
+          "hi": "कम पोषक तत्व में अधिक अनाज व तेज हवा में नहीं गिरतीं",
+          "en": "Use fewer nutrients & resist lodging in strong winds"
+        },
+        {
+          "hi": "अधिक चारा देती हैं",
+          "en": "Give more fodder"
+        },
+        {
+          "hi": "पानी नहीं चाहिए",
+          "en": "Need no water"
+        },
+        {
+          "hi": "रोग बढ़ता है",
+          "en": "Increase disease"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "बौने पौधे मजबूत होते हैं और तेज हवा में गिरते नहीं हैं।",
+        "en": "Dwarf cereals resist lodging in wind and channel energy into grain."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा उर्वरक नाइट्रोजन (N) की आपूर्ति करता है?",
+        "en": "Which fertilizer primarily supplies nitrogen (N)?"
+      },
+      "o": [
+        {
+          "hi": "म्यूरेट ऑफ पोटाश",
+          "en": "Muriate of potash"
+        },
+        {
+          "hi": "यूरिया",
+          "en": "Urea"
+        },
+        {
+          "hi": "रॉक फॉस्फेट",
+          "en": "Rock phosphate"
+        },
+        {
+          "hi": "जिप्सम",
+          "en": "Gypsum"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "यूरिया नाइट्रोजन युक्त प्रमुख रासायनिक उर्वरक है।",
+        "en": "Urea is a concentrated nitrogenous fertilizer."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गंधी बग (Gandhi bug) किस फसल का प्रमुख कीट-पीड़क है?",
+        "en": "Gandhi bug is a major pest of which crop?"
+      },
+      "o": [
+        {
+          "hi": "गेहूँ",
+          "en": "Wheat"
+        },
+        {
+          "hi": "धान (चावल)",
+          "en": "Paddy (Rice)"
+        },
+        {
+          "hi": "चना",
+          "en": "Gram"
+        },
+        {
+          "hi": "सरसों",
+          "en": "Mustard"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गंधी बग धान के दानों का रस चूसकर फसल को नुकसान पहुँचाता है।",
+        "en": "Gandhi bug sucks sap from developing paddy grains."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-040",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मिट्टी की जलधारण क्षमता और संरचना में सुधार कौन करता है?",
+        "en": "Which improves soil structure and water-holding capacity?"
+      },
+      "o": [
+        {
+          "hi": "प्राकृतिक खाद (ह्यूमस युक्त)",
+          "en": "Organic manure (humus-rich)"
+        },
+        {
+          "hi": "केवल DDT",
+          "en": "DDT only"
+        },
+        {
+          "hi": "केवल 2,4-D",
+          "en": "2,4-D only"
+        },
+        {
+          "hi": "प्लास्टिक",
+          "en": "Plastic"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "खाद में प्रचुर ह्यूमस होता है जो रेतीली मिट्टी की जलधारण व चिकनी मिट्टी की जलनिकासी सुधारता है।",
+        "en": "Humus in organic manure improves soil texture and water retention."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "नदियों के समीपवर्ती खेतों में जहाँ नहर जल अपर्याप्त हो, कौन-सी सिंचाई प्रणाली उपयोग होती है?",
+        "en": "Which irrigation system is used near rivers where canal flow is irregular?"
+      },
+      "o": [
+        {
+          "hi": "तालाब प्रणाली",
+          "en": "Tank system"
+        },
+        {
+          "hi": "नदीजल-उत्थापन प्रणाली (River-lift system)",
+          "en": "River-lift system"
+        },
+        {
+          "hi": "वर्षा सिंचाई",
+          "en": "Rainfed"
+        },
+        {
+          "hi": "कुआँ प्रणाली",
+          "en": "Well system"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नदीजल-उत्थापन प्रणाली में सीधे नदी से पानी खींचकर निकट के खेतों की सिंचाई की जाती है।",
+        "en": "River-lift systems draw water directly from rivers for nearby fields."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-042",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रेत व मिट्टी में अंतरफसल उत्पादन का मुख्य लाभ क्या है?",
+        "en": "What is a major advantage of intercropping?"
+      },
+      "o": [
+        {
+          "hi": "मृदा के सभी पोषकों का अधिकतम उपयोग व रोग-कीट फैलाव पर रोक",
+          "en": "Maximum nutrient utilization & prevents spread of pests/diseases"
+        },
+        {
+          "hi": "केवल एक फसल उगाना",
+          "en": "Growing only one crop"
+        },
+        {
+          "hi": "खेत की जुताई बंद होना",
+          "en": "Stopping ploughing"
+        },
+        {
+          "hi": "उपज घटना",
+          "en": "Lower yield"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अलग पोषक माँग वाली फसलें कतार में उगने से दोनों को पूरा पोषण मिलता है व कीट नहीं फैलते।",
+        "en": "Intercropping maximizes nutrient use and restricts pest spread."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस प्रकार की फसलों से हमें मुख्यतः कार्बोहाइड्रेट (ऊर्जा) मिलता है?",
+        "en": "Which crops mainly provide carbohydrates for energy?"
+      },
+      "o": [
+        {
+          "hi": "अनाज (धान, गेहूँ, मक्का, बाजरा)",
+          "en": "Cereals (rice, wheat, maize, bajra)"
+        },
+        {
+          "hi": "दालें",
+          "en": "Pulses"
+        },
+        {
+          "hi": "तिलहन",
+          "en": "Oilseeds"
+        },
+        {
+          "hi": "मसाले",
+          "en": "Spices"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अनाज कार्बोहाइड्रेट के मुख्य स्रोत हैं।",
+        "en": "Cereals are our primary source of carbohydrates."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "श्वेत क्रांति (White Revolution) का संबंध किस उत्पादन से है?",
+        "en": "White Revolution is associated with increased production of:"
+      },
+      "o": [
+        {
+          "hi": "गेहूँ",
+          "en": "Wheat"
+        },
+        {
+          "hi": "दूध (डेयरी)",
+          "en": "Milk (Dairy)"
+        },
+        {
+          "hi": "मछली",
+          "en": "Fish"
+        },
+        {
+          "hi": "तिलहन",
+          "en": "Oilseeds"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "श्वेत क्रांति दूध उत्पादन में भारी वृद्धि से संबंधित है।",
+        "en": "White Revolution boosted milk production in India."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कम्पोस्ट तैयार करने में लगभग कितना समय लगता है?",
+        "en": "Approximately how long does composting take in pits?"
+      },
+      "o": [
+        {
+          "hi": "2 दिन",
+          "en": "2 days"
+        },
+        {
+          "hi": "3 से 6 महीने",
+          "en": "3 to 6 months"
+        },
+        {
+          "hi": "5 वर्ष",
+          "en": "5 years"
+        },
+        {
+          "hi": "1 सप्ताह",
+          "en": "1 week"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वायवीय व अवायवीय सूक्ष्मजीवों द्वारा अपघटन से कम्पोस्ट 3 से 6 महीने में तैयार होता है।",
+        "en": "Composting typically takes 3 to 6 months."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "फसलों के रोगों (जैसे कवक रोग) से बचाव के लिए छिड़के जाने वाले रसायन क्या कहलाते हैं?",
+        "en": "Chemicals sprayed to kill fungal crop diseases are called:"
+      },
+      "o": [
+        {
+          "hi": "कवकनाशी (Fungicides)",
+          "en": "Fungicides"
+        },
+        {
+          "hi": "उर्वरक",
+          "en": "Fertilizers"
+        },
+        {
+          "hi": "खरपतवारनाशी",
+          "en": "Weedicides"
+        },
+        {
+          "hi": "हॉर्मोन",
+          "en": "Hormones"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "पीड़कनाशियों में कवकनाशी (Fungicides) और कीटनाशी (Insecticides) दोनों आते हैं।",
+        "en": "Fungicides control fungal crop infections."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन-सा संकरण एक ही जाति की दो भिन्न किस्मों के बीच होता है?",
+        "en": "Crossing between two different varieties of the same species is called:"
+      },
+      "o": [
+        {
+          "hi": "अंतराकिस्मीय संकरण (Intervarietal)",
+          "en": "Intervarietal hybridization"
+        },
+        {
+          "hi": "अंतरावंशीय संकरण",
+          "en": "Intergeneric hybridization"
+        },
+        {
+          "hi": "फसल-चक्रण",
+          "en": "Crop rotation"
+        },
+        {
+          "hi": "वर्मीकम्पोस्टिंग",
+          "en": "Vermicomposting"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "एक ही जाति की दो किस्मों के संकरण को अंतराकिस्मीय संकरण कहते हैं।",
+        "en": "Intervarietal hybridization crosses two varieties of the same species."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-048",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अनाज भंडारण से पहले दानों को कैसे सुखाया जाना चाहिए?",
+        "en": "How should grains be dried before storage?"
+      },
+      "o": [
+        {
+          "hi": "केवल पानी में भिगोकर",
+          "en": "Soaked in water"
+        },
+        {
+          "hi": "पहले तेज धूप में और फिर छाया में सुखाकर",
+          "en": "First in sunlight, then in shade"
+        },
+        {
+          "hi": "सीधे गीले बोरे में भरकर",
+          "en": "Packed wet"
+        },
+        {
+          "hi": "बर्फ में रखकर",
+          "en": "Kept in ice"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पहले धूप व फिर छाया में सुखाने से नमी 14% से कम हो जाती है और दाने नहीं टूटते।",
+        "en": "Drying in sunlight then shade brings moisture below 14% safely."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "खेत में एक ही फसल को बार-बार उगाने से क्या हानि होती है?",
+        "en": "What happens if the same crop is grown repeatedly on the same field?"
+      },
+      "o": [
+        {
+          "hi": "मृदा में विशेष पोषक तत्वों की कमी व कीट-रोग बढ़ते हैं",
+          "en": "Depletion of specific nutrients & rise in pests/diseases"
+        },
+        {
+          "hi": "मिट्टी अधिक उपजाऊ होती है",
+          "en": "Soil becomes more fertile"
+        },
+        {
+          "hi": "खरपतवार खत्म होते हैं",
+          "en": "Weeds disappear"
+        },
+        {
+          "hi": "पानी की बचत होती है",
+          "en": "Saves water"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "एक ही फसल बार-बार उगाने से वही पोषक तत्व समाप्त होते जाते हैं, अतः फसल-चक्रण आवश्यक है।",
+        "en": "Monocropping depletes specific nutrients and builds up pests."
+      }
+    },
+    {
+      "id": "B9-SCI-16-MCQ-050",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पौधों के लिए सल्फर (S) और मैग्नीशियम (Mg) किस श्रेणी के पोषक तत्व हैं?",
+        "en": "Sulphur (S) and Magnesium (Mg) belong to which plant nutrient group?"
+      },
+      "o": [
+        {
+          "hi": "वृहत पोषक (Macronutrients)",
+          "en": "Macronutrients"
+        },
+        {
+          "hi": "सूक्ष्म पोषक (Micronutrients)",
+          "en": "Micronutrients"
+        },
+        {
+          "hi": "अनावश्यक तत्व",
+          "en": "Non-essential elements"
+        },
+        {
+          "hi": "विषैले तत्व",
+          "en": "Toxic elements"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "N, P, K, Ca, Mg और S सभी 6 वृहत पोषक तत्व हैं।",
+        "en": "N, P, K, Ca, Mg, and S are the 6 soil macronutrients."
+      }
+    },
+    {
+      "id": "B9-SCI-16-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "खरीफ और रबी फसलों में उदाहरण सहित तीन अंतर लिखिए।",
+        "en": "Write three differences between Kharif and Rabi crops with examples."
+      },
+      "m": {
+        "hi": "(1) खरीफ फसलें वर्षा ऋतु (जून–जुलाई) में बोई और अक्टूबर–दिसंबर में काटी जाती हैं; रबी फसलें शीत ऋतु (अक्टूबर–नवंबर) में बोई और मार्च–अप्रैल में काटी जाती हैं। (2) खरीफ को अधिक जल व गर्मी चाहिए; रबी को ठंडा मौसम। (3) उदाहरण: धान, मक्का, कपास (खरीफ) बनाम गेहूँ, चना, सरसों (रबी)।",
+        "en": "(1) Kharif: sown June–July, harvested Oct–Dec; Rabi: sown Oct–Nov, harvested March–April. (2) Kharif needs monsoon water & warmth; Rabi needs cool climate. (3) Examples: paddy, maize vs wheat, gram, mustard."
+      },
+      "pts": [
+        {
+          "hi": "बोवाई व कटाई का समय",
+          "en": "Sowing & harvesting seasons"
+        },
+        {
+          "hi": "जलवायु आवश्यकता व सही उदाहरण",
+          "en": "Climate needs & accurate examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "वृहत पोषक (Macronutrients) और सूक्ष्म पोषक (Micronutrients) क्या हैं? प्रत्येक के तीन उदाहरण दें।",
+        "en": "What are macronutrients and micronutrients? Give three examples of each."
+      },
+      "m": {
+        "hi": "पौधों को जिन पोषक तत्वों की आवश्यकता अधिक मात्रा में होती है, वे वृहत पोषक कहलाते हैं (6 तत्व — जैसे N, P, K, Ca, Mg, S)। जिनकी आवश्यकता बहुत कम मात्रा में होती है, वे सूक्ष्म पोषक कहलाते हैं (7 तत्व — जैसे Fe, Zn, Mn, B, Cu, Mo, Cl)।",
+        "en": "Nutrients needed in large quantities are macronutrients (6: N, P, K, Ca, Mg, S). Those needed in trace amounts are micronutrients (7: Fe, Zn, Mn, B, Cu, Mo, Cl)."
+      },
+      "pts": [
+        {
+          "hi": "वृहत पोषक की परिभाषा व 3 उदाहरण",
+          "en": "Definition & 3 examples of macronutrients"
+        },
+        {
+          "hi": "सूक्ष्म पोषक की परिभाषा व 3 उदाहरण",
+          "en": "Definition & 3 examples of micronutrients"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "खाद (Manure) और रासायनिक उर्वरक (Fertilizer) में तीन अंतर लिखिए।",
+        "en": "Write three differences between manure and chemical fertilizers."
+      },
+      "m": {
+        "hi": "(1) खाद जैविक अपघटन से खेत में बनती है; उर्वरक कारखानों में बने अकार्बनिक लवण हैं। (2) खाद मिट्टी को प्रचुर ह्यूमस देती है; उर्वरक ह्यूमस नहीं देते। (3) खाद पर्यावरण-मित्र है; अत्यधिक उर्वरक मिट्टी की उर्वरता घटाते व जल प्रदूषण करते हैं।",
+        "en": "(1) Manure is organic from farm waste; fertilizers are inorganic factory chemicals. (2) Manure adds humus; fertilizers do not. (3) Manure is eco-friendly; excess fertilizers degrade soil and pollute water."
+      },
+      "pts": [
+        {
+          "hi": "स्रोत/प्रकृति व ह्यूमस में अंतर",
+          "en": "Origin/nature & humus difference"
+        },
+        {
+          "hi": "पर्यावरण व मृदा पर प्रभाव",
+          "en": "Impact on soil & environment"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "कम्पोस्ट, वर्मीकम्पोस्ट और हरी खाद को संक्षेप में समझाइए।",
+        "en": "Briefly explain compost, vermicompost, and green manure."
+      },
+      "m": {
+        "hi": "(1) कम्पोस्ट: गोबर, पत्तियों व कृषि कचरे को गड्ढों में सूक्ष्मजीवों से सड़ाकर बनाई गई खाद। (2) वर्मीकम्पोस्ट: केंचुओं की मदद से शीघ्र तैयार पोषक खाद। (3) हरी खाद: सनई, ढैंचा या मूँग को खेत में उगाकर जोत देने से बनी नाइट्रोजन-युक्त खाद।",
+        "en": "(1) Compost: decomposed farm waste in pits. (2) Vermicompost: manure rapidly prepared using earthworms. (3) Green manure: leguminous crops like sunn hemp ploughed into soil to enrich N & P."
+      },
+      "pts": [
+        {
+          "hi": "कम्पोस्ट व वर्मीकम्पोस्ट (केंचुए)",
+          "en": "Compost & vermicompost (earthworms)"
+        },
+        {
+          "hi": "हरी खाद की विधि व उदाहरण",
+          "en": "Green manure method & examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "कार्बनिक खेती (Organic farming) क्या है? इसके दो लाभ लिखिए।",
+        "en": "What is organic farming? Write two of its benefits."
+      },
+      "m": {
+        "hi": "वह कृषि पद्धति जिसमें रासायनिक उर्वरकों व पीड़कनाशियों का उपयोग न करके केवल जैविक खाद, वर्मीकम्पोस्ट, नील-हरित शैवाल (जैव-उर्वरक) और नीम जैसे जैव-पीड़कनाशी उपयोग किए जाते हैं। लाभ: (1) मृदा की दीर्घकालिक उर्वरता बनी रहती है; (2) जल प्रदूषण व रसायन-जनित स्वास्थ्य खतरे नहीं होते।",
+        "en": "Farming without synthetic fertilizers/pesticides, using organic manure, bio-fertilizers (blue-green algae), and bio-pesticides (neem). Benefits: preserves long-term soil health and prevents water/food chemical pollution."
+      },
+      "pts": [
+        {
+          "hi": "कार्बनिक खेती की परिभाषा व जैविक आदान",
+          "en": "Definition & organic inputs"
+        },
+        {
+          "hi": "मृदा व पर्यावरण संरक्षण के दो लाभ",
+          "en": "Two soil & eco benefits"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मिश्रित फसल उत्पादन और अंतरफसल उत्पादन में दो अंतर उदाहरण सहित लिखिए।",
+        "en": "State two differences between mixed cropping and intercropping with examples."
+      },
+      "m": {
+        "hi": "(1) मिश्रित फसल में दो फसलों के बीज मिलाकर बिना कतार के बोए जाते हैं (गेहूँ + चना), जबकि अंतरफसल में निश्चित कतार पैटर्न में बोए जाते हैं (सोयाबीन + मक्का)। (2) अंतरफसल में अलग-अलग उर्वरक डालना व कटाई करना आसान होता है और कीट कम फैलते हैं।",
+        "en": "(1) Mixed cropping mixes seeds without rows (wheat + gram); intercropping follows fixed row patterns (soybean + maize). (2) Intercropping allows separate fertilizing/harvesting and better pest control."
+      },
+      "pts": [
+        {
+          "hi": "बोवाई का पैटर्न (बिना कतार बनाम निश्चित कतार)",
+          "en": "Sowing pattern (random vs fixed rows)"
+        },
+        {
+          "hi": "प्रबंधन सुविधा व सही उदाहरण",
+          "en": "Management ease & correct examples"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-SHT-007",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "फसल-चक्रण (Crop rotation) किसे कहते हैं? इसमें दलहनी फसलों का क्या महत्व है?",
+        "en": "What is crop rotation? Why are leguminous crops important in it?"
+      },
+      "m": {
+        "hi": "एक ही भूमि पर पूर्व-नियोजित क्रम में बदल-बदल कर फसलें उगाना फसल-चक्रण है। अनाज के बाद दलहनी फसल (चना, मटर, मूँग) उगाने से उनकी जड़ों की गाँठों में स्थित राइजोबियम जीवाणु मिट्टी में नाइट्रोजन की पुनर्पूर्ति कर देते हैं।",
+        "en": "Growing different crops in planned succession on the same field is crop rotation. Legumes host Rhizobium bacteria in root nodules that replenish soil nitrogen after cereal crops."
+      },
+      "pts": [
+        {
+          "hi": "फसल-चक्रण की परिभाषा",
+          "en": "Definition of crop rotation"
+        },
+        {
+          "hi": "दलहन व राइजोबियम द्वारा नाइट्रोजन पुनर्पूर्ति",
+          "en": "Nitrogen replenishment by legumes & Rhizobium"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-SHT-008",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "खरपतवार क्या हैं? फसलों से इन्हें हटाना क्यों आवश्यक है? नियंत्रण के दो उपाय लिखिए।",
+        "en": "What are weeds? Why must they be removed? Write two control methods."
+      },
+      "m": {
+        "hi": "खेत में मुख्य फसल के साथ उगने वाले अवांछित पौधे (जैसे पार्थेनियम, मोथा) खरपतवार हैं। ये फसल के पोषक तत्व, जल व सूर्य-प्रकाश छीनकर उपज घटा देते हैं। नियंत्रण: (1) यांत्रिक विधि — खुरपी/हैरो से निराई; (2) रासायनिक विधि — 2,4-D खरपतवारनाशी का छिड़काव।",
+        "en": "Unwanted plants like Parthenium and Cyperus that compete with crops for nutrients, water, and light, lowering yield. Control: (1) Mechanical removal with trowel/harrow; (2) Spraying weedicides like 2,4-D."
+      },
+      "pts": [
+        {
+          "hi": "खरपतवार की परिभाषा व फसल को हानि",
+          "en": "Definition of weeds & harm to crops"
+        },
+        {
+          "hi": "यांत्रिक व रासायनिक (2,4-D) नियंत्रण",
+          "en": "Mechanical & chemical (2,4-D) control"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "कीट-पीड़क फसलों पर किन तीन तरीकों से आक्रमण करते हैं?",
+        "en": "In what three ways do insect pests attack crop plants?"
+      },
+      "m": {
+        "hi": "कीट-पीड़क तीन प्रकार से फसलों को क्षति पहुँचाते हैं: (1) जड़, तने तथा पत्तियों को काटकर (जैसे टिड्डा); (2) पौधे के विभिन्न भागों से कोशिका रस चूसकर (जैसे गंधी बग, माहू); (3) तने और फलों में छिद्र करके (जैसे तना छेदक व फल छेदक)।",
+        "en": "Insect pests damage crops by: (1) Chewing roots, stems, and leaves (locusts); (2) Sucking cell sap (Gandhi bug, aphids); (3) Boring into stems and fruits (stem/fruit borers)."
+      },
+      "pts": [
+        {
+          "hi": "काटना व कोशिका रस चूसना",
+          "en": "Chewing plant parts & sucking cell sap"
+        },
+        {
+          "hi": "तने व फलों में छेद करना",
+          "en": "Boring into stems and fruits"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-SHT-010",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अनाज भंडारण में क्षति के जैविक व अजैविक कारक कौन-से हैं? बचाव के दो उपाय लिखिए।",
+        "en": "Name the biotic and abiotic factors causing grain storage losses and two preventive steps."
+      },
+      "m": {
+        "hi": "अजैविक कारक: अत्यधिक नमी (>14%) व अनुचित ताप। जैविक कारक: कीट (घुन, बीटल), कवक, जीवाणु, चूहे व पक्षी। बचाव: (1) अनाज को धूप फिर छाया में सुखाकर नमी 14% से कम करना; (2) भंडार की सफाई, नीम की पत्तियाँ व धूमन (एल्युमिनियम फॉस्फाइड)।",
+        "en": "Abiotic: excess moisture (>14%) and temperature. Biotic: insects (weevils, beetles), fungi, bacteria, rodents, birds. Prevention: (1) Dry grains below 14% moisture; (2) Clean godowns, dried neem leaves, and fumigation."
+      },
+      "pts": [
+        {
+          "hi": "जैविक व अजैविक कारकों के सही नाम",
+          "en": "Correct biotic & abiotic factors"
+        },
+        {
+          "hi": "सुखाना (<14% नमी) व धूमन उपाय",
+          "en": "Drying (<14% moisture) & fumigation"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "फसल की किस्मों में सुधार (पादप संकरण) क्या है? समुन्नत किस्मों (HYV) के छः प्रमुख वांछित गुणों और किन्हीं तीन सीमाओं का वर्णन कीजिए।",
+        "en": "What is crop variety improvement (hybridization)? Describe six desirable traits and three limitations of HYV crops."
+      },
+      "m": {
+        "hi": "दो भिन्न वांछित गुणों वाली प्रजातियों के बीच कृत्रिम प्रजनन से नई उन्नत किस्म विकसित करना पादप संकरण है। समुन्नत किस्मों (HYV) के 6 गुण: (1) उच्च उपज (प्रति एकड़ अधिक पैदावार), (2) पूर्व परिपक्वता (कम समय में फसल तैयार, वर्ष में अधिक फसलें), (3) खाद का बेहतर असर, (4) वांछित गुणवत्ता (गेहूँ में बेकिंग गुण, दालों में प्रोटीन, तिलहन में तेल), (5) बौनी प्रजातियाँ (तेज हवा में न गिरना व कम पोषक खपत), (6) विस्तृत अनुकूलनशीलता (सूखा/लवणता/रोग प्रतिरोध)। 3 सीमाएँ: (i) अधिक कृषि निवेश (उर्वरक व सिंचाई), (ii) कम चारे की प्राप्ति (बौने तने), (iii) खरपतवार नियंत्रण की अधिक आवश्यकता।",
+        "en": "Hybridization crosses genetically dissimilar plants to create superior varieties. Six HYV traits: (1) High yield, (2) Early maturation (multiple crops/year), (3) Better fertilizer response, (4) Improved quality (protein in pulses, oil in oilseeds), (5) Dwarf varieties (resist lodging), (6) Wider adaptability (drought/pest resistance). Three limitations: (i) High agricultural inputs, (ii) Less fodder, (iii) Greater weed control needed."
+      },
+      "pts": [
+        {
+          "hi": "पादप संकरण की परिभाषा",
+          "en": "Definition of plant hybridization"
+        },
+        {
+          "hi": "समुन्नत किस्मों के 6 वांछित गुण",
+          "en": "All 6 desirable HYV traits"
+        },
+        {
+          "hi": "गुणवत्ता व बौनी किस्मों का महत्व",
+          "en": "Quality & dwarfness advantages"
+        },
+        {
+          "hi": "समुन्नत किस्मों की 3 सीमाएँ/हानियाँ",
+          "en": "Three limitations of HYV crops"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "पौधों के लिए आवश्यक 16 पोषक तत्वों का वर्गीकरण कीजिए। खाद (कम्पोस्ट, वर्मीकम्पोस्ट, हरी खाद) तथा रासायनिक उर्वरकों के गुण-दोषों की तुलना कीजिए।",
+        "en": "Classify the 16 essential plant nutrients and compare manures (compost, vermicompost, green manure) with chemical fertilizers."
+      },
+      "m": {
+        "hi": "16 पोषक तत्व: वायु से 2 (C, O), जल से 1 (H), मृदा से 13 — 6 वृहत पोषक (N, P, K, Ca, Mg, S) और 7 सूक्ष्म पोषक (Fe, Mn, B, Zn, Cu, Mo, Cl)। खाद (कम्पोस्ट, वर्मीकम्पोस्ट — केंचुओं से, हरी खाद — सनई/मूँग से) जैविक है, मिट्टी को ह्यूमस देती है, जलधारण क्षमता बढ़ाती है व प्रदूषण नहीं करती; पर इसमें पोषक सांद्रता कम होती है। रासायनिक उर्वरक (यूरिया, सुपरफॉस्फेट, पोटाश) पोषक-विशिष्ट व तुरंत प्रभावी होते हैं जिससे अधिक उपज मिलती है, परंतु ह्यूमस नहीं देते और अत्यधिक प्रयोग से मृदा के लाभकारी सूक्ष्मजीव नष्ट होकर जल प्रदूषण होता है। अतः दोनों का संतुलित या कार्बनिक उपयोग श्रेष्ठ है।",
+        "en": "16 nutrients: 2 from air (C, O), 1 from water (H), 13 from soil — 6 macronutrients (N, P, K, Ca, Mg, S) and 7 micronutrients (Fe, Mn, B, Zn, Cu, Mo, Cl). Manures (compost, vermicompost, green manure) are organic, add humus, boost water retention, and are eco-friendly, though nutrient-dilute. Fertilizers (urea, potash) are nutrient-rich and fast-acting but lack humus and degrade soil/water when overused."
+      },
+      "pts": [
+        {
+          "hi": "16 पोषक तत्वों का पूर्ण वर्गीकरण (3+6+7)",
+          "en": "Complete classification of 16 nutrients"
+        },
+        {
+          "hi": "तीनों प्रकार की खाद का वर्णन",
+          "en": "Description of all 3 manure types"
+        },
+        {
+          "hi": "रासायनिक उर्वरकों के लाभ व हानियाँ",
+          "en": "Pros & cons of chemical fertilizers"
+        },
+        {
+          "hi": "दोनों की तुलना व संतुलित उपयोग",
+          "en": "Comparison & balanced use"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "भारत में सिंचाई की प्रमुख प्रणालियों का वर्णन कीजिए तथा फसल उत्पादन बढ़ाने हेतु मिश्रित फसल, अंतरफसल और फसल-चक्रण को उदाहरण सहित समझाइए।",
+        "en": "Describe major irrigation systems in India and explain mixed cropping, intercropping, and crop rotation with examples."
+      },
+      "m": {
+        "hi": "सिंचाई प्रणालियाँ: (1) कुएँ एवं नलकूप (भूमिगत जल), (2) नहर-जाल (जलाशयों से मुख्य नहर व शाखाएँ), (3) नदीजल-उत्थापन प्रणाली (नदी तट के खेतों हेतु), (4) तालाब एवं चेक-डैम (वर्षाजल संचयन व मृदा संरक्षण)। फसल पैटर्न: (1) मिश्रित फसल — एक खेत में दो फसलें बिना कतार (गेहूँ + चना) ताकि एक असफल होने पर दूसरी से सुरक्षा मिले। (2) अंतरफसल — निश्चित कतारों में भिन्न पोषक माँग वाली दो फसलें (सोयाबीन + मक्का) जिससे पोषक तत्वों का पूरा उपयोग हो व कीट न फैलें। (3) फसल-चक्रण — क्रम से बदलकर फसल उगाना (धान/गेहूँ के बाद दलहन — राइजोबियम से नाइट्रोजन पुनर्पूर्ति)।",
+        "en": "Irrigation systems: (1) Wells & tubewells, (2) Canal system, (3) River-lift system, (4) Tanks & check-dams (rainwater harvesting). Cropping patterns: (1) Mixed cropping (wheat + gram) reduces failure risk; (2) Intercropping in fixed rows (soybean + maize) optimizes nutrients and checks pests; (3) Crop rotation (cereals alternating with legumes) restores soil nitrogen via Rhizobium."
+      },
+      "pts": [
+        {
+          "hi": "सिंचाई के चारों प्रमुख साधन",
+          "en": "All 4 irrigation systems"
+        },
+        {
+          "hi": "मिश्रित फसल (परिभाषा, लाभ, उदाहरण)",
+          "en": "Mixed cropping with example"
+        },
+        {
+          "hi": "अंतरफसल उत्पादन (पैटर्न, लाभ, उदाहरण)",
+          "en": "Intercropping with example"
+        },
+        {
+          "hi": "फसल-चक्रण व दलहन/राइजोबियम का महत्व",
+          "en": "Crop rotation & Rhizobium role"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "फसल सुरक्षा प्रबंधन से आप क्या समझते हैं? खरपतवार, कीट-पीड़क और फसल रोगों के नियंत्रण के उपायों तथा पीड़कनाशियों के अत्यधिक उपयोग के दुष्प्रभावों का वर्णन कीजिए।",
+        "en": "What is crop protection management? Explain control of weeds, insect pests, and crop diseases, and hazards of excessive pesticides."
+      },
+      "m": {
+        "hi": "खेत में खड़ी फसलों को खरपतवार, कीट-पीड़क और सूक्ष्मजीव रोगों से बचाना फसल सुरक्षा प्रबंधन है। (1) खरपतवार नियंत्रण: गाजर घास, गोखरू, मोथा को खुरपी/हैरो से हटाना, फसल-चक्रण या 2,4-D छिड़कना। (2) कीट-पीड़क नियंत्रण: काटने, चूसने व छेद करने वाले कीटों को कीटनाशी या रोगरोधी किस्मों से नियंत्रित करना। (3) रोग नियंत्रण: धान का ब्लास्ट व अन्य कवक/जीवाणु रोगों हेतु कवकनाशी व स्वच्छ बीज। अत्यधिक पीड़कनाशियों के दुष्प्रभाव: लाभकारी कीट (मधुमक्खी) व मिट्टी के सूक्ष्मजीव नष्ट होते हैं, जल-मृदा प्रदूषण होता है और खाद्य शृंखला में जैव-आवर्धन (Biomagnification) से मानव स्वास्थ्य को गंभीर खतरा पहुँचता है।",
+        "en": "Crop protection shields crops from weeds, pests, and pathogens. (1) Weeds (Parthenium, Cyperus): mechanical weeding, crop rotation, or 2,4-D. (2) Insect pests (chewers, sap-suckers, borers): resistant varieties, biological/chemical control. (3) Crop diseases (e.g., rice blast): fungicides & clean seeds. Excess pesticides kill beneficial insects/microbes, pollute soil/water, and cause biomagnification in food chains."
+      },
+      "pts": [
+        {
+          "hi": "खरपतवार उदाहरण व नियंत्रण विधियाँ (2,4-D)",
+          "en": "Weeds & control methods"
+        },
+        {
+          "hi": "कीट-पीड़क के 3 आक्रमण तरीके व नियंत्रण",
+          "en": "Insect pest attack modes & control"
+        },
+        {
+          "hi": "फसल रोग नियंत्रण (ब्लास्ट आदि)",
+          "en": "Crop disease control"
+        },
+        {
+          "hi": "अत्यधिक पीड़कनाशियों के दुष्प्रभाव (जैव-आवर्धन)",
+          "en": "Hazards of excess pesticides (biomagnification)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-16-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "अनाज का सुरक्षित भंडारण क्यों आवश्यक है? भंडारण के दौरान अनाज को हानि पहुँचाने वाले कारकों तथा सुरक्षित भंडारण के वैज्ञानिक उपायों का वर्णन कीजिए।",
+        "en": "Why is safe grain storage essential? Describe the factors causing storage losses and scientific methods to prevent them."
+      },
+      "m": {
+        "hi": "फसल वर्ष में एक-दो बार कटती है, पर खाद्यान्न की आवश्यकता वर्षभर रहती है; अतः अनाज का सुरक्षित भंडारण अनिवार्य है। हानि के कारक: (1) अजैविक कारक — अनाज में 14% से अधिक नमी तथा उच्च तापमान, जिससे फफूँद व कीट पनपते हैं, वजन व अंकुरण क्षमता घटती है। (2) जैविक कारक — घुन, दाल-भृंग, चावल-घुन, कवक, जीवाणु, चूहे व पक्षी। वैज्ञानिक उपाय: (i) भंडारण से पहले अनाज को पहले धूप और फिर छाया में सुखाकर नमी 14% से कम करना; (ii) भंडारगृह व बोरों की पूरी सफाई व रोगाणुनाशन; (iii) वायुरोधी व नमी-मुक्त गोदाम; (iv) कीट नियंत्रण हेतु नीम की सूखी पत्तियाँ या एल्युमिनियम फॉस्फाइड से धूमन (Fumigation)।",
+        "en": "Since crops are harvested seasonally but needed year-round, safe storage is vital. Loss factors: (1) Abiotic — moisture above 14% and high temperature causing spoilage and loss of weight/germination; (2) Biotic — insects (weevils, pulse beetles), fungi, bacteria, rodents, and birds. Scientific measures: (i) Dry grains in sun then shade below 14% moisture; (ii) Thorough cleaning of godowns/sacks; (iii) Moisture-proof airtight storage; (iv) Dried neem leaves or fumigation with aluminium phosphide."
+      },
+      "pts": [
+        {
+          "hi": "सुरक्षित भंडारण की आवश्यकता",
+          "en": "Need for safe grain storage"
+        },
+        {
+          "hi": "अजैविक कारक (14% नमी व तापमान)",
+          "en": "Abiotic factors (moisture & temperature)"
+        },
+        {
+          "hi": "जैविक कारक (घुन, कवक, चूहे)",
+          "en": "Biotic factors (insects, fungi, rodents)"
+        },
+        {
+          "hi": "सुखाना, सफाई व धूमन (Fumigation) के उपाय",
+          "en": "Drying, cleaning & fumigation methods"
+        }
+      ]
+    }
+  ]
+}

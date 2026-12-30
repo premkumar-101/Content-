@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SCI-06",
+  "cls": "9",
+  "sub": "science",
+  "part": "physics",
+  "ch": "06",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SCI-06-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विज्ञान मुख्यतः किस पर आधारित होता है?",
+        "en": "Science is primarily based on:"
+      },
+      "o": [
+        {
+          "hi": "कल्पना",
+          "en": "Imagination"
+        },
+        {
+          "hi": "मापन एवं प्रयोग",
+          "en": "Measurement and experimentation"
+        },
+        {
+          "hi": "अनुमान मात्र",
+          "en": "Guesswork only"
+        },
+        {
+          "hi": "कहानियाँ",
+          "en": "Stories"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "विज्ञान सावधानीपूर्वक प्रेक्षण, प्रयोग और मापन पर आधारित क्रमबद्ध ज्ञान है।",
+        "en": "Science is systematic knowledge grounded in observation, experimentation, and measurement."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन आधारी राशि (Base Quantity) है?",
+        "en": "Which of the following is a base quantity?"
+      },
+      "o": [
+        {
+          "hi": "क्षेत्रफल",
+          "en": "Area"
+        },
+        {
+          "hi": "बल",
+          "en": "Force"
+        },
+        {
+          "hi": "द्रव्यमान",
+          "en": "Mass"
+        },
+        {
+          "hi": "वेग",
+          "en": "Velocity"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "द्रव्यमान स्वतंत्र आधारी राशि है, जबकि क्षेत्रफल, बल व वेग व्युत्पन्न राशियाँ हैं।",
+        "en": "Mass is an independent base quantity, whereas area, force, and velocity are derived."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में कौन व्युत्पन्न राशि (Derived Quantity) है?",
+        "en": "Which of the following is a derived quantity?"
+      },
+      "o": [
+        {
+          "hi": "समय",
+          "en": "Time"
+        },
+        {
+          "hi": "ताप",
+          "en": "Temperature"
+        },
+        {
+          "hi": "घनत्व",
+          "en": "Density"
+        },
+        {
+          "hi": "विद्युत-धारा",
+          "en": "Electric current"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "घनत्व = द्रव्यमान / आयतन, अतः यह आधारी राशियों से व्युत्पन्न है।",
+        "en": "Density = mass / volume, so it is derived from base quantities."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "SI पद्धति में कुल कितनी आधारी (मूल) राशियाँ हैं?",
+        "en": "How many base quantities are there in the SI system?"
+      },
+      "o": [
+        {
+          "hi": "5",
+          "en": "5"
+        },
+        {
+          "hi": "6",
+          "en": "6"
+        },
+        {
+          "hi": "7",
+          "en": "7"
+        },
+        {
+          "hi": "9",
+          "en": "9"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "SI पद्धति में 7 आधारी राशियाँ और 2 संपूरक राशियाँ हैं।",
+        "en": "The SI system has 7 base quantities and 2 supplementary quantities."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "SI पद्धति को आधिकारिक रूप से किस वर्ष अपनाया गया था?",
+        "en": "In which year was the SI system officially adopted?"
+      },
+      "o": [
+        {
+          "hi": "1950",
+          "en": "1950"
+        },
+        {
+          "hi": "1960",
+          "en": "1960"
+        },
+        {
+          "hi": "1970",
+          "en": "1970"
+        },
+        {
+          "hi": "1980",
+          "en": "1980"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अक्टूबर 1960 में 11वीं CGPM में SI प्रणाली अपनाई गई।",
+        "en": "SI was officially adopted in October 1960 at the 11th CGPM."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-006",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "सातवाँ आधारी SI मात्रक 'मोल (mol)' किस वर्ष जोड़ा गया?",
+        "en": "In which year was the 7th base SI unit 'mole (mol)' added?"
+      },
+      "o": [
+        {
+          "hi": "1960",
+          "en": "1960"
+        },
+        {
+          "hi": "1965",
+          "en": "1965"
+        },
+        {
+          "hi": "1970",
+          "en": "1970"
+        },
+        {
+          "hi": "1975",
+          "en": "1975"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1970 में 14वीं CGPM में पदार्थ के परिमाण का मात्रक 'मोल' जोड़ा गया।",
+        "en": "The mole was added as the 7th base unit in 1970 at the 14th CGPM."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ताप (Temperature) का SI मात्रक क्या है?",
+        "en": "What is the SI unit of temperature?"
+      },
+      "o": [
+        {
+          "hi": "सेल्सियस",
+          "en": "Celsius"
+        },
+        {
+          "hi": "फारेनहाइट",
+          "en": "Fahrenheit"
+        },
+        {
+          "hi": "केल्विन",
+          "en": "Kelvin"
+        },
+        {
+          "hi": "जूल",
+          "en": "Joule"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "ताप का SI मात्रक केल्विन (K) है।",
+        "en": "The SI unit of temperature is kelvin (K)."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ज्योति तीव्रता (Luminous Intensity) का SI मात्रक क्या है?",
+        "en": "What is the SI unit of luminous intensity?"
+      },
+      "o": [
+        {
+          "hi": "ऐम्पियर",
+          "en": "Ampere"
+        },
+        {
+          "hi": "कैंडेला",
+          "en": "Candela"
+        },
+        {
+          "hi": "मोल",
+          "en": "Mole"
+        },
+        {
+          "hi": "लक्स",
+          "en": "Lux"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ज्योति तीव्रता का SI मात्रक कैंडेला (cd) है।",
+        "en": "The SI unit of luminous intensity is candela (cd)."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "विद्युत-धारा का SI मात्रक क्या है?",
+        "en": "What is the SI unit of electric current?"
+      },
+      "o": [
+        {
+          "hi": "वोल्ट",
+          "en": "Volt"
+        },
+        {
+          "hi": "ओम",
+          "en": "Ohm"
+        },
+        {
+          "hi": "ऐम्पियर",
+          "en": "Ampere"
+        },
+        {
+          "hi": "वाट",
+          "en": "Watt"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "विद्युत-धारा का SI मात्रक ऐम्पियर (A) है।",
+        "en": "The SI unit of electric current is ampere (A)."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पदार्थ के परिमाण (Amount of substance) का SI मात्रक क्या है?",
+        "en": "What is the SI unit of amount of substance?"
+      },
+      "o": [
+        {
+          "hi": "किलोग्राम",
+          "en": "Kilogram"
+        },
+        {
+          "hi": "ग्राम",
+          "en": "Gram"
+        },
+        {
+          "hi": "मोल",
+          "en": "Mole"
+        },
+        {
+          "hi": "लीटर",
+          "en": "Litre"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पदार्थ के परिमाण का SI मात्रक मोल (mol) है।",
+        "en": "The SI unit of amount of substance is mole (mol)."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "समतल कोण (Plane angle) का SI संपूरक मात्रक क्या है?",
+        "en": "What is the SI supplementary unit of plane angle?"
+      },
+      "o": [
+        {
+          "hi": "डिग्री",
+          "en": "Degree"
+        },
+        {
+          "hi": "रेडियन",
+          "en": "Radian"
+        },
+        {
+          "hi": "स्टेरेडियन",
+          "en": "Steradian"
+        },
+        {
+          "hi": "मीटर",
+          "en": "Metre"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "समतल कोण का संपूरक मात्रक रेडियन (rad) है।",
+        "en": "The supplementary unit of plane angle is radian (rad)."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "घन कोण (Solid angle) का SI संपूरक मात्रक क्या है?",
+        "en": "What is the SI supplementary unit of solid angle?"
+      },
+      "o": [
+        {
+          "hi": "रेडियन",
+          "en": "Radian"
+        },
+        {
+          "hi": "स्टेरेडियन",
+          "en": "Steradian"
+        },
+        {
+          "hi": "वर्ग मीटर",
+          "en": "Square metre"
+        },
+        {
+          "hi": "कैंडेला",
+          "en": "Candela"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "घन कोण का संपूरक मात्रक स्टेरेडियन (sr) है।",
+        "en": "The supplementary unit of solid angle is steradian (sr)."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "FPS पद्धति को किस अन्य नाम से जाना जाता है?",
+        "en": "By what other name is the FPS system known?"
+      },
+      "o": [
+        {
+          "hi": "मीटरी पद्धति",
+          "en": "Metric system"
+        },
+        {
+          "hi": "ब्रिटिश पद्धति",
+          "en": "British system"
+        },
+        {
+          "hi": "अंतरराष्ट्रीय पद्धति",
+          "en": "International system"
+        },
+        {
+          "hi": "वैज्ञानिक पद्धति",
+          "en": "Scientific system"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "फुट-पाउंड-सेकंड (FPS) को ब्रिटिश पद्धति कहा जाता है।",
+        "en": "Foot-Pound-Second (FPS) is known as the British system."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "CGS पद्धति में द्रव्यमान का मात्रक क्या होता है?",
+        "en": "What is the unit of mass in the CGS system?"
+      },
+      "o": [
+        {
+          "hi": "किलोग्राम",
+          "en": "Kilogram"
+        },
+        {
+          "hi": "पाउंड",
+          "en": "Pound"
+        },
+        {
+          "hi": "ग्राम",
+          "en": "Gram"
+        },
+        {
+          "hi": "मिलीग्राम",
+          "en": "Milligram"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "CGS का अर्थ सेंटीमीटर-ग्राम-सेकंड है।",
+        "en": "CGS stands for Centimetre-Gram-Second."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "SI पद्धति किस पूर्व पद्धति का संशोधित व विस्तृत रूप है?",
+        "en": "SI is a revised and extended form of which earlier system?"
+      },
+      "o": [
+        {
+          "hi": "FPS",
+          "en": "FPS"
+        },
+        {
+          "hi": "CGS",
+          "en": "CGS"
+        },
+        {
+          "hi": "MKS",
+          "en": "MKS"
+        },
+        {
+          "hi": "इनमें से कोई नहीं",
+          "en": "None of these"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "SI पद्धति, MKS (मीटर-किलोग्राम-सेकंड) का संशोधित रूप है।",
+        "en": "SI is the modernized extension of the MKS system."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-016",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "SI नियमों के अनुसार ताप लिखने का सही तरीका कौन-सा है?",
+        "en": "According to SI rules, which is the correct way to write temperature?"
+      },
+      "o": [
+        {
+          "hi": "273° K",
+          "en": "273° K"
+        },
+        {
+          "hi": "273 K",
+          "en": "273 K"
+        },
+        {
+          "hi": "273 k",
+          "en": "273 k"
+        },
+        {
+          "hi": "273° k",
+          "en": "273° k"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "केल्विन के लिए बड़ा K लिखते हैं और डिग्री (°) चिह्न नहीं लगाते।",
+        "en": "Kelvin uses capital K with no degree (°) sign."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-017",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "SI नियमों के अनुसार 3 किलोग्राम लिखने का सही रूप क्या है?",
+        "en": "According to SI rules, what is the correct way to write 3 kilograms?"
+      },
+      "o": [
+        {
+          "hi": "3 Kg",
+          "en": "3 Kg"
+        },
+        {
+          "hi": "3 kgs",
+          "en": "3 kgs"
+        },
+        {
+          "hi": "3 kg",
+          "en": "3 kg"
+        },
+        {
+          "hi": "3 किग्रा",
+          "en": "3 किग्रा"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "किलो के लिए छोटा k और बहुवचन 's' नहीं लगाते — अतः 3 kg सही है।",
+        "en": "Use lowercase k and no plural 's' — so 3 kg is correct."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "SI पद्धति में ग्राम का सही संकेताक्षर क्या है?",
+        "en": "What is the correct SI symbol for gram?"
+      },
+      "o": [
+        {
+          "hi": "gm",
+          "en": "gm"
+        },
+        {
+          "hi": "gr",
+          "en": "gr"
+        },
+        {
+          "hi": "g",
+          "en": "g"
+        },
+        {
+          "hi": "G",
+          "en": "G"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "ग्राम का संकेत 'g' है; 'gm' लिखने पर उसका अर्थ ग्राम-मीटर हो जाता है।",
+        "en": "The SI symbol for gram is 'g'; 'gm' would mean gram-metre."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1 माइक्रोमीटर (1 μm) कितने मीटर के बराबर होता है?",
+        "en": "1 micrometre (1 μm) equals how many metres?"
+      },
+      "o": [
+        {
+          "hi": "10⁻³ m",
+          "en": "10⁻³ m"
+        },
+        {
+          "hi": "10⁻⁶ m",
+          "en": "10⁻⁶ m"
+        },
+        {
+          "hi": "10⁻⁹ m",
+          "en": "10⁻⁹ m"
+        },
+        {
+          "hi": "10⁻¹² m",
+          "en": "10⁻¹² m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "माइक्रो (μ) उपसर्ग का मान 10⁻⁶ होता है।",
+        "en": "The prefix micro (μ) equals 10⁻⁶."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1 नैनोमीटर (1 nm) कितने मीटर के बराबर होता है?",
+        "en": "1 nanometre (1 nm) equals how many metres?"
+      },
+      "o": [
+        {
+          "hi": "10⁻⁶ m",
+          "en": "10⁻⁶ m"
+        },
+        {
+          "hi": "10⁻⁹ m",
+          "en": "10⁻⁹ m"
+        },
+        {
+          "hi": "10⁻¹⁰ m",
+          "en": "10⁻¹⁰ m"
+        },
+        {
+          "hi": "10⁻¹² m",
+          "en": "10⁻¹² m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "नैनो (n) का मान 10⁻⁹ होता है, अतः 1 nm = 10⁻⁹ m।",
+        "en": "Nano (n) equals 10⁻⁹, so 1 nm = 10⁻⁹ m."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1 ऐंग्स्ट्रॉम (1 Å) का मान मीटर में कितना होता है?",
+        "en": "What is the value of 1 Angstrom (1 Å) in metres?"
+      },
+      "o": [
+        {
+          "hi": "10⁻⁸ m",
+          "en": "10⁻⁸ m"
+        },
+        {
+          "hi": "10⁻⁹ m",
+          "en": "10⁻⁹ m"
+        },
+        {
+          "hi": "10⁻¹⁰ m",
+          "en": "10⁻¹⁰ m"
+        },
+        {
+          "hi": "10⁻¹² m",
+          "en": "10⁻¹² m"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1 Å = 10⁻¹⁰ मीटर (परमाणु आकार व प्रकाश तरंगदैर्ध्य मापने में प्रयुक्त)।",
+        "en": "1 Å = 10⁻¹⁰ metre."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 पिको (p) और 1 फेम्टो (f) के मान क्रमशः क्या हैं?",
+        "en": "What are the values of 1 pico (p) and 1 femto (f) respectively?"
+      },
+      "o": [
+        {
+          "hi": "10⁻⁹, 10⁻¹²",
+          "en": "10⁻⁹, 10⁻¹²"
+        },
+        {
+          "hi": "10⁻¹², 10⁻¹⁵",
+          "en": "10⁻¹², 10⁻¹⁵"
+        },
+        {
+          "hi": "10⁻¹⁵, 10⁻¹⁸",
+          "en": "10⁻¹⁵, 10⁻¹⁸"
+        },
+        {
+          "hi": "10⁻⁶, 10⁻⁹",
+          "en": "10⁻⁶, 10⁻⁹"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पिको = 10⁻¹² और फेम्टो = 10⁻¹⁵ होता है।",
+        "en": "Pico = 10⁻¹² and femto = 10⁻¹⁵."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1 मेगा (M) और 1 गिगा (G) के मान क्रमशः क्या हैं?",
+        "en": "What are the values of 1 mega (M) and 1 giga (G) respectively?"
+      },
+      "o": [
+        {
+          "hi": "10³, 10⁶",
+          "en": "10³, 10⁶"
+        },
+        {
+          "hi": "10⁶, 10⁹",
+          "en": "10⁶, 10⁹"
+        },
+        {
+          "hi": "10⁹, 10¹²",
+          "en": "10⁹, 10¹²"
+        },
+        {
+          "hi": "10¹², 10¹⁵",
+          "en": "10¹², 10¹⁵"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मेगा = 10⁶ और गिगा = 10⁹ होता है।",
+        "en": "Mega = 10⁶ and giga = 10⁹."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 टेरा (T) का मान कितना होता है?",
+        "en": "What is the value of 1 tera (T)?"
+      },
+      "o": [
+        {
+          "hi": "10⁹",
+          "en": "10⁹"
+        },
+        {
+          "hi": "10¹²",
+          "en": "10¹²"
+        },
+        {
+          "hi": "10¹⁵",
+          "en": "10¹⁵"
+        },
+        {
+          "hi": "10¹⁸",
+          "en": "10¹⁸"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "टेरा (T) का मान 10¹² होता है।",
+        "en": "Tera (T) equals 10¹²."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्रकाश वर्ष (Light Year) किस भौतिक राशि का मात्रक है?",
+        "en": "Light year is a unit of which physical quantity?"
+      },
+      "o": [
+        {
+          "hi": "समय",
+          "en": "Time"
+        },
+        {
+          "hi": "दूरी",
+          "en": "Distance"
+        },
+        {
+          "hi": "चाल",
+          "en": "Speed"
+        },
+        {
+          "hi": "प्रकाश की तीव्रता",
+          "en": "Light intensity"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रकाश द्वारा 1 वर्ष में तय दूरी को प्रकाश वर्ष कहते हैं; यह दूरी का मात्रक है।",
+        "en": "Light year is the distance light travels in one year."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 प्रकाश वर्ष (1 Light Year) लगभग कितने मीटर के बराबर होता है?",
+        "en": "1 light year is approximately equal to how many metres?"
+      },
+      "o": [
+        {
+          "hi": "9.46 × 10¹² m",
+          "en": "9.46 × 10¹² m"
+        },
+        {
+          "hi": "9.46 × 10¹⁵ m",
+          "en": "9.46 × 10¹⁵ m"
+        },
+        {
+          "hi": "3.0 × 10⁸ m",
+          "en": "3.0 × 10⁸ m"
+        },
+        {
+          "hi": "3.26 × 10¹⁵ m",
+          "en": "3.26 × 10¹⁵ m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 प्रकाश वर्ष = 9.46 × 10¹⁵ मीटर (लगभग 9.46 × 10¹² km)।",
+        "en": "1 light year = 9.46 × 10¹⁵ m."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 पारसेक (Parsec) कितने प्रकाश वर्ष के बराबर होता है?",
+        "en": "1 parsec is equal to how many light years?"
+      },
+      "o": [
+        {
+          "hi": "1.5",
+          "en": "1.5"
+        },
+        {
+          "hi": "2.54",
+          "en": "2.54"
+        },
+        {
+          "hi": "3.26",
+          "en": "3.26"
+        },
+        {
+          "hi": "9.46",
+          "en": "9.46"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1 पारसेक = 3.26 प्रकाश वर्ष।",
+        "en": "1 parsec = 3.26 light years."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1 इंच में कितने सेंटीमीटर होते हैं?",
+        "en": "How many centimetres are in 1 inch?"
+      },
+      "o": [
+        {
+          "hi": "2.04 cm",
+          "en": "2.04 cm"
+        },
+        {
+          "hi": "2.54 cm",
+          "en": "2.54 cm"
+        },
+        {
+          "hi": "3.04 cm",
+          "en": "3.04 cm"
+        },
+        {
+          "hi": "12 cm",
+          "en": "12 cm"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 इंच = 2.54 सेंटीमीटर।",
+        "en": "1 inch = 2.54 cm."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] 10 इंच को मीटर में बदलने पर मान कितना होगा?",
+        "en": "[Numerical] Converting 10 inches to metres gives:"
+      },
+      "o": [
+        {
+          "hi": "2.54 m",
+          "en": "2.54 m"
+        },
+        {
+          "hi": "0.254 m",
+          "en": "0.254 m"
+        },
+        {
+          "hi": "25.4 m",
+          "en": "25.4 m"
+        },
+        {
+          "hi": "0.0254 m",
+          "en": "0.0254 m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "10 इंच = 25.4 cm = 25.4 / 100 m = 0.254 m।",
+        "en": "10 in = 25.4 cm = 0.254 m."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-030",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1 फुट में कितने इंच होते हैं?",
+        "en": "How many inches are in 1 foot?"
+      },
+      "o": [
+        {
+          "hi": "10",
+          "en": "10"
+        },
+        {
+          "hi": "12",
+          "en": "12"
+        },
+        {
+          "hi": "16",
+          "en": "16"
+        },
+        {
+          "hi": "36",
+          "en": "36"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 फुट = 12 इंच।",
+        "en": "1 foot = 12 inches."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 मील में कितने गज होते हैं?",
+        "en": "How many yards are in 1 mile?"
+      },
+      "o": [
+        {
+          "hi": "1000",
+          "en": "1000"
+        },
+        {
+          "hi": "1600",
+          "en": "1600"
+        },
+        {
+          "hi": "1760",
+          "en": "1760"
+        },
+        {
+          "hi": "5280",
+          "en": "5280"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1 मील = 1760 गज (1 गज = 3 फुट)।",
+        "en": "1 mile = 1760 yards."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1 कैलोरी (Calorie) लगभग कितने जूल के बराबर होती है?",
+        "en": "1 calorie is approximately equal to how many Joules?"
+      },
+      "o": [
+        {
+          "hi": "1.2 J",
+          "en": "1.2 J"
+        },
+        {
+          "hi": "4.2 J",
+          "en": "4.2 J"
+        },
+        {
+          "hi": "9.8 J",
+          "en": "9.8 J"
+        },
+        {
+          "hi": "10 J",
+          "en": "10 J"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 कैलोरी ≈ 4.2 जूल।",
+        "en": "1 calorie ≈ 4.2 Joules."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-033",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1 अश्वशक्ति (1 HP) कितने वाट के बराबर होती है?",
+        "en": "1 Horsepower (1 HP) equals how many Watts?"
+      },
+      "o": [
+        {
+          "hi": "700 W",
+          "en": "700 W"
+        },
+        {
+          "hi": "746 W",
+          "en": "746 W"
+        },
+        {
+          "hi": "1000 W",
+          "en": "1000 W"
+        },
+        {
+          "hi": "500 W",
+          "en": "500 W"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 अश्वशक्ति (HP) = 746 वाट।",
+        "en": "1 HP = 746 Watts."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-034",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "1 क्विंटल और 1 टन में क्रमशः कितने किलोग्राम होते हैं?",
+        "en": "How many kilograms are in 1 quintal and 1 tonne respectively?"
+      },
+      "o": [
+        {
+          "hi": "10 kg, 100 kg",
+          "en": "10 kg, 100 kg"
+        },
+        {
+          "hi": "100 kg, 1000 kg",
+          "en": "100 kg, 1000 kg"
+        },
+        {
+          "hi": "1000 kg, 10000 kg",
+          "en": "1000 kg, 10000 kg"
+        },
+        {
+          "hi": "50 kg, 500 kg",
+          "en": "50 kg, 500 kg"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 क्विंटल = 100 kg और 1 टन = 1000 kg (10³ kg)।",
+        "en": "1 quintal = 100 kg and 1 tonne = 1000 kg."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 कैरेट (Carat) कितने ग्राम के बराबर होता है?",
+        "en": "1 carat is equal to how many grams?"
+      },
+      "o": [
+        {
+          "hi": "0.1 g",
+          "en": "0.1 g"
+        },
+        {
+          "hi": "0.2 g",
+          "en": "0.2 g"
+        },
+        {
+          "hi": "0.5 g",
+          "en": "0.5 g"
+        },
+        {
+          "hi": "1 g",
+          "en": "1 g"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 कैरेट = 0.2 ग्राम (200 mg)।",
+        "en": "1 carat = 0.2 g (200 mg)."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-036",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 पाउंड लगभग कितने किलोग्राम के बराबर होता है?",
+        "en": "1 pound is approximately equal to how many kilograms?"
+      },
+      "o": [
+        {
+          "hi": "0.25 kg",
+          "en": "0.25 kg"
+        },
+        {
+          "hi": "0.453 kg",
+          "en": "0.453 kg"
+        },
+        {
+          "hi": "0.75 kg",
+          "en": "0.75 kg"
+        },
+        {
+          "hi": "1.2 kg",
+          "en": "1.2 kg"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1 पाउंड ≈ 0.453 kg (लगभग 453.6 g)।",
+        "en": "1 pound ≈ 0.453 kg."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] 1 वर्ग मीटर (1 m²) कितने वर्ग सेंटीमीटर (cm²) के बराबर होता है?",
+        "en": "[Numerical] 1 square metre (1 m²) equals how many cm²?"
+      },
+      "o": [
+        {
+          "hi": "10² cm²",
+          "en": "10² cm²"
+        },
+        {
+          "hi": "10³ cm²",
+          "en": "10³ cm²"
+        },
+        {
+          "hi": "10⁴ cm²",
+          "en": "10⁴ cm²"
+        },
+        {
+          "hi": "10⁶ cm²",
+          "en": "10⁶ cm²"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1 m² = 100 cm × 100 cm = 10,000 cm² = 10⁴ cm²।",
+        "en": "1 m² = 100 cm × 100 cm = 10⁴ cm²."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] 1 वर्ग मीटर (1 m²) कितने वर्ग मिलीमीटर (mm²) के बराबर होता है?",
+        "en": "[Numerical] 1 square metre (1 m²) equals how many mm²?"
+      },
+      "o": [
+        {
+          "hi": "10³ mm²",
+          "en": "10³ mm²"
+        },
+        {
+          "hi": "10⁴ mm²",
+          "en": "10⁴ mm²"
+        },
+        {
+          "hi": "10⁶ mm²",
+          "en": "10⁶ mm²"
+        },
+        {
+          "hi": "10⁹ mm²",
+          "en": "10⁹ mm²"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1 m² = 1000 mm × 1000 mm = 10⁶ mm²।",
+        "en": "1 m² = 1000 mm × 1000 mm = 10⁶ mm²."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-039",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "[आँकिक] यदि H = 0.098 m तथा g = 9.8 m/s² हो, तो √(H/g) का मान क्या होगा?",
+        "en": "[Numerical] If H = 0.098 m and g = 9.8 m/s², what is √(H/g)?"
+      },
+      "o": [
+        {
+          "hi": "0.01 s",
+          "en": "0.01 s"
+        },
+        {
+          "hi": "0.1 s",
+          "en": "0.1 s"
+        },
+        {
+          "hi": "1 s",
+          "en": "1 s"
+        },
+        {
+          "hi": "10 s",
+          "en": "10 s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "√(0.098 / 9.8) = √(1/100) = 1/10 = 0.1 s।",
+        "en": "√(0.098 / 9.8) = √(0.01) = 0.1 s."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-040",
+      "t": "mcq",
+      "d": 3,
+      "q": {
+        "hi": "[आँकिक] 1 kg बर्फ पिघलाने में 80,000 कैलोरी ऊष्मा लगती है। यह जूल में कितनी होगी? (1 cal = 4.2 J)",
+        "en": "[Numerical] Melting 1 kg ice takes 80,000 calories. In Joules (1 cal = 4.2 J) it is:"
+      },
+      "o": [
+        {
+          "hi": "3.36 × 10⁴ J",
+          "en": "3.36 × 10⁴ J"
+        },
+        {
+          "hi": "3.36 × 10⁵ J",
+          "en": "3.36 × 10⁵ J"
+        },
+        {
+          "hi": "8.0 × 10⁴ J",
+          "en": "8.0 × 10⁴ J"
+        },
+        {
+          "hi": "4.2 × 10⁵ J",
+          "en": "4.2 × 10⁵ J"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "80,000 × 4.2 = 3,36,000 J = 3.36 × 10⁵ J।",
+        "en": "80,000 × 4.2 = 336,000 J = 3.36 × 10⁵ J."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-041",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "भौतिकी (Physics) के जनक किसे कहा जाता है?",
+        "en": "Who is known as the father of Physics?"
+      },
+      "o": [
+        {
+          "hi": "अरस्तू",
+          "en": "Aristotle"
+        },
+        {
+          "hi": "सर आइजक न्यूटन",
+          "en": "Sir Isaac Newton"
+        },
+        {
+          "hi": "थियोफ्रेस्टस",
+          "en": "Theophrastus"
+        },
+        {
+          "hi": "लेवोजियर",
+          "en": "Lavoisier"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सर आइजक न्यूटन को भौतिकी का जनक कहा जाता है।",
+        "en": "Sir Isaac Newton is regarded as the father of Physics."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जीवविज्ञान और प्राणिविज्ञान (Zoology) के जनक कौन हैं?",
+        "en": "Who is the father of Biology and Zoology?"
+      },
+      "o": [
+        {
+          "hi": "थियोफ्रेस्टस",
+          "en": "Theophrastus"
+        },
+        {
+          "hi": "अरस्तू",
+          "en": "Aristotle"
+        },
+        {
+          "hi": "डार्विन",
+          "en": "Darwin"
+        },
+        {
+          "hi": "मेंडल",
+          "en": "Mendel"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अरस्तू को जीवविज्ञान एवं प्राणिविज्ञान का जनक माना जाता है।",
+        "en": "Aristotle is known as the father of Biology and Zoology."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-043",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "वनस्पतिशास्त्र (Botany) के जनक किसे कहा जाता है?",
+        "en": "Who is the father of Botany?"
+      },
+      "o": [
+        {
+          "hi": "अरस्तू",
+          "en": "Aristotle"
+        },
+        {
+          "hi": "थियोफ्रेस्टस",
+          "en": "Theophrastus"
+        },
+        {
+          "hi": "लेवोजियर",
+          "en": "Lavoisier"
+        },
+        {
+          "hi": "न्यूटन",
+          "en": "Newton"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "थियोफ्रेस्टस को वनस्पतिशास्त्र (Botany) का जनक कहा जाता है।",
+        "en": "Theophrastus is known as the father of Botany."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "‘Physics’ शब्द की उत्पत्ति किस ग्रीक शब्द से हुई है?",
+        "en": "The word 'Physics' originates from which Greek word?"
+      },
+      "o": [
+        {
+          "hi": "कीमिया (Chemia)",
+          "en": "Chemia"
+        },
+        {
+          "hi": "फ्यूसिस (Fusis)",
+          "en": "Fusis"
+        },
+        {
+          "hi": "बायोस (Bios)",
+          "en": "Bios"
+        },
+        {
+          "hi": "लोगोस (Logos)",
+          "en": "Logos"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ग्रीक शब्द 'Fusis' का अर्थ प्रकृति (Nature) होता है।",
+        "en": "Greek word 'Fusis' means nature."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 मिलीमीटर (1 mm) कितने मीटर के बराबर होता है?",
+        "en": "1 millimetre (1 mm) equals how many metres?"
+      },
+      "o": [
+        {
+          "hi": "10⁻¹ m",
+          "en": "10⁻¹ m"
+        },
+        {
+          "hi": "10⁻² m",
+          "en": "10⁻² m"
+        },
+        {
+          "hi": "10⁻³ m",
+          "en": "10⁻³ m"
+        },
+        {
+          "hi": "10⁻⁶ m",
+          "en": "10⁻⁶ m"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1 mm = 10⁻³ m।",
+        "en": "1 mm = 10⁻³ m."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "1 ऐटो (a) और 1 एक्सा (E) के मान क्रमशः क्या हैं?",
+        "en": "What are the values of 1 atto (a) and 1 exa (E) respectively?"
+      },
+      "o": [
+        {
+          "hi": "10⁻¹⁵, 10¹⁵",
+          "en": "10⁻¹⁵, 10¹⁵"
+        },
+        {
+          "hi": "10⁻¹⁸, 10¹⁸",
+          "en": "10⁻¹⁸, 10¹⁸"
+        },
+        {
+          "hi": "10⁻¹², 10¹²",
+          "en": "10⁻¹², 10¹²"
+        },
+        {
+          "hi": "10⁻⁹, 10⁹",
+          "en": "10⁻⁹, 10⁹"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ऐटो (a) = 10⁻¹⁸ और एक्सा (E) = 10¹⁸।",
+        "en": "Atto (a) = 10⁻¹⁸ and Exa (E) = 10¹⁸."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "घनत्व (Density) का SI मात्रक क्या होता है?",
+        "en": "What is the SI unit of density?"
+      },
+      "o": [
+        {
+          "hi": "kg/m²",
+          "en": "kg/m²"
+        },
+        {
+          "hi": "kg/m³",
+          "en": "kg/m³"
+        },
+        {
+          "hi": "g/cm³",
+          "en": "g/cm³"
+        },
+        {
+          "hi": "kg·m",
+          "en": "kg·m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "घनत्व = द्रव्यमान / आयतन → SI मात्रक kg/m³।",
+        "en": "Density = mass / volume → SI unit is kg/m³."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] 1 घन मीटर (1 m³) में कितने घन सेंटीमीटर (cm³) होते हैं?",
+        "en": "[Numerical] How many cm³ are in 1 m³?"
+      },
+      "o": [
+        {
+          "hi": "10³ cm³",
+          "en": "10³ cm³"
+        },
+        {
+          "hi": "10⁴ cm³",
+          "en": "10⁴ cm³"
+        },
+        {
+          "hi": "10⁶ cm³",
+          "en": "10⁶ cm³"
+        },
+        {
+          "hi": "10⁹ cm³",
+          "en": "10⁹ cm³"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "1 m³ = 100 × 100 × 100 cm³ = 10⁶ cm³।",
+        "en": "1 m³ = 100³ cm³ = 10⁶ cm³."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मापन के परिमाण को पूर्णतः व्यक्त करने के लिए क्या आवश्यक है?",
+        "en": "To express the magnitude of a physical quantity completely, we need:"
+      },
+      "o": [
+        {
+          "hi": "केवल संख्यांक",
+          "en": "Only numeral"
+        },
+        {
+          "hi": "केवल मात्रक",
+          "en": "Only unit"
+        },
+        {
+          "hi": "मात्रक एवं संख्यांक दोनों",
+          "en": "Both unit and numeral"
+        },
+        {
+          "hi": "केवल दिशा",
+          "en": "Only direction"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "परिमाण = संख्यांक × मात्रक (जैसे 2 मीटर = 2 × 1 मीटर)।",
+        "en": "Magnitude = numeral × unit (e.g., 2 m = 2 × 1 m)."
+      }
+    },
+    {
+      "id": "B9-SCI-06-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] 5 km की दूरी को मिलीमीटर (mm) में व्यक्त करें।",
+        "en": "[Numerical] Express a distance of 5 km in millimetres (mm)."
+      },
+      "o": [
+        {
+          "hi": "5 × 10³ mm",
+          "en": "5 × 10³ mm"
+        },
+        {
+          "hi": "5 × 10⁵ mm",
+          "en": "5 × 10⁵ mm"
+        },
+        {
+          "hi": "5 × 10⁶ mm",
+          "en": "5 × 10⁶ mm"
+        },
+        {
+          "hi": "5 × 10⁹ mm",
+          "en": "5 × 10⁹ mm"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "5 km = 5000 m = 5000 × 1000 mm = 5 × 10⁶ mm।",
+        "en": "5 km = 5000 m = 5 × 10⁶ mm."
+      }
+    },
+    {
+      "id": "B9-SCI-06-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "विज्ञान किसे कहते हैं? वैज्ञानिक विधि के पाँच मुख्य अंग लिखिए।",
+        "en": "What is science? Write the five main steps of the scientific method."
+      },
+      "m": {
+        "hi": "सावधानीपूर्वक और क्रमबद्ध तरीके से किए गए प्रयोगों तथा परीक्षणों द्वारा प्राप्त ज्ञान को विज्ञान कहते हैं। वैज्ञानिक विधि के पाँच अंग हैं: (1) घटनाओं का सावधानीपूर्वक प्रेक्षण, (2) संभावित कारणों का अनुमान, (3) प्रयोगों द्वारा जाँच, (4) निष्कर्ष पर पहुँचना, (5) आवश्यकतानुसार विचारों में परिवर्तन करना।",
+        "en": "Science is systematic knowledge obtained through careful observation and experimentation. The five steps of the scientific method are: (1) careful observation, (2) hypothesis/estimating causes, (3) experimental testing, (4) drawing conclusions, and (5) revising ideas if needed."
+      },
+      "pts": [
+        {
+          "hi": "विज्ञान की परिभाषा",
+          "en": "Definition of science"
+        },
+        {
+          "hi": "वैज्ञानिक विधि के 5 क्रमबद्ध चरण",
+          "en": "5 systematic steps of scientific method"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "भौतिक राशियाँ क्या हैं? आधारी और व्युत्पन्न राशियों में उदाहरण सहित अंतर बताइए।",
+        "en": "What are physical quantities? Differentiate between base and derived quantities with examples."
+      },
+      "m": {
+        "hi": "भौतिकी के नियमों को जिन पदों में व्यक्त किया जाता है, उन्हें भौतिक राशियाँ कहते हैं। आधारी राशियाँ स्वतंत्र होती हैं (जैसे लंबाई, द्रव्यमान, समय), जबकि व्युत्पन्न राशियाँ आधारी राशियों के पदों में व्यक्त की जाती हैं (जैसे क्षेत्रफल, आयतन, बल, वेग)।",
+        "en": "Terms used to express laws of physics are physical quantities. Base quantities are independent (e.g., length, mass, time), whereas derived quantities are expressed in terms of base quantities (e.g., area, volume, force, velocity)."
+      },
+      "pts": [
+        {
+          "hi": "भौतिक राशि की परिभाषा",
+          "en": "Definition of physical quantity"
+        },
+        {
+          "hi": "आधारी व व्युत्पन्न राशियों में अंतर व उदाहरण",
+          "en": "Difference and examples of base vs derived quantities"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "मात्रक क्या है? किसी राशि के मापन के लिए किन दो बातों का ज्ञान आवश्यक है?",
+        "en": "What is a unit? What two things are necessary to express a measurement?"
+      },
+      "m": {
+        "hi": "किसी भौतिक राशि के मापन के लिए चुने गए निश्चित मानक को मात्रक कहते हैं। किसी राशि के पूर्ण विवरण के लिए दो बातें आवश्यक हैं: (1) वह मात्रक जिसमें राशि मापी गई है, और (2) संख्यांक जो बताता है कि वह मात्रक राशि में कितनी बार शामिल है (जैसे 2 मीटर = 2 × 1 मीटर)।",
+        "en": "A chosen standard for measuring a physical quantity is called a unit. Complete measurement requires: (1) the unit used, and (2) the numeral indicating how many times the unit is contained (e.g., 2 m = 2 × 1 m)."
+      },
+      "pts": [
+        {
+          "hi": "मात्रक की परिभाषा",
+          "en": "Definition of unit"
+        },
+        {
+          "hi": "मात्रक और संख्यांक दोनों का उल्लेख",
+          "en": "Mention of both unit and numeral"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "FPS, CGS और MKS मात्रक पद्धतियों को संक्षेप में समझाइए।",
+        "en": "Briefly explain the FPS, CGS, and MKS systems of units."
+      },
+      "m": {
+        "hi": "FPS (ब्रिटिश पद्धति) में लंबाई फुट, द्रव्यमान पाउंड व समय सेकंड में मापते हैं। CGS (मीटरी पद्धति) में क्रमशः सेंटीमीटर, ग्राम व सेकंड तथा MKS में मीटर, किलोग्राम व सेकंड का उपयोग होता है।",
+        "en": "In FPS (British system), length, mass, and time are measured in foot, pound, and second. CGS (Metric) uses centimetre, gram, and second, while MKS uses metre, kilogram, and second."
+      },
+      "pts": [
+        {
+          "hi": "FPS (फुट-पाउंड-सेकंड) व CGS (सेमी-ग्राम-सेकंड)",
+          "en": "FPS (foot-pound-second) & CGS (cm-g-s)"
+        },
+        {
+          "hi": "MKS (मीटर-किलोग्राम-सेकंड) पद्धति",
+          "en": "MKS (metre-kilogram-second) system"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-SHT-005",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "संपूरक राशियाँ और उनके SI मात्रक कौन-से हैं?",
+        "en": "What are supplementary quantities and their SI units?"
+      },
+      "m": {
+        "hi": "SI पद्धति में ज्यामिति की दो राशियों को संपूरक राशियों के रूप में परिभाषित किया गया है: (1) समतल कोण (Plane angle) जिसका मात्रक रेडियन (rad) है, और (2) घन कोण (Solid angle) जिसका मात्रक स्टेरेडियन (sr) है।",
+        "en": "SI defines two geometrical supplementary quantities: (1) Plane angle with unit radian (rad), and (2) Solid angle with unit steradian (sr)."
+      },
+      "pts": [
+        {
+          "hi": "समतल कोण — रेडियन (rad)",
+          "en": "Plane angle — radian (rad)"
+        },
+        {
+          "hi": "घन कोण — स्टेरेडियन (sr)",
+          "en": "Solid angle — steradian (sr)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "SI मात्रक लिखते समय ध्यान रखने योग्य कोई चार नियम लिखिए।",
+        "en": "Write any four rules to follow while writing SI units."
+      },
+      "m": {
+        "hi": "(1) संकेताक्षर अंग्रेज़ी अक्षरों में लिखें (जैसे kg, m)। (2) पूरा नाम छोटे अक्षर से लिखें (ampere, kelvin)। (3) मात्रक का बहुवचन न बनाएं (5 g लिखें, 5 gms नहीं)। (4) केल्विन के साथ डिग्री (°) न लगाएं (273 K सही है)।",
+        "en": "(1) Use standard English symbols (kg, m). (2) Full names begin with lowercase letters (ampere, kelvin). (3) Never pluralize unit symbols (5 g, not 5 gms). (4) Do not use degree sign with kelvin (write 273 K)."
+      },
+      "pts": [
+        {
+          "hi": "अंग्रेज़ी संकेताक्षर व छोटे अक्षर से पूरा नाम",
+          "en": "Standard English symbols & lowercase full names"
+        },
+        {
+          "hi": "बहुवचन नहीं व केल्विन में डिग्री (°) नहीं",
+          "en": "No plural symbols & no degree sign with kelvin"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "प्रकाश वर्ष और पारसेक क्या हैं? इनके मान लिखिए।",
+        "en": "What are light year and parsec? Write their values."
+      },
+      "m": {
+        "hi": "प्रकाश द्वारा निर्वात में एक वर्ष में तय की गई दूरी को प्रकाश वर्ष कहते हैं (1 प्रकाश वर्ष = 9.46 × 10¹⁵ m)। पारसेक खगोलीय दूरी का और बड़ा मात्रक है; 1 पारसेक = 3.26 प्रकाश वर्ष।",
+        "en": "A light year is the distance travelled by light in vacuum in one year (9.46 × 10¹⁵ m). A parsec is an even larger unit of distance equal to 3.26 light years."
+      },
+      "pts": [
+        {
+          "hi": "प्रकाश वर्ष की परिभाषा व मान",
+          "en": "Light year definition & value"
+        },
+        {
+          "hi": "पारसेक का मान (3.26 ly)",
+          "en": "Parsec value (3.26 ly)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "[आँकिक] 10 इंच को मीटर में और 500 g को किलोग्राम में बदलिए।",
+        "en": "[Numerical] Convert 10 inches to metres and 500 g to kilograms."
+      },
+      "m": {
+        "hi": "चूँकि 1 इंच = 2.54 cm, अतः 10 इंच = 25.4 cm = 25.4 / 100 m = 0.254 m। इसी प्रकार, 1 kg = 1000 g, अतः 500 g = 500 / 1000 kg = 0.5 kg।",
+        "en": "Since 1 in = 2.54 cm, 10 in = 25.4 cm = 25.4 / 100 m = 0.254 m. Similarly, 1 kg = 1000 g, so 500 g = 0.5 kg."
+      },
+      "pts": [
+        {
+          "hi": "10 इंच = 0.254 m",
+          "en": "10 inches = 0.254 m"
+        },
+        {
+          "hi": "500 g = 0.5 kg",
+          "en": "500 g = 0.5 kg"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-SHT-009",
+      "t": "short",
+      "d": 3,
+      "marks": 2,
+      "q": {
+        "hi": "[आँकिक] यदि H = 0.098 m तथा g = 9.8 m/s² हो, तो √(H/g) का मान ज्ञात कीजिए।",
+        "en": "[Numerical] If H = 0.098 m and g = 9.8 m/s², find the value of √(H/g)."
+      },
+      "m": {
+        "hi": "√(H/g) = √(0.098 m / 9.8 m s⁻²) = √(0.01 s²) = 0.1 s। अतः अभीष्ट मान 0.1 सेकंड है।",
+        "en": "√(H/g) = √(0.098 m / 9.8 m s⁻²) = √(0.01 s²) = 0.1 s."
+      },
+      "pts": [
+        {
+          "hi": "सही प्रतिस्थापन व मात्रक सरलीकरण",
+          "en": "Correct substitution and unit simplification"
+        },
+        {
+          "hi": "उत्तर: 0.1 s",
+          "en": "Answer: 0.1 s"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "[आँकिक] 1 m² को cm² तथा mm² में व्यक्त कीजिए।",
+        "en": "[Numerical] Express 1 m² in cm² and mm²."
+      },
+      "m": {
+        "hi": "1 m = 100 cm → 1 m² = 100 cm × 100 cm = 10⁴ cm²। 1 m = 1000 mm → 1 m² = 1000 mm × 1000 mm = 10⁶ mm²।",
+        "en": "1 m = 100 cm → 1 m² = 100 cm × 100 cm = 10⁴ cm². 1 m = 1000 mm → 1 m² = 1000 mm × 1000 mm = 10⁶ mm²."
+      },
+      "pts": [
+        {
+          "hi": "1 m² = 10⁴ cm²",
+          "en": "1 m² = 10⁴ cm²"
+        },
+        {
+          "hi": "1 m² = 10⁶ mm²",
+          "en": "1 m² = 10⁶ mm²"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "मात्रकों की अंतरराष्ट्रीय पद्धति (SI) क्या है? सभी सात आधारी राशियों और दो संपूरक राशियों के SI मात्रक व संकेत तालिका सहित लिखिए।",
+        "en": "What is the International System of Units (SI)? List all seven base quantities and two supplementary quantities with their SI units and symbols."
+      },
+      "m": {
+        "hi": "अक्टूबर 1960 में पेरिस के निकट सेव्रे में आयोजित 11वीं CGPM में मात्रकों की एकसमान विश्वव्यापी पद्धति अपनाई गई जिसे SI प्रणाली कहते हैं। 1970 (14वीं CGPM) में इसमें 7वाँ आधारी मात्रक 'मोल' जोड़ा गया। सात आधारी राशियाँ व SI मात्रक: (1) लंबाई — मीटर (m), (2) द्रव्यमान — किलोग्राम (kg), (3) समय — सेकंड (s), (4) विद्युत-धारा — ऐम्पियर (A), (5) ताप — केल्विन (K), (6) ज्योति तीव्रता — कैंडेला (cd), (7) पदार्थ का परिमाण — मोल (mol)। दो संपूरक राशियाँ: (1) समतल कोण — रेडियन (rad), (2) घन कोण — स्टेरेडियन (sr)।",
+        "en": "Adopted in October 1960 at the 11th CGPM near Paris (with 'mole' added in 1970 at the 14th CGPM), the SI system provides a uniform worldwide standard. Seven base units: (1) Length — metre (m), (2) Mass — kilogram (kg), (3) Time — second (s), (4) Electric current — ampere (A), (5) Temperature — kelvin (K), (6) Luminous intensity — candela (cd), (7) Amount of substance — mole (mol). Two supplementary units: (1) Plane angle — radian (rad), (2) Solid angle — steradian (sr)."
+      },
+      "pts": [
+        {
+          "hi": "SI पद्धति की परिभाषा व इतिहास (1960, 1970)",
+          "en": "Definition & history of SI system (1960, 1970)"
+        },
+        {
+          "hi": "सभी 7 मूल राशियाँ, उनके SI मात्रक व संकेत",
+          "en": "All 7 base quantities, SI units & symbols"
+        },
+        {
+          "hi": "दोनों संपूरक राशियाँ — रेडियन (rad) व स्टेरेडियन (sr)",
+          "en": "Both supplementary units — radian (rad) & steradian (sr)"
+        },
+        {
+          "hi": "SI पद्धति की प्रमुख विशेषताएँ (दशमलव व अंतरराष्ट्रीय एकरूपता)",
+          "en": "Key advantages of SI (metric & universal uniformity)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "मानक SI उपसर्ग (Prefixes) क्यों आवश्यक हैं? 10⁻¹⁸ से 10¹⁸ तक के प्रमुख SI उपसर्गों के नाम, मान और संकेत लिखिए।",
+        "en": "Why are standard SI prefixes necessary? Write the names, values, and symbols of major SI prefixes from 10⁻¹⁸ to 10¹⁸."
+      },
+      "m": {
+        "hi": "अत्यंत बड़ी दूरियों (जैसे शहरों के बीच की दूरी) या अत्यंत छोटे मापों (जैसे कागज़ की मोटाई, परमाणु त्रिज्या) को केवल मूल मात्रक में व्यक्त करना असुविधाजनक होता है। अतः 10 की घातों के रूप में मानक SI उपसर्ग उपयोग होते हैं। छोटे उपसर्ग: मिली (m, 10⁻³), माइक्रो (μ, 10⁻⁶), नैनो (n, 10⁻⁹), पिको (p, 10⁻¹²), फेम्टो (f, 10⁻¹⁵), ऐटो (a, 10⁻¹⁸)। बड़े उपसर्ग: किलो (k, 10³), मेगा (M, 10⁶), गिगा (G, 10⁹), टेरा (T, 10¹²), पेटा (P, 10¹⁵), एक्सा (E, 10¹⁸)। उदाहरण: 1 mm = 10⁻³ m, 1 km = 10³ m।",
+        "en": "Expressing very large or very tiny measurements solely in base units is inconvenient, so powers-of-ten SI prefixes are used. Sub-multiples: milli (m, 10⁻³), micro (μ, 10⁻⁶), nano (n, 10⁻⁹), pico (p, 10⁻¹²), femto (f, 10⁻¹⁵), atto (a, 10⁻¹⁸). Multiples: kilo (k, 10³), mega (M, 10⁶), giga (G, 10⁹), tera (T, 10¹²), peta (P, 10¹⁵), exa (E, 10¹⁸). Example: 1 mm = 10⁻³ m, 1 km = 10³ m."
+      },
+      "pts": [
+        {
+          "hi": "अति बड़ी व अति छोटी राशियों के लिए SI उपसर्गों की आवश्यकता",
+          "en": "Need for SI prefixes for very large & small measurements"
+        },
+        {
+          "hi": "प्रमुख गुणज उपसर्ग (10³ से 10¹⁸ — kilo से exa) व संकेत",
+          "en": "Major multiple prefixes (10³ to 10¹⁸ — kilo to exa) & symbols"
+        },
+        {
+          "hi": "प्रमुख अपवर्तक उपसर्ग (10⁻³ से 10⁻¹⁸ — milli से atto) व संकेत",
+          "en": "Major sub-multiple prefixes (10⁻³ to 10⁻¹⁸ — milli to atto) & symbols"
+        },
+        {
+          "hi": "दैनिक विज्ञान में उपसर्गों के व्यावहारिक उदाहरण (km, nm, μm)",
+          "en": "Practical scientific examples of prefixes (km, nm, μm)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "SI मात्रकों के लेखन के सभी प्रमुख नियमों की उदाहरण सहित व्याख्या कीजिए।",
+        "en": "Explain all major rules for writing SI units with examples."
+      },
+      "m": {
+        "hi": "SI मात्रकों के 6 मानक नियम हैं: (1) हिंदी में भी अंग्रेज़ी संकेताक्षर प्रयोग करें (kg लिखें, 'किग्रा' नहीं)। (2) पूरा नाम हमेशा छोटे अक्षर से शुरू करें (ampere, newton — Ampere नहीं)। (3) मात्रक का बहुवचन न बनाएं (5 g सही, 5 gms गलत)। (4) ग्राम के लिए 'g' लिखें, 'gm' नहीं (gm = ग्राम-मीटर)। (5) किलो के लिए छोटा 'k' और केल्विन के लिए बड़ा 'K' लिखें (3 kg सही, 3 Kg गलत)। (6) केल्विन के साथ डिग्री (°) चिह्न न लगाएं (273 K सही, 273° K गलत)।",
+        "en": "Six standard SI writing rules: (1) Always use international English symbols (kg, m). (2) Write full unit names starting with lowercase letters (ampere, newton). (3) Never pluralize symbols (5 g, not 5 gms). (4) Use 'g' for gram, not 'gm' (gm means gram-metre). (5) Use lowercase 'k' for kilo and uppercase 'K' for kelvin (3 kg, not 3 Kg). (6) Omit the degree sign with kelvin (273 K, not 273° K)."
+      },
+      "pts": [
+        {
+          "hi": "अंग्रेजी छोटे/बड़े अक्षरों का सही उपयोग (वैज्ञानिक के नाम पर बड़ा अक्षर)",
+          "en": "Proper lowercase/uppercase rules (capital letter for scientist names)"
+        },
+        {
+          "hi": "मात्रक के साथ बहुवचन 's' या पूर्णविराम न लगाने का नियम",
+          "en": "No plural 's' or full stop after unit symbols"
+        },
+        {
+          "hi": "केल्विन के साथ डिग्री (°) चिह्न न लगाने व गुणन/भाग का नियम",
+          "en": "No degree sign with Kelvin & rules for multiplication/division"
+        },
+        {
+          "hi": "प्रत्येक नियम के लिए सही बनाम गलत लेखन के उदाहरण",
+          "en": "Correct vs incorrect writing examples for each rule"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "व्युत्पन्न मात्रक कैसे प्राप्त किए जाते हैं? क्षेत्रफल, आयतन, घनत्व, चाल, त्वरण तथा बल के व्युत्पन्न SI मात्रक सूत्र सहित निकालिए।",
+        "en": "How are derived units obtained? Derive the SI units of area, volume, density, speed, acceleration, and force using their defining formulas."
+      },
+      "m": {
+        "hi": "व्युत्पन्न मात्रक प्राप्त करने के लिए उस राशि का परिभाषा समीकरण लिखकर आधारी मात्रकों का मान रखा जाता है: (1) क्षेत्रफल = लंबाई × चौड़ाई → m × m = m²; (2) आयतन = लंबाई × चौड़ाई × ऊँचाई → m³; (3) घनत्व = द्रव्यमान / आयतन → kg/m³; (4) चाल = दूरी / समय → m/s; (5) त्वरण = वेग परिवर्तन / समय → (m/s)/s = m/s²; (6) बल = द्रव्यमान × त्वरण → kg·m/s² जिसे न्यूटन (N) कहते हैं।",
+        "en": "Derived units are found by writing the defining formula and substituting base SI units: (1) Area = l × b → m²; (2) Volume = l × b × h → m³; (3) Density = mass/volume → kg/m³; (4) Speed = distance/time → m/s; (5) Acceleration = Δv/t → m/s²; (6) Force = mass × acceleration → kg·m/s² = newton (N)."
+      },
+      "pts": [
+        {
+          "hi": "व्युत्पन्न मात्रक की परिभाषा व मूल मात्रकों से प्राप्त करने की विधि",
+          "en": "Definition of derived units & method to derive from base units"
+        },
+        {
+          "hi": "क्षेत्रफल (m²), आयतन (m³) और घनत्व (kg/m³) के सूत्र व मात्रक",
+          "en": "Formulas & SI units of area (m²), volume (m³), density (kg/m³)"
+        },
+        {
+          "hi": "चाल (m/s) और त्वरण (m/s²) के सूत्र व SI मात्रक",
+          "en": "Formulas & SI units of speed (m/s) & acceleration (m/s²)"
+        },
+        {
+          "hi": "बल (F = ma → kg·m/s² = N) का पूर्ण मात्रक व्युत्पन्न",
+          "en": "Complete unit derivation of force (F = ma → kg·m/s² = N)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-06-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "[आँकिक] (क) 1 g बर्फ पिघलाने में 80 कैलोरी ऊष्मा लगती है, तो 1 kg बर्फ पिघलाने में कितने जूल ऊष्मा लगेगी? (ख) 2 फुट को सेंटीमीटर में और 2.5 HP को वाट में बदलिए।",
+        "en": "[Numerical] (a) If 80 calories melt 1 g of ice, how many Joules are needed to melt 1 kg of ice? (b) Convert 2 feet to cm and 2.5 HP to Watts."
+      },
+      "m": {
+        "hi": "(क) 1 kg = 1000 g। अतः 1 kg बर्फ के लिए ऊष्मा = 1000 × 80 = 80,000 कैलोरी। चूँकि 1 कैलोरी = 4.2 जूल, इसलिए कुल ऊष्मा = 80,000 × 4.2 = 3,36,000 जूल = 3.36 × 10⁵ J। (ख) 1 फुट = 12 इंच → 2 फुट = 24 इंच। चूँकि 1 इंच = 2.54 cm, अतः 24 × 2.54 = 60.96 cm। इसी प्रकार, 1 HP = 746 W → 2.5 HP = 2.5 × 746 = 1865 W।",
+        "en": "(a) 1 kg = 1000 g, so heat needed = 1000 × 80 = 80,000 cal. Since 1 cal = 4.2 J, Energy = 80,000 × 4.2 = 336,000 J = 3.36 × 10⁵ J. (b) 2 ft = 24 in = 24 × 2.54 = 60.96 cm. Also, 2.5 HP = 2.5 × 746 W = 1865 W."
+      },
+      "pts": [
+        {
+          "hi": "भाग (a): 1 kg = 1000 g बर्फ हेतु कुल ऊष्मा = 80,000 cal",
+          "en": "Part (a): Total heat for 1 kg = 1000 g ice = 80,000 cal"
+        },
+        {
+          "hi": "भाग (a): 1 cal = 4.2 J से रूपांतरण → 3.36 × 10⁵ J",
+          "en": "Part (a): Conversion using 1 cal = 4.2 J → 3.36 × 10⁵ J"
+        },
+        {
+          "hi": "भाग (b): 1 foot = 30.48 cm → 2 feet = 60.96 cm",
+          "en": "Part (b): 1 foot = 30.48 cm → 2 feet = 60.96 cm"
+        },
+        {
+          "hi": "भाग (b): 1 HP = 746 W → 2.5 HP = 1865 W",
+          "en": "Part (b): 1 HP = 746 W → 2.5 HP = 1865 W"
+        }
+      ]
+    }
+  ]
+}

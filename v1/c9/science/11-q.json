@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SCI-11",
+  "cls": "9",
+  "sub": "science",
+  "part": "physics",
+  "ch": "11",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SCI-11-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ध्वनि की उत्पत्ति का मुख्य कारण क्या है?",
+        "en": "What is the basic cause of sound production?"
+      },
+      "o": [
+        {
+          "hi": "प्रकाश",
+          "en": "Light"
+        },
+        {
+          "hi": "वस्तुओं का कंपन",
+          "en": "Vibration of objects"
+        },
+        {
+          "hi": "चुंबकत्व",
+          "en": "Magnetism"
+        },
+        {
+          "hi": "गुरुत्वाकर्षण",
+          "en": "Gravitation"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रत्येक ध्वनि स्रोत कंपित वस्तु होती है।",
+        "en": "Every source of sound is a vibrating object."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ध्वनि तरंगें किस प्रकार की तरंगें होती हैं?",
+        "en": "Sound waves in air are:"
+      },
+      "o": [
+        {
+          "hi": "अनुप्रस्थ तरंगें",
+          "en": "Transverse waves"
+        },
+        {
+          "hi": "अनुदैर्ध्य यांत्रिक तरंगें",
+          "en": "Longitudinal mechanical waves"
+        },
+        {
+          "hi": "विद्युत-चुंबकीय तरंगें",
+          "en": "Electromagnetic waves"
+        },
+        {
+          "hi": "प्रकाश तरंगें",
+          "en": "Light waves"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "हवा में ध्वनि संपीडन व विरलन के रूप में अनुदैर्ध्य यांत्रिक तरंग बनकर चलती है।",
+        "en": "Sound propagates via compressions and rarefactions as longitudinal mechanical waves."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ध्वनि तरंगें निम्नलिखित में से किसमें गमन नहीं कर सकतीं?",
+        "en": "Sound waves CANNOT travel through:"
+      },
+      "o": [
+        {
+          "hi": "ठोस",
+          "en": "Solid"
+        },
+        {
+          "hi": "द्रव",
+          "en": "Liquid"
+        },
+        {
+          "hi": "गैस",
+          "en": "Gas"
+        },
+        {
+          "hi": "निर्वात (Vacuum)",
+          "en": "Vacuum"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "ध्वनि यांत्रिक तरंग है जिसे माध्यम चाहिए; निर्वात में यह नहीं चलती।",
+        "en": "Sound needs a material medium and cannot travel in vacuum."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "चंद्रमा की सतह पर दो अंतरिक्ष यात्री सीधे बात क्यों नहीं सुन सकते?",
+        "en": "Why can't two astronauts hear each other directly on the Moon?"
+      },
+      "o": [
+        {
+          "hi": "गुरुत्व कम है",
+          "en": "Gravity is low"
+        },
+        {
+          "hi": "वायुमंडल (माध्यम) नहीं है",
+          "en": "There is no atmosphere/medium"
+        },
+        {
+          "hi": "ताप बहुत कम है",
+          "en": "Temperature is low"
+        },
+        {
+          "hi": "प्रकाश अधिक है",
+          "en": "Light is bright"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "चंद्रमा पर वायु (माध्यम) न होने के कारण ध्वनि संचरित नहीं हो सकती।",
+        "en": "Absence of atmosphere/medium prevents sound propagation."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ध्वनि की चाल सबसे अधिक किसमें होती है?",
+        "en": "In which medium is the speed of sound maximum?"
+      },
+      "o": [
+        {
+          "hi": "वायु में",
+          "en": "Air"
+        },
+        {
+          "hi": "जल में",
+          "en": "Water"
+        },
+        {
+          "hi": "स्टील/लोहे (ठोस) में",
+          "en": "Steel/Iron (solid)"
+        },
+        {
+          "hi": "निर्वात में",
+          "en": "Vacuum"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "ठोसों (स्टील ~5180 m/s) में ध्वनि की चाल अधिकतम होती है।",
+        "en": "Sound travels fastest in solids like steel (~5180 m/s)."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-006",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "0°C पर वायु में ध्वनि की चाल लगभग कितनी होती है?",
+        "en": "Speed of sound in air at 0°C is approximately:"
+      },
+      "o": [
+        {
+          "hi": "150 m/s",
+          "en": "150 m/s"
+        },
+        {
+          "hi": "332 m/s",
+          "en": "332 m/s"
+        },
+        {
+          "hi": "1483 m/s",
+          "en": "1483 m/s"
+        },
+        {
+          "hi": "3 × 10⁸ m/s",
+          "en": "3 × 10⁸ m/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "0°C पर शुष्क वायु में ध्वनि की चाल ≈ 332 m/s।",
+        "en": "Speed of sound in air at 0°C is ~332 m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-007",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आवृत्ति (Frequency) का SI मात्रक क्या है?",
+        "en": "What is the SI unit of frequency?"
+      },
+      "o": [
+        {
+          "hi": "मीटर",
+          "en": "Metre"
+        },
+        {
+          "hi": "सेकंड",
+          "en": "Second"
+        },
+        {
+          "hi": "हर्ट्ज (Hz)",
+          "en": "Hertz (Hz)"
+        },
+        {
+          "hi": "डेसीबल",
+          "en": "Decibel"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "आवृत्ति का SI मात्रक हर्ट्ज (1 Hz = 1 दोलन/सेकंड) है।",
+        "en": "SI unit of frequency is hertz (Hz)."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "तरंगदैर्ध्य (Wavelength, λ) का SI मात्रक क्या होता है?",
+        "en": "What is the SI unit of wavelength (λ)?"
+      },
+      "o": [
+        {
+          "hi": "हर्ट्ज",
+          "en": "Hertz"
+        },
+        {
+          "hi": "मीटर (m)",
+          "en": "Metre (m)"
+        },
+        {
+          "hi": "सेकंड",
+          "en": "Second"
+        },
+        {
+          "hi": "m/s",
+          "en": "m/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तरंगदैर्ध्य दूरी है, अतः SI मात्रक मीटर (m) है।",
+        "en": "Wavelength is a distance, so its SI unit is metre (m)."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "तरंग की चाल (v), आवृत्ति (ν) और तरंगदैर्ध्य (λ) में सही संबंध है:",
+        "en": "The correct relation among wave speed (v), frequency (ν), and wavelength (λ) is:"
+      },
+      "o": [
+        {
+          "hi": "v = ν / λ",
+          "en": "v = ν / λ"
+        },
+        {
+          "hi": "v = ν × λ",
+          "en": "v = ν × λ"
+        },
+        {
+          "hi": "v = λ / ν",
+          "en": "v = λ / ν"
+        },
+        {
+          "hi": "v = ν + λ",
+          "en": "v = ν + λ"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "v = ν · λ।",
+        "en": "v = ν · λ."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आवृत्ति (ν) और आवर्तकाल (T) का गुणनफल (ν × T) सदैव होता है:",
+        "en": "The product of frequency (ν) and time period (T) is always:"
+      },
+      "o": [
+        {
+          "hi": "0",
+          "en": "0"
+        },
+        {
+          "hi": "1",
+          "en": "1"
+        },
+        {
+          "hi": "2",
+          "en": "2"
+        },
+        {
+          "hi": "10",
+          "en": "10"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ν = 1/T → ν × T = 1।",
+        "en": "Since ν = 1/T, ν × T = 1."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-011",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सामान्य मनुष्य का श्रव्यता परास (Audible Range) कितना होता है?",
+        "en": "The audible frequency range for a healthy human is:"
+      },
+      "o": [
+        {
+          "hi": "0 Hz – 20 Hz",
+          "en": "0 Hz – 20 Hz"
+        },
+        {
+          "hi": "20 Hz – 20,000 Hz",
+          "en": "20 Hz – 20,000 Hz"
+        },
+        {
+          "hi": "20,000 Hz से अधिक",
+          "en": "Above 20,000 Hz"
+        },
+        {
+          "hi": "100 Hz – 1000 Hz",
+          "en": "100 Hz – 1000 Hz"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मानव कान 20 Hz से 20,000 Hz (20 kHz) के बीच की ध्वनि सुन सकता है।",
+        "en": "Humans can hear frequencies from 20 Hz to 20,000 Hz."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "20 Hz से कम आवृत्ति वाली ध्वनि तरंगें क्या कहलाती हैं?",
+        "en": "Sound waves of frequency less than 20 Hz are called:"
+      },
+      "o": [
+        {
+          "hi": "श्रव्य तरंगें",
+          "en": "Audible waves"
+        },
+        {
+          "hi": "अवश्रव्य तरंगें (Infrasonic)",
+          "en": "Infrasonic waves"
+        },
+        {
+          "hi": "पराश्रव्य तरंगें (Ultrasonic)",
+          "en": "Ultrasonic waves"
+        },
+        {
+          "hi": "प्रकाश तरंगें",
+          "en": "Light waves"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "20 Hz से कम आवृत्ति अवश्रव्य (Infrasonic) कहलाती है।",
+        "en": "Frequencies below 20 Hz are infrasonic."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "20,000 Hz से अधिक आवृत्ति की तरंगों को क्या कहते हैं?",
+        "en": "Sound waves of frequency above 20,000 Hz are called:"
+      },
+      "o": [
+        {
+          "hi": "अवश्रव्य",
+          "en": "Infrasonic"
+        },
+        {
+          "hi": "पराश्रव्य (Ultrasonic)",
+          "en": "Ultrasonic"
+        },
+        {
+          "hi": "श्रव्य",
+          "en": "Audible"
+        },
+        {
+          "hi": "अवरक्त",
+          "en": "Infrared"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "20,000 Hz से ऊपर की तरंगें पराश्रव्य (Ultrasonic) कहलाती हैं।",
+        "en": "Frequencies above 20,000 Hz are ultrasonic."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "चमगादड़ (Bats) और डॉल्फिन किस प्रकार की ध्वनि तरंगें उत्पन्न व सुन सकते हैं?",
+        "en": "Bats and dolphins produce and hear which type of sound waves?"
+      },
+      "o": [
+        {
+          "hi": "अवश्रव्य",
+          "en": "Infrasonic"
+        },
+        {
+          "hi": "पराश्रव्य (Ultrasonic)",
+          "en": "Ultrasonic"
+        },
+        {
+          "hi": "रेडियो तरंगें",
+          "en": "Radio waves"
+        },
+        {
+          "hi": "एक्स-किरणें",
+          "en": "X-rays"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "चमगादड़ 1,00,000 Hz तक की पराश्रव्य तरंगों का उपयोग करते हैं।",
+        "en": "Bats and dolphins use ultrasonic waves."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "हाथी, व्हेल और भूकंप के समय कौन-सी तरंगें उत्पन्न होती हैं?",
+        "en": "Elephants, whales, and earthquakes produce which waves?"
+      },
+      "o": [
+        {
+          "hi": "पराश्रव्य",
+          "en": "Ultrasonic"
+        },
+        {
+          "hi": "अवश्रव्य (Infrasonic)",
+          "en": "Infrasonic"
+        },
+        {
+          "hi": "गामा किरणें",
+          "en": "Gamma rays"
+        },
+        {
+          "hi": "पराबैंगनी",
+          "en": "Ultraviolet"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "हाथी, व्हेल और भूकंप 20 Hz से कम आवृत्ति की अवश्रव्य तरंगें उत्पन्न करते हैं।",
+        "en": "Elephants, whales, and earthquakes produce infrasonic (< 20 Hz) waves."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-016",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ध्वनि का तारत्व (Pitch) किस पर निर्भर करता है?",
+        "en": "The pitch of a sound depends on its:"
+      },
+      "o": [
+        {
+          "hi": "आयाम पर",
+          "en": "Amplitude"
+        },
+        {
+          "hi": "आवृत्ति पर",
+          "en": "Frequency"
+        },
+        {
+          "hi": "चाल पर",
+          "en": "Speed"
+        },
+        {
+          "hi": "माध्यम के रंग पर",
+          "en": "Colour of medium"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आवृत्ति अधिक होने पर तारत्व उच्च (पतली आवाज) और कम होने पर निम्न (मोटी आवाज) होता है।",
+        "en": "Higher frequency produces higher pitch."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "ध्वनि की प्रबलता (Loudness) मुख्यतः किस पर निर्भर करती है?",
+        "en": "The loudness of a sound mainly depends on its:"
+      },
+      "o": [
+        {
+          "hi": "आवृत्ति पर",
+          "en": "Frequency"
+        },
+        {
+          "hi": "आयाम (Amplitude) पर",
+          "en": "Amplitude"
+        },
+        {
+          "hi": "तरंगदैर्ध्य पर",
+          "en": "Wavelength"
+        },
+        {
+          "hi": "आवर्तकाल पर",
+          "en": "Time period"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "आयाम अधिक होने पर ध्वनि प्रबल (तेज) और कम होने पर मृदु (धीमी) होती है।",
+        "en": "Larger amplitude means louder sound."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ध्वनि की तीव्रता (Intensity) का SI मात्रक क्या होता है?",
+        "en": "What is the SI unit of sound intensity?"
+      },
+      "o": [
+        {
+          "hi": "Hz",
+          "en": "Hz"
+        },
+        {
+          "hi": "W/m²",
+          "en": "W/m²"
+        },
+        {
+          "hi": "N/m²",
+          "en": "N/m²"
+        },
+        {
+          "hi": "J/s",
+          "en": "J/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तीव्रता = ऊर्जा / (समय × क्षेत्रफल) = W/m²।",
+        "en": "Intensity = Power / Area = W/m²."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-019",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "स्त्रियों की आवाज पुरुषों की अपेक्षा पतली क्यों होती है?",
+        "en": "Why is a woman's voice shriller than a man's?"
+      },
+      "o": [
+        {
+          "hi": "आयाम अधिक होता है",
+          "en": "Larger amplitude"
+        },
+        {
+          "hi": "आवृत्ति (तारत्व) अधिक होती है",
+          "en": "Higher frequency (pitch)"
+        },
+        {
+          "hi": "चाल अधिक होती है",
+          "en": "Higher speed"
+        },
+        {
+          "hi": "तीव्रता कम होती है",
+          "en": "Lower intensity"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उच्च आवृत्ति के कारण तारत्व अधिक होता है, जिससे आवाज पतली लगती है।",
+        "en": "Higher frequency gives higher pitch."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-020",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "दो वाद्ययंत्रों (जैसे सितार व बाँसुरी) की समान तारत्व व प्रबलता की ध्वनियों में अंतर किससे पहचानते हैं?",
+        "en": "Which quality distinguishes a sitar from a flute playing at the same pitch and loudness?"
+      },
+      "o": [
+        {
+          "hi": "तारत्व",
+          "en": "Pitch"
+        },
+        {
+          "hi": "प्रबलता",
+          "en": "Loudness"
+        },
+        {
+          "hi": "गुणता (Timbre)",
+          "en": "Timbre"
+        },
+        {
+          "hi": "आवर्तकाल",
+          "en": "Time period"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "गुणता (Timbre) समान तारत्व व प्रबलता की ध्वनियों में भेद कराती है।",
+        "en": "Timbre distinguishes different sound sources."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "स्पष्ट प्रतिध्वनि (Echo) सुनने के लिए परावर्तक सतह की न्यूनतम दूरी (v = 344 m/s, t = 0.1 s पर) होती है:",
+        "en": "Minimum distance of reflector for a distinct echo (at 344 m/s, 0.1 s) is:"
+      },
+      "o": [
+        {
+          "hi": "5.5 m",
+          "en": "5.5 m"
+        },
+        {
+          "hi": "17.2 m",
+          "en": "17.2 m"
+        },
+        {
+          "hi": "34.4 m",
+          "en": "34.4 m"
+        },
+        {
+          "hi": "100 m",
+          "en": "100 m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "d = (344 × 0.1)/2 = 17.2 m (यदि 1/15 s व 330 m/s लें तो 11 m)।",
+        "en": "d = (344 × 0.1)/2 = 17.2 m."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-022",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "बड़े हॉल में ध्वनि के बार-बार परावर्तन के कारण उसका कुछ समय तक बने रहना कहलाता है:",
+        "en": "Persistence of sound in a big hall due to repeated reflections is called:"
+      },
+      "o": [
+        {
+          "hi": "प्रतिध्वनि",
+          "en": "Echo"
+        },
+        {
+          "hi": "अनुरणन (Reverberation)",
+          "en": "Reverberation"
+        },
+        {
+          "hi": "अपवर्तन",
+          "en": "Refraction"
+        },
+        {
+          "hi": "विवर्तन",
+          "en": "Diffraction"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "बड़े हॉल में ध्वनि-निर्बंध को अनुरणन (Reverberation) कहते हैं।",
+        "en": "Repeated reflection causing persistence is reverberation."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "डॉक्टर का स्टेथोस्कोप ध्वनि के किस गुण पर कार्य करता है?",
+        "en": "A stethoscope works on which property of sound?"
+      },
+      "o": [
+        {
+          "hi": "अपवर्तन",
+          "en": "Refraction"
+        },
+        {
+          "hi": "बहुलित परावर्तन",
+          "en": "Multiple reflection"
+        },
+        {
+          "hi": "अवशोषण",
+          "en": "Absorption"
+        },
+        {
+          "hi": "विवर्तन",
+          "en": "Diffraction"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "स्टेथोस्कोप की नली में हृदय की धड़कन बहुलित परावर्तन से कान तक पहुँचती है।",
+        "en": "Sound travels down the stethoscope tube via multiple reflections."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-024",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सोनार (SONAR) में किन तरंगों का उपयोग किया जाता है?",
+        "en": "Which waves are used in SONAR?"
+      },
+      "o": [
+        {
+          "hi": "अवश्रव्य तरंगें",
+          "en": "Infrasonic waves"
+        },
+        {
+          "hi": "पराश्रव्य तरंगें (Ultrasonic)",
+          "en": "Ultrasonic waves"
+        },
+        {
+          "hi": "प्रकाश तरंगें",
+          "en": "Light waves"
+        },
+        {
+          "hi": "एक्स-किरणें",
+          "en": "X-rays"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सोनार समुद्र की गहराई व पनडुब्बी खोजने हेतु पराश्रव्य तरंगें भेजता है।",
+        "en": "SONAR uses ultrasonic waves."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-025",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "SONAR का पूर्ण रूप क्या है?",
+        "en": "What is the full form of SONAR?"
+      },
+      "o": [
+        {
+          "hi": "Sound Navigation And Ranging",
+          "en": "Sound Navigation And Ranging"
+        },
+        {
+          "hi": "Solar Navigation And Radar",
+          "en": "Solar Navigation And Radar"
+        },
+        {
+          "hi": "Sound Noise And Reflection",
+          "en": "Sound Noise And Reflection"
+        },
+        {
+          "hi": "Super Navigation And Ranging",
+          "en": "Super Navigation And Ranging"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "SONAR = Sound Navigation And Ranging।",
+        "en": "SONAR stands for Sound Navigation And Ranging."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-026",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "नियत ताप पर गैस का दाब बढ़ाने पर ध्वनि की चाल पर क्या प्रभाव पड़ता है?",
+        "en": "At constant temperature, increasing gas pressure affects sound speed by:"
+      },
+      "o": [
+        {
+          "hi": "बढ़ती है",
+          "en": "Increasing it"
+        },
+        {
+          "hi": "घटती है",
+          "en": "Decreasing it"
+        },
+        {
+          "hi": "कोई प्रभाव नहीं पड़ता",
+          "en": "No effect"
+        },
+        {
+          "hi": "शून्य हो जाती है",
+          "en": "Making it zero"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "यदि ताप नियत हो तो दाब परिवर्तन का ध्वनि की चाल पर कोई प्रभाव नहीं पड़ता।",
+        "en": "Speed of sound is independent of pressure at constant temperature."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-027",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जाड़े की अपेक्षा गर्मी के दिनों में वायु में ध्वनि की चाल:",
+        "en": "Compared to winter, the speed of sound in air during summer is:"
+      },
+      "o": [
+        {
+          "hi": "कम होती है",
+          "en": "Lower"
+        },
+        {
+          "hi": "अधिक होती है",
+          "en": "Higher"
+        },
+        {
+          "hi": "समान होती है",
+          "en": "Same"
+        },
+        {
+          "hi": "शून्य होती है",
+          "en": "Zero"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ताप बढ़ने पर वायु में ध्वनि की चाल बढ़ती है।",
+        "en": "Higher temperature increases speed of sound in air."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-028",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "जब कोई वायुयान ध्वनि की चाल से तेज चलता है तो क्या उत्पन्न होता है?",
+        "en": "When an aircraft flies faster than the speed of sound, it produces:"
+      },
+      "o": [
+        {
+          "hi": "प्रतिध्वनि",
+          "en": "Echo"
+        },
+        {
+          "hi": "सोनिक बूम (प्रघाती तरंग)",
+          "en": "Sonic boom (shock wave)"
+        },
+        {
+          "hi": "अनुरणन",
+          "en": "Reverberation"
+        },
+        {
+          "hi": "अवश्रव्य ध्वनि",
+          "en": "Infrasound"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पराध्वनिक चाल से प्रघाती तरंगें व प्रबल ध्वनि (सोनिक बूम) बनती हैं।",
+        "en": "Supersonic motion generates shock waves and a sonic boom."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-029",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "धातु के बड़े ब्लॉकों में आंतरिक दरारों का पता लगाने के लिए किसका उपयोग होता है?",
+        "en": "Which waves detect internal cracks in large metal blocks?"
+      },
+      "o": [
+        {
+          "hi": "अवश्रव्य तरंगें",
+          "en": "Infrasonic waves"
+        },
+        {
+          "hi": "पराश्रव्य तरंगें",
+          "en": "Ultrasonic waves"
+        },
+        {
+          "hi": "साधारण श्रव्य ध्वनि",
+          "en": "Audible sound"
+        },
+        {
+          "hi": "प्रकाश",
+          "en": "Light"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पराश्रव्य तरंगें दरार से परावर्तित होकर दोष की सटीक स्थिति बता देती हैं।",
+        "en": "Ultrasonic waves reflect off internal flaws/cracks."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-030",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मानव कान के मध्य भाग में कितनी हड्डियाँ होती हैं?",
+        "en": "How many tiny bones are in the middle ear of humans?"
+      },
+      "o": [
+        {
+          "hi": "1",
+          "en": "1"
+        },
+        {
+          "hi": "2",
+          "en": "2"
+        },
+        {
+          "hi": "3",
+          "en": "3"
+        },
+        {
+          "hi": "5",
+          "en": "5"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "मध्य कान में तीन हड्डियाँ — मुग्दरक (Hammer), निहाई (Anvil) और वलयक (Stirrup) होती हैं।",
+        "en": "Three bones: hammer, anvil, and stirrup."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-031",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "मानव कान में ध्वनि कंपनों को विद्युत संकेतों में कौन परिवर्तित करता है?",
+        "en": "Which part of the human ear converts sound vibrations into electrical signals?"
+      },
+      "o": [
+        {
+          "hi": "कर्ण पल्लव (Pinna)",
+          "en": "Pinna"
+        },
+        {
+          "hi": "कर्णपटह (Eardrum)",
+          "en": "Eardrum"
+        },
+        {
+          "hi": "कर्णावर्त (Cochlea)",
+          "en": "Cochlea"
+        },
+        {
+          "hi": "निहाई (Anvil)",
+          "en": "Anvil"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "आंतरिक कान का कर्णावर्त (Cochlea) कंपनों को विद्युत संकेतों में बदलकर श्रवण तंत्रिका को भेजता है।",
+        "en": "The cochlea converts pressure variations into electrical signals."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-032",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अनुदैर्ध्य तरंग में उच्च घनत्व (उच्च दाब) वाले क्षेत्र को क्या कहते हैं?",
+        "en": "The high-density (high-pressure) region in a longitudinal wave is called:"
+      },
+      "o": [
+        {
+          "hi": "विरलन",
+          "en": "Rarefaction"
+        },
+        {
+          "hi": "संपीडन (Compression)",
+          "en": "Compression"
+        },
+        {
+          "hi": "गर्त",
+          "en": "Trough"
+        },
+        {
+          "hi": "शृंग",
+          "en": "Crest"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "उच्च घनत्व वाला क्षेत्र संपीडन (C) और निम्न घनत्व वाला क्षेत्र विरलन (R) है।",
+        "en": "High-density region is compression (C)."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अनुप्रस्थ तरंग में माध्यम के कण किस दिशा में कंपन करते हैं?",
+        "en": "In a transverse wave, particles of the medium vibrate:"
+      },
+      "o": [
+        {
+          "hi": "तरंग संचरण की दिशा में",
+          "en": "Along wave direction"
+        },
+        {
+          "hi": "तरंग संचरण की दिशा के लंबवत",
+          "en": "Perpendicular to wave direction"
+        },
+        {
+          "hi": "वृत्ताकार पथ पर",
+          "en": "In circles"
+        },
+        {
+          "hi": "कंपन नहीं करते",
+          "en": "Do not vibrate"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अनुप्रस्थ तरंग (जैसे प्रकाश, जल सतह) में कण संचरण के लंबवत दोलन करते हैं।",
+        "en": "Particles vibrate perpendicular to wave propagation."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "दो क्रमागत शृंगों या दो क्रमागत गर्तों के बीच की दूरी क्या कहलाती है?",
+        "en": "The distance between two consecutive crests or troughs is called:"
+      },
+      "o": [
+        {
+          "hi": "आयाम",
+          "en": "Amplitude"
+        },
+        {
+          "hi": "आवृत्ति",
+          "en": "Frequency"
+        },
+        {
+          "hi": "तरंगदैर्ध्य (λ)",
+          "en": "Wavelength (λ)"
+        },
+        {
+          "hi": "आवर्तकाल",
+          "en": "Time period"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "दो क्रमागत शृंगों/गर्तों या संपीडनों/विरलनों के बीच की दूरी तरंगदैर्ध्य (λ) है।",
+        "en": "This distance is wavelength (λ)."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-035",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "माध्य स्थिति से कंपित कण का अधिकतम विस्थापन क्या कहलाता है?",
+        "en": "Maximum displacement of a vibrating particle from its mean position is:"
+      },
+      "o": [
+        {
+          "hi": "तरंगदैर्ध्य",
+          "en": "Wavelength"
+        },
+        {
+          "hi": "आयाम (Amplitude)",
+          "en": "Amplitude"
+        },
+        {
+          "hi": "आवृत्ति",
+          "en": "Frequency"
+        },
+        {
+          "hi": "वेग",
+          "en": "Velocity"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "माध्य स्थिति से अधिकतम विस्थापन आयाम (A, मात्रक मीटर) कहलाता है।",
+        "en": "Maximum displacement from mean is amplitude (A)."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "[आँकिक] एक तरंग का आवर्तकाल 0.002 s है। इसकी आवृत्ति कितनी होगी?",
+        "en": "[Numerical] Time period of a wave is 0.002 s. Its frequency is:"
+      },
+      "o": [
+        {
+          "hi": "200 Hz",
+          "en": "200 Hz"
+        },
+        {
+          "hi": "500 Hz",
+          "en": "500 Hz"
+        },
+        {
+          "hi": "1000 Hz",
+          "en": "1000 Hz"
+        },
+        {
+          "hi": "50 Hz",
+          "en": "50 Hz"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "ν = 1/T = 1 / 0.002 = 500 Hz।",
+        "en": "ν = 1/0.002 = 500 Hz."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] यदि किसी ध्वनि तरंग की आवृत्ति 500 Hz और तरंगदैर्ध्य 0.66 m हो, तो इसकी चाल होगी:",
+        "en": "[Numerical] Speed of a sound wave with frequency 500 Hz and wavelength 0.66 m is:"
+      },
+      "o": [
+        {
+          "hi": "330 m/s",
+          "en": "330 m/s"
+        },
+        {
+          "hi": "660 m/s",
+          "en": "660 m/s"
+        },
+        {
+          "hi": "165 m/s",
+          "en": "165 m/s"
+        },
+        {
+          "hi": "500 m/s",
+          "en": "500 m/s"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "v = νλ = 500 × 0.66 = 330 m/s।",
+        "en": "v = 500 × 0.66 = 330 m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-038",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] एक स्रोत 0.5 s में 200 कंपन करता है। इसकी आवृत्ति होगी:",
+        "en": "[Numerical] A source makes 200 vibrations in 0.5 s. Its frequency is:"
+      },
+      "o": [
+        {
+          "hi": "100 Hz",
+          "en": "100 Hz"
+        },
+        {
+          "hi": "200 Hz",
+          "en": "200 Hz"
+        },
+        {
+          "hi": "400 Hz",
+          "en": "400 Hz"
+        },
+        {
+          "hi": "500 Hz",
+          "en": "500 Hz"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "आवृत्ति = कंपनों की संख्या / समय = 200 / 0.5 = 400 Hz।",
+        "en": "Frequency = 200 / 0.5 = 400 Hz."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-039",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] एक व्यक्ति को पहाड़ी से ताली की प्रतिध्वनि 2 s बाद सुनाई दी (v = 340 m/s)। पहाड़ी की दूरी है:",
+        "en": "[Numerical] An echo returns from a hill in 2 s (v = 340 m/s). Distance to the hill is:"
+      },
+      "o": [
+        {
+          "hi": "170 m",
+          "en": "170 m"
+        },
+        {
+          "hi": "340 m",
+          "en": "340 m"
+        },
+        {
+          "hi": "680 m",
+          "en": "680 m"
+        },
+        {
+          "hi": "85 m",
+          "en": "85 m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "d = (v × t)/2 = (340 × 2)/2 = 340 m।",
+        "en": "d = (340 × 2)/2 = 340 m."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-040",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] एक सोनार संकेत समुद्र तल से टकराकर 4 s में लौटता है (v = 1500 m/s)। समुद्र की गहराई होगी:",
+        "en": "[Numerical] A SONAR echo returns from the seabed in 4 s (v = 1500 m/s). Sea depth is:"
+      },
+      "o": [
+        {
+          "hi": "1500 m",
+          "en": "1500 m"
+        },
+        {
+          "hi": "3000 m",
+          "en": "3000 m"
+        },
+        {
+          "hi": "6000 m",
+          "en": "6000 m"
+        },
+        {
+          "hi": "750 m",
+          "en": "750 m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "d = (1500 × 4)/2 = 3000 m = 3 km।",
+        "en": "d = (1500 × 4)/2 = 3000 m."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] वायु में ध्वनि की चाल 340 m/s है। 20 Hz आवृत्ति की तरंग का तरंगदैर्ध्य होगा:",
+        "en": "[Numerical] Speed of sound in air is 340 m/s. Wavelength of a 20 Hz wave is:"
+      },
+      "o": [
+        {
+          "hi": "1.7 m",
+          "en": "1.7 m"
+        },
+        {
+          "hi": "17 m",
+          "en": "17 m"
+        },
+        {
+          "hi": "6800 m",
+          "en": "6800 m"
+        },
+        {
+          "hi": "0.17 m",
+          "en": "0.17 m"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "λ = v/ν = 340 / 20 = 17 m।",
+        "en": "λ = 340 / 20 = 17 m."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-042",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "[आँकिक] 20 kHz (20,000 Hz) की ध्वनि का वायु (340 m/s) में तरंगदैर्ध्य कितना होगा?",
+        "en": "[Numerical] Wavelength of a 20 kHz sound in air (340 m/s) is:"
+      },
+      "o": [
+        {
+          "hi": "1.7 cm",
+          "en": "1.7 cm"
+        },
+        {
+          "hi": "17 cm",
+          "en": "17 cm"
+        },
+        {
+          "hi": "1.7 m",
+          "en": "1.7 m"
+        },
+        {
+          "hi": "0.17 cm",
+          "en": "0.17 cm"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "λ = 340 / 20000 = 0.017 m = 1.7 cm।",
+        "en": "λ = 340 / 20000 = 0.017 m = 1.7 cm."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "इकोकार्डियोग्राफी (Echocardiography) का उपयोग किस अंग की जाँच में होता है?",
+        "en": "Echocardiography is used to examine which organ?"
+      },
+      "o": [
+        {
+          "hi": "फेफड़े",
+          "en": "Lungs"
+        },
+        {
+          "hi": "हृदय (Heart)",
+          "en": "Heart"
+        },
+        {
+          "hi": "आँख",
+          "en": "Eye"
+        },
+        {
+          "hi": "हड्डी",
+          "en": "Bone"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पराश्रव्य तरंगों को हृदय के विभिन्न भागों से परावर्तित कर हृदय का प्रतिबिंब बनाया जाता है।",
+        "en": "Ultrasonic waves image the heart in echocardiography."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-044",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अल्ट्रासोनोग्राफी (Ultrasonography) में किन तरंगों का उपयोग होता है?",
+        "en": "Which waves are used in ultrasonography?"
+      },
+      "o": [
+        {
+          "hi": "अवश्रव्य",
+          "en": "Infrasonic"
+        },
+        {
+          "hi": "पराश्रव्य (Ultrasonic)",
+          "en": "Ultrasonic"
+        },
+        {
+          "hi": "रेडियो तरंगें",
+          "en": "Radio waves"
+        },
+        {
+          "hi": "अवरक्त किरणें",
+          "en": "Infrared rays"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अल्ट्रासोनोग्राफी में उच्च आवृत्ति की पराश्रव्य तरंगों से आंतरिक अंगों का प्रतिबिंब लिया जाता है।",
+        "en": "Ultrasonography uses ultrasonic waves."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-045",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "हॉल में अनुरणन (Reverberation) कम करने के लिए दीवारों व छत पर क्या लगाया जाता है?",
+        "en": "To reduce reverberation in an auditorium, walls and ceilings are covered with:"
+      },
+      "o": [
+        {
+          "hi": "शीशा",
+          "en": "Glass"
+        },
+        {
+          "hi": "चिकना संगमरमर",
+          "en": "Polished marble"
+        },
+        {
+          "hi": "ध्वनि-अवशोषक फाइबर बोर्ड व मोटे पर्दे",
+          "en": "Sound-absorbing fibreboard & heavy curtains"
+        },
+        {
+          "hi": "लोहे की चादर",
+          "en": "Iron sheets"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "फाइबर बोर्ड, खुरदरे प्लास्टर व मोटे पर्दे ध्वनि ऊर्जा को अवशोषित करते हैं।",
+        "en": "Fibreboard and heavy curtains absorb excess sound."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-046",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बड़े सभागार (Auditorium) की छत वक्र (Curved) क्यों बनाई जाती है?",
+        "en": "Why are ceilings of large auditoriums curved?"
+      },
+      "o": [
+        {
+          "hi": "सुंदरता के लिए केवल",
+          "en": "Only for decoration"
+        },
+        {
+          "hi": "परावर्तन के बाद ध्वनि हॉल के सभी कोनों तक समान पहुँचे",
+          "en": "So reflected sound reaches all corners uniformly"
+        },
+        {
+          "hi": "ध्वनि रोकने के लिए",
+          "en": "To block sound"
+        },
+        {
+          "hi": "प्रकाश बढ़ाने के लिए",
+          "en": "To increase light"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वक्र छत और ध्वनि बोर्ड परावर्तन द्वारा ध्वनि को सभी श्रोताओं तक पहुँचाते हैं।",
+        "en": "Curved ceilings reflect sound evenly to every listener."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-047",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "एकल आवृत्ति की ध्वनि को क्या कहते हैं?",
+        "en": "A sound of a single frequency is called a:"
+      },
+      "o": [
+        {
+          "hi": "शोर (Noise)",
+          "en": "Noise"
+        },
+        {
+          "hi": "टोन (Tone)",
+          "en": "Tone"
+        },
+        {
+          "hi": "स्वर (Note)",
+          "en": "Note"
+        },
+        {
+          "hi": "प्रतिध्वनि",
+          "en": "Echo"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एकल आवृत्ति की ध्वनि 'टोन' और अनेक आवृत्तियों का मिश्रण 'स्वर (Note)' कहलाता है।",
+        "en": "Single frequency sound is a tone; mixture of frequencies is a note."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "बेल-जार प्रयोग (Bell-Jar Experiment) क्या सिद्ध करता है?",
+        "en": "What does the Bell-Jar experiment prove?"
+      },
+      "o": [
+        {
+          "hi": "ध्वनि प्रकाश से तेज चलती है",
+          "en": "Sound is faster than light"
+        },
+        {
+          "hi": "ध्वनि संचरण के लिए द्रव्यात्मक माध्यम आवश्यक है",
+          "en": "Sound needs a material medium to propagate"
+        },
+        {
+          "hi": "ध्वनि निर्वात में चलती है",
+          "en": "Sound travels in vacuum"
+        },
+        {
+          "hi": "ध्वनि अनुप्रस्थ है",
+          "en": "Sound is transverse"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जार से हवा निकालने पर आवाज बंद हो जाती है, जिससे माध्यम की अनिवार्यता सिद्ध होती है।",
+        "en": "Removing air stops the sound, proving a medium is required."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "ध्वनि तरंग के संचरण में एक स्थान से दूसरे स्थान तक क्या स्थानांतरित होता है?",
+        "en": "What is transferred from one place to another during sound propagation?"
+      },
+      "o": [
+        {
+          "hi": "माध्यम के कण",
+          "en": "Particles of the medium"
+        },
+        {
+          "hi": "केवल ऊर्जा व विक्षोभ",
+          "en": "Only energy and disturbance"
+        },
+        {
+          "hi": "द्रव्यमान",
+          "en": "Mass"
+        },
+        {
+          "hi": "वायु के अणु",
+          "en": "Air molecules"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "माध्यम के कण केवल अपनी माध्य स्थिति के आगे-पीछे कंपन करते हैं; ऊर्जा आगे बढ़ती है।",
+        "en": "Particles only oscillate about mean positions; energy propagates forward."
+      }
+    },
+    {
+      "id": "B9-SCI-11-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "समुद्री जल में ध्वनि की चाल (20°C पर) लगभग कितनी होती है?",
+        "en": "Approximate speed of sound in sea water at 20°C is:"
+      },
+      "o": [
+        {
+          "hi": "332 m/s",
+          "en": "332 m/s"
+        },
+        {
+          "hi": "1522 m/s",
+          "en": "1522 m/s"
+        },
+        {
+          "hi": "5180 m/s",
+          "en": "5180 m/s"
+        },
+        {
+          "hi": "258 m/s",
+          "en": "258 m/s"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "समुद्री जल में ध्वनि की चाल ≈ 1522 m/s (शुद्ध जल में ≈ 1483 m/s) होती है।",
+        "en": "Speed of sound in sea water is ~1522 m/s."
+      }
+    },
+    {
+      "id": "B9-SCI-11-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अनुदैर्ध्य तरंग और अनुप्रस्थ तरंग में तीन अंतर उदाहरण सहित लिखिए।",
+        "en": "Write three differences between longitudinal and transverse waves with examples."
+      },
+      "m": {
+        "hi": "(1) अनुदैर्ध्य में कण तरंग दिशा के समांतर कंपन करते हैं, अनुप्रस्थ में लंबवत। (2) अनुदैर्ध्य संपीडन व विरलन बनाती है, अनुप्रस्थ शृंग व गर्त। (3) अनुदैर्ध्य ठोस, द्रव व गैस तीनों में चलती है (ध्वनि), अनुप्रस्थ ठोस व द्रव की सतह पर (जल तरंग, प्रकाश)।",
+        "en": "(1) Longitudinal: particles vibrate parallel; Transverse: perpendicular. (2) Compressions/rarefactions vs crests/troughs. (3) Longitudinal travels in solids, liquids, gases (sound); transverse in solids/surfaces or vacuum (light)."
+      },
+      "pts": [
+        {
+          "hi": "कंपन दिशा (समांतर बनाम लंबवत) व संपीडन-विरलन बनाम शृंग-गर्त",
+          "en": "Vibration direction (parallel vs perpendicular) & compressions vs crests"
+        },
+        {
+          "hi": "माध्यम की आवश्यकता व उदाहरण (ध्वनि बनाम जल/प्रकाश तरंग)",
+          "en": "Medium requirement & examples (sound vs water/light waves)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "ध्वनि तरंग और प्रकाश तरंग में तीन मुख्य अंतर बताइए।",
+        "en": "State three main differences between sound waves and light waves."
+      },
+      "m": {
+        "hi": "(1) ध्वनि यांत्रिक अनुदैर्ध्य तरंग है, प्रकाश विद्युत-चुंबकीय अनुप्रस्थ तरंग। (2) ध्वनि निर्वात में नहीं चल सकती, प्रकाश निर्वात में चलता है। (3) वायु में ध्वनि की चाल ≈ 332 m/s है, जबकि प्रकाश की चाल 3 × 10⁸ m/s है।",
+        "en": "(1) Sound is mechanical longitudinal; light is electromagnetic transverse. (2) Sound needs a medium; light travels in vacuum. (3) Speed in air: ~332 m/s vs 3 × 10⁸ m/s."
+      },
+      "pts": [
+        {
+          "hi": "यांत्रिक अनुदैर्ध्य (माध्यम आवश्यक) बनाम विद्युत-चुंबकीय अनुप्रस्थ (निर्वात में भी)",
+          "en": "Mechanical longitudinal (needs medium) vs EM transverse (travels in vacuum)"
+        },
+        {
+          "hi": "वायु में चाल: ध्वनि ~332 m/s बनाम प्रकाश 3 × 10⁸ m/s",
+          "en": "Speed in air: sound ~332 m/s vs light 3 × 10⁸ m/s"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "बरसात के दिनों में बिजली की चमक पहले दिखाई देती है और बादलों की गर्जन बाद में सुनाई देती है — क्यों?",
+        "en": "Why is lightning seen before thunder is heard during a storm?"
+      },
+      "m": {
+        "hi": "वायु में प्रकाश की चाल (3 × 10⁸ m/s) ध्वनि की चाल (लगभग 332 m/s) से अत्यधिक है। यद्यपि बिजली चमकना और गर्जन एक साथ होते हैं, प्रकाश हम तक तुरंत पहुँच जाता है जबकि ध्वनि को आने में कुछ सेकंड लगते हैं।",
+        "en": "Light travels at 3 × 10⁸ m/s, vastly faster than sound (~332 m/s). Even though both occur together, light reaches our eyes almost instantaneously while thunder arrives seconds later."
+      },
+      "pts": [
+        {
+          "hi": "प्रकाश की चाल (3 × 10⁸ m/s) ध्वनि (~332 m/s) से अत्यधिक है",
+          "en": "Speed of light (3 × 10⁸ m/s) is vastly greater than sound (~332 m/s)"
+        },
+        {
+          "hi": "एक साथ उत्पन्न होने पर भी प्रकाश पहले पहुँचता है",
+          "en": "Despite simultaneous origin, light reaches eyes much earlier"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "तारत्व (Pitch), प्रबलता (Loudness) और गुणता (Timbre) को संक्षेप में समझाइए।",
+        "en": "Briefly explain pitch, loudness, and timbre of sound."
+      },
+      "m": {
+        "hi": "तारत्व आवृत्ति पर निर्भर करता है जिससे आवाज मोटी या पतली लगती है। प्रबलता आयाम पर निर्भर करती है जिससे ध्वनि तेज या धीमी सुनाई देती है। गुणता वह गुण है जिससे समान तारत्व व प्रबलता की दो ध्वनियों (जैसे सितार व बाँसुरी) में अंतर पहचानते हैं।",
+        "en": "Pitch depends on frequency (shrillness). Loudness depends on amplitude. Timbre distinguishes two sounds of the same pitch and loudness from different sources."
+      },
+      "pts": [
+        {
+          "hi": "तारत्व (आवृत्ति पर निर्भर) व प्रबलता (आयाम पर निर्भर)",
+          "en": "Pitch (depends on frequency) & loudness (depends on amplitude)"
+        },
+        {
+          "hi": "गुणता: समान तारत्व-प्रबलता की ध्वनियों में अंतर",
+          "en": "Timbre: distinguishes sounds of same pitch & loudness"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "प्रतिध्वनि (Echo) क्या है? स्पष्ट प्रतिध्वनि सुनने की आवश्यक शर्तें लिखिए।",
+        "en": "What is an echo? Write the necessary conditions to hear a distinct echo."
+      },
+      "m": {
+        "hi": "किसी विस्तृत अवरोध से ध्वनि के परावर्तित होकर पुनः स्पष्ट सुनाई देने को प्रतिध्वनि कहते हैं। शर्तें: (1) मूल व परावर्तित ध्वनि के बीच कम से कम 0.1 s (या 1/15 s) का अंतर हो; (2) अवरोध की न्यूनतम दूरी ≈ 17.2 m (344 m/s पर) हो; (3) परावर्तक सतह बड़ी हो।",
+        "en": "Echo is the distinct repetition of sound by reflection. Conditions: (1) time gap ≥ 0.1 s, (2) minimum obstacle distance ~17.2 m (at 344 m/s), (3) large reflecting surface."
+      },
+      "pts": [
+        {
+          "hi": "प्रतिध्वनि की परिभाषा",
+          "en": "Definition of echo"
+        },
+        {
+          "hi": "न्यूनतम दूरी व समय शर्त",
+          "en": "Min distance & time conditions"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-SHT-006",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अनुरणन (Reverberation) किसे कहते हैं? इसे कम करने के उपाय लिखिए।",
+        "en": "What is reverberation? How can it be reduced?"
+      },
+      "m": {
+        "hi": "बड़े हॉल या सभागार में दीवारों व छत से ध्वनि के बार-बार परावर्तन के कारण मूल ध्वनि रुकने के बाद भी कुछ समय तक सुनाई देते रहना अनुरणन है। इसे कम करने हेतु दीवारों पर फाइबर बोर्ड, खुरदरा प्लास्टर, मोटे पर्दे और गद्देदार सीटें लगाई जाती हैं।",
+        "en": "Persistence of sound in a large hall due to repeated reflections is reverberation. It is reduced using sound-absorbing fibreboard, heavy curtains, rough plaster, and cushioned seats."
+      },
+      "pts": [
+        {
+          "hi": "अनुरणन की परिभाषा",
+          "en": "Definition"
+        },
+        {
+          "hi": "कम करने के उपाय",
+          "en": "Measures to reduce it"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-SHT-007",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "अवश्रव्य, श्रव्य और पराश्रव्य तरंगों के आवृत्ति परास उदाहरण सहित लिखिए।",
+        "en": "Write the frequency ranges of infrasonic, audible, and ultrasonic waves with examples."
+      },
+      "m": {
+        "hi": "(1) अवश्रव्य: 20 Hz से कम (हाथी, व्हेल, भूकंप); (2) श्रव्य: 20 Hz से 20,000 Hz (मनुष्य द्वारा सुनी जाने वाली ध्वनि); (3) पराश्रव्य: 20,000 Hz से अधिक (चमगादड़, डॉल्फिन, सोनार)।",
+        "en": "(1) Infrasonic: < 20 Hz (elephants, whales); (2) Audible: 20 Hz – 20,000 Hz (humans); (3) Ultrasonic: > 20,000 Hz (bats, dolphins, SONAR)."
+      },
+      "pts": [
+        {
+          "hi": "अवश्रव्य (< 20 Hz) व श्रव्य (20 Hz – 20,000 Hz) उदाहरण सहित",
+          "en": "Infrasonic (< 20 Hz) & audible (20 Hz – 20,000 Hz) with examples"
+        },
+        {
+          "hi": "पराश्रव्य (> 20,000 Hz): चमगादड़, डॉल्फिन, सोनार",
+          "en": "Ultrasonic (> 20,000 Hz): bats, dolphins, SONAR"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-SHT-008",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "सोनिक बूम (Sonic Boom) क्या है? यह कैसे उत्पन्न होता है?",
+        "en": "What is a sonic boom and how is it produced?"
+      },
+      "m": {
+        "hi": "जब कोई पिंड (जैसे लड़ाकू विमान या गोली) वायु में ध्वनि की चाल से अधिक (पराध्वनिक) चाल से चलता है, तो हवा में प्रघाती तरंगें (Shock waves) उत्पन्न होती हैं जिनसे अत्यंत तेज व प्रबल ध्वनि निकलती है — इसे सोनिक बूम कहते हैं।",
+        "en": "When an object (supersonic jet, bullet) moves faster than sound in air, it produces shock waves carrying huge energy that create a sharp, loud explosion-like sound called a sonic boom."
+      },
+      "pts": [
+        {
+          "hi": "ध्वनि की चाल से अधिक (पराध्वनिक) चाल पर प्रघाती तरंगें बनना",
+          "en": "Shock waves formed when speed exceeds speed of sound (supersonic)"
+        },
+        {
+          "hi": "विस्फोट जैसी प्रबल ध्वनि का उत्पन्न होना (जेट विमान/गोली)",
+          "en": "Sharp, loud explosion-like sound produced (supersonic jet/bullet)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "[आँकिक] किसी ध्वनि तरंग का आवर्तकाल 0.002 s और तरंगदैर्ध्य 0.68 m है। इसकी आवृत्ति व चाल ज्ञात कीजिए।",
+        "en": "[Numerical] A sound wave has time period 0.002 s and wavelength 0.68 m. Find its frequency and speed."
+      },
+      "m": {
+        "hi": "आवृत्ति ν = 1/T = 1 / 0.002 = 500 Hz। तरंग की चाल v = νλ = 500 × 0.68 = 340 m/s।",
+        "en": "Frequency ν = 1/0.002 = 500 Hz. Speed v = νλ = 500 × 0.68 = 340 m/s."
+      },
+      "pts": [
+        {
+          "hi": "ν = 500 Hz",
+          "en": "ν = 500 Hz"
+        },
+        {
+          "hi": "v = 340 m/s",
+          "en": "v = 340 m/s"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "[आँकिक] एक चट्टान के सामने ताली बजाने के 3 s बाद प्रतिध्वनि सुनाई दी। यदि ध्वनि की चाल 346 m/s हो, तो चट्टान की दूरी ज्ञात कीजिए।",
+        "en": "[Numerical] An echo from a cliff is heard 3 s after clapping (v = 346 m/s). Find the distance to the cliff."
+      },
+      "m": {
+        "hi": "सूत्र 2d = v × t → d = (v × t)/2 = (346 × 3)/2 = 519 m।",
+        "en": "d = (v × t)/2 = (346 × 3)/2 = 519 m."
+      },
+      "pts": [
+        {
+          "hi": "सूत्र d = vt/2",
+          "en": "Formula d = vt/2"
+        },
+        {
+          "hi": "उत्तर: 519 m",
+          "en": "Answer: 519 m"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "बेल-जार प्रयोग द्वारा सिद्ध कीजिए कि ध्वनि के संचरण के लिए द्रव्यात्मक माध्यम की आवश्यकता होती है, तथा हवा में ध्वनि तरंग के संचरण (संपीडन व विरलन) की क्रियाविधि समझाइए।",
+        "en": "Prove using the Bell-Jar experiment that sound requires a material medium, and explain how sound propagates in air via compressions and rarefactions."
+      },
+      "m": {
+        "hi": "बेल-जार प्रयोग: एक काँच के बेल-जार में विद्युत घंटी लटकाकर नीचे से वायु-पंप जोड़ते हैं। स्विच दबाने पर घंटी बजती सुनाई देती है। जब वायु-पंप से जार की हवा धीरे-धीरे निकाली जाती है तो आवाज मंद होती जाती है और पूर्ण निर्वात बनने पर हथौड़ा चलता दिखने पर भी आवाज बिल्कुल सुनाई नहीं देती। पुनः हवा भरने पर आवाज आने लगती है — इससे सिद्ध होता है कि ध्वनि संचरण हेतु माध्यम अनिवार्य है। क्रियाविधि: जब स्वरित्र द्विभुज की भुजा आगे बढ़ती है तो सामने की हवा दबकर उच्च दाब/घनत्व क्षेत्र (संपीडन, C) बनाती है। पीछे हटने पर निम्न दाब क्षेत्र (विरलन, R) बनता है। संपीडन व विरलन की यह शृंखला माध्यम में आगे बढ़कर कान तक ध्वनि ऊर्जा पहुँचाती है।",
+        "en": "Bell-Jar Experiment: An electric bell suspended inside an airtight glass bell jar rings audibly when switched on. As a vacuum pump removes air, the sound fades and vanishes in vacuum even though the hammer visibly strikes the gong; admitting air restores sound, proving a medium is required. Propagation: A vibrating tuning fork pushes air forward creating high-pressure compressions (C) and pulls back creating low-pressure rarefactions (R), transmitting sound energy through the medium."
+      },
+      "pts": [
+        {
+          "hi": "बेल-जार प्रयोग की व्यवस्था (काँच का जार, विद्युत घंटी व निर्वात पंप)",
+          "en": "Bell-jar experiment setup (glass jar, electric bell & vacuum pump)"
+        },
+        {
+          "hi": "हवा निकालने पर ध्वनि का क्रमशः क्षीण होकर बंद होना → माध्यम आवश्यक सिद्ध",
+          "en": "Sound fades and stops as air is pumped out → proves medium is required"
+        },
+        {
+          "hi": "संपीडन (उच्च दाब/घनत्व) व विरलन (निम्न दाब/घनत्व) की परिभाषा",
+          "en": "Definition of compression (high pressure/density) & rarefaction (low pressure/density)"
+        },
+        {
+          "hi": "वायु में अनुदैर्ध्य तरंग के रूप में ध्वनि संचरण की प्रक्रिया",
+          "en": "Propagation of sound in air as longitudinal waves"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "पराश्रव्य तरंगें (Ultrasonic Waves) क्या हैं? चिकित्सा, उद्योग और नौसंचालन (SONAR) में इनके पाँच प्रमुख उपयोग लिखिए।",
+        "en": "What are ultrasonic waves? Describe five major applications in medicine, industry, and navigation (SONAR)."
+      },
+      "m": {
+        "hi": "20,000 Hz से अधिक आवृत्ति की ध्वनि तरंगें पराश्रव्य तरंगें कहलाती हैं। अत्यधिक ऊर्जा व अत्यंत छोटे तरंगदैर्ध्य के कारण इनके व्यापक उपयोग हैं: (1) SONAR (Sound Navigation And Ranging): जहाजों से पराश्रव्य संकेत भेजकर व परावर्तन समय मापकर (d = vt/2) समुद्र की गहराई, पनडुब्बी व हिमशैल का पता लगाया जाता है। (2) धातु दोष पहचान: पुलों व मशीनों के धातु ब्लॉकों में आंतरिक दरारों का पता लगाने में। (3) सूक्ष्म सफाई: घड़ियों व इलेक्ट्रॉनिक पुर्जों की सफाई में। (4) इकोकार्डियोग्राफी व अल्ट्रासोनोग्राफी: हृदय व आंतरिक अंगों की जाँच में। (5) गुर्दे की पथरी को सूक्ष्म कणों में तोड़ने में।",
+        "en": "Sound waves above 20,000 Hz are ultrasonic. Five uses: (1) SONAR: measures ocean depth and detects submarines/icebergs using d = vt/2. (2) Flaw detection: detects hidden cracks inside metal blocks. (3) Industrial cleaning: cleans intricate parts. (4) Echocardiography & Ultrasonography: medical imaging of heart and internal organs. (5) Breaking kidney stones into fine grains."
+      },
+      "pts": [
+        {
+          "hi": "पराश्रव्य तरंगों की परिभाषा (आवृत्ति > 20,000 Hz / 20 kHz)",
+          "en": "Definition of ultrasonic waves (frequency > 20,000 Hz / 20 kHz)"
+        },
+        {
+          "hi": "चिकित्सा में उपयोग — अल्ट्रासोनोग्राफी (USG) व इकोकार्डियोग्राफी (ECG)",
+          "en": "Medical uses — ultrasonography (USG) & echocardiography"
+        },
+        {
+          "hi": "उद्योग में उपयोग — धातु ब्लॉकों में दरारों की जाँच व सूक्ष्म पुर्जों की सफाई",
+          "en": "Industrial uses — detecting flaws in metal blocks & cleaning delicate parts"
+        },
+        {
+          "hi": "नौसंचालन में SONAR द्वारा समुद्र की गहराई व जलमग्न वस्तुओं का पता लगाना",
+          "en": "Navigation use — SONAR to measure sea depth & detect underwater objects"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "मानव कान (Human Ear) की संरचना के तीनों भागों और सुनने की क्रियाविधि का विस्तार से वर्णन कीजिए।",
+        "en": "Describe the three parts of the human ear and explain the mechanism of hearing in detail."
+      },
+      "m": {
+        "hi": "मानव कान के तीन भाग हैं: (1) बाह्य कान: इसमें कर्ण पल्लव (Pinna), कर्ण नलिका (Ear canal) और कर्णपटह (Eardrum) होते हैं। कर्ण पल्लव ध्वनि को एकत्रित कर नलिका द्वारा कर्णपटह तक पहुँचाता है। (2) मध्य कान: इसमें तीन छोटी हड्डियाँ — मुग्दरक (Hammer), निहाई (Anvil) और वलयक (Stirrup) होती हैं जो लीवर की तरह काम कर कर्णपटह के कंपनों को कई गुना प्रवर्धित करती हैं। (3) आंतरिक कान: इसमें द्रव से भरी घोंघे के आकार की कर्णावर्त (Cochlea) नली होती है। क्रियाविधि: ध्वनि तरंगें कर्णपटह को कंपित करती हैं → मध्य कान की तीनों हड्डियाँ कंपनों को बढ़ाकर कर्णावर्त तक भेजती हैं → कर्णावर्त इन दाब परिवर्तनों को विद्युत संकेतों में बदलकर श्रवण तंत्रिका (Auditory nerve) द्वारा मस्तिष्क को भेजता है, जहाँ ध्वनि की अनुभूति होती है।",
+        "en": "The human ear has three parts: (1) Outer ear: pinna collects sound and funnels it through the ear canal to the eardrum (tympanic membrane). (2) Middle ear: three bones — hammer, anvil, and stirrup — amplify eardrum vibrations. (3) Inner ear: fluid-filled coiled cochlea. Mechanism: Sound waves vibrate the eardrum → middle-ear bones amplify vibrations to the cochlea → cochlea converts them into electrical impulses sent via the auditory nerve to the brain."
+      },
+      "pts": [
+        {
+          "hi": "बाह्य कर्ण (कर्ण पल्लव, श्रवण नलिका व कर्णपटह/कान का पर्दा) की संरचना",
+          "en": "Structure of outer ear (pinna, auditory canal & eardrum/tympanum)"
+        },
+        {
+          "hi": "मध्य कर्ण की तीन अस्थियाँ (मैलियस, इनकस, स्टेपीज) जो कंपन को प्रवर्धित करती हैं",
+          "en": "Middle ear's three bones (malleus, incus, stapes) amplifying vibrations"
+        },
+        {
+          "hi": "अंतः कर्ण (कॉक्लिया/कर्णावर्त) जो दाब परिवर्तनों को विद्युत संकेतों में बदलता है",
+          "en": "Inner ear (cochlea) converting pressure variations into electrical signals"
+        },
+        {
+          "hi": "श्रवण तंत्रिका द्वारा संकेतों का मस्तिष्क तक पहुँचना व ध्वनि की पहचान",
+          "en": "Auditory nerve transmitting signals to brain for sound interpretation"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "ध्वनि के परावर्तन के दोनों नियम लिखिए तथा बहुलित परावर्तन के चार प्रमुख व्यावहारिक उपयोग (स्टेथोस्कोप, मेगाफोन, सभागार की वक्र छत आदि) समझाइए।",
+        "en": "State the two laws of reflection of sound and explain four practical applications of multiple reflection (stethoscope, megaphone, curved ceilings, etc.)."
+      },
+      "m": {
+        "hi": "ध्वनि परावर्तन के नियम: (1) आपतित ध्वनि, परावर्तित ध्वनि तथा आपतन बिंदु पर अभिलंब तीनों एक ही तल में होते हैं। (2) आपतन कोण सदैव परावर्तन कोण के बराबर होता है (∠i = ∠r)। बहुलित परावर्तन के उपयोग: (1) स्टेथोस्कोप: हृदय व फेफड़ों की धीमी धड़कन नली के अंदर बार-बार परावर्तित होकर डॉक्टर के कान तक स्पष्ट पहुँचती है। (2) मेगाफोन, हॉर्न व लाउडस्पीकर: शंक्वाकार नली बहुलित परावर्तन से ध्वनि को एक ही दिशा में प्रबलता से भेजती है। (3) सभागार की वक्र छत व ध्वनि बोर्ड: परावर्तन के बाद ध्वनि पूरे हॉल के सभी श्रोताओं तक समान रूप से पहुँचती है। (4) कर्णतूर्य (Ear-trumpet): कम सुनने वालों के लिए ध्वनि का आयाम बढ़ाता है।",
+        "en": "Laws of reflection: (1) Incident wave, reflected wave, and normal lie in the same plane. (2) Angle of incidence equals angle of reflection (∠i = ∠r). Uses of multiple reflection: (1) Stethoscope transmits faint heartbeats to doctor's ears; (2) Megaphones/horns direct sound forward; (3) Curved auditorium ceilings and soundboards distribute sound evenly; (4) Ear-trumpets amplify sound for hard-of-hearing persons."
+      },
+      "pts": [
+        {
+          "hi": "परावर्तन के दोनों नियम (∠i = ∠r तथा आपतित, परावर्तित किरण व अभिलंब एक तल में)",
+          "en": "Both laws of reflection (∠i = ∠r and incident ray, reflected ray, normal in one plane)"
+        },
+        {
+          "hi": "मेगाफोन/लाउडस्पीकर व हॉर्न में बहुलित परावर्तन से ध्वनि को एक दिशा में केंद्रित करना",
+          "en": "Megaphone/horn focusing sound in one direction via multiple reflection"
+        },
+        {
+          "hi": "स्टेथोस्कोप द्वारा हृदय/फेफड़ों की ध्वनि को डॉक्टर के कान तक पहुँचाना",
+          "en": "Stethoscope carrying heartbeat/lung sounds to doctor's ears"
+        },
+        {
+          "hi": "सभागारों/कंसर्ट हॉल की वक्राकार छत व ध्वनि पट्ट द्वारा समान ध्वनि वितरण",
+          "en": "Curved ceilings & soundboards in auditoriums for uniform sound distribution"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-11-LNG-005",
+      "t": "lng",
+      "d": 3,
+      "marks": 4,
+      "q": {
+        "hi": "[आँकिक] (क) किसी जहाज से भेजा गया सोनार संकेत समुद्र तल से परावर्तित होकर 3.42 s बाद लौटता है। यदि समुद्री जल में पराश्रव्य की चाल 1531 m/s हो, तो समुद्र की गहराई ज्ञात कीजिए। (ख) वायु में ध्वनि की चाल 340 m/s है। मानव श्रव्यता परास (20 Hz से 20 kHz) के संगत तरंगदैर्ध्य की सीमा निकालिए।",
+        "en": "[Numerical] (a) A SONAR pulse from a ship returns from the seabed after 3.42 s (v = 1531 m/s). Find the sea depth. (b) Speed of sound in air is 340 m/s. Find the wavelength range corresponding to the audible range (20 Hz to 20 kHz)."
+      },
+      "m": {
+        "hi": "(क) दिया है: v = 1531 m/s, t = 3.42 s। समुद्र की गहराई d = (v × t)/2 = (1531 × 3.42)/2 = 1531 × 1.71 = 2618.01 m ≈ 2.62 km। (ख) λ = v/ν। ν₁ = 20 Hz पर अधिकतम तरंगदैर्ध्य λ₁ = 340 / 20 = 17 m। ν₂ = 20,000 Hz पर न्यूनतम तरंगदैर्ध्य λ₂ = 340 / 20,000 = 0.017 m = 1.7 cm। अतः तरंगदैर्ध्य परास 1.7 cm से 17 m तक है।",
+        "en": "(a) d = (1531 × 3.42)/2 = 2618.01 m ≈ 2.62 km. (b) At 20 Hz: λ₁ = 340/20 = 17 m. At 20,000 Hz: λ₂ = 340/20,000 = 0.017 m = 1.7 cm. Wavelength range: 1.7 cm to 17 m."
+      },
+      "pts": [
+        {
+          "hi": "भाग (a): SONAR सूत्र 2d = v × t → d = (v × t)/2",
+          "en": "Part (a): SONAR formula 2d = v × t → d = (v × t)/2"
+        },
+        {
+          "hi": "भाग (a): समुद्र की गहराई d = (1531 × 3.42)/2 = 2618.01 m (≈ 2618 m)",
+          "en": "Part (a): Sea depth d = (1531 × 3.42)/2 = 2618.01 m (≈ 2618 m)"
+        },
+        {
+          "hi": "भाग (b): 20 Hz हेतु तरंगदैर्घ्य λ₁ = v/ν₁ = 340/20 = 17 m",
+          "en": "Part (b): Wavelength for 20 Hz: λ₁ = v/ν₁ = 340/20 = 17 m"
+        },
+        {
+          "hi": "भाग (b): 20,000 Hz हेतु λ₂ = 340/20000 = 0.017 m = 1.7 cm (परास: 1.7 cm से 17 m)",
+          "en": "Part (b): For 20,000 Hz: λ₂ = 0.017 m = 1.7 cm (range: 1.7 cm to 17 m)"
+        }
+      ]
+    }
+  ]
+}

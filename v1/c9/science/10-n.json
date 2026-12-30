@@ -1,0 +1,589 @@
+{
+  "schema": 1,
+  "id": "9-SCI-10",
+  "cls": "9",
+  "sub": "science",
+  "part": "physics",
+  "ch": "10",
+  "v": 1,
+  "lang": "both",
+  "icon": "🔋",
+  "title": {
+    "hi": "कार्य, ऊर्जा और शक्ति",
+    "en": "Work, Energy and Power"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "यांत्रिक कार्य (W = Fs cosθ), धनात्मक, ऋणात्मक व शून्य कार्य तथा जूल-अर्ग संबंध",
+        "en": "Mechanical Work (W = Fs cosθ), Positive, Negative & Zero Work, Joule-Erg"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "ऊर्जा, गतिज ऊर्जा (½mv²), कार्य-ऊर्जा प्रमेय एवं स्थितिज ऊर्जा (mgh)",
+        "en": "Energy, Kinetic Energy (½mv²), Work-Energy Theorem & Potential Energy (mgh)"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "अयांत्रिक ऊर्जा के रूप (नाभिकीय संलयन-विखंडन सहित), ऊर्जा रूपांतरण व संरक्षण सिद्धांत",
+        "en": "Non-Mechanical Energy Forms (incl. Fusion/Fission), Transformation & Conservation"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "शक्ति (P = W/t), वाट, अश्वशक्ति (HP), व्यावसायिक मात्रक (1 kWh / BOT Unit) व आँकिक प्रश्न",
+        "en": "Power (P = W/t), Watt, Horsepower (HP), Commercial Unit (1 kWh / BOT) & Numericals"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार — कार्य, ऊर्जा और शक्ति",
+          "en": "Chapter Summary — Work, Energy and Power"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "भौतिकी में ==कार्य (Work)== तभी होता है जब वस्तु पर बल लगे और बल की दिशा में विस्थापन हो: **W = F · s · cosθ**। कार्य अदिश राशि है जिसका SI मात्रक **जूल (J = N·m)** और CGS मात्रक **अर्ग (1 J = 10⁷ erg)** है। कार्य करने की क्षमता को **ऊर्जा (Energy, SI: जूल)** कहते हैं। यांत्रिक ऊर्जा दो प्रकार की होती है: गति के कारण **गतिज ऊर्जा (E_k = ½mv²)** तथा स्थिति/आकृति के कारण **स्थितिज ऊर्जा (E_p = mgh)**।",
+          "en": "In physics, ==Work== is done only when a force produces displacement: **W = F · s · cosθ**. Work is a scalar with SI unit **joule (J = N·m)** and CGS unit **erg (1 J = 10⁷ erg)**. Capacity to do work is **Energy (SI: joule)**. Mechanical energy is the sum of **Kinetic Energy (E_k = ½mv²)** and **Potential Energy (E_p = mgh)**."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 150\" role=\"img\" aria-label=\"Positive, Zero, and Negative Work\">\n  <defs>\n    <marker id=\"a10g\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#14b8a6\"/></marker>\n    <marker id=\"a10b\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#3b82f6\"/></marker>\n    <marker id=\"a10r\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L6,3 L0,6 Z\" fill=\"#ef4444\"/></marker>\n  </defs>\n  <rect x=\"6\" y=\"8\" width=\"110\" height=\"134\" rx=\"10\" fill=\"#14b8a6\" fill-opacity=\"0.08\" stroke=\"#14b8a6\" stroke-width=\"1.3\"/>\n  <text x=\"61\" y=\"25\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#14b8a6\">धनात्मक कार्य (+)</text>\n  <rect x=\"26\" y=\"56\" width=\"26\" height=\"22\" rx=\"4\" fill=\"#14b8a6\" fill-opacity=\"0.3\" stroke=\"#14b8a6\" stroke-width=\"1.4\"/>\n  <line x1=\"52\" y1=\"63\" x2=\"96\" y2=\"63\" stroke=\"#14b8a6\" stroke-width=\"2\" marker-end=\"url(#a10g)\"/>\n  <line x1=\"52\" y1=\"73\" x2=\"96\" y2=\"73\" stroke=\"#3b82f6\" stroke-width=\"2\" marker-end=\"url(#a10b)\"/>\n  <text x=\"74\" y=\"58\" font-size=\"8.5\" font-weight=\"700\" fill=\"#14b8a6\">F</text>\n  <text x=\"74\" y=\"86\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3b82f6\">s</text>\n  <text x=\"61\" y=\"108\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">θ = 0°</text>\n  <text x=\"61\" y=\"125\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#14b8a6\">W = +Fs</text>\n\n  <rect x=\"125\" y=\"8\" width=\"110\" height=\"134\" rx=\"10\" fill=\"#f59e0b\" fill-opacity=\"0.08\" stroke=\"#f59e0b\" stroke-width=\"1.3\"/>\n  <text x=\"180\" y=\"25\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#f59e0b\">शून्य कार्य (0)</text>\n  <rect x=\"150\" y=\"64\" width=\"26\" height=\"22\" rx=\"4\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#f59e0b\" stroke-width=\"1.4\"/>\n  <line x1=\"163\" y1=\"64\" x2=\"163\" y2=\"34\" stroke=\"#ef4444\" stroke-width=\"2\" marker-end=\"url(#a10r)\"/>\n  <line x1=\"176\" y1=\"75\" x2=\"216\" y2=\"75\" stroke=\"#3b82f6\" stroke-width=\"2\" marker-end=\"url(#a10b)\"/>\n  <text x=\"171\" y=\"45\" font-size=\"8.5\" font-weight=\"700\" fill=\"#ef4444\">F</text>\n  <text x=\"200\" y=\"69\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3b82f6\">s</text>\n  <text x=\"180\" y=\"108\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">θ = 90°</text>\n  <text x=\"180\" y=\"125\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#f59e0b\">W = 0</text>\n\n  <rect x=\"244\" y=\"8\" width=\"110\" height=\"134\" rx=\"10\" fill=\"#ef4444\" fill-opacity=\"0.08\" stroke=\"#ef4444\" stroke-width=\"1.3\"/>\n  <text x=\"299\" y=\"25\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">ऋणात्मक कार्य (-)</text>\n  <rect x=\"286\" y=\"56\" width=\"26\" height=\"22\" rx=\"4\" fill=\"#ef4444\" fill-opacity=\"0.3\" stroke=\"#ef4444\" stroke-width=\"1.4\"/>\n  <line x1=\"286\" y1=\"67\" x2=\"254\" y2=\"67\" stroke=\"#ef4444\" stroke-width=\"2\" marker-end=\"url(#a10r)\"/>\n  <line x1=\"312\" y1=\"67\" x2=\"344\" y2=\"67\" stroke=\"#3b82f6\" stroke-width=\"2\" marker-end=\"url(#a10b)\"/>\n  <text x=\"266\" y=\"61\" font-size=\"8.5\" font-weight=\"700\" fill=\"#ef4444\">F</text>\n  <text x=\"330\" y=\"61\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3b82f6\">s</text>\n  <text x=\"299\" y=\"108\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\">θ = 180°</text>\n  <text x=\"299\" y=\"125\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#ef4444\">W = -Fs</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 1: बल और विस्थापन के बीच कोण (θ) के अनुसार धनात्मक, शून्य और ऋणात्मक कार्य",
+          "en": "Fig 1: Positive (0°), Zero (90°), and Negative (180°) work based on angle θ between F and s"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==ऊर्जा संरक्षण का सिद्धांत== बताता है कि ऊर्जा न तो उत्पन्न की जा सकती है और न ही नष्ट, केवल एक रूप से दूसरे रूप में बदली जा सकती है। कार्य करने की समय-दर को **शक्ति (Power, P = W/t)** कहते हैं (SI मात्रक: **वाट, 1 W = 1 J/s**; 1 HP = 746 W)। विद्युत ऊर्जा का व्यावसायिक मात्रक **1 किलोवाट-घंटा (1 kWh / 1 BOT Unit) = 3.6 × 10⁶ J** है।",
+          "en": "The ==Law of Conservation of Energy== states that energy can neither be created nor destroyed, only transformed. The rate of doing work is **Power (P = W/t)** (SI unit: **watt, 1 W = 1 J/s**; 1 HP = 746 W). The commercial unit of energy is **1 kilowatt-hour (1 kWh / 1 BOT Unit) = 3.6 × 10⁶ J**."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "त्वरित पुनरावृत्ति बिंदु (Quick Revision)",
+          "en": "Quick Revision Notes"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==कार्य की 3 स्थितियाँ==: θ = 0° (धनात्मक: W = +Fs), θ = 90° (शून्य: W = 0 — जैसे कुली द्वारा क्षैतिज चलना या वृत्ताकार पथ पर अभिकेंद्र बल), θ = 180° (ऋणात्मक: W = -Fs — जैसे घर्षण या ऊपर फेंकी गेंद पर गुरुत्व बल)।",
+            "en": "==3 Cases of Work==: θ = 0° (Positive: +Fs), θ = 90° (Zero: 0 — e.g., porter walking horizontally or centripetal force in circular orbit), θ = 180° (Negative: -Fs — e.g., friction or gravity on rising ball)."
+          },
+          {
+            "hi": "**गतिज ऊर्जा (E_k = ½mv²)**: द्रव्यमान दुगुना करने पर E_k दुगुनी और **वेग दुगुना करने पर E_k चौगुनी (4×)** हो जाती है। **कार्य-ऊर्जा प्रमेय**: किया गया कार्य = गतिज ऊर्जा में परिवर्तन (W = ½mv² - ½mu²)।",
+            "en": "**Kinetic Energy (E_k = ½mv²)**: Doubling mass doubles E_k; **doubling velocity quadruples E_k (4×)**. **Work-Energy Theorem**: Work done = change in KE (W = ½mv² - ½mu²)."
+          },
+          {
+            "hi": "**स्थितिज ऊर्जा (E_p = mgh)**: यह केवल प्रारंभिक व अंतिम ऊँचाई पर निर्भर करती है, **पथ पर नहीं**। दबी स्प्रिंग, तनी धनुष डोरी व गुलेल में प्रत्यास्थ स्थितिज ऊर्जा होती है।",
+            "en": "**Potential Energy (E_p = mgh)**: Depends only on vertical height difference, **not on the path taken**. Compressed springs and stretched bows store elastic potential energy."
+          },
+          {
+            "hi": "==ऊर्जा के अयांत्रिक रूप==: ऊष्मा, रासायनिक, ध्वनि, विद्युत, सौर व नाभिकीय ऊर्जा (**संलयन**: हल्के नाभिक जुड़ना — सूर्य; **विखंडन**: भारी नाभिक टूटना — परमाणु भट्ठी)।",
+            "en": "==Non-Mechanical Energy==: Heat, chemical, sound, electrical, solar, and nuclear energy (**Fusion**: light nuclei combine — Sun; **Fission**: heavy nucleus splits — reactor)."
+          },
+          {
+            "hi": "==शक्ति व व्यावसायिक ऊर्जा==: P = W/t = F·v (अदिश)। 1 kW = 10³ W, 1 MW = 10⁶ W, 1 GW = 10⁹ W, 1 HP = 746 W। 1 यूनिट (1 kWh / 1 BOT Unit) = 3.6 × 10⁶ J।",
+            "en": "==Power & Commercial Unit==: P = W/t = F·v (scalar). 1 kW = 10³ W, 1 MW = 10⁶ W, 1 GW = 10⁹ W, 1 HP = 746 W. 1 Unit (1 kWh / 1 BOT Unit) = 3.6 × 10⁶ J."
+          }
+        ]
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "भौतिक राशि",
+            "en": "Physical Quantity"
+          },
+          {
+            "hi": "प्रमुख सूत्र",
+            "en": "Key Formula"
+          },
+          {
+            "hi": "SI मात्रक व प्रकृति",
+            "en": "SI Unit & Type"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "कार्य (Work)",
+              "en": "Work"
+            },
+            {
+              "hi": "W = Fs cosθ",
+              "en": "W = Fs cosθ"
+            },
+            {
+              "hi": "जूल (J = N·m), अदिश",
+              "en": "Joule (J), Scalar"
+            }
+          ],
+          [
+            {
+              "hi": "गतिज ऊर्जा (KE)",
+              "en": "Kinetic Energy"
+            },
+            {
+              "hi": "E_k = ½mv²",
+              "en": "E_k = ½mv²"
+            },
+            {
+              "hi": "जूल (J), अदिश",
+              "en": "Joule (J), Scalar"
+            }
+          ],
+          [
+            {
+              "hi": "स्थितिज ऊर्जा (PE)",
+              "en": "Potential Energy"
+            },
+            {
+              "hi": "E_p = mgh",
+              "en": "E_p = mgh"
+            },
+            {
+              "hi": "जूल (J), अदिश",
+              "en": "Joule (J), Scalar"
+            }
+          ],
+          [
+            {
+              "hi": "शक्ति (Power)",
+              "en": "Power"
+            },
+            {
+              "hi": "P = W/t",
+              "en": "P = W/t"
+            },
+            {
+              "hi": "वाट (W = J/s), अदिश",
+              "en": "Watt (W), Scalar"
+            }
+          ]
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. कार्य की व्यापक परिभाषा, जूल-अर्ग संबंध और गतिज-स्थितिज ऊर्जा की व्युत्पत्ति",
+          "en": "1. General Work Formula, Joule-Erg Relation & Derivation of KE and PE"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "यांत्रिक कार्य के लिए दो शर्तें अनिवार्य हैं: (1) वस्तु पर बल लगना चाहिए और (2) वस्तु विस्थापित होनी चाहिए। व्यापक सूत्र **W = F·s·cosθ** है (दो सदिशों का अदिश गुणनफल)। 1 J = 1 kg·m²/s² = 1000 g × (100 cm)²/s² = **10⁷ erg**। **गतिज ऊर्जा की व्युत्पत्ति**: माना m द्रव्यमान की वस्तु विराम (u = 0) से बल F के प्रभाव में s दूरी चलकर वेग v प्राप्त करती है। v² = u² + 2as → s = v²/(2a)। अतः W = F·s = (ma) × v²/(2a) = ==½mv²==। यदि प्रारंभिक वेग u हो तो कार्य-ऊर्जा प्रमेय से **W = ½mv² - ½mu²**। **स्थितिज ऊर्जा**: m द्रव्यमान की वस्तु को गुरुत्व बल (mg) के विरुद्ध h ऊँचाई तक उठाने में कार्य W = mg × h = **mgh**।",
+          "en": "Two conditions for mechanical work: a force must act and displacement must occur. General formula **W = F·s·cosθ** (scalar dot product). 1 J = 10⁷ erg. **KE Derivation**: For mass m starting from rest (u = 0) reaching speed v over distance s under force F: s = v²/(2a), so W = F·s = (ma)(v²/2a) = ==½mv²==. With initial velocity u, Work-Energy Theorem gives **W = ½mv² - ½mu²**. **PE Derivation**: Lifting mass m against gravity (mg) to height h requires W = mg × h = **mgh**."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. ऊर्जा रूपांतरण, ऊर्जा संरक्षण (मुक्त पतन व सरल लोलक) तथा नाभिकीय ऊर्जा",
+          "en": "2. Energy Transformations, Conservation (Free Fall & Pendulum) & Nuclear Energy"
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 360 156\" role=\"img\" aria-label=\"Conservation of Energy in Free Fall\">\n  <rect x=\"6\" y=\"6\" width=\"348\" height=\"144\" rx=\"10\" fill=\"#a855f7\" fill-opacity=\"0.06\" stroke=\"#a855f7\" stroke-width=\"1.3\"/>\n  <text x=\"180\" y=\"23\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#a855f7\">मुक्त पतन में ऊर्जा संरक्षण (E_p + E_k = mgh = नियत)</text>\n  <line x1=\"60\" y1=\"42\" x2=\"60\" y2=\"132\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"30\" y1=\"132\" x2=\"96\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <circle cx=\"60\" cy=\"42\" r=\"7\" fill=\"#ef4444\"/>\n  <circle cx=\"60\" cy=\"87\" r=\"7\" fill=\"#f59e0b\"/>\n  <circle cx=\"60\" cy=\"125\" r=\"7\" fill=\"#14b8a6\"/>\n  <text x=\"44\" y=\"46\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"end\" fill=\"#ef4444\">A (h)</text>\n  <text x=\"44\" y=\"91\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"end\" fill=\"#f59e0b\">B (h-s)</text>\n  <text x=\"44\" y=\"128\" font-size=\"9.5\" font-weight=\"700\" text-anchor=\"end\" fill=\"#14b8a6\">C (0)</text>\n\n  <rect x=\"110\" y=\"34\" width=\"234\" height=\"28\" rx=\"6\" fill=\"#ef4444\" fill-opacity=\"0.12\" stroke=\"#ef4444\" stroke-width=\"1\"/>\n  <text x=\"118\" y=\"51\" font-size=\"8.8\" fill=\"currentColor\"><tspan font-weight=\"700\" fill=\"#ef4444\">बिंदु A:</tspan> E_p = mgh,  E_k = 0  →  कुल = mgh</text>\n\n  <rect x=\"110\" y=\"72\" width=\"234\" height=\"28\" rx=\"6\" fill=\"#f59e0b\" fill-opacity=\"0.12\" stroke=\"#f59e0b\" stroke-width=\"1\"/>\n  <text x=\"118\" y=\"89\" font-size=\"8.8\" fill=\"currentColor\"><tspan font-weight=\"700\" fill=\"#f59e0b\">बिंदु B:</tspan> E_p = mg(h-s), E_k = mgs → कुल = mgh</text>\n\n  <rect x=\"110\" y=\"110\" width=\"234\" height=\"28\" rx=\"6\" fill=\"#14b8a6\" fill-opacity=\"0.12\" stroke=\"#14b8a6\" stroke-width=\"1\"/>\n  <text x=\"118\" y=\"127\" font-size=\"8.8\" fill=\"currentColor\"><tspan font-weight=\"700\" fill=\"#14b8a6\">बिंदु C:</tspan> E_p = 0,  E_k = mgh  →  कुल = mgh</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 2: मुक्त पतन में हर बिंदु पर कुल यांत्रिक ऊर्जा (E_p + E_k = mgh) संरक्षित रहती है",
+          "en": "Fig 2: Total mechanical energy (E_p + E_k = mgh) stays constant at every point during free fall"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "दैनिक जीवन में ऊर्जा रूपांतरण: (1) जलविद्युत संयंत्र — स्थितिज → गतिज → विद्युत ऊर्जा; (2) टॉर्च सेल — रासायनिक → विद्युत → प्रकाश व ऊष्मा; (3) विद्युत पंखा — विद्युत → यांत्रिक; (4) कोयला/लालटेन जलना — रासायनिक → ऊष्मा व प्रकाश। **मुक्त पतन में संरक्षण** (चित्र 2): शीर्ष बिंदु A पर कुल ऊर्जा = mgh + 0 = mgh; मध्य बिंदु B (s नीचे) पर v² = 2gs → E_k = mgs, E_p = mg(h-s) → कुल = mgh; भूमि C पर E_p = 0, E_k = mgh → कुल = mgh। **सरल लोलक** में चरम बिंदुओं पर केवल स्थितिज ऊर्जा और माध्य स्थिति O पर केवल गतिज ऊर्जा होती है। **नाभिकीय ऊर्जा**: दो हल्के नाभिकों का जुड़ना ==नाभिकीय संलयन (Nuclear Fusion)== और भारी नाभिक का टूटना ==नाभिकीय विखंडन (Nuclear Fission)== है।",
+          "en": "Energy transformations: hydroelectric dam (PE → KE → Electrical), torch cell (Chemical → Electrical → Light/Heat), electric fan (Electrical → Mechanical), burning coal (Chemical → Heat/Light). **Free Fall Conservation** (Fig 2): At A (top), E = mgh; at B (depth s), E_p = mg(h-s) and E_k = mgs so E = mgh; at C (ground), E_p = 0 and E_k = mgh. In a **simple pendulum**, extreme positions have pure PE while mean position has pure KE. **Nuclear energy**: joining light nuclei is ==nuclear fusion==; splitting a heavy nucleus is ==nuclear fission==."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. शक्ति, औसत शक्ति और व्यावसायिक ऊर्जा मात्रक (BOT Unit / kWh)",
+          "en": "3. Power, Average Power & Commercial Unit of Energy (BOT Unit / kWh)"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "एकांक समय में किए गए कार्य को **शक्ति (P = W/t)** कहते हैं। यदि 1 सेकंड में 1 जूल कार्य हो तो शक्ति **1 वाट (1 W = 1 J/s)** कहलाती है। मशीनों की शक्ति प्रायः अश्वशक्ति (1 HP = 746 W) में मापते हैं। **औसत शक्ति** = कुल उपयोग की गई ऊर्जा / कुल लिया गया समय। घरेलू बिजली बिलों के लिए जूल बहुत छोटा मात्रक है, अतः ==किलोवाट-घंटा (kWh या Board of Trade / BOT Unit)== प्रयोग होता है: 1 kWh = 1000 W × 3600 s = **3.6 × 10⁶ J**। इसे ही सामान्य भाषा में **1 यूनिट बिजली** कहते हैं।",
+          "en": "Work done per unit time is **power (P = W/t)**; 1 J/s = **1 watt (W)**. Engines are often rated in horsepower (1 HP = 746 W). **Average power** = total energy consumed / total time taken. For electricity billing, ==1 kilowatt-hour (1 kWh or 1 BOT Unit)== is used: 1 kWh = 1000 W × 3600 s = **3.6 × 10⁶ J**, commonly called **1 unit**."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. हल किए गए आँकिक उदाहरण (Solved Numericals)",
+          "en": "4. Solved Numerical Examples"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "**उदाहरण 1 (कुली द्वारा कार्य):** एक कुली 15 kg का बोझ जमीन से 1.5 m ऊपर सिर पर रखता है (g = 10 m/s²)। कार्य निकालें। **हल:** W = mgh = 15 × 10 × 1.5 = **225 J**।",
+            "en": "**Ex 1 (Lifting Load):** A porter lifts 15 kg luggage to 1.5 m height (g = 10 m/s²). **Sol:** W = mgh = 15 × 10 × 1.5 = **225 J**."
+          },
+          {
+            "hi": "**उदाहरण 2 (गतिज ऊर्जा):** 15 kg द्रव्यमान की वस्तु 4 m/s के वेग से चल रही है। इसकी गतिज ऊर्जा क्या होगी? **हल:** E_k = ½mv² = ½ × 15 × 4² = ½ × 15 × 16 = **120 J**।",
+            "en": "**Ex 2 (Kinetic Energy):** A 15 kg object moves at 4 m/s. **Sol:** E_k = ½ × 15 × 16 = **120 J**."
+          },
+          {
+            "hi": "**उदाहरण 3 (कार्य-ऊर्जा प्रमेय):** 20 kg की वस्तु का वेग 5 m/s से 2 m/s करने में बल द्वारा किया कार्य निकालें। **हल:** W = ½m(v² - u²) = ½ × 20 × (4 - 25) = 10 × (-21) = **-210 J**।",
+            "en": "**Ex 3 (Work-Energy Theorem):** Velocity of 20 kg mass changes from 5 m/s to 2 m/s. **Sol:** W = ½(20)(4 - 25) = **-210 J**."
+          },
+          {
+            "hi": "**उदाहरण 4 (बिजली बिल / kWh):** 500 W का एक हीटर प्रतिदिन 4 घंटे चलता है। 30 दिनों में कितनी यूनिट (kWh) बिजली खर्च होगी? **हल:** ऊर्जा = (500/1000) kW × 4 h × 30 दिन = 0.5 × 120 = **60 यूनिट (60 kWh)**।",
+            "en": "**Ex 4 (Electricity Units):** A 500 W heater runs 4 hours/day for 30 days. **Sol:** Energy = 0.5 kW × 4 h × 30 = **60 units (60 kWh)**."
+          }
+        ]
+      },
+      {
+        "t": "mistake",
+        "text": {
+          "hi": "सामान्य गलती: छात्र अक्सर किलोवाट-घंटा (kWh) को 'शक्ति' का मात्रक समझ लेते हैं। याद रखें — !!किलोवाट (kW) शक्ति का मात्रक है, जबकि किलोवाट-घंटा (kWh) ऊर्जा का व्यावसायिक मात्रक है (1 kWh = 3.6 × 10⁶ J)!!।",
+          "en": "Common Mistake: Students often confuse kilowatt-hour (kWh) with power. Remember — !!kilowatt (kW) is a unit of power, whereas kilowatt-hour (kWh) is a unit of ENERGY (1 kWh = 3.6 × 10⁶ J)!!."
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख शब्दावली (Key Terms)",
+          "en": "Key Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==कार्य (Work)==: बल और बल की दिशा में विस्थापन का गुणनफल (W = Fs cosθ, SI: जूल)।",
+            "en": "==Work==: Product of force and displacement in the direction of force (W = Fs cosθ, SI: joule)."
+          },
+          {
+            "hi": "==गतिज ऊर्जा (Kinetic Energy)==: किसी वस्तु में उसकी गति के कारण निहित ऊर्जा (E_k = ½mv²)।",
+            "en": "==Kinetic Energy==: Energy possessed by an object due to its motion (E_k = ½mv²)."
+          },
+          {
+            "hi": "==स्थितिज ऊर्जा (Potential Energy)==: वस्तु की स्थिति या आकृति में परिवर्तन के कारण संचित ऊर्जा (E_p = mgh)।",
+            "en": "==Potential Energy==: Energy stored due to position or configuration (E_p = mgh)."
+          },
+          {
+            "hi": "==यांत्रिक ऊर्जा (Mechanical Energy)==: किसी वस्तु की गतिज ऊर्जा और स्थितिज ऊर्जा का योगफल।",
+            "en": "==Mechanical Energy==: Sum of kinetic and potential energies of an object."
+          },
+          {
+            "hi": "==शक्ति (Power)==: कार्य करने या ऊर्जा रूपांतरण की समय-दर (P = W/t, SI: वाट)।",
+            "en": "==Power==: Rate of doing work or energy transfer (P = W/t, SI: watt)."
+          },
+          {
+            "hi": "==किलोवाट-घंटा (kWh / BOT Unit)==: विद्युत ऊर्जा का व्यावसायिक मात्रक; 1 kWh = 3.6 × 10⁶ J।",
+            "en": "==Kilowatt-hour (kWh / BOT Unit)==: Commercial unit of electrical energy; 1 kWh = 3.6 × 10⁶ J."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SCI-10-FC-001",
+      "f": {
+        "hi": "कार्य (Work) का व्यापक सूत्र, प्रकृति और SI मात्रक क्या है?",
+        "en": "State the general formula, nature, and SI unit of work."
+      },
+      "b": {
+        "hi": "W = Fs cosθ; अदिश राशि; SI मात्रक जूल (1 J = 1 N·m)।",
+        "en": "W = Fs cosθ; scalar; SI unit joule (1 J = 1 N·m)."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-002",
+      "f": {
+        "hi": "1 जूल कितने अर्ग के बराबर होता है?",
+        "en": "1 joule equals how many ergs?"
+      },
+      "b": {
+        "hi": "1 J = 10⁷ erg (अतः 1 erg = 10⁻⁷ J)।",
+        "en": "1 J = 10⁷ erg (so 1 erg = 10⁻⁷ J)."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-003",
+      "f": {
+        "hi": "जब बल और विस्थापन के बीच का कोण 90° हो तो किया गया कार्य कितना होगा?",
+        "en": "What is work done when the angle between force and displacement is 90°?"
+      },
+      "b": {
+        "hi": "शून्य (W = Fs cos90° = 0)।",
+        "en": "Zero (W = Fs cos90° = 0)."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-004",
+      "f": {
+        "hi": "जब बल और विस्थापन विपरीत दिशा (180°) में हों तो कार्य कैसा होता है?",
+        "en": "What is the sign of work when force and displacement are opposite (180°)?"
+      },
+      "b": {
+        "hi": "ऋणात्मक कार्य (W = -Fs)।",
+        "en": "Negative work (W = -Fs)."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-005",
+      "f": {
+        "hi": "सिर पर बोझ रखकर समतल सड़क पर चलने वाले कुली द्वारा गुरुत्व बल के विरुद्ध किया कार्य कितना है?",
+        "en": "Work done against gravity by a porter walking on a level road with a load on his head is:"
+      },
+      "b": {
+        "hi": "शून्य, क्योंकि बल (ऊर्ध्वाधर) और विस्थापन (क्षैतिज) के बीच कोण 90° है।",
+        "en": "Zero, because force (vertical) is perpendicular (90°) to displacement (horizontal)."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-006",
+      "f": {
+        "hi": "वृत्ताकार पथ पर घूमती पृथ्वी पर सूर्य के गुरुत्वाकर्षण बल द्वारा किया गया कार्य कितना है?",
+        "en": "Work done by Sun's gravity on Earth moving in a circular orbit is:"
+      },
+      "b": {
+        "hi": "शून्य (अभिकेंद्र बल विस्थापन के सदैव लंबवत होता है)।",
+        "en": "Zero (centripetal force is always perpendicular to displacement)."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-007",
+      "f": {
+        "hi": "ऊर्जा (Energy) की परिभाषा और SI मात्रक लिखिए।",
+        "en": "Define energy and state its SI unit."
+      },
+      "b": {
+        "hi": "कार्य करने की क्षमता को ऊर्जा कहते हैं; SI मात्रक जूल (J), अदिश राशि।",
+        "en": "Capacity to do work; SI unit joule (J), scalar."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-008",
+      "f": {
+        "hi": "यांत्रिक ऊर्जा किन दो ऊर्जाओं का योग होती है?",
+        "en": "Mechanical energy is the sum of which two energies?"
+      },
+      "b": {
+        "hi": "गतिज ऊर्जा (E_k) और स्थितिज ऊर्जा (E_p) का योग।",
+        "en": "Kinetic energy (E_k) and Potential energy (E_p)."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-009",
+      "f": {
+        "hi": "गतिज ऊर्जा का सूत्र क्या है?",
+        "en": "What is the formula for kinetic energy?"
+      },
+      "b": {
+        "hi": "E_k = ½mv²।",
+        "en": "E_k = ½mv²."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-010",
+      "f": {
+        "hi": "यदि किसी वस्तु का वेग दुगुना कर दिया जाए तो उसकी गतिज ऊर्जा कितनी गुनी हो जाएगी?",
+        "en": "If velocity of an object is doubled, its kinetic energy becomes:"
+      },
+      "b": {
+        "hi": "चार गुनी (4×), क्योंकि E_k ∝ v²।",
+        "en": "Four times (4×), since E_k ∝ v²."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-011",
+      "f": {
+        "hi": "कार्य-ऊर्जा प्रमेय (Work-Energy Theorem) क्या है?",
+        "en": "State the Work-Energy Theorem."
+      },
+      "b": {
+        "hi": "किसी बल द्वारा किया गया कार्य वस्तु की गतिज ऊर्जा में परिवर्तन के बराबर होता है (W = ½mv² - ½mu²)।",
+        "en": "Work done by a force equals change in kinetic energy (W = ½mv² - ½mu²)."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-012",
+      "f": {
+        "hi": "गुरुत्वीय स्थितिज ऊर्जा का सूत्र क्या है और यह किस पर निर्भर नहीं करती?",
+        "en": "Formula for gravitational PE and what does it NOT depend on?"
+      },
+      "b": {
+        "hi": "E_p = mgh; यह तय किए गए पथ (Path) पर निर्भर नहीं करती, केवल ऊँचाई h पर।",
+        "en": "E_p = mgh; independent of path taken, depends only on vertical height h."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-013",
+      "f": {
+        "hi": "चाबी भरी घड़ी की कमानी और तनी हुई गुलेल में कौन-सी ऊर्जा संचित होती है?",
+        "en": "Which energy is stored in a wound clock spring or stretched catapult?"
+      },
+      "b": {
+        "hi": "प्रत्यास्थ स्थितिज ऊर्जा (Elastic Potential Energy)।",
+        "en": "Elastic Potential Energy."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-014",
+      "f": {
+        "hi": "ऊर्जा संरक्षण का सिद्धांत क्या है?",
+        "en": "State the Law of Conservation of Energy."
+      },
+      "b": {
+        "hi": "ऊर्जा न तो उत्पन्न की जा सकती है और न ही नष्ट, केवल एक रूप से दूसरे रूप में रूपांतरित होती है।",
+        "en": "Energy can neither be created nor destroyed; it only transforms from one form to another."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-015",
+      "f": {
+        "hi": "मुक्त पतन करती वस्तु की भूमि से टकराने से ठीक पहले कुल ऊर्जा किस रूप में होती है?",
+        "en": "Just before hitting the ground, a freely falling body's energy is purely in what form?"
+      },
+      "b": {
+        "hi": "संपूर्ण गतिज ऊर्जा (E_k = mgh, E_p = 0)।",
+        "en": "Purely Kinetic Energy (E_k = mgh, E_p = 0)."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-016",
+      "f": {
+        "hi": "सरल लोलक के माध्य बिंदु (O) और चरम बिंदुओं (A, B) पर ऊर्जा कैसी होती है?",
+        "en": "What energies exist at mean and extreme points of a simple pendulum?"
+      },
+      "b": {
+        "hi": "माध्य बिंदु पर अधिकतम गतिज ऊर्जा; चरम बिंदुओं पर केवल स्थितिज ऊर्जा।",
+        "en": "Maximum KE at mean position; pure PE at extreme positions."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-017",
+      "f": {
+        "hi": "शक्ति (Power) की परिभाषा, सूत्र और SI मात्रक लिखिए।",
+        "en": "Define power with its formula and SI unit."
+      },
+      "b": {
+        "hi": "कार्य करने की समय-दर: P = W/t; SI मात्रक वाट (1 W = 1 J/s), अदिश राशि।",
+        "en": "Rate of doing work: P = W/t; SI unit watt (1 W = 1 J/s), scalar."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-018",
+      "f": {
+        "hi": "1 अश्वशक्ति (1 HP) कितने वाट के बराबर होती है?",
+        "en": "1 Horsepower (1 HP) equals how many Watts?"
+      },
+      "b": {
+        "hi": "746 वाट (746 W)।",
+        "en": "746 Watts (746 W)."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-019",
+      "f": {
+        "hi": "ऊर्जा का व्यावसायिक मात्रक क्या है और 1 kWh में कितने जूल होते हैं?",
+        "en": "What is the commercial unit of energy and how many Joules are in 1 kWh?"
+      },
+      "b": {
+        "hi": "किलोवाट-घंटा (kWh या 1 BOT Unit); 1 kWh = 3.6 × 10⁶ J।",
+        "en": "Kilowatt-hour (kWh or 1 BOT Unit); 1 kWh = 3.6 × 10⁶ J."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-020",
+      "f": {
+        "hi": "BOT Unit का पूरा नाम क्या है?",
+        "en": "What is the full form of BOT Unit?"
+      },
+      "b": {
+        "hi": "Board of Trade Unit (जो 1 kWh या 1 बिजली यूनिट के बराबर होता है)।",
+        "en": "Board of Trade Unit (equal to 1 kWh or 1 unit of electricity)."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-021",
+      "f": {
+        "hi": "विद्युत जनित्र (डायनेमो) और विद्युत मोटर में ऊर्जा रूपांतरण कैसे होता है?",
+        "en": "State energy conversion in a dynamo and an electric motor."
+      },
+      "b": {
+        "hi": "डायनेमो: यांत्रिक → विद्युत; मोटर: विद्युत → यांत्रिक ऊर्जा।",
+        "en": "Dynamo: Mechanical → Electrical; Motor: Electrical → Mechanical."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-022",
+      "f": {
+        "hi": "टॉर्च के सेल और हरे पौधों के प्रकाश-संश्लेषण में ऊर्जा रूपांतरण बताइए।",
+        "en": "State energy transformation in a torch cell and photosynthesis."
+      },
+      "b": {
+        "hi": "टॉर्च सेल: रासायनिक → विद्युत → प्रकाश; प्रकाश-संश्लेषण: सौर → रासायनिक ऊर्जा।",
+        "en": "Torch cell: Chemical → Electrical → Light; Photosynthesis: Solar → Chemical."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-023",
+      "f": {
+        "hi": "नाभिकीय संलयन और नाभिकीय विखंडन में अंतर बताइए।",
+        "en": "Differentiate between nuclear fusion and nuclear fission."
+      },
+      "b": {
+        "hi": "संलयन: दो हल्के नाभिक जुड़कर भारी नाभिक बनाते हैं (सूर्य); विखंडन: भारी नाभिक टूटकर हल्के नाभिक बनाता है।",
+        "en": "Fusion: light nuclei combine (Sun); Fission: heavy nucleus splits into lighter nuclei."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-024",
+      "f": {
+        "hi": "1 किलोवाट, 1 मेगावाट और 1 गिगावाट में कितने वाट होते हैं?",
+        "en": "How many Watts in 1 kW, 1 MW, and 1 GW?"
+      },
+      "b": {
+        "hi": "1 kW = 10³ W, 1 MW = 10⁶ W, 1 GW = 10⁹ W।",
+        "en": "1 kW = 10³ W, 1 MW = 10⁶ W, 1 GW = 10⁹ W."
+      }
+    },
+    {
+      "id": "B9-SCI-10-FC-025",
+      "f": {
+        "hi": "औसत शक्ति (Average Power) का सूत्र क्या है?",
+        "en": "What is the formula for average power?"
+      },
+      "b": {
+        "hi": "औसत शक्ति = कुल उपयोग की गई ऊर्जा / कुल लिया गया समय।",
+        "en": "Average power = Total energy consumed / Total time taken."
+      }
+    }
+  ]
+}

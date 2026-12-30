@@ -1,0 +1,470 @@
+{
+  "schema": 1,
+  "cls": "9",
+  "id": "science",
+  "code": "SCI",
+  "v": 1,
+  "lang": "both",
+  "title": {
+    "hi": "विज्ञान",
+    "en": "Science"
+  },
+  "line": {
+    "hi": "रसायन, भौतिकी एवं जीवविज्ञान (BSEB कक्षा 9)",
+    "en": "Chemistry, Physics & Biology (BSEB Class 9)"
+  },
+  "parts": [
+    {
+      "id": "chemistry",
+      "title": {
+        "hi": "रसायन विज्ञान",
+        "en": "Chemistry"
+      }
+    },
+    {
+      "id": "physics",
+      "title": {
+        "hi": "भौतिक विज्ञान",
+        "en": "Physics"
+      }
+    },
+    {
+      "id": "biology",
+      "title": {
+        "hi": "जीव विज्ञान",
+        "en": "Biology"
+      }
+    }
+  ],
+  "pattern": {
+    "split": {
+      "objective": 50,
+      "subjective": 50
+    },
+    "objective": {
+      "marks": 1,
+      "mins": 60
+    },
+    "vsa": {
+      "marks": 2
+    },
+    "short": {
+      "marks": 2
+    },
+    "long": {
+      "marks": 4
+    },
+    "counts": {
+      "vsa": 0,
+      "short": 10,
+      "long": 5
+    },
+    "negative": 0
+  },
+  "chapters": [
+    {
+      "id": "01",
+      "part": "chemistry",
+      "icon": "🧊",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "हमारे परिवेश के पदार्थ",
+        "en": "Matter in Our Surroundings"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "02",
+      "part": "chemistry",
+      "icon": "🧪",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "पदार्थ का वर्गीकरण",
+        "en": "Classification of Matter"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "03",
+      "part": "chemistry",
+      "icon": "⚛️",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "परमाणु, अणु और आयन",
+        "en": "Atoms, Molecules and Ions"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "04",
+      "part": "chemistry",
+      "icon": "🔬",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "परमाणु-संरचना",
+        "en": "Atomic Structure"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "05",
+      "part": "chemistry",
+      "icon": "🌍",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "प्राकृतिक संसाधन",
+        "en": "Natural Resources"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "06",
+      "part": "physics",
+      "icon": "📏",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "विज्ञान और मापन",
+        "en": "Science and Measurement"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "07",
+      "part": "physics",
+      "icon": "🚀",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "गति",
+        "en": "Motion"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "08",
+      "part": "physics",
+      "icon": "⚡",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "बल तथा गति के नियम",
+        "en": "Force and Laws of Motion"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "09",
+      "part": "physics",
+      "icon": "🌍",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "गुरुत्वाकर्षण",
+        "en": "Gravitation"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "10",
+      "part": "physics",
+      "icon": "🔋",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "कार्य, ऊर्जा और शक्ति",
+        "en": "Work, Energy and Power"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "11",
+      "part": "physics",
+      "icon": "🔊",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "ध्वनि",
+        "en": "Sound"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 5,
+        "cards": 25
+      }
+    },
+    {
+      "id": "12",
+      "part": "biology",
+      "icon": "🧬",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "कोशिका — जीवन की आधारभूत इकाई",
+        "en": "Cell — The Fundamental Unit of Life"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 0,
+        "cards": 25
+      }
+    },
+    {
+      "id": "13",
+      "part": "biology",
+      "icon": "🌿",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "ऊतक",
+        "en": "Tissues"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 0,
+        "cards": 25
+      }
+    },
+    {
+      "id": "14",
+      "part": "biology",
+      "icon": "🦋",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "जीवों में विविधता",
+        "en": "Diversity in Living Organisms"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 0,
+        "cards": 25
+      }
+    },
+    {
+      "id": "15",
+      "part": "biology",
+      "icon": "🩺",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "स्वास्थ्य एवं रोग",
+        "en": "Health and Disease"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 0,
+        "cards": 25
+      }
+    },
+    {
+      "id": "16",
+      "part": "biology",
+      "icon": "🌾",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "खाद्य संसाधन — पौधे",
+        "en": "Food Resources — Plants"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 0,
+        "cards": 25
+      }
+    },
+    {
+      "id": "17",
+      "part": "biology",
+      "icon": "🐄",
+      "mins": 30,
+      "live": true,
+      "v": 1,
+      "title": {
+        "hi": "खाद्य संसाधन — पशु",
+        "en": "Food Resources — Animals"
+      },
+      "has": {
+        "mcq": 50,
+        "short": 10,
+        "lng": 0,
+        "cards": 25
+      }
+    }
+  ],
+  "tests": [
+    {
+      "id": "ST-01",
+      "kind": "subject",
+      "title": {
+        "hi": "रसायन विज्ञान संपूर्ण अभ्यास टेस्ट (पाठ 01–05)",
+        "en": "Chemistry Complete Practice Test (Ch. 01–05)"
+      },
+      "chapters": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "mix": {
+        "mcq": 40
+      },
+      "mins": 45,
+      "neg": 0
+    },
+    {
+      "id": "ST-02",
+      "kind": "subject",
+      "title": {
+        "hi": "भौतिक विज्ञान संपूर्ण अभ्यास टेस्ट (पाठ 06–11)",
+        "en": "Physics Complete Practice Test (Ch. 06–11)"
+      },
+      "chapters": [
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11"
+      ],
+      "mix": {
+        "mcq": 40
+      },
+      "mins": 45,
+      "neg": 0
+    },
+    {
+      "id": "ST-03",
+      "kind": "subject",
+      "title": {
+        "hi": "जीव विज्ञान संपूर्ण अभ्यास टेस्ट (पाठ 12–17)",
+        "en": "Biology Complete Practice Test (Ch. 12–17)"
+      },
+      "chapters": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "mix": {
+        "mcq": 40
+      },
+      "mins": 45,
+      "neg": 0
+    },
+    {
+      "id": "FP-01",
+      "kind": "full",
+      "title": {
+        "hi": "BSEB पूर्ण पैटर्न मॉडल पेपर 1 (80 अंक)",
+        "en": "BSEB Full Pattern Model Paper 1 (80 Marks)"
+      },
+      "chapters": "all",
+      "mix": {
+        "mcq": 40,
+        "vsa": 0,
+        "short": 10,
+        "long": 5
+      },
+      "mins": 165,
+      "neg": 0
+    },
+    {
+      "id": "FP-02",
+      "kind": "full",
+      "title": {
+        "hi": "BSEB पूर्ण पैटर्न मॉडल पेपर 2 (80 अंक)",
+        "en": "BSEB Full Pattern Model Paper 2 (80 Marks)"
+      },
+      "chapters": "all",
+      "mix": {
+        "mcq": 40,
+        "vsa": 0,
+        "short": 10,
+        "long": 5
+      },
+      "mins": 165,
+      "neg": 0
+    }
+  ]
+}

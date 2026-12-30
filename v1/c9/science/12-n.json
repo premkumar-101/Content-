@@ -1,0 +1,738 @@
+{
+  "schema": 1,
+  "id": "9-SCI-12",
+  "cls": "9",
+  "sub": "science",
+  "part": "biology",
+  "ch": "12",
+  "v": 1,
+  "lang": "both",
+  "icon": "🧬",
+  "title": {
+    "hi": "कोशिका — जीवन की आधारभूत इकाई",
+    "en": "Cell — The Fundamental Unit of Life"
+  },
+  "topics": [
+    {
+      "id": "t1",
+      "title": {
+        "hi": "कोशिका की खोज, सिद्धांत व विविधता",
+        "en": "Discovery, Cell Theory & Diversity"
+      }
+    },
+    {
+      "id": "t2",
+      "title": {
+        "hi": "प्लाज्माझिल्ली, कोशिकाभित्ति व कोशिकाद्रव्य",
+        "en": "Plasma Membrane, Cell Wall & Cytoplasm"
+      }
+    },
+    {
+      "id": "t3",
+      "title": {
+        "hi": "प्रमुख कोशिकांग (ER, राइबोसोम, गॉल्जी, लाइसोसोम, माइटोकॉन्ड्रिया, लवक)",
+        "en": "Major Cell Organelles"
+      }
+    },
+    {
+      "id": "t4",
+      "title": {
+        "hi": "केंद्रक, गुणसूत्र व प्रोकैरियोटिक-यूकैरियोटिक अंतर",
+        "en": "Nucleus, Chromosomes & Prokaryotic vs Eukaryotic"
+      }
+    },
+    {
+      "id": "t5",
+      "title": {
+        "hi": "विसरण, परासरण व पादप-जंतु कोशिका अंतर",
+        "en": "Diffusion, Osmosis & Plant vs Animal Cell"
+      }
+    }
+  ],
+  "sections": {
+    "summary": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "अध्याय का सार",
+          "en": "Chapter Summary"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==कोशिका (Cell)== सभी जीवों की आधारभूत संरचनात्मक और क्रियात्मक इकाई है। इसकी खोज 1665 में **रॉबर्ट हुक** ने कॉर्क में की थी, जबकि जीवित कोशिका सबसे पहले 1674 में **ल्यूवेनहॉक** ने देखी। 1831 में **रॉबर्ट ब्राउन** ने केंद्रक और 1839 में **पुरकिंजे** ने जीवद्रव्य (Protoplasm) नाम दिया। ==स्लाइडेन (1838) और श्वान (1839)== ने कोशिका सिद्धांत दिया, जिसे 1855 में **विरचो** ने विस्तारित कर कहा कि नई कोशिकाएँ पूर्व-मौजूद कोशिकाओं से बनती हैं।",
+          "en": "The ==Cell== is the fundamental structural and functional unit of all living organisms. **Robert Hooke** discovered dead cork cells in 1665, while **Leeuwenhoek** first observed living cells in 1674. **Robert Brown** (1831) discovered the nucleus and **Purkinje** (1839) coined protoplasm. ==Schleiden (1838) and Schwann (1839)== proposed Cell Theory, expanded by **Virchow** (1855) stating all new cells arise from pre-existing cells."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "प्रत्येक कोशिका के तीन मुख्य भाग होते हैं: ==प्लाज्माझिल्ली== (लिपिड व प्रोटीन की बनी चयनात्मक पारगम्य झिल्ली), ==कोशिकाद्रव्य== (जिसमें विभिन्न कोशिकांग बिखरे रहते हैं) और ==केंद्रक== (कोशिका का नियंत्रण केंद्र)। पादप कोशिकाओं में बाहर सेलुलोज की बनी **कोशिकाभित्ति**, **लवक (प्लास्टिड)** और बड़ी **रसधानी** होती है, जबकि जंतु कोशिका में **तारककाय (Centrosome)** पाया जाता है।",
+          "en": "Every cell has three main parts: ==plasma membrane== (selectively permeable lipid-protein membrane), ==cytoplasm== (containing cell organelles), and ==nucleus== (control centre). Plant cells additionally possess a cellulose **cell wall**, **plastids**, and a large **vacuole**, whereas animal cells possess a **centrosome**."
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "कोशिका के प्रमुख अंगक विशिष्ट कार्य करते हैं: **राइबोसोम** (प्रोटीन कारखाना), **माइटोकॉन्ड्रिया** (कोशिकीय ऊर्जागृह — ATP निर्माण), **लाइसोसोम** (आत्महत्या की थैली), **हरितलवक** (पौधे का रसोईघर — प्रकाश-संश्लेषण) और **गॉल्जी उपकरण** (पैकेजिंग व स्रवण)। कोशिका में गैसों का आदान-प्रदान ==विसरण (Diffusion)== से और जल का परिवहन ==परासरण (Osmosis)== द्वारा होता है।",
+          "en": "Key organelles perform specialized tasks: **ribosomes** (protein synthesis), **mitochondria** (powerhouse of the cell — ATP), **lysosomes** (suicide bags), **chloroplasts** (kitchen of the plant — photosynthesis), and **Golgi apparatus** (packaging and secretion). Gases move by ==diffusion== while water moves across semipermeable membranes by ==osmosis==."
+        }
+      }
+    ],
+    "short": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "त्वरित पुनरावृत्ति बिंदु",
+          "en": "Quick Revision Points"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==महत्त्वपूर्ण खोजें==: कोशिका — रॉबर्ट हुक (1665); जीवित कोशिका — ल्यूवेनहॉक (1674); केंद्रक — रॉबर्ट ब्राउन (1831); जीवद्रव्य — पुरकिंजे (1839); इलेक्ट्रॉन माइक्रोस्कोप — नॉल व रस्का (1931)।",
+            "en": "==Key Discoveries==: Cell — Robert Hooke (1665); Living cell — Leeuwenhoek (1674); Nucleus — Robert Brown (1831); Protoplasm — Purkinje (1839); Electron microscope — Knoll & Ruska (1931)."
+          },
+          {
+            "hi": "==कोशिका आकार व संख्या==: सबसे छोटी कोशिका — प्लूरोन्यूमोनिया/माइकोप्लाज्मा (0.1 μm); सबसे बड़ी कोशिका — शुतुरमुर्ग का अंडा (170 × 135 mm); मानव की सबसे लंबी कोशिका — तंत्रिका कोशिका / न्यूरॉन (1 m तक); 60 kg मानव में लगभग 60 × 10¹⁵ कोशिकाएँ।",
+            "en": "==Cell Size & Number==: Smallest cell — PPLO/Mycoplasma (0.1 μm); Largest — Ostrich egg (170 × 135 mm); Longest human cell — Nerve cell/Neuron (up to 1 m); 60 kg human has ~60 × 10¹⁵ cells."
+          },
+          {
+            "hi": "==अंगकों के उपनाम==: माइटोकॉन्ड्रिया = कोशिकीय ऊर्जागृह (ATP = ऊर्जा मुद्रा); लाइसोसोम = आत्महत्या की थैली (खोज: क्रिश्चियन डी डूवे, 1958); हरितलवक = पौधे का रसोईघर; राइबोसोम = प्रोटीन कारखाना।",
+            "en": "==Organelle Nicknames==: Mitochondria = Powerhouse (ATP = Energy currency); Lysosome = Suicide bag (Christian de Duve, 1958); Chloroplast = Kitchen of the cell; Ribosome = Protein factory."
+          },
+          {
+            "hi": "==अपना DNA रखने वाले अंगक==: केंद्रक के अतिरिक्त **माइटोकॉन्ड्रिया** और **लवक (प्लास्टिड)** में अपना स्वयं का DNA और राइबोसोम होता है।",
+            "en": "==Semi-autonomous Organelles==: Besides the nucleus, **mitochondria** and **plastids** have their own DNA and ribosomes."
+          },
+          {
+            "hi": "==गुणसूत्र संख्या==: मानव = 46 (23 जोड़े), ड्रोसोफिला = 8, मक्का = 20, टमाटर = 24, आलू = 48। गुणसूत्र DNA तथा हिस्टोन प्रोटीन से बने होते हैं।",
+            "en": "==Chromosome Numbers==: Human = 46 (23 pairs), Drosophila = 8, Maize = 20, Tomato = 24, Potato = 48. Chromosomes are made of DNA and histone protein."
+          },
+          {
+            "hi": "==परिवहन प्रक्रियाएँ==: विसरण (अधिक से कम सांद्रता की ओर गैस/द्रव की गति), परासरण (अर्धपारगम्य झिल्ली द्वारा जल का विसरण), एंडोसाइटोसिस (अमीबा द्वारा भोजन ग्रहण)।",
+            "en": "==Transport==: Diffusion (high to low concentration), Osmosis (water across selectively permeable membrane), Endocytosis (food intake by Amoeba)."
+          }
+        ]
+      }
+    ],
+    "detailed": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "1. कोशिका की खोज, सिद्धांत और विविधता",
+          "en": "1. Discovery, Cell Theory and Diversity"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "प्रत्येक सजीव का शरीर कोशिकाओं से बना है। ==रॉबर्ट हुक (1665)== ने स्वनिर्मित सूक्ष्मदर्शी से कॉर्क की पतली काट में मधुमक्खी के छत्ते जैसी कोठरियाँ देखीं और उन्हें **सेल (Cell)** नाम दिया। ==ल्यूवेनहॉक (1674)== ने पहली बार तालाब के जल में स्वतंत्र जीवित कोशिकाएँ (जीवाणु, प्रोटोजोआ) देखीं। **कोशिका सिद्धांत** (स्लाइडेन 1838, श्वान 1839) के अनुसार: (1) सभी जीव कोशिकाओं से बने हैं, (2) कोशिका जीवन की संरचनात्मक व क्रियात्मक इकाई है, और (3) विरचो (1855) के अनुसार नई कोशिकाएँ पूर्व-मौजूद कोशिकाओं के विभाजन से बनती हैं। **वायरस (विषाणु)** कोशिका सिद्धांत का अपवाद है क्योंकि इसमें कोई झिल्ली नहीं होती और सजीव कोशिका के बाहर यह निर्जीव रहता है। एककोशिकीय जीव (अमीबा, पैरामीशियम, क्लेमाइडोमोनास) में एक ही कोशिका सभी कार्य करती है, जबकि बहुकोशिकीय जीवों में ==श्रम विभाजन (Division of labour)== पाया जाता है (कोशिका → ऊतक → अंग → अंगतंत्र → जीव)।",
+          "en": "Every living organism is composed of cells. ==Robert Hooke (1665)== observed honeycomb-like compartments in thin cork slices and named them **cells**. ==Leeuwenhoek (1674)== first observed free-living cells (bacteria, protozoa). **Cell Theory** (Schleiden 1838, Schwann 1839) states: (1) all organisms are made of cells, (2) the cell is the structural and functional unit of life, and (3) per Virchow (1855), new cells arise from pre-existing cells. **Viruses** are an exception because they lack membranes and show no signs of life outside a host cell. Unicellular organisms (Amoeba, Paramecium, Chlamydomonas) perform all functions in one cell, whereas multicellular organisms show ==division of labour== (Cell → Tissue → Organ → Organ System → Organism)."
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "2. प्लाज्माझिल्ली, कोशिकाभित्ति और कोशिकाद्रव्य",
+          "en": "2. Plasma Membrane, Cell Wall and Cytoplasm"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==प्लाज्माझिल्ली (Plasma Membrane)== कोशिका के चारों ओर स्थित पतली, लचीली, जीवित और **चयनात्मक पारगम्य (Selectively permeable)** झिल्ली है जो लिपिड और प्रोटीन की बनी होती है। यह चुनिंदा पदार्थों को ही अंदर-बाहर आने-जाने देती है और अमीबा में **एंडोसाइटोसिस** द्वारा भोजन ग्रहण करने में सहायक है। पादप कोशिकाओं में इसके बाहर **सेलुलोज** की बनी मोटी, निर्जीव व पूर्ण पारगम्य ==कोशिकाभित्ति (Cell Wall)== होती है जो पौधे को निश्चित आकार, यांत्रिक दृढ़ता व सुरक्षा देती है और सूखने से बचाती है। कोशिकाझिल्ली और केंद्रक के बीच का गाढ़ा, अर्धतरल पदार्थ ==कोशिकाद्रव्य (Cytoplasm)== कहलाता है, जबकि कोशिकाद्रव्य + केंद्रक मिलकर ==जीवद्रव्य (Protoplasm)== कहलाते हैं।",
+          "en": "The ==Plasma Membrane== is a thin, flexible, living, **selectively permeable** bilayer of lipids and proteins regulating entry and exit of materials and enabling **endocytosis** in Amoeba. Outside it, plant cells have a rigid, non-living, permeable **cellulose** ==Cell Wall== giving fixed shape, protection, and resistance to drying. The translucent semi-fluid between plasma membrane and nucleus is ==Cytoplasm==; cytoplasm + nucleus together form ==Protoplasm==."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 640 280\">\n  <rect x=\"4\" y=\"4\" width=\"632\" height=\"272\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">पादप कोशिका बनाम जंतु कोशिका (Plant Cell vs Animal Cell)</text>\n  <rect x=\"24\" y=\"42\" width=\"286\" height=\"218\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"3\"/>\n  <rect x=\"34\" y=\"52\" width=\"266\" height=\"198\" rx=\"8\" fill=\"#d1fae5\" stroke=\"#10b981\" stroke-width=\"1.5\"/>\n  <text x=\"167\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#065f46\">पादप कोशिका (Plant Cell)</text>\n  <rect x=\"92\" y=\"84\" width=\"150\" height=\"96\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n  <text x=\"167\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#0369a1\">बड़ी रसधानी</text>\n  <text x=\"167\" y=\"145\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0369a1\">(Large Vacuole)</text>\n  <circle cx=\"64\" cy=\"128\" r=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <circle cx=\"64\" cy=\"128\" r=\"7\" fill=\"#7c3aed\"/>\n  <text x=\"64\" y=\"164\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#5b21b6\">केंद्रक</text>\n  <ellipse cx=\"268\" cy=\"108\" rx=\"18\" ry=\"10\" fill=\"#16a34a\" stroke=\"#14532d\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"266\" cy=\"154\" rx=\"18\" ry=\"10\" fill=\"#16a34a\" stroke=\"#14532d\" stroke-width=\"1.5\"/>\n  <text x=\"266\" y=\"176\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#14532d\">हरितलवक</text>\n  <ellipse cx=\"82\" cy=\"210\" rx=\"22\" ry=\"10\" fill=\"#fed7aa\" stroke=\"#ea580c\" stroke-width=\"1.5\"/>\n  <text x=\"82\" y=\"232\" text-anchor=\"middle\" font-size=\"9\" fill=\"#9a3412\">माइटोकॉन्ड्रिया</text>\n  <text x=\"200\" y=\"206\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#065f46\">कोशिकाभित्ति (सेलुलोज)</text>\n  <text x=\"200\" y=\"222\" text-anchor=\"middle\" font-size=\"9\" fill=\"#047857\">प्लास्टिड उपस्थित | तारककाय अनुपस्थित</text>\n  <ellipse cx=\"476\" cy=\"150\" rx=\"136\" ry=\"104\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <text x=\"476\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1d4ed8\">जंतु कोशिका (Animal Cell)</text>\n  <circle cx=\"476\" cy=\"148\" r=\"30\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <circle cx=\"476\" cy=\"148\" r=\"9\" fill=\"#7c3aed\"/>\n  <text x=\"476\" y=\"191\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#5b21b6\">केंद्रक (मध्य में)</text>\n  <circle cx=\"412\" cy=\"116\" r=\"10\" fill=\"#fef08a\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/>\n  <text x=\"412\" y=\"100\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#854d0e\">तारककाय</text>\n  <circle cx=\"546\" cy=\"120\" r=\"11\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <text x=\"546\" y=\"104\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#991b1b\">लाइसोसोम</text>\n  <ellipse cx=\"542\" cy=\"180\" rx=\"22\" ry=\"10\" fill=\"#fed7aa\" stroke=\"#ea580c\" stroke-width=\"1.5\"/>\n  <text x=\"542\" y=\"202\" text-anchor=\"middle\" font-size=\"9\" fill=\"#9a3412\">माइटोकॉन्ड्रिया</text>\n  <circle cx=\"406\" cy=\"180\" r=\"10\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.5\"/>\n  <text x=\"406\" y=\"202\" text-anchor=\"middle\" font-size=\"9\" fill=\"#0369a1\">छोटी रसधानी</text>\n  <text x=\"476\" y=\"232\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#1e40af\">केवल प्लाज्माझिल्ली | लवक अनुपस्थित</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 12.1: पादप कोशिका एवं जंतु कोशिका की संरचनात्मक तुलना",
+          "en": "Fig 12.1: Structural comparison of Plant Cell and Animal Cell"
+        }
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "3. प्रमुख कोशिकांग एवं उनके कार्य",
+          "en": "3. Major Cell Organelles and Their Functions"
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "कोशिकांग (Organelle)",
+            "en": "Organelle"
+          },
+          {
+            "hi": "संरचना व विशेष तथ्य",
+            "en": "Structure & Key Facts"
+          },
+          {
+            "hi": "प्रमुख कार्य",
+            "en": "Main Functions"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "अंतःप्रद्रव्यी जालिका (ER)",
+              "en": "Endoplasmic Reticulum (ER)"
+            },
+            {
+              "hi": "चिकनी (SER) व खुरदरी (RER — राइबोसोम युक्त) नलिकाओं का जाल",
+              "en": "Network of tubules: SER (smooth) & RER (with ribosomes)"
+            },
+            {
+              "hi": "RER प्रोटीन संश्लेषण, SER वसा/लिपिड संश्लेषण, झिल्ली जीवात्जनन व विष-निरसन (Detoxification)",
+              "en": "RER synthesizes proteins, SER synthesizes lipids, membrane biogenesis & detoxification"
+            }
+          ],
+          [
+            {
+              "hi": "राइबोसोम (Ribosome)",
+              "en": "Ribosome"
+            },
+            {
+              "hi": "झिल्लीरहित सूक्ष्म कण; RNA व प्रोटीन से बने; गुच्छों में पॉलीसोम",
+              "en": "Non-membranous particles of RNA & protein; clusters called polysomes"
+            },
+            {
+              "hi": "प्रोटीन का संश्लेषण (प्रोटीन कारखाना)",
+              "en": "Site of protein synthesis (Protein factory)"
+            }
+          ],
+          [
+            {
+              "hi": "गॉल्जी उपकरण (Golgi)",
+              "en": "Golgi Apparatus"
+            },
+            {
+              "hi": "कैमिलो गॉल्जी (1898); चपटी सिस्टर्नी व पुटिकाएँ; पौधों में डिक्टियोसोम",
+              "en": "Camillo Golgi (1898); stacked cisternae; dictyosomes in plants"
+            },
+            {
+              "hi": "ER पदार्थों का संचयन, रूपांतरण व पैकेजिंग; लाइसोसोम व कोशिका प्लेट निर्माण",
+              "en": "Storage, modification & packaging; forms lysosomes & cell plate"
+            }
+          ],
+          [
+            {
+              "hi": "लाइसोसोम (Lysosome)",
+              "en": "Lysosome"
+            },
+            {
+              "hi": "क्रिश्चियन डी डूवे (1958); पाचक एंजाइमों से भरी एकल झिल्ली थैली",
+              "en": "Christian de Duve (1958); single-membrane sac of digestive enzymes"
+            },
+            {
+              "hi": "बाह्य कणों व टूटे अंगकों का पाचन; कोशिका क्षति पर फटना ('आत्महत्या की थैली')",
+              "en": "Digests waste/foreign particles; bursts on cell damage ('Suicide bag')"
+            }
+          ],
+          [
+            {
+              "hi": "माइटोकॉन्ड्रिया",
+              "en": "Mitochondria"
+            },
+            {
+              "hi": "दोहरी झिल्ली, आंतरिक वलन 'क्रिस्टी', अपना DNA व राइबोसोम",
+              "en": "Double membrane, inner folds 'cristae', own DNA & ribosomes"
+            },
+            {
+              "hi": "कोशिकीय श्वसन द्वारा ATP ऊर्जा निर्माण ('कोशिकीय ऊर्जागृह')",
+              "en": "Cellular respiration & ATP production ('Powerhouse of cell')"
+            }
+          ],
+          [
+            {
+              "hi": "लवक (Plastid — केवल पादप)",
+              "en": "Plastids (Plants only)"
+            },
+            {
+              "hi": "3 प्रकार: हरितलवक (स्ट्रोमा, थायलाकोइड/ग्रेनम), वर्णीलवक, अवर्णीलवक; अपना DNA",
+              "en": "3 types: Chloroplast (stroma, grana), Chromoplast, Leucoplast; own DNA"
+            },
+            {
+              "hi": "हरितलवक: प्रकाश-संश्लेषण; वर्णीलवक: फूल/फल को रंग; अवर्णीलवक: स्टार्च/तेल/प्रोटीन संचय",
+              "en": "Chloroplast: photosynthesis; Chromoplast: colour; Leucoplast: food storage"
+            }
+          ],
+          [
+            {
+              "hi": "रसधानी (Vacuole)",
+              "en": "Vacuole"
+            },
+            {
+              "hi": "टोनोप्लास्ट झिल्ली से घिरी; परिपक्व पादप कोशिका का 90% आयतन तक",
+              "en": "Bounded by tonoplast; up to 90% volume in mature plant cells"
+            },
+            {
+              "hi": "कोशिका रस संचय, स्फीति (Turgidity) व कठोरता, जंतु में जल संतुलन",
+              "en": "Stores cell sap, gives turgidity & rigidity; water balance in animals"
+            }
+          ],
+          [
+            {
+              "hi": "तारककाय (Centrosome)",
+              "en": "Centrosome"
+            },
+            {
+              "hi": "केवल जंतु कोशिका में केंद्रक के पास; 2 सेंट्रिओल",
+              "en": "Only in animal cells near nucleus; contains centrioles"
+            },
+            {
+              "hi": "जंतु कोशिका विभाजन (स्पिंडल निर्माण), सीलिया व फ्लैजिला निर्माण",
+              "en": "Helps in animal cell division (spindle) & forms cilia/flagella"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "4. केंद्रक, गुणसूत्र और प्रोकैरियोटिक बनाम यूकैरियोटिक कोशिका",
+          "en": "4. Nucleus, Chromosomes & Prokaryotic vs Eukaryotic Cells"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==केंद्रक (Nucleus)== दोहरी केंद्रकझिल्ली (केंद्रकछिद्र युक्त) से घिरा होता है। इसके भीतर **केंद्रकद्रव्य**, **केंद्रिका (Nucleolus — RNA संश्लेषण)** और **क्रोमैटिन जालिका** होती है। कोशिका विभाजन के समय क्रोमैटिन संघनित होकर ==गुणसूत्र (Chromosomes)== बनाता है। प्रत्येक गुणसूत्र के तीन भाग होते हैं — पेलिकल, मैट्रिक्स और दो क्रोमैटिड्स जो **सेंट्रोमियर** पर जुड़े रहते हैं। क्रोमैटिड DNA व हिस्टोन प्रोटीन से बने हैं; DNA के क्रियात्मक खंड को ==जीन (Gene)== कहते हैं जो आनुवंशिकता की इकाई है। कायिक कोशिकाएँ **द्विगुणित (Diploid, 2n)** तथा युग्मक (शुक्राणु/अंडाणु) **अगुणित (Haploid, n)** होते हैं।",
+          "en": "The ==Nucleus== has a double nuclear membrane with pores, containing **nucleoplasm**, **nucleolus (RNA synthesis)**, and **chromatin network**. During cell division, chromatin condenses into ==chromosomes== (pellicle, matrix, two chromatids joined at a **centromere**). Chromosomes consist of DNA and histone protein; functional segments of DNA are ==genes== (units of heredity). Body cells are **diploid (2n)** while gametes are **haploid (n)**."
+        }
+      },
+      {
+        "t": "table",
+        "head": [
+          {
+            "hi": "आधार",
+            "en": "Basis"
+          },
+          {
+            "hi": "प्रोकैरियोटिक कोशिका",
+            "en": "Prokaryotic Cell"
+          },
+          {
+            "hi": "यूकैरियोटिक कोशिका",
+            "en": "Eukaryotic Cell"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "hi": "आकार",
+              "en": "Size"
+            },
+            {
+              "hi": "छोटा (1–10 μm)",
+              "en": "Small (1–10 μm)"
+            },
+            {
+              "hi": "बड़ा (5–100 μm)",
+              "en": "Large (5–100 μm)"
+            }
+          ],
+          [
+            {
+              "hi": "केंद्रक व केंद्रिका",
+              "en": "Nucleus & Nucleolus"
+            },
+            {
+              "hi": "वास्तविक केंद्रक व झिल्ली अनुपस्थित (केवल केंद्रकाय/Nucleoid); केंद्रिका नहीं",
+              "en": "No true nucleus or nuclear membrane (only Nucleoid); no nucleolus"
+            },
+            {
+              "hi": "सुविकसित झिल्लीयुक्त केंद्रक व केंद्रिका उपस्थित",
+              "en": "Well-defined membrane-bound nucleus & nucleolus present"
+            }
+          ],
+          [
+            {
+              "hi": "झिल्लीयुक्त अंगक",
+              "en": "Membrane-bound Organelles"
+            },
+            {
+              "hi": "माइटोकॉन्ड्रिया, गॉल्जी, ER, लवक अनुपस्थित",
+              "en": "Mitochondria, Golgi, ER, plastids absent"
+            },
+            {
+              "hi": "सभी झिल्लीयुक्त कोशिकांग उपस्थित",
+              "en": "All membrane-bound organelles present"
+            }
+          ],
+          [
+            {
+              "hi": "गुणसूत्र व विभाजन",
+              "en": "Chromosomes & Division"
+            },
+            {
+              "hi": "केवल 1 गोलाकार गुणसूत्र; विखंडन/मुकुलन से विभाजन",
+              "en": "Single circular chromosome; division by fission/budding"
+            },
+            {
+              "hi": "अनेक गुणसूत्र; समसूत्री (Mitosis) व अर्धसूत्री (Meiosis) विभाजन",
+              "en": "Multiple chromosomes; division by mitosis or meiosis"
+            }
+          ],
+          [
+            {
+              "hi": "उदाहरण",
+              "en": "Examples"
+            },
+            {
+              "hi": "जीवाणु (Bacteria), सायनोबैक्टीरिया (नील-हरित शैवाल)",
+              "en": "Bacteria, Cyanobacteria (blue-green algae)"
+            },
+            {
+              "hi": "सभी पौधे, जंतु, कवक व प्रोटिस्टा",
+              "en": "All plants, animals, fungi & protists"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "text": {
+          "hi": "5. पदार्थों का परिवहन: विसरण एवं परासरण",
+          "en": "5. Transport of Materials: Diffusion and Osmosis"
+        }
+      },
+      {
+        "t": "p",
+        "text": {
+          "hi": "==विसरण (Diffusion)==: गैस, द्रव या विलेय के अणुओं का अधिक सांद्रता से कम सांद्रता की ओर स्वतः गमन (जैसे कोशिका में O₂ व CO₂ का आदान-प्रदान, वाष्पोत्सर्जन)। ==परासरण (Osmosis)==: अर्धपारगम्य या चयनात्मक पारगम्य झिल्ली द्वारा जल (विलायक) का अधिक जल-सांद्रता से कम जल-सांद्रता की ओर गमन (जैसे मूल रोम द्वारा जल अवशोषण, रंध्रों का खुलना-बंद होना)। बिना ऊर्जा के परिवहन **निष्क्रिय परिवहन (Passive transport)** तथा ऊर्जा (ATP) के उपयोग से परिवहन **सक्रिय परिवहन (Active transport)** कहलाता है।",
+          "en": "==Diffusion== is the spontaneous movement of gas, liquid, or solute molecules from higher to lower concentration (e.g., O₂/CO₂ exchange, transpiration). ==Osmosis== is the movement of water across a selectively permeable membrane from higher to lower water concentration (e.g., root hair absorption, opening/closing of stomata). Transport without energy is **passive transport**; with ATP energy is **active transport**."
+        }
+      },
+      {
+        "t": "fig",
+        "svg": "<svg viewBox=\"0 0 640 230\">\n  <rect x=\"4\" y=\"4\" width=\"632\" height=\"222\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">परासरण के तीन प्रकार (Osmosis in 3 Solutions)</text>\n  <rect x=\"20\" y=\"42\" width=\"188\" height=\"170\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2\"/>\n  <text x=\"114\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#065f46\">अल्पपरासरी (Hypotonic)</text>\n  <circle cx=\"114\" cy=\"118\" r=\"34\" fill=\"#6ee7b7\" stroke=\"#047857\" stroke-width=\"2.5\"/>\n  <text x=\"114\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#064e3b\">जल अंदर → फूलना</text>\n  <text x=\"114\" y=\"176\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#065f46\">अंतःपरासरण (Endosmosis)</text>\n  <text x=\"114\" y=\"194\" text-anchor=\"middle\" font-size=\"9\" fill=\"#047857\">किशमिश जल में फूल जाती है</text>\n  <rect x=\"226\" y=\"42\" width=\"188\" height=\"170\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1d4ed8\">समपरासरी (Isotonic)</text>\n  <circle cx=\"320\" cy=\"118\" r=\"26\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n  <text x=\"320\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e3a8a\">अंदर = बाहर</text>\n  <text x=\"320\" y=\"176\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#1d4ed8\">कोई शुद्ध गति नहीं</text>\n  <text x=\"320\" y=\"194\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1e40af\">कोशिका का आकार अपरिवर्तित</text>\n  <rect x=\"432\" y=\"42\" width=\"188\" height=\"170\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n  <text x=\"526\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#991b1b\">अतिपरासरी (Hypertonic)</text>\n  <polygon points=\"526,96 544,108 538,132 514,132 508,108\" fill=\"#fca5a5\" stroke=\"#b91c1c\" stroke-width=\"2.5\"/>\n  <text x=\"526\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#7f1d1d\">जल बाहर → सिकुड़ना</text>\n  <text x=\"526\" y=\"176\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#991b1b\">बहिःपरासरण (Exosmosis)</text>\n  <text x=\"526\" y=\"194\" text-anchor=\"middle\" font-size=\"9\" fill=\"#b91c1c\">गाढ़े घोल में कोशिका सिकुड़ती है</text>\n</svg>",
+        "cap": {
+          "hi": "चित्र 12.2: अल्पपरासरी, समपरासरी व अतिपरासरी विलयन में कोशिका पर परासरण का प्रभाव",
+          "en": "Fig 12.2: Effect of Hypotonic, Isotonic and Hypertonic solutions on a cell"
+        }
+      }
+    ],
+    "words": [
+      {
+        "t": "h",
+        "text": {
+          "hi": "प्रमुख पारिभाषिक शब्द",
+          "en": "Key Glossary Terms"
+        }
+      },
+      {
+        "t": "list",
+        "items": [
+          {
+            "hi": "==जीवद्रव्य (Protoplasm)==: कोशिकाद्रव्य और केंद्रक का सम्मिलित सजीव भाग (नामकरण: पुरकिंजे, 1839)।",
+            "en": "==Protoplasm==: Living substance of the cell comprising cytoplasm and nucleus (coined by Purkinje, 1839)."
+          },
+          {
+            "hi": "==चयनात्मक पारगम्य झिल्ली==: प्लाज्माझिल्ली जो केवल चुनिंदा अणुओं को ही आर-पार जाने देती है।",
+            "en": "==Selectively Permeable Membrane==: Plasma membrane allowing only specific substances to pass through."
+          },
+          {
+            "hi": "==झिल्ली जीवात्जनन (Membrane Biogenesis)==: SER के लिपिड और RER के प्रोटीन द्वारा नई कोशिकाझिल्ली का निर्माण।",
+            "en": "==Membrane Biogenesis==: Building of cell membrane using lipids from SER and proteins from RER."
+          },
+          {
+            "hi": "==केंद्रकाय (Nucleoid)==: प्रोकैरियोटिक कोशिका का वह अस्पष्ट केंद्रकीय क्षेत्र जहाँ झिल्लीरहित क्रोमैटिन/DNA स्थित होता है।",
+            "en": "==Nucleoid==: Undefined nuclear region without a nuclear membrane in prokaryotic cells containing naked DNA."
+          },
+          {
+            "hi": "==एंडोसाइटोसिस (Endocytosis)==: लचीली प्लाज्माझिल्ली द्वारा अमीबा जैसे एककोशिकीय जीवों में बाहरी भोजन ग्रहण करने की क्रिया।",
+            "en": "==Endocytosis==: Process by which flexible plasma membrane engulfs food/external materials, as in Amoeba."
+          },
+          {
+            "hi": "==जीन (Gene)==: गुणसूत्र के DNA का क्रियात्मक खंड जो पैतृक लक्षणों को एक पीढ़ी से दूसरी पीढ़ी में ले जाता है।",
+            "en": "==Gene==: Functional segment of DNA on a chromosome transmitting hereditary traits across generations."
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "B9-SCI-12-FC-001",
+      "f": {
+        "hi": "कोशिका की खोज किसने और कब की?",
+        "en": "Who discovered the cell and when?"
+      },
+      "b": {
+        "hi": "रॉबर्ट हुक ने 1665 ई. में कॉर्क की पतली काट में।",
+        "en": "Robert Hooke in 1665 in a thin slice of cork."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-002",
+      "f": {
+        "hi": "जीवित कोशिका सबसे पहले किसने देखी?",
+        "en": "Who first observed living cells?"
+      },
+      "b": {
+        "hi": "एंटनी वॉन ल्यूवेनहॉक (1674) ने जीवाणु व प्रोटोजोआ देखे।",
+        "en": "Antonie van Leeuwenhoek (1674) observed bacteria and protozoa."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-003",
+      "f": {
+        "hi": "केंद्रक (Nucleus) की खोज किसने की?",
+        "en": "Who discovered the nucleus?"
+      },
+      "b": {
+        "hi": "रॉबर्ट ब्राउन (1831) ने।",
+        "en": "Robert Brown in 1831."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-004",
+      "f": {
+        "hi": "जीवद्रव्य (Protoplasm) नाम किसने दिया?",
+        "en": "Who coined the term protoplasm?"
+      },
+      "b": {
+        "hi": "पुरकिंजे (Purkinje) ने 1839 ई. में।",
+        "en": "Purkinje in 1839."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-005",
+      "f": {
+        "hi": "कोशिका सिद्धांत किसने प्रतिपादित किया?",
+        "en": "Who proposed the Cell Theory?"
+      },
+      "b": {
+        "hi": "स्लाइडेन (1838) व श्वान (1839) ने; विरचो (1855) ने विस्तार किया।",
+        "en": "Schleiden (1838) & Schwann (1839); expanded by Virchow (1855)."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-006",
+      "f": {
+        "hi": "इलेक्ट्रॉन माइक्रोस्कोप का आविष्कार किसने किया?",
+        "en": "Who invented the electron microscope?"
+      },
+      "b": {
+        "hi": "एम. नॉल और ई. रस्का (1931) ने।",
+        "en": "M. Knoll and E. Ruska in 1931."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-007",
+      "f": {
+        "hi": "सबसे छोटी और सबसे बड़ी कोशिका कौन-सी है?",
+        "en": "Which are the smallest and largest cells?"
+      },
+      "b": {
+        "hi": "सबसे छोटी: प्लूरोन्यूमोनिया/माइकोप्लाज्मा (0.1 μm); सबसे बड़ी: शुतुरमुर्ग का अंडा (170×135 mm)।",
+        "en": "Smallest: Mycoplasma/PPLO (0.1 μm); Largest: Ostrich egg (170×135 mm)."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-008",
+      "f": {
+        "hi": "मानव शरीर की सबसे लंबी कोशिका कौन-सी है?",
+        "en": "Which is the longest cell in the human body?"
+      },
+      "b": {
+        "hi": "तंत्रिका कोशिका या न्यूरॉन (1 मीटर तक लंबी)।",
+        "en": "Nerve cell or Neuron (up to 1 metre long)."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-009",
+      "f": {
+        "hi": "प्लाज्माझिल्ली किस पदार्थ की बनी होती है?",
+        "en": "What is the plasma membrane made of?"
+      },
+      "b": {
+        "hi": "लिपिड (वसा) और प्रोटीन की (चयनात्मक पारगम्य)।",
+        "en": "Lipids and proteins (selectively permeable)."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-010",
+      "f": {
+        "hi": "पादप कोशिकाभित्ति किसकी बनी होती है?",
+        "en": "What is the plant cell wall made of?"
+      },
+      "b": {
+        "hi": "सेलुलोज (Cellulose) की — यह निर्जीव व पारगम्य होती है।",
+        "en": "Cellulose — it is non-living and permeable."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-011",
+      "f": {
+        "hi": "कोशिका का प्रोटीन कारखाना किसे कहते हैं?",
+        "en": "Which organelle is the protein factory of the cell?"
+      },
+      "b": {
+        "hi": "राइबोसोम (Ribosome) — यह RNA व प्रोटीन से बना होता है।",
+        "en": "Ribosome — made of RNA and protein."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-012",
+      "f": {
+        "hi": "झिल्ली जीवात्जनन (Membrane biogenesis) में कौन सहायक है?",
+        "en": "Which organelle helps in membrane biogenesis?"
+      },
+      "b": {
+        "hi": "अंतःप्रद्रव्यी जालिका (SER लिपिड और RER प्रोटीन बनाती है)।",
+        "en": "Endoplasmic Reticulum (SER makes lipids, RER makes proteins)."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-013",
+      "f": {
+        "hi": "पादप कोशिका में गॉल्जी उपकरण को क्या कहते हैं?",
+        "en": "What is Golgi apparatus called in plant cells?"
+      },
+      "b": {
+        "hi": "डिक्टियोसोम (Dictyosome); खोज: कैमिलो गॉल्जी (1898)।",
+        "en": "Dictyosome; discovered by Camillo Golgi (1898)."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-014",
+      "f": {
+        "hi": "'आत्महत्या की थैली' (Suicide bag) किसे कहते हैं?",
+        "en": "Which organelle is called the 'suicide bag'?"
+      },
+      "b": {
+        "hi": "लाइसोसोम (Lysosome) — खोज: क्रिश्चियन डी डूवे (1958)।",
+        "en": "Lysosome — discovered by Christian de Duve (1958)."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-015",
+      "f": {
+        "hi": "'कोशिकीय ऊर्जागृह' (Powerhouse) किसे कहते हैं?",
+        "en": "Which organelle is the 'powerhouse of the cell'?"
+      },
+      "b": {
+        "hi": "माइटोकॉन्ड्रिया — यह ATP के रूप में ऊर्जा संचित करता है।",
+        "en": "Mitochondria — produces and stores energy as ATP."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-016",
+      "f": {
+        "hi": "ATP का पूरा नाम क्या है?",
+        "en": "What is the full form of ATP?"
+      },
+      "b": {
+        "hi": "एडीनोसीन ट्राइफॉस्फेट (Adenosine Triphosphate) — कोशिका की ऊर्जा मुद्रा।",
+        "en": "Adenosine Triphosphate — energy currency of the cell."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-017",
+      "f": {
+        "hi": "माइटोकॉन्ड्रिया की भीतरी झिल्ली के वलन क्या कहलाते हैं?",
+        "en": "What are the inner folds of mitochondria called?"
+      },
+      "b": {
+        "hi": "क्रिस्टी (Cristae) — ये श्वसन हेतु सतह क्षेत्र बढ़ाते हैं।",
+        "en": "Cristae — they increase surface area for respiration."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-018",
+      "f": {
+        "hi": "किन दो कोशिकांगों में अपना DNA व राइबोसोम होता है?",
+        "en": "Which two organelles have their own DNA and ribosomes?"
+      },
+      "b": {
+        "hi": "माइटोकॉन्ड्रिया और लवक (प्लास्टिड)।",
+        "en": "Mitochondria and Plastids."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-019",
+      "f": {
+        "hi": "पौधे का रसोईघर किसे कहते हैं?",
+        "en": "What is called the kitchen of the plant?"
+      },
+      "b": {
+        "hi": "हरितलवक या क्लोरोप्लास्ट (Chloroplast) — इसमें क्लोरोफिल होता है।",
+        "en": "Chloroplast — contains chlorophyll for photosynthesis."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-020",
+      "f": {
+        "hi": "ल्यूकोप्लास्ट (अवर्णीलवक) का कार्य क्या है?",
+        "en": "What is the function of leucoplast?"
+      },
+      "b": {
+        "hi": "जड़ों में स्टार्च, तेल और प्रोटीन जैसे खाद्य पदार्थों का संचय।",
+        "en": "Storage of food like starch, oils, and proteins in roots."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-021",
+      "f": {
+        "hi": "रसधानी की झिल्ली को क्या कहते हैं?",
+        "en": "What is the membrane of a vacuole called?"
+      },
+      "b": {
+        "hi": "टोनोप्लास्ट (Tonoplast)।",
+        "en": "Tonoplast."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-022",
+      "f": {
+        "hi": "तारककाय (Centrosome) किस कोशिका में पाया जाता है?",
+        "en": "Where is the centrosome found?"
+      },
+      "b": {
+        "hi": "केवल जंतु कोशिका में — यह कोशिका विभाजन में मदद करता है।",
+        "en": "Only in animal cells — helps in cell division."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-023",
+      "f": {
+        "hi": "मानव, मक्का और आलू में गुणसूत्रों की संख्या कितनी है?",
+        "en": "Chromosome numbers in humans, maize, and potato?"
+      },
+      "b": {
+        "hi": "मानव: 46 (23 जोड़े), मक्का: 20, आलू: 48।",
+        "en": "Human: 46 (23 pairs), Maize: 20, Potato: 48."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-024",
+      "f": {
+        "hi": "अल्पपरासरी (Hypotonic) विलयन में कोशिका का क्या होता है?",
+        "en": "What happens to a cell in a hypotonic solution?"
+      },
+      "b": {
+        "hi": "अंतःपरासरण से जल अंदर जाता है और कोशिका फूल जाती है।",
+        "en": "Water enters by endosmosis and the cell swells up."
+      }
+    },
+    {
+      "id": "B9-SCI-12-FC-025",
+      "f": {
+        "hi": "अतिपरासरी (Hypertonic) विलयन में कोशिका का क्या होता है?",
+        "en": "What happens to a cell in a hypertonic solution?"
+      },
+      "b": {
+        "hi": "बहिःपरासरण से जल बाहर निकलता है और कोशिका सिकुड़ जाती है।",
+        "en": "Water leaves by exosmosis and the cell shrinks."
+      }
+    }
+  ]
+}

@@ -1,0 +1,2012 @@
+{
+  "schema": 1,
+  "id": "9-SCI-12",
+  "cls": "9",
+  "sub": "science",
+  "part": "biology",
+  "ch": "12",
+  "v": 1,
+  "lang": "both",
+  "qs": [
+    {
+      "id": "B9-SCI-12-MCQ-001",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कोशिका की खोज सर्वप्रथम किसने की थी?",
+        "en": "Who first discovered the cell?"
+      },
+      "o": [
+        {
+          "hi": "रॉबर्ट ब्राउन",
+          "en": "Robert Brown"
+        },
+        {
+          "hi": "रॉबर्ट हुक",
+          "en": "Robert Hooke"
+        },
+        {
+          "hi": "ल्यूवेनहॉक",
+          "en": "Leeuwenhoek"
+        },
+        {
+          "hi": "पुरकिंजे",
+          "en": "Purkinje"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रॉबर्ट हुक ने 1665 ई. में कॉर्क की पतली काट में कोशिका (Cell) की खोज की।",
+        "en": "Robert Hooke discovered cells in a thin cork slice in 1665."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-002",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जीवित कोशिका को सर्वप्रथम 1674 ई. में किसने देखा था?",
+        "en": "Who first observed living cells in 1674?"
+      },
+      "o": [
+        {
+          "hi": "रॉबर्ट हुक",
+          "en": "Robert Hooke"
+        },
+        {
+          "hi": "एंटनी वॉन ल्यूवेनहॉक",
+          "en": "Antonie van Leeuwenhoek"
+        },
+        {
+          "hi": "विरचो",
+          "en": "Virchow"
+        },
+        {
+          "hi": "श्वान",
+          "en": "Schwann"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "डच वैज्ञानिक ल्यूवेनहॉक ने 1674 में उन्नत सूक्ष्मदर्शी से जीवाणु व प्रोटोजोआ जैसी जीवित कोशिकाएँ देखीं।",
+        "en": "Leeuwenhoek first observed living cells like bacteria and protozoa in 1674."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-003",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कोशिका में केंद्रक (Nucleus) की खोज 1831 में किसने की?",
+        "en": "Who discovered the nucleus in 1831?"
+      },
+      "o": [
+        {
+          "hi": "रॉबर्ट ब्राउन",
+          "en": "Robert Brown"
+        },
+        {
+          "hi": "पुरकिंजे",
+          "en": "Purkinje"
+        },
+        {
+          "hi": "स्लाइडेन",
+          "en": "Schleiden"
+        },
+        {
+          "hi": "कैमिलो गॉल्जी",
+          "en": "Camillo Golgi"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "रॉबर्ट ब्राउन ने 1831 में प्रत्येक कोशिका के केंद्र में गोलाकार केंद्रक की खोज की।",
+        "en": "Robert Brown discovered the nucleus in 1831."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-004",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कोशिका के भीतर अर्धतरल सजीव पदार्थ को 'जीवद्रव्य (Protoplasm)' नाम किसने दिया?",
+        "en": "Who coined the term 'Protoplasm'?"
+      },
+      "o": [
+        {
+          "hi": "रॉबर्ट हुक",
+          "en": "Robert Hooke"
+        },
+        {
+          "hi": "पुरकिंजे",
+          "en": "Purkinje"
+        },
+        {
+          "hi": "विरचो",
+          "en": "Virchow"
+        },
+        {
+          "hi": "स्ट्रॉसबर्गर",
+          "en": "Strasburger"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पुरकिंजे ने 1839 ई. में कोशिका के सजीव पदार्थ को प्रोटोप्लाज्म या जीवद्रव्य नाम दिया।",
+        "en": "Purkinje coined the term protoplasm in 1839."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-005",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कोशिका सिद्धांत का प्रतिपादन किन वैज्ञानिकों ने किया?",
+        "en": "Which scientists proposed the Cell Theory?"
+      },
+      "o": [
+        {
+          "hi": "हुक और ब्राउन",
+          "en": "Hooke and Brown"
+        },
+        {
+          "hi": "स्लाइडेन और श्वान",
+          "en": "Schleiden and Schwann"
+        },
+        {
+          "hi": "नॉल और रस्का",
+          "en": "Knoll and Ruska"
+        },
+        {
+          "hi": "वॉटसन और क्रिक",
+          "en": "Watson and Crick"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जर्मन वैज्ञानिक स्लाइडेन (1838) और श्वान (1839) ने कोशिका सिद्धांत प्रतिपादित किया।",
+        "en": "Schleiden (1838) and Schwann (1839) proposed the Cell Theory."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-006",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "'नई कोशिकाओं का निर्माण पहले से मौजूद कोशिकाओं से होता है' — यह कथन किसका है?",
+        "en": "'New cells arise from pre-existing cells' — who stated this?"
+      },
+      "o": [
+        {
+          "hi": "रॉबर्ट ब्राउन",
+          "en": "Robert Brown"
+        },
+        {
+          "hi": "रुडोल्फ विरचो (1855)",
+          "en": "Rudolf Virchow (1855)"
+        },
+        {
+          "hi": "मैक्स शुल्ट्ज",
+          "en": "Max Schultze"
+        },
+        {
+          "hi": "ल्यूवेनहॉक",
+          "en": "Leeuwenhoek"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "1855 में विरचो ने कोशिका सिद्धांत को आगे बढ़ाते हुए यह महत्वपूर्ण नियम दिया।",
+        "en": "Rudolf Virchow expanded Cell Theory in 1855 with this statement."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-007",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "इलेक्ट्रॉन माइक्रोस्कोप का आविष्कार 1931 में किसने किया?",
+        "en": "Who invented the electron microscope in 1931?"
+      },
+      "o": [
+        {
+          "hi": "रॉबर्ट हुक",
+          "en": "Robert Hooke"
+        },
+        {
+          "hi": "एम. नॉल एवं ई. रस्का",
+          "en": "M. Knoll and E. Ruska"
+        },
+        {
+          "hi": "ल्यूवेनहॉक",
+          "en": "Leeuwenhoek"
+        },
+        {
+          "hi": "डी डूवे",
+          "en": "De Duve"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "एम. नॉल और ई. रस्का ने 1931 में इलेक्ट्रॉन माइक्रोस्कोप का आविष्कार किया।",
+        "en": "M. Knoll and E. Ruska invented the electron microscope in 1931."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-008",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "इनमें से कौन-सा एककोशिकीय जीव है?",
+        "en": "Which of the following is a unicellular organism?"
+      },
+      "o": [
+        {
+          "hi": "अमीबा",
+          "en": "Amoeba"
+        },
+        {
+          "hi": "केंचुआ",
+          "en": "Earthworm"
+        },
+        {
+          "hi": "मनुष्य",
+          "en": "Human"
+        },
+        {
+          "hi": "आम का पेड़",
+          "en": "Mango tree"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "अमीबा, पैरामीशियम और क्लेमाइडोमोनास एककोशिकीय जीव हैं।",
+        "en": "Amoeba, Paramecium, and Chlamydomonas are unicellular organisms."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-009",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "सबसे बड़ी ज्ञात कोशिका कौन-सी है?",
+        "en": "Which is the largest known cell?"
+      },
+      "o": [
+        {
+          "hi": "जीवाणु कोशिका",
+          "en": "Bacterial cell"
+        },
+        {
+          "hi": "शुतुरमुर्ग का अंडा",
+          "en": "Ostrich egg"
+        },
+        {
+          "hi": "लाल रक्त कणिका",
+          "en": "Red blood cell"
+        },
+        {
+          "hi": "अमीबा",
+          "en": "Amoeba"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "शुतुरमुर्ग का अंडा लगभग 170 × 135 mm आकार की सबसे बड़ी कोशिका है।",
+        "en": "An ostrich egg (~170 × 135 mm) is the largest known cell."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-010",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मानव शरीर की सबसे लंबी कोशिका कौन-सी है?",
+        "en": "Which is the longest cell in the human body?"
+      },
+      "o": [
+        {
+          "hi": "पेशी कोशिका",
+          "en": "Muscle cell"
+        },
+        {
+          "hi": "तंत्रिका कोशिका (न्यूरॉन)",
+          "en": "Nerve cell (Neuron)"
+        },
+        {
+          "hi": "यकृत कोशिका",
+          "en": "Liver cell"
+        },
+        {
+          "hi": "रक्त कोशिका",
+          "en": "Blood cell"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तंत्रिका कोशिका (न्यूरॉन) की लंबाई 1 मीटर से भी अधिक हो सकती है।",
+        "en": "A nerve cell (neuron) can be over 1 metre long."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-011",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से कौन कोशिका सिद्धांत का अपवाद है?",
+        "en": "Which of the following is an exception to Cell Theory?"
+      },
+      "o": [
+        {
+          "hi": "जीवाणु",
+          "en": "Bacteria"
+        },
+        {
+          "hi": "विषाणु (Virus)",
+          "en": "Virus"
+        },
+        {
+          "hi": "कवक",
+          "en": "Fungi"
+        },
+        {
+          "hi": "शैवाल",
+          "en": "Algae"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वायरस में किसी प्रकार की झिल्ली नहीं होती और सजीव कोशिका के बाहर यह निर्जीव रहता है।",
+        "en": "Viruses lack membranes and show no life characteristics outside a host cell."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-012",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्लाज्माझिल्ली (कोशिकाझिल्ली) किस प्रकार की झिल्ली है?",
+        "en": "What type of membrane is the plasma membrane?"
+      },
+      "o": [
+        {
+          "hi": "अपारगम्य",
+          "en": "Impermeable"
+        },
+        {
+          "hi": "चयनात्मक पारगम्य (अर्धपारगम्य)",
+          "en": "Selectively permeable"
+        },
+        {
+          "hi": "पूर्णतः निर्जीव",
+          "en": "Completely non-living"
+        },
+        {
+          "hi": "सेलुलोज से बनी",
+          "en": "Made of cellulose"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्लाज्माझिल्ली केवल चुनिंदा पदार्थों को अंदर-बाहर जाने देती है, अतः यह चयनात्मक पारगम्य है।",
+        "en": "The plasma membrane allows only selected molecules through, so it is selectively permeable."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-013",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्लाज्माझिल्ली मुख्यतः किन पदार्थों की बनी होती है?",
+        "en": "What is the plasma membrane primarily made of?"
+      },
+      "o": [
+        {
+          "hi": "सेलुलोज और स्टार्च",
+          "en": "Cellulose and starch"
+        },
+        {
+          "hi": "लिपिड और प्रोटीन",
+          "en": "Lipids and proteins"
+        },
+        {
+          "hi": "काइटिन और वसा",
+          "en": "Chitin and fat"
+        },
+        {
+          "hi": "कैल्शियम और फॉस्फोरस",
+          "en": "Calcium and phosphorus"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कोशिकाझिल्ली प्रोटीन की दो परतों और उनके बीच लिपिड की परत से बनी होती है।",
+        "en": "The plasma membrane is made of lipids and proteins."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-014",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "पादप कोशिका की कोशिकाभित्ति मुख्यतः किसकी बनी होती है?",
+        "en": "The plant cell wall is mainly composed of:"
+      },
+      "o": [
+        {
+          "hi": "प्रोटीन",
+          "en": "Protein"
+        },
+        {
+          "hi": "लिपिड",
+          "en": "Lipid"
+        },
+        {
+          "hi": "सेलुलोज",
+          "en": "Cellulose"
+        },
+        {
+          "hi": "स्टार्च",
+          "en": "Starch"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "पादप कोशिकाभित्ति एक जटिल कार्बोहाइड्रेट 'सेलुलोज' की बनी होती है।",
+        "en": "The plant cell wall is made of cellulose, a complex carbohydrate."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-015",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कोशिकाभित्ति निम्नलिखित में से किसमें नहीं पाई जाती?",
+        "en": "Cell wall is absent in which of the following?"
+      },
+      "o": [
+        {
+          "hi": "पादप कोशिका",
+          "en": "Plant cell"
+        },
+        {
+          "hi": "जंतु कोशिका",
+          "en": "Animal cell"
+        },
+        {
+          "hi": "जीवाणु",
+          "en": "Bacteria"
+        },
+        {
+          "hi": "शैवाल",
+          "en": "Algae"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जंतु कोशिकाओं में कोशिकाभित्ति अनुपस्थित होती है, केवल प्लाज्माझिल्ली होती है।",
+        "en": "Animal cells lack a cell wall and have only a plasma membrane."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-016",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कोशिकाद्रव्य एवं केंद्रक को सम्मिलित रूप से क्या कहा जाता है?",
+        "en": "Cytoplasm and nucleus together are called:"
+      },
+      "o": [
+        {
+          "hi": "कोशिकांग",
+          "en": "Organelle"
+        },
+        {
+          "hi": "जीवद्रव्य (Protoplasm)",
+          "en": "Protoplasm"
+        },
+        {
+          "hi": "कोशिका रस",
+          "en": "Cell sap"
+        },
+        {
+          "hi": "क्रोमैटिन",
+          "en": "Chromatin"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कोशिकाद्रव्य + केंद्रक = जीवद्रव्य (Protoplasm)।",
+        "en": "Cytoplasm + Nucleus = Protoplasm."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-017",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "प्रोटीन का संश्लेषण कोशिका के किस भाग में होता है?",
+        "en": "Where does protein synthesis take place in a cell?"
+      },
+      "o": [
+        {
+          "hi": "लाइसोसोम",
+          "en": "Lysosome"
+        },
+        {
+          "hi": "राइबोसोम",
+          "en": "Ribosome"
+        },
+        {
+          "hi": "रसधानी",
+          "en": "Vacuole"
+        },
+        {
+          "hi": "तारककाय",
+          "en": "Centrosome"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "राइबोसोम प्रोटीन संश्लेषण के सक्रिय स्थल हैं।",
+        "en": "Ribosomes are the active sites of protein synthesis."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-018",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "खुरदरी अंतःप्रद्रव्यी जालिका (RER) की सतह पर क्या चिपके होते हैं?",
+        "en": "What are attached to the surface of Rough ER (RER)?"
+      },
+      "o": [
+        {
+          "hi": "लाइसोसोम",
+          "en": "Lysosomes"
+        },
+        {
+          "hi": "राइबोसोम",
+          "en": "Ribosomes"
+        },
+        {
+          "hi": "माइटोकॉन्ड्रिया",
+          "en": "Mitochondria"
+        },
+        {
+          "hi": "सेंट्रिओल",
+          "en": "Centrioles"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "RER की बाहरी झिल्ली पर राइबोसोम कण लगे होते हैं जो प्रोटीन बनाते हैं।",
+        "en": "Ribosomes attached to RER give it a rough appearance and synthesize proteins."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-019",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "कशेरुकी जंतुओं के यकृत (Liver) में विष तथा दवा का निराविषीकरण कौन करता है?",
+        "en": "Which organelle detoxifies poisons and drugs in vertebrate liver cells?"
+      },
+      "o": [
+        {
+          "hi": "चिकनी अंतःप्रद्रव्यी जालिका (SER)",
+          "en": "Smooth ER (SER)"
+        },
+        {
+          "hi": "राइबोसोम",
+          "en": "Ribosome"
+        },
+        {
+          "hi": "रसधानी",
+          "en": "Vacuole"
+        },
+        {
+          "hi": "हरितलवक",
+          "en": "Chloroplast"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "यकृत कोशिकाओं में SER विष तथा दवाओं के निराविषीकरण (Detoxification) में महत्वपूर्ण भूमिका निभाती है।",
+        "en": "SER plays a crucial role in detoxifying many poisons and drugs in liver cells."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-020",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "वसा और प्रोटीन से नई कोशिकाझिल्ली बनने की क्रिया क्या कहलाती है?",
+        "en": "Formation of new cell membrane using lipids and proteins from ER is called:"
+      },
+      "o": [
+        {
+          "hi": "परासरण",
+          "en": "Osmosis"
+        },
+        {
+          "hi": "झिल्ली जीवात्जनन (Membrane biogenesis)",
+          "en": "Membrane biogenesis"
+        },
+        {
+          "hi": "विसरण",
+          "en": "Diffusion"
+        },
+        {
+          "hi": "प्रकाश-संश्लेषण",
+          "en": "Photosynthesis"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "SER के लिपिड और RER के प्रोटीन मिलकर कोशिकाझिल्ली बनाते हैं, जिसे झिल्ली जीवात्जनन कहते हैं।",
+        "en": "Lipids from SER and proteins from RER build cell membranes via membrane biogenesis."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-021",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गॉल्जी उपकरण की खोज 1898 में किसने की थी?",
+        "en": "Who discovered the Golgi apparatus in 1898?"
+      },
+      "o": [
+        {
+          "hi": "कैमिलो गॉल्जी",
+          "en": "Camillo Golgi"
+        },
+        {
+          "hi": "क्रिश्चियन डी डूवे",
+          "en": "Christian de Duve"
+        },
+        {
+          "hi": "रॉबर्ट ब्राउन",
+          "en": "Robert Brown"
+        },
+        {
+          "hi": "स्लाइडेन",
+          "en": "Schleiden"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "कैमिलो गॉल्जी ने 1898 में जंतु कोशिका में गॉल्जी उपकरण देखा।",
+        "en": "Camillo Golgi first described the Golgi apparatus in 1898."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-022",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "पादप कोशिकाओं में बिखरे हुए गॉल्जी उपकरण को क्या कहा जाता है?",
+        "en": "What is the Golgi apparatus called in plant cells?"
+      },
+      "o": [
+        {
+          "hi": "पॉलीसोम",
+          "en": "Polysome"
+        },
+        {
+          "hi": "डिक्टियोसोम (Dictyosome)",
+          "en": "Dictyosome"
+        },
+        {
+          "hi": "क्रिस्टी",
+          "en": "Cristae"
+        },
+        {
+          "hi": "ग्रेनम",
+          "en": "Granum"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "पादप कोशिका के कोशिकाद्रव्य में गॉल्जी उपकरण की छड़-नुमा रचनाओं को डिक्टियोसोम कहते हैं।",
+        "en": "In plant cells, Golgi units are called dictyosomes."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-023",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस कोशिकांग को 'आत्महत्या की थैली' (Suicide bag) कहा जाता है?",
+        "en": "Which organelle is known as the 'suicide bag' of the cell?"
+      },
+      "o": [
+        {
+          "hi": "माइटोकॉन्ड्रिया",
+          "en": "Mitochondria"
+        },
+        {
+          "hi": "लाइसोसोम",
+          "en": "Lysosome"
+        },
+        {
+          "hi": "राइबोसोम",
+          "en": "Ribosome"
+        },
+        {
+          "hi": "गॉल्जीकाय",
+          "en": "Golgi body"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "कोशिका क्षतिग्रस्त होने पर लाइसोसोम फटकर अपने एंजाइम से अपनी ही कोशिका को पचा देता है।",
+        "en": "When a cell is damaged, lysosomes burst and digest their own cell."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-024",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "लाइसोसोम की खोज सर्वप्रथम किसने की थी?",
+        "en": "Who discovered lysosomes?"
+      },
+      "o": [
+        {
+          "hi": "क्रिश्चियन डी डूवे",
+          "en": "Christian de Duve"
+        },
+        {
+          "hi": "कैमिलो गॉल्जी",
+          "en": "Camillo Golgi"
+        },
+        {
+          "hi": "रॉबर्ट हुक",
+          "en": "Robert Hooke"
+        },
+        {
+          "hi": "पुरकिंजे",
+          "en": "Purkinje"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "क्रिश्चियन डी डूवे ने 1958 (1955–58) में लाइसोसोम की खोज की।",
+        "en": "Christian de Duve discovered lysosomes."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-025",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किस कोशिकांग को 'कोशिकीय ऊर्जागृह' (Powerhouse of the cell) कहा जाता है?",
+        "en": "Which organelle is called the 'powerhouse of the cell'?"
+      },
+      "o": [
+        {
+          "hi": "हरितलवक",
+          "en": "Chloroplast"
+        },
+        {
+          "hi": "माइटोकॉन्ड्रिया",
+          "en": "Mitochondria"
+        },
+        {
+          "hi": "केंद्रक",
+          "en": "Nucleus"
+        },
+        {
+          "hi": "लाइसोसोम",
+          "en": "Lysosome"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "माइटोकॉन्ड्रिया कोशिकीय श्वसन द्वारा ATP के रूप में ऊर्जा उत्पन्न करता है।",
+        "en": "Mitochondria generate energy in the form of ATP via cellular respiration."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-026",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कोशिका की 'ऊर्जा मुद्रा' (Energy currency) किसे कहते हैं?",
+        "en": "What is called the 'energy currency' of the cell?"
+      },
+      "o": [
+        {
+          "hi": "DNA",
+          "en": "DNA"
+        },
+        {
+          "hi": "RNA",
+          "en": "RNA"
+        },
+        {
+          "hi": "ATP",
+          "en": "ATP"
+        },
+        {
+          "hi": "CO₂",
+          "en": "CO₂"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "ATP (एडीनोसीन ट्राइफॉस्फेट) कोशिका की ऊर्जा मुद्रा है।",
+        "en": "ATP (Adenosine Triphosphate) is the energy currency of the cell."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-027",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "माइटोकॉन्ड्रिया की भीतरी झिल्ली में उँगली-सदृश वलनों को क्या कहते हैं?",
+        "en": "Finger-like folds of the inner mitochondrial membrane are called:"
+      },
+      "o": [
+        {
+          "hi": "थायलाकोइड",
+          "en": "Thylakoids"
+        },
+        {
+          "hi": "क्रिस्टी (Cristae)",
+          "en": "Cristae"
+        },
+        {
+          "hi": "सिस्टर्नी",
+          "en": "Cisternae"
+        },
+        {
+          "hi": "टोनोप्लास्ट",
+          "en": "Tonoplast"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "क्रिस्टी अंदर की झिल्ली का सतह क्षेत्र बढ़ाती हैं जिससे अधिक ATP बनता है।",
+        "en": "Cristae increase surface area for ATP-generating chemical reactions."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-028",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किन दो कोशिकांगों में अपना स्वयं का DNA तथा राइबोसोम पाया जाता है?",
+        "en": "Which two organelles possess their own DNA and ribosomes?"
+      },
+      "o": [
+        {
+          "hi": "लाइसोसोम व गॉल्जी",
+          "en": "Lysosome and Golgi"
+        },
+        {
+          "hi": "माइटोकॉन्ड्रिया व लवक (प्लास्टिड)",
+          "en": "Mitochondria and Plastids"
+        },
+        {
+          "hi": "रसधानी व तारककाय",
+          "en": "Vacuole and Centrosome"
+        },
+        {
+          "hi": "ER व राइबोसोम",
+          "en": "ER and Ribosome"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "माइटोकॉन्ड्रिया और प्लास्टिड दोनों में अपना DNA व राइबोसोम होता है जिससे वे अपने कुछ प्रोटीन स्वयं बना लेते हैं।",
+        "en": "Both mitochondria and plastids contain their own DNA and ribosomes."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-029",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "लवक (Plastid) किन कोशिकाओं में पाए जाते हैं?",
+        "en": "Plastids are found in:"
+      },
+      "o": [
+        {
+          "hi": "केवल जंतु कोशिका",
+          "en": "Animal cells only"
+        },
+        {
+          "hi": "केवल पादप कोशिका",
+          "en": "Plant cells only"
+        },
+        {
+          "hi": "केवल जीवाणु",
+          "en": "Bacteria only"
+        },
+        {
+          "hi": "सभी विषाणु",
+          "en": "All viruses"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "लवक (हरितलवक, वर्णीलवक, अवर्णीलवक) केवल पादप कोशिकाओं में पाए जाते हैं।",
+        "en": "Plastids occur exclusively in plant cells."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-030",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "'पौधे का रसोईघर' किस कोशिकांग को कहा जाता है?",
+        "en": "Which organelle is called the 'kitchen of the plant'?"
+      },
+      "o": [
+        {
+          "hi": "माइटोकॉन्ड्रिया",
+          "en": "Mitochondria"
+        },
+        {
+          "hi": "हरितलवक (क्लोरोप्लास्ट)",
+          "en": "Chloroplast"
+        },
+        {
+          "hi": "अवर्णीलवक",
+          "en": "Leucoplast"
+        },
+        {
+          "hi": "रसधानी",
+          "en": "Vacuole"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "हरितलवक में क्लोरोफिल होता है जिसकी सहायता से पौधे प्रकाश-संश्लेषण द्वारा भोजन बनाते हैं।",
+        "en": "Chloroplasts contain chlorophyll and carry out photosynthesis to make food."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-031",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फूलों, फलों और बीजों को विभिन्न रंग कौन-सा लवक प्रदान करता है?",
+        "en": "Which plastid imparts colour to flowers, fruits, and seeds?"
+      },
+      "o": [
+        {
+          "hi": "अवर्णीलवक (ल्यूकोप्लास्ट)",
+          "en": "Leucoplast"
+        },
+        {
+          "hi": "वर्णीलवक (क्रोमोप्लास्ट)",
+          "en": "Chromoplast"
+        },
+        {
+          "hi": "राइबोसोम",
+          "en": "Ribosome"
+        },
+        {
+          "hi": "लाइसोसोम",
+          "en": "Lysosome"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "वर्णीलवक (क्रोमोप्लास्ट) में रंगीन वर्णक होते हैं जो फूलों व फलों को आकर्षक रंग देते हैं।",
+        "en": "Chromoplasts contain coloured pigments that give flowers and fruits their colours."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-032",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "जड़ों में स्टार्च, तेल व प्रोटीन का संचय कौन-सा लवक करता है?",
+        "en": "Which plastid stores starch, oils, and proteins in roots?"
+      },
+      "o": [
+        {
+          "hi": "हरितलवक",
+          "en": "Chloroplast"
+        },
+        {
+          "hi": "वर्णीलवक",
+          "en": "Chromoplast"
+        },
+        {
+          "hi": "अवर्णीलवक (ल्यूकोप्लास्ट)",
+          "en": "Leucoplast"
+        },
+        {
+          "hi": "गॉल्जीकाय",
+          "en": "Golgi body"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "अवर्णीलवक (ल्यूकोप्लास्ट) रंगहीन होते हैं और मुख्यतः खाद्य संचय का कार्य करते हैं।",
+        "en": "Leucoplasts are colourless plastids specialized for food storage."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-033",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "क्लोरोप्लास्ट में सिक्कों के ढेर जैसी थायलाकोइड संरचना के समूह को क्या कहते हैं?",
+        "en": "A stack of thylakoids inside a chloroplast is called a:"
+      },
+      "o": [
+        {
+          "hi": "स्ट्रोमा",
+          "en": "Stroma"
+        },
+        {
+          "hi": "ग्रेनम (Granum)",
+          "en": "Granum"
+        },
+        {
+          "hi": "क्रिस्टी",
+          "en": "Cristae"
+        },
+        {
+          "hi": "मैट्रिक्स",
+          "en": "Matrix"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "थायलाकोइड्स के एक-के-ऊपर-एक समूह को ग्रेनम कहते हैं।",
+        "en": "Stacks of thylakoids are called grana (singular: granum)."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-034",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "रसधानी (Vacuole) के चारों ओर स्थित एकल झिल्ली को क्या कहते हैं?",
+        "en": "The single membrane surrounding a vacuole is called:"
+      },
+      "o": [
+        {
+          "hi": "प्लाज्माझिल्ली",
+          "en": "Plasma membrane"
+        },
+        {
+          "hi": "टोनोप्लास्ट (Tonoplast)",
+          "en": "Tonoplast"
+        },
+        {
+          "hi": "पेलिकल",
+          "en": "Pellicle"
+        },
+        {
+          "hi": "सिस्टर्नी",
+          "en": "Cisternae"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "रसधानी चारों ओर से टोनोप्लास्ट नामक अर्धपारगम्य झिल्ली से घिरी होती है।",
+        "en": "A vacuole is bounded by a membrane called the tonoplast."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-035",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "परिपक्व पादप कोशिका में रसधानी कोशिका के आयतन का लगभग कितना भाग घेर सकती है?",
+        "en": "In a mature plant cell, a central vacuole may occupy up to what percentage of cell volume?"
+      },
+      "o": [
+        {
+          "hi": "10%",
+          "en": "10%"
+        },
+        {
+          "hi": "25%",
+          "en": "25%"
+        },
+        {
+          "hi": "50%",
+          "en": "50%"
+        },
+        {
+          "hi": "90%",
+          "en": "90%"
+        }
+      ],
+      "a": 3,
+      "x": {
+        "hi": "कुछ परिपक्व पादप कोशिकाओं के मध्य में बड़ी रसधानी 50% से 90% तक आयतन घेर लेती है।",
+        "en": "A mature plant cell's central vacuole can occupy up to 90% of its volume."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-036",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "तारककाय (Centrosome) निम्नलिखित में से किसमें पाया जाता है?",
+        "en": "Centrosome is found in:"
+      },
+      "o": [
+        {
+          "hi": "केवल पादप कोशिका",
+          "en": "Plant cells only"
+        },
+        {
+          "hi": "जंतु कोशिका",
+          "en": "Animal cells"
+        },
+        {
+          "hi": "जीवाणु",
+          "en": "Bacteria"
+        },
+        {
+          "hi": "वायरस",
+          "en": "Viruses"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "तारककाय जंतु कोशिका के केंद्रक के पास होता है और कोशिका विभाजन में मदद करता है।",
+        "en": "Centrosome is present near the nucleus in animal cells and aids cell division."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-037",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "केंद्रक के भीतर स्थित छोटी गोलाकार रचना 'केंद्रिका (Nucleolus)' में किसका संश्लेषण होता है?",
+        "en": "What is synthesized in the nucleolus inside the nucleus?"
+      },
+      "o": [
+        {
+          "hi": "वसा",
+          "en": "Fat"
+        },
+        {
+          "hi": "आर-एन-ए (RNA)",
+          "en": "RNA"
+        },
+        {
+          "hi": "सेलुलोज",
+          "en": "Cellulose"
+        },
+        {
+          "hi": "स्टार्च",
+          "en": "Starch"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "केंद्रिका में RNA का संश्लेषण होता है जो राइबोसोम व प्रोटीन निर्माण में सहायक है।",
+        "en": "The nucleolus synthesizes RNA."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-038",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "गुणसूत्र (Chromosomes) मुख्यतः किन पदार्थों से बने होते हैं?",
+        "en": "Chromosomes are mainly composed of:"
+      },
+      "o": [
+        {
+          "hi": "वसा और ग्लूकोज",
+          "en": "Fat and glucose"
+        },
+        {
+          "hi": "DNA और प्रोटीन (हिस्टोन)",
+          "en": "DNA and protein (histone)"
+        },
+        {
+          "hi": "केवल RNA",
+          "en": "RNA only"
+        },
+        {
+          "hi": "सेलुलोज और लिग्निन",
+          "en": "Cellulose and lignin"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "क्रोमैटिन/गुणसूत्र DNA और हिस्टोन प्रोटीन से बने होते हैं।",
+        "en": "Chromosomes are composed of DNA and histone proteins."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-039",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "आनुवंशिकता की क्रियात्मक इकाई (DNA का क्रियात्मक खंड) किसे कहते हैं?",
+        "en": "The functional segment of DNA acting as the unit of heredity is called:"
+      },
+      "o": [
+        {
+          "hi": "राइबोसोम",
+          "en": "Ribosome"
+        },
+        {
+          "hi": "जीन (Gene)",
+          "en": "Gene"
+        },
+        {
+          "hi": "सेंट्रोमियर",
+          "en": "Centromere"
+        },
+        {
+          "hi": "लाइसोसोम",
+          "en": "Lysosome"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "DNA के क्रियात्मक खंड को जीन कहते हैं जो पैतृक लक्षणों को अगली पीढ़ी तक ले जाता है।",
+        "en": "Genes are functional segments of DNA that carry hereditary information."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-040",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "मानव की कायिक कोशिकाओं में गुणसूत्रों की संख्या कितनी होती है?",
+        "en": "How many chromosomes are present in human body cells?"
+      },
+      "o": [
+        {
+          "hi": "23",
+          "en": "23"
+        },
+        {
+          "hi": "46 (23 जोड़े)",
+          "en": "46 (23 pairs)"
+        },
+        {
+          "hi": "48",
+          "en": "48"
+        },
+        {
+          "hi": "20",
+          "en": "20"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "मानव की प्रत्येक कायिक कोशिका में 46 (23 जोड़े) गुणसूत्र होते हैं।",
+        "en": "Human somatic cells contain 46 chromosomes (23 pairs)."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-041",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "गुणसूत्र के दोनों क्रोमैटिड्स जिस स्थान पर आपस में जुड़े रहते हैं, उसे क्या कहते हैं?",
+        "en": "The point where two chromatids of a chromosome are joined is called:"
+      },
+      "o": [
+        {
+          "hi": "टेलोमियर",
+          "en": "Telomere"
+        },
+        {
+          "hi": "सेंट्रोमियर (Centromere)",
+          "en": "Centromere"
+        },
+        {
+          "hi": "पेलिकल",
+          "en": "Pellicle"
+        },
+        {
+          "hi": "मैट्रिक्स",
+          "en": "Matrix"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "सेंट्रोमियर दोनों क्रोमैटिड्स को जोड़ता है तथा कोशिका विभाजन में तर्कुतंतु से जुड़ता है।",
+        "en": "The centromere joins the two chromatids and attaches to spindle fibres."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-042",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "निम्नलिखित में से कौन प्रोकैरियोटिक कोशिका का उदाहरण है?",
+        "en": "Which of the following is an example of a prokaryotic cell?"
+      },
+      "o": [
+        {
+          "hi": "अमीबा",
+          "en": "Amoeba"
+        },
+        {
+          "hi": "जीवाणु (Bacteria)",
+          "en": "Bacteria"
+        },
+        {
+          "hi": "प्याज की कोशिका",
+          "en": "Onion cell"
+        },
+        {
+          "hi": "मनुष्य की गाल की कोशिका",
+          "en": "Human cheek cell"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "जीवाणु और नील-हरित शैवाल (सायनोबैक्टीरिया) प्रोकैरियोटिक कोशिकाएँ हैं।",
+        "en": "Bacteria and cyanobacteria are prokaryotic cells."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-043",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "प्रोकैरियोटिक कोशिका के अस्पष्ट केंद्रक क्षेत्र को क्या कहा जाता है?",
+        "en": "The undefined nuclear region of a prokaryotic cell is called:"
+      },
+      "o": [
+        {
+          "hi": "केंद्रिका",
+          "en": "Nucleolus"
+        },
+        {
+          "hi": "केंद्रकाय (Nucleoid)",
+          "en": "Nucleoid"
+        },
+        {
+          "hi": "सेंट्रोसोम",
+          "en": "Centrosome"
+        },
+        {
+          "hi": "टोनोप्लास्ट",
+          "en": "Tonoplast"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्रोकैरियोटिक कोशिका में केंद्रकझिल्ली नहीं होती, केवल नग्न DNA का केंद्रकाय (Nucleoid) होता है।",
+        "en": "Prokaryotes lack a nuclear membrane; their nuclear region is called a nucleoid."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-044",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "कोशिका में CO₂ तथा O₂ जैसी गैसों का आदान-प्रदान किस प्रक्रिया द्वारा होता है?",
+        "en": "Exchange of gases like CO₂ and O₂ across the cell occurs by:"
+      },
+      "o": [
+        {
+          "hi": "परासरण",
+          "en": "Osmosis"
+        },
+        {
+          "hi": "विसरण (Diffusion)",
+          "en": "Diffusion"
+        },
+        {
+          "hi": "प्रकाश-संश्लेषण",
+          "en": "Photosynthesis"
+        },
+        {
+          "hi": "कोशिका विभाजन",
+          "en": "Cell division"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "गैसें अधिक सांद्रता से कम सांद्रता की ओर विसरण द्वारा आती-जाती हैं।",
+        "en": "Gases move from higher to lower concentration by diffusion."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-045",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "अर्धपारगम्य झिल्ली द्वारा जल के अणुओं की गति क्या कहलाती है?",
+        "en": "Movement of water molecules through a selectively permeable membrane is called:"
+      },
+      "o": [
+        {
+          "hi": "परासरण (Osmosis)",
+          "en": "Osmosis"
+        },
+        {
+          "hi": "श्वसन",
+          "en": "Respiration"
+        },
+        {
+          "hi": "उत्सर्जन",
+          "en": "Excretion"
+        },
+        {
+          "hi": "किण्वन",
+          "en": "Fermentation"
+        }
+      ],
+      "a": 0,
+      "x": {
+        "hi": "जल का अर्धपारगम्य झिल्ली के आर-पार विसरण परासरण (Osmosis) कहलाता है।",
+        "en": "Diffusion of water across a selectively permeable membrane is osmosis."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-046",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "किशमिश को शुद्ध जल (अल्पपरासरी विलयन) में रखने पर वह क्यों फूल जाती है?",
+        "en": "Why do raisins swell when placed in pure water (hypotonic solution)?"
+      },
+      "o": [
+        {
+          "hi": "बहिःपरासरण के कारण",
+          "en": "Due to exosmosis"
+        },
+        {
+          "hi": "अंतःपरासरण के कारण",
+          "en": "Due to endosmosis"
+        },
+        {
+          "hi": "वाष्पोत्सर्जन के कारण",
+          "en": "Due to transpiration"
+        },
+        {
+          "hi": "जीवद्रव्यकुंचन के कारण",
+          "en": "Due to plasmolysis"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अल्पपरासरी विलयन में बाहर जल की सांद्रता अधिक होती है, अतः अंतःपरासरण से जल अंदर जाता है।",
+        "en": "Water enters the raisins from the hypotonic medium by endosmosis."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-047",
+      "t": "mcq",
+      "d": 1,
+      "q": {
+        "hi": "फूली हुई किशमिश को गाढ़े चीनी या नमक के घोल (अतिपरासरी विलयन) में रखने पर क्या होता है?",
+        "en": "What happens when swollen raisins are placed in concentrated sugar/salt solution (hypertonic)?"
+      },
+      "o": [
+        {
+          "hi": "और फूल जाती हैं",
+          "en": "Swell further"
+        },
+        {
+          "hi": "सिकुड़ जाती हैं (बहिःपरासरण)",
+          "en": "Shrink (exosmosis)"
+        },
+        {
+          "hi": "फट जाती हैं",
+          "en": "Burst"
+        },
+        {
+          "hi": "कोई परिवर्तन नहीं",
+          "en": "No change"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "अतिपरासरी विलयन में बहिःपरासरण द्वारा जल कोशिका से बाहर निकल आता है और किशमिश सिकुड़ जाती है।",
+        "en": "Water leaves by exosmosis in a hypertonic solution, causing the raisins to shrink."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-048",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "समपरासरी (Isotonic) विलयन में कोशिका रखने पर उसके आकार पर क्या प्रभाव पड़ता है?",
+        "en": "What happens to a cell's size in an isotonic solution?"
+      },
+      "o": [
+        {
+          "hi": "कोशिका फूल जाती है",
+          "en": "Cell swells"
+        },
+        {
+          "hi": "कोशिका सिकुड़ जाती है",
+          "en": "Cell shrinks"
+        },
+        {
+          "hi": "आकार अपरिवर्तित रहता है",
+          "en": "Size remains unchanged"
+        },
+        {
+          "hi": "कोशिका फट जाती है",
+          "en": "Cell bursts"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "समपरासरी विलयन में अंदर और बाहर जाने वाले जल की मात्रा समान रहती है, अतः शुद्ध गति शून्य है।",
+        "en": "Equal water moves in and out, so there is no net change in cell size."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-049",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "अमीबा अपना भोजन किस प्रक्रिया द्वारा ग्रहण करता है?",
+        "en": "By which process does Amoeba obtain its food?"
+      },
+      "o": [
+        {
+          "hi": "बहिःपरासरण",
+          "en": "Exosmosis"
+        },
+        {
+          "hi": "एंडोसाइटोसिस (Endocytosis)",
+          "en": "Endocytosis"
+        },
+        {
+          "hi": "वाष्पोत्सर्जन",
+          "en": "Transpiration"
+        },
+        {
+          "hi": "प्रकाश-संश्लेषण",
+          "en": "Photosynthesis"
+        }
+      ],
+      "a": 1,
+      "x": {
+        "hi": "प्लाज्माझिल्ली के लचीलेपन के कारण अमीबा कूटपाद बनाकर एंडोसाइटोसिस द्वारा भोजन ग्रहण करता है।",
+        "en": "Amoeba engulfs food via endocytosis using its flexible plasma membrane."
+      }
+    },
+    {
+      "id": "B9-SCI-12-MCQ-050",
+      "t": "mcq",
+      "d": 2,
+      "q": {
+        "hi": "निम्नलिखित में से किस कोशिकांग में एकल झिल्ली होती है?",
+        "en": "Which of the following organelles has a single membrane?"
+      },
+      "o": [
+        {
+          "hi": "माइटोकॉन्ड्रिया",
+          "en": "Mitochondria"
+        },
+        {
+          "hi": "क्लोरोप्लास्ट",
+          "en": "Chloroplast"
+        },
+        {
+          "hi": "लाइसोसोम",
+          "en": "Lysosome"
+        },
+        {
+          "hi": "केंद्रक",
+          "en": "Nucleus"
+        }
+      ],
+      "a": 2,
+      "x": {
+        "hi": "लाइसोसोम और रसधानी एकल झिल्ली से घिरे होते हैं, जबकि माइटोकॉन्ड्रिया, क्लोरोप्लास्ट व केंद्रक दोहरी झिल्ली वाले हैं।",
+        "en": "Lysosomes and vacuoles are single-membraned, while mitochondria, chloroplasts, and nucleus are double-membraned."
+      }
+    },
+    {
+      "id": "B9-SCI-12-SHT-001",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "कोशिका को जीवन की संरचनात्मक तथा क्रियात्मक इकाई क्यों कहा जाता है?",
+        "en": "Why is the cell called the structural and functional unit of life?"
+      },
+      "m": {
+        "hi": "सभी सजीवों का शरीर कोशिकाओं से मिलकर बना होता है (संरचनात्मक इकाई), तथा शरीर के समस्त जैविक कार्य जैसे श्वसन, पोषण, उत्सर्जन व जनन कोशिकाओं के भीतर ही संपन्न होते हैं (क्रियात्मक इकाई)।",
+        "en": "Every living organism's body is built of cells (structural unit), and all life processes like respiration, nutrition, and excretion occur within cells (functional unit)."
+      },
+      "pts": [
+        {
+          "hi": "जीवों के शरीर का निर्माण कोशिकाओं से (संरचनात्मक)",
+          "en": "Body structure is made of cells (structural)"
+        },
+        {
+          "hi": "सभी जैविक क्रियाएँ कोशिकाओं में संपन्न (क्रियात्मक)",
+          "en": "All life functions occur in cells (functional)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-SHT-002",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "प्लाज्माझिल्ली को चयनात्मक पारगम्य झिल्ली क्यों कहते हैं? यदि यह फट जाए तो क्या होगा?",
+        "en": "Why is plasma membrane called selectively permeable? What happens if it ruptures?"
+      },
+      "m": {
+        "hi": "प्लाज्माझिल्ली केवल कुछ विशिष्ट आवश्यक पदार्थों को ही कोशिका के अंदर-बाहर जाने देती है, सबको नहीं — अतः इसे चयनात्मक पारगम्य कहते हैं। इसके फटने पर कोशिकाद्रव्य व कोशिकांग बाहर निकलकर नष्ट हो जाएँगे और कोशिका की मृत्यु हो जाएगी।",
+        "en": "It permits only selected substances to enter or exit the cell. If it ruptures, cytoplasm and organelles leak out, leading to cell death."
+      },
+      "pts": [
+        {
+          "hi": "केवल चुनिंदा पदार्थों के आवागमन का नियंत्रण",
+          "en": "Regulates passage of selected substances only"
+        },
+        {
+          "hi": "फटने पर कोशिकाद्रव्य बाहर आना व कोशिका मृत्यु",
+          "en": "Rupture causes leakage of contents and cell death"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-SHT-003",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "माइटोकॉन्ड्रिया को 'कोशिकीय ऊर्जागृह' क्यों कहा जाता है?",
+        "en": "Why are mitochondria called the 'powerhouse of the cell'?"
+      },
+      "m": {
+        "hi": "माइटोकॉन्ड्रिया में कोशिकीय श्वसन के एंजाइम होते हैं जो भोजन का पूर्ण ऑक्सीकरण कर ऊर्जा मुक्त करते हैं। यह ऊर्जा ATP (एडीनोसीन ट्राइफॉस्फेट) के रूप में संचित होती है, जिसका उपयोग कोशिका सभी जैविक कार्यों में करती है।",
+        "en": "Mitochondria contain respiratory enzymes that oxidize food to release energy stored as ATP, which powers all cellular activities."
+      },
+      "pts": [
+        {
+          "hi": "कोशिकीय श्वसन द्वारा भोजन का ऑक्सीकरण",
+          "en": "Oxidation of food via cellular respiration"
+        },
+        {
+          "hi": "ATP के रूप में ऊर्जा निर्माण व संचय",
+          "en": "Production and storage of energy as ATP"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-SHT-004",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "लाइसोसोम को 'आत्महत्या की थैली' क्यों कहा जाता है?",
+        "en": "Why are lysosomes called 'suicide bags' of the cell?"
+      },
+      "m": {
+        "hi": "लाइसोसोम में अत्यंत शक्तिशाली पाचक एंजाइम होते हैं। जब किसी कारणवश कोशिका क्षतिग्रस्त या मृत हो जाती है, तो लाइसोसोम फट जाते हैं और इसके एंजाइम अपनी ही कोशिका को पाचित कर नष्ट कर देते हैं।",
+        "en": "Lysosomes contain powerful digestive enzymes. When a cell gets damaged, lysosomes burst and their enzymes digest their own cell."
+      },
+      "pts": [
+        {
+          "hi": "शक्तिशाली पाचक एंजाइमों की उपस्थिति",
+          "en": "Presence of powerful digestive enzymes"
+        },
+        {
+          "hi": "कोशिका क्षति पर फटकर स्वयं की कोशिका का पाचन",
+          "en": "Bursting on damage to digest own cell"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-SHT-005",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "लवक (Plastid) कितने प्रकार के होते हैं? प्रत्येक का एक मुख्य कार्य लिखिए।",
+        "en": "What are the types of plastids? Write one main function of each."
+      },
+      "m": {
+        "hi": "लवक तीन प्रकार के होते हैं: (1) हरितलवक (क्लोरोप्लास्ट) — प्रकाश-संश्लेषण द्वारा भोजन बनाना; (2) वर्णीलवक (क्रोमोप्लास्ट) — फूलों व फलों को आकर्षक रंग देना; (3) अवर्णीलवक (ल्यूकोप्लास्ट) — जड़ों में स्टार्च, तेल व प्रोटीन का संचय करना।",
+        "en": "Three types: (1) Chloroplast — photosynthesis; (2) Chromoplast — imparts colour to flowers and fruits; (3) Leucoplast — stores starch, oil, and protein."
+      },
+      "pts": [
+        {
+          "hi": "तीनों प्रकारों के सही नाम",
+          "en": "Correct names of all three plastids"
+        },
+        {
+          "hi": "प्रत्येक का एक सटीक कार्य",
+          "en": "One accurate function of each"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-SHT-006",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "अंतःप्रद्रव्यी जालिका (ER) कितने प्रकार की होती है? इसके दो प्रमुख कार्य लिखिए।",
+        "en": "Name the types of ER and write two major functions."
+      },
+      "m": {
+        "hi": "ER दो प्रकार की होती है: चिकनी (SER) और खुरदरी (RER)। कार्य: (1) RER प्रोटीन संश्लेषण में तथा SER वसा/कोलेस्ट्रॉल संश्लेषण व विष-निरसन में सहायक है; (2) दोनों मिलकर झिल्ली जीवात्जनन तथा अंतःकोशिकीय परिवहन करती हैं।",
+        "en": "Two types: Smooth ER (SER) and Rough ER (RER). Functions: (1) RER makes proteins while SER synthesizes lipids and detoxifies poisons; (2) Both assist in membrane biogenesis and intracellular transport."
+      },
+      "pts": [
+        {
+          "hi": "दो प्रकार: SER तथा RER",
+          "en": "Two types: SER and RER"
+        },
+        {
+          "hi": "प्रोटीन/लिपिड संश्लेषण व झिल्ली जीवात्जनन/परिवहन",
+          "en": "Protein/lipid synthesis & membrane biogenesis/transport"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-SHT-007",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "गॉल्जी उपकरण के कोई तीन प्रमुख कार्य लिखिए। यदि यह न हो तो क्या होगा?",
+        "en": "Write three main functions of Golgi apparatus. What if it were absent?"
+      },
+      "m": {
+        "hi": "कार्य: (1) ER में बने पदार्थों का संचयन, रूपांतरण व पैकेजिंग; (2) लाइसोसोम तथा पादप कोशिका प्लेट का निर्माण; (3) मुख्य स्रवण (Secretion) अंगक। इसके न होने पर पदार्थों की पैकेजिंग और लाइसोसोम निर्माण रुक जाएगा।",
+        "en": "Functions: (1) Storage, modification, and packaging of ER products; (2) Formation of lysosomes and plant cell plate; (3) Main secretory organelle. Without it, packaging and lysosome formation would halt."
+      },
+      "pts": [
+        {
+          "hi": "पैकेजिंग, रूपांतरण व स्रवण कार्य",
+          "en": "Packaging, modification & secretion"
+        },
+        {
+          "hi": "लाइसोसोम निर्माण व अनुपस्थिति का प्रभाव",
+          "en": "Lysosome formation & effect of absence"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-SHT-008",
+      "t": "short",
+      "d": 1,
+      "marks": 2,
+      "q": {
+        "hi": "विसरण और परासरण में दो मुख्य अंतर स्पष्ट कीजिए।",
+        "en": "State two main differences between diffusion and osmosis."
+      },
+      "m": {
+        "hi": "(1) विसरण ठोस, द्रव और गैस तीनों में होता है और इसके लिए झिल्ली आवश्यक नहीं है, जबकि परासरण केवल द्रव (जल) में होता है और अर्धपारगम्य झिल्ली अनिवार्य है। (2) विसरण में विलेय/विलायक दोनों चलते हैं, परासरण में केवल विलायक (जल) अणु।",
+        "en": "(1) Diffusion occurs in solids, liquids, and gases without needing a membrane, whereas osmosis involves only water across a selectively permeable membrane. (2) Both solute and solvent diffuse, but only solvent moves in osmosis."
+      },
+      "pts": [
+        {
+          "hi": "माध्यम व अर्धपारगम्य झिल्ली की अनिवार्यता में अंतर",
+          "en": "Difference in medium & semipermeable membrane requirement"
+        },
+        {
+          "hi": "कणों की गति (विलेय/गैस बनाम केवल जल)",
+          "en": "Particles moving (solute/gas vs water only)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-SHT-009",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "ऐसे दो कोशिकांगों के नाम लिखिए जिनमें अपना आनुवंशिक पदार्थ (DNA) होता है। इसका क्या महत्व है?",
+        "en": "Name two organelles that have their own genetic material (DNA). Why is this significant?"
+      },
+      "m": {
+        "hi": "माइटोकॉन्ड्रिया और लवक (प्लास्टिड) में अपना स्वयं का DNA तथा राइबोसोम होता है। इसके कारण ये दोनों अंगक अपने लिए आवश्यक कुछ प्रोटीन का संश्लेषण स्वयं कर सकते हैं।",
+        "en": "Mitochondria and plastids have their own DNA and ribosomes, enabling them to synthesize some of their own proteins independently."
+      },
+      "pts": [
+        {
+          "hi": "दोनों अंगकों के नाम: माइटोकॉन्ड्रिया व लवक",
+          "en": "Names: Mitochondria and Plastids"
+        },
+        {
+          "hi": "स्वयं प्रोटीन संश्लेषण की क्षमता",
+          "en": "Ability to synthesize some of their own proteins"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-SHT-010",
+      "t": "short",
+      "d": 2,
+      "marks": 2,
+      "q": {
+        "hi": "अल्पपरासरी, समपरासरी और अतिपरासरी विलयन में कोशिका पर क्या प्रभाव पड़ता है?",
+        "en": "What happens to a cell in hypotonic, isotonic, and hypertonic solutions?"
+      },
+      "m": {
+        "hi": "(1) अल्पपरासरी विलयन में अंतःपरासरण से जल अंदर जाता है और कोशिका फूल जाती है। (2) समपरासरी विलयन में शुद्ध जल गति शून्य रहती है और आकार नहीं बदलता। (3) अतिपरासरी विलयन में बहिःपरासरण से जल बाहर निकलता है और कोशिका सिकुड़ जाती है।",
+        "en": "(1) In hypotonic solution, cell swells by endosmosis. (2) In isotonic solution, no net movement occurs and size stays same. (3) In hypertonic solution, cell shrinks by exosmosis."
+      },
+      "pts": [
+        {
+          "hi": "अल्पपरासरी (फूलना) व समपरासरी (अपरिवर्तित)",
+          "en": "Hypotonic (swells) & Isotonic (unchanged)"
+        },
+        {
+          "hi": "अतिपरासरी विलयन (बहिःपरासरण से सिकुड़ना)",
+          "en": "Hypertonic solution (shrinks by exosmosis)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-LNG-001",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "पादप कोशिका और जंतु कोशिका में कम-से-कम छः प्रमुख अंतर स्पष्ट कीजिए।",
+        "en": "Write at least six major differences between a plant cell and an animal cell."
+      },
+      "m": {
+        "hi": "(1) कोशिकाभित्ति: पादप कोशिका में सेलुलोज की कोशिकाभित्ति होती है; जंतु कोशिका में अनुपस्थित। (2) आकार: पादप कोशिका का आकार नियमित व बड़ा होता है; जंतु कोशिका अनियमित व छोटी। (3) लवक (प्लास्टिड): पादप कोशिका में उपस्थित (हरितलवक आदि); जंतु में अनुपस्थित। (4) रसधानी: पादप में एक बड़ी केंद्रीय रसधानी; जंतु में छोटी या अनुपस्थित। (5) तारककाय (सेंट्रोसोम): पादप में अनुपस्थित; जंतु में उपस्थित। (6) गॉल्जी उपकरण: पादप में बिखरे डिक्टियोसोम; जंतु में सुगठित जटिल संरचना।",
+        "en": "(1) Cell wall: Present (cellulose) in plants; absent in animals. (2) Shape/size: Larger & regular in plants; smaller & irregular in animals. (3) Plastids: Present in plants; absent in animals. (4) Vacuole: Large central vacuole in plants; small or absent in animals. (5) Centrosome: Absent in plants; present in animals. (6) Golgi body: Scattered dictyosomes in plants; well-developed compact Golgi in animals."
+      },
+      "pts": [
+        {
+          "hi": "कोशिकाभित्ति व आकार में अंतर",
+          "en": "Cell wall & shape/size differences"
+        },
+        {
+          "hi": "लवक (प्लास्टिड) व रसधानी में अंतर",
+          "en": "Plastids & vacuole differences"
+        },
+        {
+          "hi": "तारककाय (सेंट्रोसोम) की उपस्थिति",
+          "en": "Presence of centrosome"
+        },
+        {
+          "hi": "गॉल्जी उपकरण/डिक्टियोसोम व भोज्य संचय",
+          "en": "Golgi/dictyosome & food storage"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-LNG-002",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "प्रोकैरियोटिक और यूकैरियोटिक कोशिका में प्रमुख अंतर तालिकाबद्ध रूप में उदाहरण सहित लिखिए।",
+        "en": "Differentiate thoroughly between prokaryotic and eukaryotic cells with examples."
+      },
+      "m": {
+        "hi": "(1) आकार: प्रोकैरियोटिक छोटी (1–10 μm), यूकैरियोटिक बड़ी (5–100 μm)। (2) केंद्रक: प्रोकैरियोटिक में वास्तविक केंद्रक व केंद्रकझिल्ली नहीं होती (केवल केंद्रकाय/Nucleoid); यूकैरियोटिक में सुविकसित केंद्रक व केंद्रिका होती है। (3) कोशिकांग: प्रोकैरियोटिक में झिल्लीयुक्त अंगक (माइटोकॉन्ड्रिया, ER, गॉल्जी, लवक) अनुपस्थित; यूकैरियोटिक में सभी उपस्थित। (4) गुणसूत्र: प्रोकैरियोटिक में केवल 1 गोलाकार गुणसूत्र; यूकैरियोटिक में अनेक गुणसूत्र। (5) विभाजन: विखंडन/मुकुलन बनाम समसूत्री/अर्धसूत्री विभाजन। (6) उदाहरण: जीवाणु व नील-हरित शैवाल बनाम सभी पौधे, जंतु व कवक।",
+        "en": "(1) Size: 1–10 μm vs 5–100 μm. (2) Nucleus: Absent/nucleoid with no nuclear membrane vs true membrane-bound nucleus with nucleolus. (3) Membrane-bound organelles: Absent vs present. (4) Chromosomes: Single circular vs multiple linear. (5) Cell division: Fission/budding vs mitosis/meiosis. (6) Examples: Bacteria & cyanobacteria vs plants, animals, fungi."
+      },
+      "pts": [
+        {
+          "hi": "आकार व वास्तविक केंद्रक/केंद्रकाय में अंतर",
+          "en": "Size & true nucleus vs nucleoid"
+        },
+        {
+          "hi": "झिल्लीयुक्त कोशिकांगों की उपस्थिति",
+          "en": "Presence of membrane-bound organelles"
+        },
+        {
+          "hi": "गुणसूत्र संख्या व कोशिका विभाजन विधि",
+          "en": "Chromosome count & division method"
+        },
+        {
+          "hi": "सही उदाहरण (जीवाणु बनाम पादप/जंतु)",
+          "en": "Correct examples (bacteria vs plants/animals)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-LNG-003",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "केंद्रक (Nucleus) की संरचना और इसके चार प्रमुख कार्यों का वर्णन कीजिए। गुणसूत्र व जीन क्या हैं?",
+        "en": "Describe the structure and four main functions of the nucleus. What are chromosomes and genes?"
+      },
+      "m": {
+        "hi": "संरचना: केंद्रक कोशिका के मध्य स्थित गोलाकार रचना है जो दोहरी छिद्रयुक्त केंद्रकझिल्ली से घिरा होता है। इसके अंदर केंद्रकद्रव्य, एक या अधिक केंद्रिका (RNA संश्लेषण हेतु) और धागेनुमा क्रोमैटिन जालिका होती है। विभाजन के समय क्रोमैटिन संघनित होकर गुणसूत्र (DNA + हिस्टोन प्रोटीन) बनाता है। DNA के क्रियात्मक खंड को जीन कहते हैं। कार्य: (1) कोशिका की सभी उपापचयी क्रियाओं का नियंत्रण; (2) कोशिका विभाजन व जनन में भूमिका; (3) प्रोटीन संश्लेषण हेतु RNA निर्माण; (4) जीनों द्वारा पैतृक लक्षणों की वंशागति।",
+        "en": "Structure: Bounded by a double nuclear membrane with pores, enclosing nucleoplasm, nucleolus (RNA synthesis), and chromatin network. During division, chromatin condenses into chromosomes (DNA + histone protein); functional DNA segments are genes. Functions: (1) Controls all metabolic activities; (2) Essential for cell division and reproduction; (3) Produces RNA for protein synthesis; (4) Transmits hereditary traits via genes."
+      },
+      "pts": [
+        {
+          "hi": "केंद्रकझिल्ली, केंद्रकद्रव्य, केंद्रिका व क्रोमैटिन",
+          "en": "Nuclear membrane, nucleoplasm, nucleolus & chromatin"
+        },
+        {
+          "hi": "गुणसूत्र (DNA+हिस्टोन) व जीन की परिभाषा",
+          "en": "Definition of chromosomes & genes"
+        },
+        {
+          "hi": "उपापचयी नियंत्रण व कोशिका विभाजन",
+          "en": "Metabolic control & cell division"
+        },
+        {
+          "hi": "RNA उत्पादन व आनुवंशिक लक्षणों का संचरण",
+          "en": "RNA production & heredity transmission"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-LNG-004",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "निम्नलिखित कोशिकांगों की संरचना और कार्यों का संक्षेप में वर्णन कीजिए: (क) माइटोकॉन्ड्रिया, (ख) हरितलवक, (ग) रसधानी, (घ) गॉल्जी उपकरण।",
+        "en": "Briefly describe the structure and functions of: (a) Mitochondria, (b) Chloroplast, (c) Vacuole, (d) Golgi apparatus."
+      },
+      "m": {
+        "hi": "(क) माइटोकॉन्ड्रिया: दोहरी झिल्ली युक्त अंगक; भीतरी झिल्ली क्रिस्टी बनाती है। अपना DNA व राइबोसोम है। कोशिकीय श्वसन कर ATP बनाता है (ऊर्जागृह)। (ख) हरितलवक: पादप कोशिका में दोहरी झिल्ली युक्त लवक; भीतर स्ट्रोमा व थायलाकोइड/ग्रेनम होते हैं। क्लोरोफिल की मदद से प्रकाश-संश्लेषण करता है (रसोईघर)। (ग) रसधानी: टोनोप्लास्ट से घिरी थैली जिसमें कोशिका रस रहता है; पौधों को स्फीति व कठोरता देती है। (घ) गॉल्जी उपकरण: चपटी सिस्टर्नी व पुटिकाओं का समूह; पदार्थों की पैकेजिंग, स्रवण व लाइसोसोम निर्माण करता है।",
+        "en": "(a) Mitochondria: Double-membraned with inner cristae, own DNA/ribosomes; generates ATP via respiration. (b) Chloroplast: Double-membraned plant organelle with stroma and grana; performs photosynthesis. (c) Vacuole: Tonoplast-bound sac storing cell sap; provides turgidity and rigidity in plants. (d) Golgi apparatus: Stacked cisternae and vesicles; packages, modifies, secretes substances and forms lysosomes."
+      },
+      "pts": [
+        {
+          "hi": "माइटोकॉन्ड्रिया (क्रिस्टी, ATP ऊर्जागृह)",
+          "en": "Mitochondria (cristae, ATP powerhouse)"
+        },
+        {
+          "hi": "हरितलवक (स्ट्रोमा, ग्रेनम, प्रकाश-संश्लेषण)",
+          "en": "Chloroplast (stroma, grana, photosynthesis)"
+        },
+        {
+          "hi": "रसधानी (टोनोप्लास्ट, कोशिका रस, स्फीति)",
+          "en": "Vacuole (tonoplast, cell sap, turgidity)"
+        },
+        {
+          "hi": "गॉल्जी उपकरण (सिस्टर्नी, पैकेजिंग, लाइसोसोम)",
+          "en": "Golgi apparatus (cisternae, packaging, lysosomes)"
+        }
+      ]
+    },
+    {
+      "id": "B9-SCI-12-LNG-005",
+      "t": "lng",
+      "d": 2,
+      "marks": 4,
+      "q": {
+        "hi": "कोशिका में पदार्थों के परिवहन में विसरण और परासरण की भूमिका व महत्व समझाइए। किशमिश या अंडे के प्रयोग द्वारा अंतःपरासरण व बहिःपरासरण स्पष्ट कीजिए।",
+        "en": "Explain the role and importance of diffusion and osmosis in cellular transport. Demonstrate endosmosis and exosmosis using raisins."
+      },
+      "m": {
+        "hi": "विसरण का महत्व: (1) कोशिका व वातावरण के बीच O₂ और CO₂ का आदान-प्रदान; (2) पौधों में वाष्पोत्सर्जन; (3) पोषक अणुओं का अवशोषण। परासरण का महत्व: (1) पौधों के मूल रोम द्वारा जल अवशोषण; (2) जाइलम द्वारा जल संवहन; (3) रंध्रों का खुलना-बंद होना। प्रयोग: सूखी किशमिश को शुद्ध जल (अल्पपरासरी विलयन) में रखने पर बाहर जल की सांद्रता अधिक होने से जल झिल्ली के भीतर प्रवेश करता है (अंतःपरासरण) और किशमिश फूल जाती है। इन्हीं फूली किशमिशों को गाढ़े नमक/चीनी के घोल (अतिपरासरी विलयन) में रखने पर जल बाहर निकलता है (बहिःपरासरण) और वे पुनः सिकुड़ जाती हैं।",
+        "en": "Importance of diffusion: O₂/CO₂ exchange, transpiration, nutrient uptake. Importance of osmosis: water absorption by root hairs, cell-to-cell water movement, opening/closing of stomata. Experiment: Placing dry raisins in pure water (hypotonic) causes water to enter via endosmosis, making them swell. Placing swollen raisins in concentrated sugar/salt solution (hypertonic) causes water to exit via exosmosis, making them shrink again."
+      },
+      "pts": [
+        {
+          "hi": "विसरण का जैविक महत्व (O₂/CO₂ व वाष्पोत्सर्जन)",
+          "en": "Biological importance of diffusion"
+        },
+        {
+          "hi": "परासरण का जैविक महत्व (मूल रोम व रंध्र)",
+          "en": "Biological importance of osmosis"
+        },
+        {
+          "hi": "शुद्ध जल में अंतःपरासरण से किशमिश का फूलना",
+          "en": "Swelling in pure water by endosmosis"
+        },
+        {
+          "hi": "गाढ़े घोल में बहिःपरासरण से सिकुड़ना",
+          "en": "Shrinking in concentrated solution by exosmosis"
+        }
+      ]
+    }
+  ]
+}
