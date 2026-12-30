@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "classes": {
     "9": {
       "title": {
@@ -34,7 +34,7 @@
         },
         {
           "id": "sst",
-          "live": false,
+          "live": true,
           "v": 1,
           "path": "c9/sst/subject.json"
         },
